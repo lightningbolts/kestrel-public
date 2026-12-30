@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfLegislativeDocument xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://WSLWebServices.leg.wa.gov/">
+  <LegislativeDocument>
+    <Name>1128</Name>
+    <ShortFriendlyName>Original Bill</ShortFriendlyName>
+    <Biennium>2025-26</Biennium>
+    <LongFriendlyName>House Bill 1128</LongFriendlyName>
+    <Description />
+    <Type>House Bills</Type>
+    <Class>Bills</Class>
+    <HtmUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bills/House Bills/1128.htm</HtmUrl>
+    <HtmCreateDate>2024-12-23T11:20:05.29</HtmCreateDate>
+    <HtmLastModifiedDate>2024-12-23T11:20:05.29</HtmLastModifiedDate>
+    <PdfUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/House Bills/1128.pdf</PdfUrl>
+    <PdfCreateDate>2024-12-23T11:20:05.507</PdfCreateDate>
+    <PdfLastModifiedDate>2024-12-23T11:20:05.507</PdfLastModifiedDate>
+    <BillId>HB 1128</BillId>
+  </LegislativeDocument>
+  <LegislativeDocument>
+    <Name>1128-S</Name>
+    <ShortFriendlyName>Substitute Bill</ShortFriendlyName>
+    <Biennium>2025-26</Biennium>
+    <LongFriendlyName>Substitute House Bill 1128 as Recommended by Labor &amp; Workplace Standards</LongFriendlyName>
+    <Description />
+    <Type>House Bills</Type>
+    <Class>Bills</Class>
+    <HtmUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bills/House Bills/1128-S.htm</HtmUrl>
+    <HtmCreateDate>2025-02-11T08:13:04.487</HtmCreateDate>
+    <HtmLastModifiedDate>2025-02-11T08:13:04.487</HtmLastModifiedDate>
+    <PdfUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/House Bills/1128-S.pdf</PdfUrl>
+    <PdfCreateDate>2025-02-11T08:13:04.753</PdfCreateDate>
+    <PdfLastModifiedDate>2025-02-11T08:13:04.753</PdfLastModifiedDate>
+    <BillId>SHB 1128</BillId>
+  </LegislativeDocument>
+  <LegislativeDocument>
+    <Name>1128-S2</Name>
+    <ShortFriendlyName>Second Substitute</ShortFriendlyName>
+    <Biennium>2025-26</Biennium>
+    <LongFriendlyName>Second Substitute House Bill 1128 as Recommended by Appropriations</LongFriendlyName>
+    <Description />
+    <Type>House Bills</Type>
+    <Class>Bills</Class>
+    <HtmUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bills/House Bills/1128-S2.htm</HtmUrl>
+    <HtmCreateDate>2026-02-10T10:32:45.737</HtmCreateDate>
+    <HtmLastModifiedDate>2026-02-10T10:32:45.737</HtmLastModifiedDate>
+    <PdfUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/House Bills/1128-S2.pdf</PdfUrl>
+    <PdfCreateDate>2026-02-10T10:32:45.913</PdfCreateDate>
+    <PdfLastModifiedDate>2026-02-10T10:32:45.913</PdfLastModifiedDate>
+    <BillId>2SHB 1128</BillId>
+  </LegislativeDocument>
+  <LegislativeDocument>
+    <Name>1128-S2.PL</Name>
+    <ShortFriendlyName>Bill as Passed Legislature</ShortFriendlyName>
+    <Biennium>2025-26</Biennium>
+    <LongFriendlyName>Second Substitute House Bill 1128 as Recommended by Appropriations - as passed by the Legislature</LongFriendlyName>
+    <Description />
+    <Type>House Passed Legislature</Type>
+    <Class>Bills</Class>
+    <HtmUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bills/House Passed Legislature/1128-S2.PL.htm</HtmUrl>
+    <HtmCreateDate>2026-03-09T14:10:51.537</HtmCreateDate>
+    <HtmLastModifiedDate>2026-03-09T14:10:51.537</HtmLastModifiedDate>
+    <PdfUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/House Passed Legislature/1128-S2.PL.pdf</PdfUrl>
+    <PdfCreateDate>2026-03-09T14:10:51.787</PdfCreateDate>
+    <PdfLastModifiedDate>2026-03-09T14:10:51.787</PdfLastModifiedDate>
+    <BillId>2SHB 1128</BillId>
+  </LegislativeDocument>
+  <LegislativeDocument>
+    <Name>1128-S2.SL</Name>
+    <ShortFriendlyName>Session Law</ShortFriendlyName>
+    <Biennium>2025-26</Biennium>
+    <LongFriendlyName>Second Substitute House Bill 1128 - Session Law Chapter 148 Year 2026 as Recommended by Appropriations</LongFriendlyName>
+    <Description>C 148 L 26</Description>
+    <Type>Session Laws</Type>
+    <Class>Bills</Class>
+    <HtmUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bills/Session Laws/House/1128-S2.SL.htm</HtmUrl>
+    <HtmCreateDate>2026-03-26T11:13:25.71</HtmCreateDate>
+    <HtmLastModifiedDate>2026-03-26T11:13:25.71</HtmLastModifiedDate>
+    <PdfUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/Session Laws/House/1128-S2.SL.pdf</PdfUrl>
+    <PdfCreateDate>2026-03-26T11:13:25.873</PdfCreateDate>
+    <PdfLastModifiedDate>2026-03-26T11:13:25.873</PdfLastModifiedDate>
+    <BillId>2SHB 1128</BillId>
+  </LegislativeDocument>
+</ArrayOfLegislativeDocument>

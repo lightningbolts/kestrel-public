@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfLegislation xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://WSLWebServices.leg.wa.gov/">
+  <Legislation>
+    <Biennium>2025-26</Biennium>
+    <BillId>HB 1923</BillId>
+    <BillNumber>1923</BillNumber>
+    <SubstituteVersion>0</SubstituteVersion>
+    <EngrossedVersion>0</EngrossedVersion>
+    <ShortLegislationType>
+      <ShortLegislationType>B</ShortLegislationType>
+      <LongLegislationType>Bill</LongLegislationType>
+    </ShortLegislationType>
+    <OriginalAgency>House</OriginalAgency>
+    <Active>false</Active>
+    <StateFiscalNote>true</StateFiscalNote>
+    <LocalFiscalNote>true</LocalFiscalNote>
+    <Appropriations>false</Appropriations>
+    <RequestedByGovernor>false</RequestedByGovernor>
+    <RequestedByBudgetCommittee>false</RequestedByBudgetCommittee>
+    <RequestedByDepartment>false</RequestedByDepartment>
+    <RequestedByOther>false</RequestedByOther>
+    <ShortDescription>Passenger-only ferries</ShortDescription>
+    <Request>H-1184.3</Request>
+    <IntroducedDate>2025-02-10T00:00:00</IntroducedDate>
+    <CurrentStatus>
+      <BillId>HB 1923</BillId>
+      <HistoryLine>1st substitute bill substituted.</HistoryLine>
+      <ActionDate>2025-03-07T00:00:00</ActionDate>
+      <AmendedByOppositeBody>false</AmendedByOppositeBody>
+      <PartialVeto>false</PartialVeto>
+      <Veto>false</Veto>
+      <AmendmentsExist>false</AmendmentsExist>
+      <Status>H subst for</Status>
+    </CurrentStatus>
+    <Sponsor>(Nance)</Sponsor>
+    <PrimeSponsorID>34760</PrimeSponsorID>
+    <LongDescription>Increasing the availability of passenger-only ferries by establishing the mosquito fleet act.</LongDescription>
+    <LegalTitle>AN ACT Relating to increasing the availability of passenger-only ferries by establishing the mosquito fleet act;</LegalTitle>
+    <Companions />
+  </Legislation>
+  <Legislation>
+    <Biennium>2025-26</Biennium>
+    <BillId>ESHB 1923</BillId>
+    <BillNumber>1923</BillNumber>
+    <SubstituteVersion>1</SubstituteVersion>
+    <EngrossedVersion>1</EngrossedVersion>
+    <ShortLegislationType>
+      <ShortLegislationType>B</ShortLegislationType>
+      <LongLegislationType>Bill</LongLegislationType>
+    </ShortLegislationType>
+    <OriginalAgency>House</OriginalAgency>
+    <Active>false</Active>
+    <StateFiscalNote>true</StateFiscalNote>
+    <LocalFiscalNote>true</LocalFiscalNote>
+    <Appropriations>false</Appropriations>
+    <RequestedByGovernor>false</RequestedByGovernor>
+    <RequestedByBudgetCommittee>false</RequestedByBudgetCommittee>
+    <RequestedByDepartment>false</RequestedByDepartment>
+    <RequestedByOther>false</RequestedByOther>
+    <ShortDescription>Passenger-only ferries</ShortDescription>
+    <Request>H-1713.1</Request>
+    <IntroducedDate>2025-02-27T00:00:00</IntroducedDate>
+    <CurrentStatus>
+      <BillId>ESHB 1923</BillId>
+      <HistoryLine>2nd substitute bill substituted.</HistoryLine>
+      <ActionDate>2026-02-16T00:00:00</ActionDate>
+      <AmendedByOppositeBody>false</AmendedByOppositeBody>
+      <PartialVeto>false</PartialVeto>
+      <Veto>false</Veto>
+      <AmendmentsExist>true</AmendmentsExist>
+      <Status>H subst for</Status>
+    </CurrentStatus>
+    <Sponsor>TR(Nance)</Sponsor>
+    <PrimeSponsorID>34760</PrimeSponsorID>
+    <LongDescription>Increasing the availability of passenger-only ferries by establishing the mosquito fleet act.</LongDescription>
+    <LegalTitle>AN ACT Relating to increasing the availability of passenger-only ferries by establishing the mosquito fleet act;</LegalTitle>
+    <Companions />
+  </Legislation>
+  <Legislation>
+    <Biennium>2025-26</Biennium>
+    <BillId>SHB 1923</BillId>
+    <BillNumber>1923</BillNumber>
+    <SubstituteVersion>1</SubstituteVersion>
+    <EngrossedVersion>0</EngrossedVersion>
+    <ShortLegislationType>
+      <ShortLegislationType>B</ShortLegislationType>
+      <LongLegislationType>Bill</LongLegislationType>
+    </ShortLegislationType>
+    <OriginalAgency>House</OriginalAgency>
+    <Active>false</Active>
+    <StateFiscalNote>true</StateFiscalNote>
+    <LocalFiscalNote>true</LocalFiscalNote>
+    <Appropriations>false</Appropriations>
+    <RequestedByGovernor>false</RequestedByGovernor>
+    <RequestedByBudgetCommittee>false</RequestedByBudgetCommittee>
+    <RequestedByDepartment>false</RequestedByDepartment>
+    <RequestedByOther>false</RequestedByOther>
+    <ShortDescription>Passenger-only ferries</ShortDescription>
+    <IntroducedDate>2025-02-27T00:00:00</IntroducedDate>
+    <CurrentStatus>
+      <BillId>SHB 1923</BillId>
+      <ActionDate>0001-01-01T00:00:00</ActionDate>
+      <AmendedByOppositeBody>false</AmendedByOppositeBody>
+      <PartialVeto>false</PartialVeto>
+      <Veto>false</Veto>
+      <AmendmentsExist>false</AmendmentsExist>
+      <Status>H subst for</Status>
+    </CurrentStatus>
+    <Sponsor>TR(Nance)</Sponsor>
+    <PrimeSponsorID>34760</PrimeSponsorID>
+    <LongDescription>Increasing the availability of passenger-only ferries by establishing the mosquito fleet act.</LongDescription>
+    <LegalTitle>AN ACT Relating to increasing the availability of passenger-only ferries by establishing the mosquito fleet act;</LegalTitle>
+    <Companions />
+  </Legislation>
+  <Legislation>
+    <Biennium>2025-26</Biennium>
+    <BillId>2SHB 1923</BillId>
+    <BillNumber>1923</BillNumber>
+    <SubstituteVersion>2</SubstituteVersion>
+    <EngrossedVersion>0</EngrossedVersion>
+    <ShortLegislationType>
+      <ShortLegislationType>B</ShortLegislationType>
+      <LongLegislationType>Bill</LongLegislationType>
+    </ShortLegislationType>
+    <OriginalAgency>House</OriginalAgency>
+    <Active>true</Active>
+    <StateFiscalNote>true</StateFiscalNote>
+    <LocalFiscalNote>true</LocalFiscalNote>
+    <Appropriations>false</Appropriations>
+    <RequestedByGovernor>false</RequestedByGovernor>
+    <RequestedByBudgetCommittee>false</RequestedByBudgetCommittee>
+    <RequestedByDepartment>false</RequestedByDepartment>
+    <RequestedByOther>false</RequestedByOther>
+    <ShortDescription>Passenger-only ferries</ShortDescription>
+    <Request>H-3321.1</Request>
+    <IntroducedDate>2026-02-06T00:00:00</IntroducedDate>
+    <CurrentStatus>
+      <BillId>2SHB 1923</BillId>
+      <HistoryLine>Senate refuses to recede and insists on its position.</HistoryLine>
+      <ActionDate>2026-03-12T00:00:00</ActionDate>
+      <AmendedByOppositeBody>true</AmendedByOppositeBody>
+      <PartialVeto>false</PartialVeto>
+      <Veto>false</Veto>
+      <AmendmentsExist>true</AmendmentsExist>
+      <Status>S insists</Status>
+    </CurrentStatus>
+    <Sponsor>TR(Nance)</Sponsor>
+    <PrimeSponsorID>34760</PrimeSponsorID>
+    <LongDescription>Increasing the availability of passenger-only ferries by establishing the mosquito fleet act.</LongDescription>
+    <LegalTitle>AN ACT Relating to increasing the availability of passenger-only ferries by establishing the mosquito fleet act;</LegalTitle>
+    <Companions />
+  </Legislation>
+</ArrayOfLegislation>

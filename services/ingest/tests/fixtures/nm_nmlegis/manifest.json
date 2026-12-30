@@ -1,0 +1,298 @@
+{
+  "recorded_at": "2026-11-30T18:22:28+00:00",
+  "user_agent": "Kestrel/0.0.0 (+https://github.com/lightningbolts/kestrel)",
+  "year": 2026,
+  "listed": 812,
+  "bills": [
+    "HB 2",
+    "HB 3",
+    "HB 5",
+    "HB 9",
+    "HB 96",
+    "HB 103",
+    "HB 153",
+    "SB 18",
+    "SB 96",
+    "SB 100",
+    "HJR 1",
+    "HM 1"
+  ],
+  "files": {
+    "form.html": {
+      "url": "https://www.nmlegis.gov/Legislation/Legislation_List",
+      "status": 200,
+      "bytes": 49040,
+      "sha256": "5aa392200cabde4ce2e777d23ca4fd058c1e42162867758af80a90df38bcce7c"
+    },
+    "list-2026.html": {
+      "url": "https://www.nmlegis.gov/Legislation/Legislation_List",
+      "status": 200,
+      "bytes": 1849713,
+      "sha256": "9cc7d6e541ff7d4f2bdaad586a9966d2265581ae47fc0edad577ed16efefc725"
+    },
+    "folder-votes.html": {
+      "url": "https://www.nmlegis.gov/Sessions/26%20Regular/votes/",
+      "status": 200,
+      "bytes": 30707,
+      "sha256": "3e0253df0de74649475528a5f08afa2cbc7c9426be94ff5554caab65b69157cc"
+    },
+    "folder-bills-house.html": {
+      "url": "https://www.nmlegis.gov/Sessions/26%20Regular/bills/house/",
+      "status": 200,
+      "bytes": 159211,
+      "sha256": "cfdb6e6278a3389c7ef2cd8fb4ef3a8637bf863a78a5559ae92bcc0e9063ca6d"
+    },
+    "folder-bills-senate.html": {
+      "url": "https://www.nmlegis.gov/Sessions/26%20Regular/bills/senate/",
+      "status": 200,
+      "bytes": 160994,
+      "sha256": "92d510fe972a9efba3d2ec7d3193f72cafb458fd73af9c0b8a3181efbb8e556a"
+    },
+    "folder-final.html": {
+      "url": "https://www.nmlegis.gov/Sessions/26%20Regular/final/",
+      "status": 200,
+      "bytes": 13168,
+      "sha256": "ebc3db294c0e856542fa3f544238f18240917dd909974b04a67e22dc6db9a1aa"
+    },
+    "folder-Amendments_In_Context.html": {
+      "url": "https://www.nmlegis.gov/Sessions/26%20Regular/Amendments_In_Context/",
+      "status": 200,
+      "bytes": 10218,
+      "sha256": "0192704cb6e8f99bdff435d585888fcccc22b3027ca7ed738ffa235f24d00b5e"
+    },
+    "bill-HB2.html": {
+      "url": "https://www.nmlegis.gov/Legislation/Legislation?chamber=H&legType=B&legNo=2&year=26",
+      "status": 200,
+      "bytes": 89688,
+      "sha256": "0cc8b265f2b5fee13a2f54c5bd12a848f04bf5556d789ad07007d0c0809a2109"
+    },
+    "bill-HB3.html": {
+      "url": "https://www.nmlegis.gov/Legislation/Legislation?chamber=H&legType=B&legNo=3&year=26",
+      "status": 200,
+      "bytes": 74465,
+      "sha256": "588b0171adb5f64f83bd08a1e2e347c504dc50214f0b82b7d95546c445b8a532"
+    },
+    "bill-HB5.html": {
+      "url": "https://www.nmlegis.gov/Legislation/Legislation?chamber=H&legType=B&legNo=5&year=26",
+      "status": 200,
+      "bytes": 72629,
+      "sha256": "a81d43172e2448a4f408bef72edc859aff1385c654cda1f78b972d8edbb67e8e"
+    },
+    "bill-HB9.html": {
+      "url": "https://www.nmlegis.gov/Legislation/Legislation?chamber=H&legType=B&legNo=9&year=26",
+      "status": 200,
+      "bytes": 100378,
+      "sha256": "fc7ba944f3c0da68e63e090c2697f219bd0745a01fb5a87dda8c318cafa377db"
+    },
+    "bill-HB96.html": {
+      "url": "https://www.nmlegis.gov/Legislation/Legislation?chamber=H&legType=B&legNo=96&year=26",
+      "status": 200,
+      "bytes": 84466,
+      "sha256": "f4208673bdefb763b2292fe5ebe0aeb5b9bb23028a431778cfb425d115f5c120"
+    },
+    "bill-HB103.html": {
+      "url": "https://www.nmlegis.gov/Legislation/Legislation?chamber=H&legType=B&legNo=103&year=26",
+      "status": 200,
+      "bytes": 80990,
+      "sha256": "ed65115e0cecd694a1725d91dcb127eaa2218972afbd08f2bd2c8431bb963f26"
+    },
+    "bill-HB153.html": {
+      "url": "https://www.nmlegis.gov/Legislation/Legislation?chamber=H&legType=B&legNo=153&year=26",
+      "status": 200,
+      "bytes": 86498,
+      "sha256": "25e1eacc56df4f25d4f04d577dc57863517ca30addb90aeab7983f303392c74a"
+    },
+    "bill-SB18.html": {
+      "url": "https://www.nmlegis.gov/Legislation/Legislation?chamber=S&legType=B&legNo=18&year=26",
+      "status": 200,
+      "bytes": 81350,
+      "sha256": "39902e55e86e84790cd1f099ae14ae225ebffbcef62ea3ad299c0d24affc9974"
+    },
+    "bill-SB96.html": {
+      "url": "https://www.nmlegis.gov/Legislation/Legislation?chamber=S&legType=B&legNo=96&year=26",
+      "status": 200,
+      "bytes": 85863,
+      "sha256": "8ca4d15f453bc88d2c7d5a9ae7662c387019570a5088f35365ff0c869bd50924"
+    },
+    "bill-SB100.html": {
+      "url": "https://www.nmlegis.gov/Legislation/Legislation?chamber=S&legType=B&legNo=100&year=26",
+      "status": 200,
+      "bytes": 87132,
+      "sha256": "8f82f7ac2233e8f9c31976f2d79445fed7da77a00b53f76de0233f1960541ce4"
+    },
+    "bill-HJR1.html": {
+      "url": "https://www.nmlegis.gov/Legislation/Legislation?chamber=H&legType=JR&legNo=1&year=26",
+      "status": 200,
+      "bytes": 83315,
+      "sha256": "b11d28e1af62b39b1649a9064d83f59c888d316ffb32fffcc2daa8acda23bafa"
+    },
+    "bill-HM1.html": {
+      "url": "https://www.nmlegis.gov/Legislation/Legislation?chamber=H&legType=M&legNo=1&year=26",
+      "status": 200,
+      "bytes": 73244,
+      "sha256": "47898b420fff9a63d70d50d295f087c7ce22fced78ce95f769c660a5943e95a8"
+    },
+    "vote-010.084.PDF": {
+      "url": "https://www.nmlegis.gov/Sessions/26%20Regular/votes/010.084.PDF",
+      "status": 200,
+      "bytes": 37512,
+      "sha256": "695d763795f9d4edcaf1d41d330449b9d6c2dcfbfccf27592bf749f8879e17ea"
+    },
+    "vote-010.085.PDF": {
+      "url": "https://www.nmlegis.gov/Sessions/26%20Regular/votes/010.085.PDF",
+      "status": 200,
+      "bytes": 37064,
+      "sha256": "1ca7ce7de0e8b295dc17aba1afea6ef754e17411adba4c299b656c0eea31f3d2"
+    },
+    "vote-010.086.PDF": {
+      "url": "https://www.nmlegis.gov/Sessions/26%20Regular/votes/010.086.PDF",
+      "status": 200,
+      "bytes": 36987,
+      "sha256": "56044ad33e49533de711b63ae5d5dca9e7909f09cd2b66c58e8eab7af0cabc2c"
+    },
+    "vote-010.087.PDF": {
+      "url": "https://www.nmlegis.gov/Sessions/26%20Regular/votes/010.087.PDF",
+      "status": 200,
+      "bytes": 36742,
+      "sha256": "e87e526a13b36192bbb2130e225c6ce12d57672c775692f537809b7568780bac"
+    },
+    "vote-HB0002HVOTE.PDF": {
+      "url": "https://www.nmlegis.gov/Sessions/26%20Regular/votes/HB0002HVOTE.PDF",
+      "status": 200,
+      "bytes": 72298,
+      "sha256": "0727cf8e1fcb68a1b0895e834785bbe0a80c2bdad0770a096a3b52425b6f6098"
+    },
+    "vote-HB0002SVOTE.PDF": {
+      "url": "https://www.nmlegis.gov/Sessions/26%20Regular/votes/HB0002SVOTE.PDF",
+      "status": 200,
+      "bytes": 36258,
+      "sha256": "bdea8c84706d24e8c328c99086c5e6815054fcc7c8bb3f4b9db3f17931d45979"
+    },
+    "vote-HB0003HVOTE.PDF": {
+      "url": "https://www.nmlegis.gov/Sessions/26%20Regular/votes/HB0003HVOTE.PDF",
+      "status": 200,
+      "bytes": 72298,
+      "sha256": "0727cf8e1fcb68a1b0895e834785bbe0a80c2bdad0770a096a3b52425b6f6098"
+    },
+    "vote-HB0009FS1.PDF": {
+      "url": "https://www.nmlegis.gov/Sessions/26%20Regular/votes/HB0009FS1.PDF",
+      "status": 200,
+      "bytes": 36730,
+      "sha256": "b36f518f04593b78dcf056118721c985b22e28b1149c5a6525458d2faf2732b8"
+    },
+    "vote-HB0009FS2.PDF": {
+      "url": "https://www.nmlegis.gov/Sessions/26%20Regular/votes/HB0009FS2.PDF",
+      "status": 200,
+      "bytes": 37408,
+      "sha256": "8c0d18bad98fe3a3eb5e84e1136266049eb175f051b0ef727fa2c76924083540"
+    },
+    "vote-HB0009FS3.PDF": {
+      "url": "https://www.nmlegis.gov/Sessions/26%20Regular/votes/HB0009FS3.PDF",
+      "status": 200,
+      "bytes": 37419,
+      "sha256": "b4991a15d729a6184a04da3addbfb1444f59988d3f7e1a9988937726e01fb737"
+    },
+    "vote-HB0009HVOTE.PDF": {
+      "url": "https://www.nmlegis.gov/Sessions/26%20Regular/votes/HB0009HVOTE.PDF",
+      "status": 200,
+      "bytes": 72892,
+      "sha256": "ef0df28ee0e687cfa69f16a0e611fe2c063139fecd0c81f54edd7b28b371a57f"
+    },
+    "vote-HB0009SVOTE.PDF": {
+      "url": "https://www.nmlegis.gov/Sessions/26%20Regular/votes/HB0009SVOTE.PDF",
+      "status": 200,
+      "bytes": 37059,
+      "sha256": "0fc1dd9744746bd357e46efd20f752317f987dc88dd28072a6d1e215f48fe4d5"
+    },
+    "vote-HB0096HVOTE.PDF": {
+      "url": "https://www.nmlegis.gov/Sessions/26%20Regular/votes/HB0096HVOTE.PDF",
+      "status": 200,
+      "bytes": 72573,
+      "sha256": "6b6d071e0956e72133eef08cb57ccd694bf7a7ff59bd585d9bab3c66aaa173a5"
+    },
+    "vote-HB0096SVOTE.PDF": {
+      "url": "https://www.nmlegis.gov/Sessions/26%20Regular/votes/HB0096SVOTE.PDF",
+      "status": 200,
+      "bytes": 37210,
+      "sha256": "d5f5e64eea31a20136c19231bd4b8c6bf7cdecb29799ed0c99269f4eb6f438f3"
+    },
+    "vote-HB0103HVOTE.PDF": {
+      "url": "https://www.nmlegis.gov/Sessions/26%20Regular/votes/HB0103HVOTE.PDF",
+      "status": 200,
+      "bytes": 72668,
+      "sha256": "99aab888dc078aef1532c37b483288f45e4c6bebe9eab3d1e39dc5911d76938f"
+    },
+    "vote-HB0103SVOTE.PDF": {
+      "url": "https://www.nmlegis.gov/Sessions/26%20Regular/votes/HB0103SVOTE.PDF",
+      "status": 200,
+      "bytes": 35928,
+      "sha256": "0caaeac6334f1d123da10b178765f7ed9b95669de62870ce3650be1a6516aab7"
+    },
+    "vote-HB0153HVOTE.PDF": {
+      "url": "https://www.nmlegis.gov/Sessions/26%20Regular/votes/HB0153HVOTE.PDF",
+      "status": 200,
+      "bytes": 72929,
+      "sha256": "000a8b5b89e9db4cebba473641f77e703a93e6410d66591d891284193e24e37b"
+    },
+    "vote-HB0153SVOTE.PDF": {
+      "url": "https://www.nmlegis.gov/Sessions/26%20Regular/votes/HB0153SVOTE.PDF",
+      "status": 200,
+      "bytes": 37512,
+      "sha256": "5c890622686ffec29bd9315a6a971070aea2d15071ae3b110d7ee080004e5031"
+    },
+    "vote-HJR001HVOTE.PDF": {
+      "url": "https://www.nmlegis.gov/Sessions/26%20Regular/votes/HJR001HVOTE.PDF",
+      "status": 200,
+      "bytes": 72121,
+      "sha256": "cab83a14172295ea3700390c78283c76617b07df7a390dfdaa4bee318f2c15c7"
+    },
+    "vote-HJR01HSVOTE.PDF": {
+      "url": "https://www.nmlegis.gov/Sessions/26%20Regular/votes/HJR01HSVOTE.PDF",
+      "status": 200,
+      "bytes": 36322,
+      "sha256": "1bfaa488d0228dadb819240bf3693ecab37056ce06bb0422a5eebcfd9aa3f30c"
+    },
+    "vote-HJR01HVOTE.PDF": {
+      "url": "https://www.nmlegis.gov/Sessions/26%20Regular/votes/HJR01HVOTE.PDF",
+      "status": 200,
+      "bytes": 72121,
+      "sha256": "cab83a14172295ea3700390c78283c76617b07df7a390dfdaa4bee318f2c15c7"
+    },
+    "vote-HJR01SVOTE.PDF": {
+      "url": "https://www.nmlegis.gov/Sessions/26%20Regular/votes/HJR01SVOTE.PDF",
+      "status": 200,
+      "bytes": 36322,
+      "sha256": "1bfaa488d0228dadb819240bf3693ecab37056ce06bb0422a5eebcfd9aa3f30c"
+    },
+    "vote-SB0018SVOTE.PDF": {
+      "url": "https://www.nmlegis.gov/Sessions/26%20Regular/votes/SB0018SVOTE.PDF",
+      "status": 200,
+      "bytes": 36731,
+      "sha256": "1c266023bf0d12d27f216010e4e8391db784e1a047553f873aba0da9357bae32"
+    },
+    "vote-SB0096HVOTE.PDF": {
+      "url": "https://www.nmlegis.gov/Sessions/26%20Regular/votes/SB0096HVOTE.PDF",
+      "status": 200,
+      "bytes": 73001,
+      "sha256": "e78c96470737720b122e5449eaf40cba8a96d3767d59a231adbb2e3a8b329c11"
+    },
+    "vote-SB0096SVOTE.PDF": {
+      "url": "https://www.nmlegis.gov/Sessions/26%20Regular/votes/SB0096SVOTE.PDF",
+      "status": 200,
+      "bytes": 37512,
+      "sha256": "695d763795f9d4edcaf1d41d330449b9d6c2dcfbfccf27592bf749f8879e17ea"
+    },
+    "vote-SB0100HVOTE.PDF": {
+      "url": "https://www.nmlegis.gov/Sessions/26%20Regular/votes/SB0100HVOTE.PDF",
+      "status": 200,
+      "bytes": 73162,
+      "sha256": "c075617b896d2e6651f8d9e1d45074e91c76db516b5a7fcff7d2f65a5c272d28"
+    },
+    "vote-SB0100SVOTE.PDF": {
+      "url": "https://www.nmlegis.gov/Sessions/26%20Regular/votes/SB0100SVOTE.PDF",
+      "status": 200,
+      "bytes": 36640,
+      "sha256": "c7d01ae5cb7c50e870befd79dc315037d52c796edad522a429387093c275fd43"
+    }
+  }
+}

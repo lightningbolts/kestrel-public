@@ -1,0 +1,6 @@
+[
+  { "id": "street-only", "address": "600 4th Ave" },
+  { "id": "city-no-state", "address": "600 4th Ave, Seattle" },
+  { "id": "state-only-wa", "address": "600 4th Ave, WA" },
+  { "id": "springfield", "address": "1 Main St, Springfield" }
+]

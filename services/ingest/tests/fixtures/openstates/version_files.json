@@ -1,0 +1,38 @@
+{
+  "_about": "Version notes and links as the Open States dump gives them (K-210, decision 0293). The labels and URLs were read from production core.bill_versions on 2026-11-28, which stores the dump's note and link unchanged. hb5348_2024 is West Virginia HB 5348 of 2024 with the 2026 bill's introduced version added, the case K-210 guards against. kept lists real links whose folders name another year that are still the bill's own.",
+  "hb5348_2024": {
+    "own_years": [2024],
+    "other_years": [2023, 2025, 2026],
+    "versions": [
+      {"note": "Introduced Version", "date": "", "classification": "", "links": [["https://www.wvlegislature.gov/Bill_Text_HTML/2024_SESSIONS/RS/bills/hb5348 intr.pdf", "application/pdf"]]},
+      {"note": "Introduced Version", "date": "", "classification": "", "links": [["https://www.wvlegislature.gov/Bill_Text_HTML/2026_SESSIONS/RS/bills/hb5348 intr.pdf", "application/pdf"]]},
+      {"note": "Enrolled Version", "date": "", "classification": "", "links": [["https://www.wvlegislature.gov/Bill_Text_HTML/2024_SESSIONS/RS/bills/hb5348 enr.pdf", "application/pdf"]]},
+      {"note": "hb5348 s gov amt _1 2-29 adopted.htm", "date": "", "classification": "", "links": [["https://www.wvlegislature.gov/legisdocs/chamber/2024/RS/com_amends/hb5348%20s%20gov%20amt%20_1%202-29%20adopted.htm", "text/html"]]}
+    ]
+  },
+  "labels": [
+    ["hb5348 s gov amt _1 2-29 adopted.htm", "https://www.wvlegislature.gov/legisdocs/chamber/2024/RS/com_amends/hb5348%20s%20gov%20amt%20_1%202-29%20adopted.htm", "Senate GOV committee amendment 1, adopted Feb 29"],
+    ["hb3030 s eim am 4-1 adopted.htm", "https://www.wvlegislature.gov/legisdocs/chamber/2025/RS/com_amends/hb3030%20s%20eim%20am%204-1%20adopted.htm", "Senate EIM committee amendment, adopted Apr 1"],
+    ["sb182 hfa funkhouser 3-11 _1_revised adopted.htm", "https://www.wvlegislature.gov/legisdocs/chamber/2026/RS/floor_amends/sb182%20hfa%20funkhouser%203-11%20_1_revised%20adopted.htm", "House floor amendment 1 (Funkhouser), revised, adopted Mar 11"],
+    ["sb845 hfat criss 3-12 adopted.htm", "https://www.wvlegislature.gov/legisdocs/chamber/2026/RS/floor_amends/sb845%20hfat%20criss%203-12%20adopted.htm", "House floor title amendment (Criss), adopted Mar 12"],
+    ["hb2129 hfat akers 3-6 adopted adopted.htm", "https://www.wvlegislature.gov/legisdocs/chamber/2025/RS/floor_amends/hb2129%20hfat%20akers%203-6%20adopted%20adopted.htm", "House floor title amendment (Akers), adopted Mar 6"],
+    ["hb3297 sfat stuart _1 4-11 adopted.htm", "https://www.wvlegislature.gov/legisdocs/chamber/2025/RS/floor_amends/hb3297%20sfat%20stuart%20_1%204-11%20adopted.htm", "Senate floor title amendment 1 (Stuart), adopted Apr 11"],
+    ["HB0765_3.pdf", "https://api.legmt.gov/docs/v1/documents/getContent?documentId=293131", "HB0765 3"],
+    ["SB0329_1(4).pdf", "https://api.legmt.gov/docs/v1/documents/getContent?documentId=290685", "SB0329 1(4)"],
+    ["pc1397-inf.doc", "https://sutra.oslpr.org/osl/SUTRA/anejos/141450/pc1397-inf.doc", "pc1397-inf"],
+    ["RCC0185-radicado.docx", "https://sutra.oslpr.org/osl/SUTRA/anejos/139187/RCC0185-radicado.docx", "RCC0185-radicado"],
+    ["HB2048 (5-01-25) (HOWARD) RT FA1.PDF", "https://www.oklegislature.gov/cf_pdf/2025-26 FLOOR AMENDMENTS/Senate/HB2048 (5-01-25) (HOWARD) RT FA1.PDF", "Floor amendment: HB2048 (5-01-25) (HOWARD) RT FA1"],
+    ["HB3965 FULLPCS3 MARCUS MCENTIRE-SW.PDF", "http://webserver1.lsb.state.ok.us/cf_pdf/2023-24 COMMITTEE AMENDMENTS/House/HB3965 FULLPCS3 MARCUS MCENTIRE-SW.PDF", "Committee amendment: HB3965 FULLPCS3 MARCUS MCENTIRE-SW"],
+    ["HOUSE - 2134HEALTH HUMAN SERVICES.PDF", "https://apps.azleg.gov/BillStatus/GetDocumentPdf/524799", "HOUSE - 2134HEALTH HUMAN SERVICES"],
+    ["SB903_HD2_PG20-21.pdf", "https://data.capitol.hawaii.gov/sessions/session2026/bills/SB903_HD2_PG20-21.PDF", "SB903 HD2 PG20-21"],
+    ["Introduced Version", "https://www.wvlegislature.gov/Bill_Text_HTML/2024_SESSIONS/RS/bills/hb5348 intr.pdf", "Introduced Version"]
+  ],
+  "kept": [
+    ["https://docs.legis.wisconsin.gov/document/proposaltext/2025/MY6/AB1.pdf", [2026], [2025]],
+    ["https://www.arkleg.state.ar.us/assembly/2025/2026F/Bills/HB1001.pdf", [2026], [2025]],
+    ["http://billstatus.ls.state.ms.us/documents/20241E/pdf/SB/2001-2099/SB2002IN.pdf", [2024], [2025, 2026]],
+    ["http://webserver1.lsb.state.ok.us/cf_pdf/2023-24 AMENDMENTS/Amendment & Engr/HB1016 SAHB & ENGR.PDF", [2024], [2025, 2026]],
+    ["https://sutra.oslpr.org/osl/SUTRA/anejos/141027/20220419-18.pdf", [2021, 2022, 2023, 2024], [2025, 2026]],
+    ["https://www.wvlegislature.gov/Bill_Text_HTML/2027_SESSIONS/RS/bills/hb1 intr.pdf", [2026], [2025]]
+  ]
+}

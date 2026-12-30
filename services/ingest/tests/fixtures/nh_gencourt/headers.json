@@ -1,0 +1,26 @@
+{
+  "Docket.txt": {
+    "etag": "\"a1a61fc6447edd1:0\"",
+    "last_modified": "Fri, 27 Nov 2026 07:56:13 GMT"
+  },
+  "LSRs.txt": {
+    "etag": "\"a76c5c6447edd1:0\"",
+    "last_modified": "Fri, 27 Nov 2026 07:56:13 GMT"
+  },
+  "LsrSponsors.txt": {
+    "etag": "\"88cd26c6447edd1:0\"",
+    "last_modified": "Fri, 27 Nov 2026 07:56:13 GMT"
+  },
+  "RollCallHistory.txt": {
+    "etag": "\"9a9cf8c6447edd1:0\"",
+    "last_modified": "Fri, 27 Nov 2026 07:56:15 GMT"
+  },
+  "RollCallSummary.txt": {
+    "etag": "\"88cd26c6447edd1:0\"",
+    "last_modified": "Fri, 27 Nov 2026 07:56:13 GMT"
+  },
+  "legislators.txt": {
+    "etag": "\"4a98afc5447edd1:0\"",
+    "last_modified": "Fri, 27 Nov 2026 07:56:13 GMT"
+  }
+}

@@ -1,0 +1,5 @@
+# Cloudflare serves these files itself, without the Worker. Each name holds a hash of its content, so a
+# browser may keep one for good. Without this it asked again for every script and style on every page
+# load (K-1235, decision 1003).
+/_next/static/*
+  Cache-Control: public, max-age=31536000, immutable

@@ -1,0 +1,35 @@
+{
+  "billName": "HB1003",
+  "displayName": "HB1003",
+  "originChamber": "house",
+  "year": 2027,
+  "description": "Fireworks.",
+  "authors": [
+    {
+      "firstName": "Ben",
+      "lastName": "Sample",
+      "link": "/2027/legislators/ben_sample_2"
+    }
+  ],
+  "coauthors": [],
+  "sponsors": [],
+  "cosponsors": [],
+  "actions": {
+    "link": "/2027/bills/hb1003/actions"
+  },
+  "versions": [
+    {
+      "billName": "HB1003",
+      "printVersionName": "HB1003.01.INTR",
+      "stageVerbose": "Introduced House Bill (H)",
+      "filed": "2027-01-14",
+      "link": "/2027/bills/hb1003/versions/hb1003.01.intr"
+    }
+  ],
+  "latestVersion": {
+    "shortDescription": "Fireworks",
+    "digest": "",
+    "subjects": []
+  },
+  "all_rollcalls": []
+}

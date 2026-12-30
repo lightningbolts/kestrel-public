@@ -1,0 +1,3277 @@
+/* Menus, the search and keyboard dialogs, the side panel, toasts, forms, account, and sign-in (K-377). */
+/* Follow alerts (K-38, decision 0046). */
+.follow-alert-box { margin: 4px 0 10px; font-size: var(--text-row); }
+.follow-alert-box > summary { font-weight: 400; color: var(--muted); }
+.follow-alert { margin: 8px 0 4px; }
+.follow-alert fieldset { margin: 8px 0; }
+.follow-alert-row { padding: 12px 0; border-top: 1px solid var(--line); }
+.follow-alert-row:first-child { border-top: 0; }
+.follow-alert-name { margin: 0; }
+.pos-support { color: var(--navy); font-weight: 600; }
+.pos-oppose { color: var(--amber-ink); font-weight: 600; }
+/* Graded positions (K-88, decision 0141): navy shades for support, amber shades for oppose, gray
+   for neutral, concerns, and monitor; the strongest shade stands out most. The word always shows. */
+.pos-strong_support, .pos-support_if_amended { color: var(--navy); font-weight: 600; }
+.pos-strong_oppose, .pos-oppose_unless_amended { color: var(--amber-ink); font-weight: 600; }
+.pos-mark { white-space: nowrap; }
+.pos-mark::before { content: ""; display: inline-block; width: 0.7em; height: 0.7em; margin-right: 0.4em; border-radius: 1px; background: var(--pos-fill, var(--pos-n)); }
+.pos-strong_support { --pos-fill: var(--pos-s3); }
+.pos-support { --pos-fill: var(--pos-s2); }
+.pos-support_if_amended { --pos-fill: var(--pos-s1); }
+.pos-strong_oppose { --pos-fill: var(--pos-o3); }
+.pos-oppose { --pos-fill: var(--pos-o2); }
+.pos-oppose_unless_amended { --pos-fill: var(--pos-o1); }
+/* The editor's position button (K-321): .sel > button's ink outranks the classes above, so the
+   button names its grade's color again here, and carries the grade's swatch before the word. */
+.sel > button:is(.pos-strong_support, .pos-support, .pos-support_if_amended) { color: var(--navy); font-weight: 600; }
+.sel > button:is(.pos-strong_oppose, .pos-oppose, .pos-oppose_unless_amended) { color: var(--amber-ink); font-weight: 600; }
+.sel > button.pos-mark::before { flex: none; }
+/* Every position menu in a column is one width (K-491, decision 0525): the hidden sizer measures each
+   label at the graded labels' 600 weight, so a Monitor row's menu is as wide as a Support row's. */
+.sel > button.pos-mark .sel-sizer > span:not(.sel-current) { font-weight: 600; }
+/* The "Review position" tag (design spec section 4, Position mark): a bordered pill, the redesign's tag
+   shape, not a square box (K-473, decision 0525). */
+.pos-review { display: inline-block; margin-left: 6px; font-size: var(--text-small); line-height: 1.6; color: var(--muted); border: 1px solid var(--line-strong); border-radius: 999px; padding: 0 8px; white-space: nowrap; }
+a.pos-review { text-decoration: none; transition: border-color 120ms var(--ease), color 120ms var(--ease); }
+a.pos-review:hover { border-color: var(--navy); color: var(--navy); }
+/* K-946: the Review position tag stays clear of the Mark reviewed action beside it. */
+.pos-review + form.inline-form { display: inline; margin-left: 10px; }
+.conflict-mark { margin-left: 6px; font-size: var(--text-small); font-weight: 600; color: var(--ink); border: 1px solid var(--ink); border-radius: 3px; padding: 0 4px; white-space: nowrap; text-decoration: none; }
+/* A column, since a grid row cannot take back the gap of a field on its way in or out (K-1220). */
+.pos-form { display: flex; flex-direction: column; gap: 8px; margin: 8px 0 16px; }
+.pos-form label { display: grid; gap: 2px; font-size: var(--text-small); }
+.pos-form .md-field { min-height: 3.2em; }
+.pos-field { display: grid; gap: 2px; }
+.pos-field > label { margin: 0; }
+.pos-md { margin: 4px 0; }
+.pos-md > .note { margin: 0; }
+/* K-1030 (decision 0901): the toast. It is centred by its margins, not a transform, so `translate`
+   is free for its motion and the phone rule has nothing to undo. It rises 8 px and fades in on
+   --ease (an animation, so a page toast painted by the server rises too), and reverses a little
+   faster on its way out. A replaced message cross-fades in place while the surface's size eases
+   (Toast.tsx sets the width and height it eases between); its words fade on their own only over a
+   box that is fully shown, so they never dim while the box is still turning solid. --toast-bottom lifts it over a bar at the foot of
+   the screen; it sits above the side panel, the bell's dialog, the crop dialog, and a non-modal
+   panel such as the assistant's. */
+.toast {
+  position: fixed; left: 0; right: 0; bottom: var(--toast-bottom, 24px); margin-inline: auto; width: fit-content; box-sizing: border-box; overflow: hidden;
+  background: var(--ink); color: var(--raised); padding: 12px 18px; border-radius: 12px; box-shadow: var(--shadow-menu); font-size: var(--text-row); z-index: 95;
+  transition: opacity 180ms var(--ease), translate 180ms var(--ease), width 180ms var(--ease), height 180ms var(--ease);
+  animation: toast-in 180ms var(--ease) backwards;
+}
+.toast[data-phase="out"] { opacity: 0; translate: 0 8px; transition-duration: 140ms; }
+/* On its way out a toast takes no clicks; an actionable one still notices the pointer, to come back. */
+.toast[data-phase="out"]:not([data-actionable]), .toast[data-phase="out"] .toast-item { pointer-events: none; }
+.toast-item { display: flex; align-items: center; gap: 12px; }
+.toast-item[data-old] { position: absolute; top: 12px; left: 18px; opacity: 0; animation: toast-words-out 180ms var(--ease); }
+.toast-item[data-old] + .toast-item { animation: toast-words-in 180ms var(--ease) backwards; }
+/* The same words again on a toast fully shown: the whole toast dips 4 px and rises back, words and
+   box together, so a second copy still reads as done. Two names, so each repeat starts afresh. */
+.toast[data-again="a"] { animation: toast-again-a 180ms var(--ease); }
+.toast[data-again="b"] { animation: toast-again-b 180ms var(--ease); }
+@keyframes toast-in { from { opacity: 0; translate: 0 8px; } }
+@keyframes toast-words-in { from { opacity: 0; } }
+@keyframes toast-words-out { from { opacity: 1; } }
+@keyframes toast-again-a { 40% { translate: 0 4px; } }
+@keyframes toast-again-b { 40% { translate: 0 4px; } }
+/* K-946: on a phone the toast takes the page frame's width, 16 px in from each side. */
+@media (max-width: 640px) {
+  .toast { left: 16px; right: 16px; width: auto; max-width: none; }
+  /* An open Track or Follow menu fills the space above or below its button: the toast takes the
+     other end of the screen, so it never covers the choices (K-1225). */
+  body:has(.pick-menu:not([data-up])) .toast { top: calc(var(--sticky-top) + 8px); bottom: auto; }
+}
+/* With scripts off a page toast shows without motion and stays. */
+@media (scripting: none) { .toast { animation: none; } }
+/* K-1030: a label that changes inside a button (Copy, Copied) cross-fades in one slot as wide as its
+   longest word, so the button keeps its size (components/SwapLabel.tsx). */
+.swap { display: inline-grid; }
+.swap > span { grid-area: 1 / 1; text-align: center; transition: opacity 160ms var(--ease); }
+.swap > [aria-hidden] { opacity: 0; }
+/* A row whose removal is on its way (decision 0493): hidden until the list refreshes, back on a refusal. */
+tr:has(form[data-gone]), li:has(form[data-gone]) { display: none; }
+/* A ruled list of rows with one action each (K-452; design spec section 4, "Containers": a list of
+   rows sits in no box): the row's words on the left, its small plain button on the right, wrapping
+   under the words when the column is narrow. The followed legislators' aside draws its rows so. */
+.row-list { list-style: none; margin: 0; padding: 0; }
+.row-list > li { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 12px; padding: 12px 0; border-top: 1px solid var(--line); }
+.row-list > li:last-child { border-bottom: 1px solid var(--line); }
+.row-list-main { flex: 1 1 10rem; min-width: 0; }
+.row-list-main .note { margin: 2px 0 0; }
+/* A bill's title beside its number in the Needs attention rows (K-927). */
+.row-list-title { margin-left: var(--space-3); overflow-wrap: anywhere; }
+.row-list > li > form { flex: none; margin: 0; }
+/* Under an aside head's own rule the first row needs no second one. */
+.aside h3 + .row-list > li:first-child { border-top: 0; padding-top: 0; }
+
+/* The sign-in, sign-up, invitation, and unsubscribe cards (K-384, decision 0447): a raised card with
+   18 px corners on the page, told apart by tone, not a rule; the heading at the section size. */
+.invite-card { box-sizing: border-box; max-width: 720px; margin: 56px auto var(--section-gap); padding: 40px 44px; background: var(--raised); border: 0; border-radius: 18px; box-shadow: var(--shadow-raise); }
+.invite-card h1 { margin: 0 0 16px; font-size: var(--text-section); line-height: 1.1; letter-spacing: -0.015em; text-wrap: balance; }
+.invite-card > .meta { margin: 0 0 12px; }
+.invite-card > p:not(.meta, .crumbs, .note, .error) { font-size: var(--text-body); line-height: 1.55; color: var(--ink-2); }
+.invite-card > .crumbs { margin: -8px 0 16px; }
+.invite-card > .row { margin-top: 28px; gap: 12px; }
+.invite-card > form { margin-top: 28px; }
+.invite-card blockquote { margin: 20px 0; padding-left: 16px; border-left: 2px solid var(--line-strong); font-family: var(--serif); font-size: var(--text-lede); color: var(--ink-2); }
+.facts { display: grid; grid-template-columns: max-content 1fr; gap: 10px 24px; margin: 24px 0; font-size: var(--text-body); }
+.facts dt { color: var(--muted); }
+.facts dd { margin: 0; }
+/* The pick list when several addresses match (the finder and the map's search). */
+.geo-choices { margin: 12px 0 0; padding: 0; border: 0; min-width: 0; }
+.geo-choices legend { padding: 0; margin-bottom: 6px; font-weight: 600; }
+.geo-choices ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 6px; }
+/* A choice is a whole address that may run to two lines, so it grows from the small height instead
+   of cutting the address off; its sides keep the small button's 14 px. */
+.geo-choices .btn { height: auto; min-height: var(--control-h-sm); max-width: 100%; padding: 6px 14px; text-align: left; white-space: normal; overflow-wrap: anywhere; }
+.geo-choices .geo-tag { margin-left: 8px; font-size: var(--text-small); color: var(--muted); }
+.geo-choices .note { margin: 6px 0 0; }
+/* The address box's suggestions as the reader types (components/AddressCombobox.tsx): a menu card
+   like every other (decision 0447, the Controls board), its rows rounded, the chosen one on --sunk. */
+.addr-combo { position: relative; min-width: 0; }
+/* The end of the field is kept for the spinner, so an address never runs under it (K-1035). */
+.addr-combo input { width: 100%; padding-right: 36px; }
+.addr-combo-pop {
+  position: absolute; z-index: 30; left: 0; right: 0; top: 100%; margin-top: 8px; padding: 6px; box-sizing: border-box;
+  background: var(--raised); border: 1px solid var(--line); border-radius: 14px; box-shadow: var(--shadow-menu);
+  animation: drop 120ms var(--ease);
+}
+.addr-combo-pop[data-closing] { animation: drop-out 120ms var(--ease) forwards; pointer-events: none; }
+/* K-1031: the room for the spinner is always there, so the typed address never moves. */
+.addr-combo:not(.suggest-field) > input { padding-right: 40px; }
+.addr-combo-busy { position: absolute; top: 0; right: 14px; height: 100%; display: flex; align-items: center; pointer-events: none; }
+.addr-combo-pop ul[aria-busy="true"] { opacity: 0.7; }
+.addr-combo-pop ul { list-style: none; margin: 0; padding: 0; }
+.addr-combo-pop li { padding: 8px 10px; border-radius: 9px; font: var(--text-row)/1.35 var(--sans); color: var(--ink); cursor: pointer; overflow-wrap: anywhere; transition: background-color 120ms var(--ease); }
+.addr-combo-pop li[aria-selected="true"] { background: var(--sunk); }
+.addr-combo-credit { margin: 4px 0 0; padding: 6px 10px 2px; border-top: 1px solid var(--line); font-size: var(--text-small); color: var(--muted); }
+@media (max-width: 900px) { .addr-combo-pop li { min-height: 44px; box-sizing: border-box; display: flex; align-items: center; } }
+.invite-card.narrow { max-width: 480px; }
+
+/* The workspace picker's workspaces (K-601, finding W23): a ruled list, per design spec section 4
+   "Containers", with the name, role and plan, bills tracked, and address, and no bordered box. */
+.ws-list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr) max-content fit-content(280px); column-gap: 20px; }
+/* Every row takes the list's columns, so the plan, count and address line up down the page (K-1240). */
+.ws-list > li, .ws-row { display: grid; grid-column: 1 / -1; grid-template-columns: subgrid; }
+.ws-list > li { border-top: 1px solid var(--line); }
+.ws-list > li:last-child { border-bottom: 1px solid var(--line); }
+.ws-row { align-items: baseline; padding: 14px 0; color: var(--ink); text-decoration: none; }
+.ws-row:hover .ws-row-name { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.18em; }
+.ws-row-name { font: 600 var(--text-sub)/1.25 var(--serif); }
+.ws-row-meta, .ws-row-count { font-size: var(--text-small); color: var(--muted); }
+.ws-row-count { white-space: nowrap; text-align: right; font-variant-numeric: tabular-nums; }
+.ws-row-path { font-family: var(--mono); font-size: var(--text-small); color: var(--muted); overflow-wrap: anywhere; }
+@media (max-width: 900px) {
+  .ws-list { grid-template-columns: minmax(0, 1fr); }
+  .ws-row { row-gap: 2px; }
+  .ws-row-count { text-align: left; }
+}
+
+/* One create control on the picker (K-601, finding W23): the button is the disclosure's summary, so
+   the form opens with scripts off, and it starts open for a reader with no workspace yet. */
+.new-workspace { margin: 0; }
+.new-workspace > summary { list-style: none; display: inline-flex; cursor: pointer; }
+.new-workspace > summary::-webkit-details-marker { display: none; }
+.new-workspace[open] > summary { margin-bottom: 20px; }
+
+/* A field with fixed text before it, such as a workspace's /w/ (K-198). Together they are one field
+   pill, the same shape as every other text field (K-441, decision 0499). */
+.input-group { display: flex; align-items: stretch; max-width: 100%; border-radius: 22px; transition: box-shadow 120ms var(--ease); }
+.input-group .input-prefix {
+  display: inline-flex; align-items: center; padding: 0 10px 0 16px; border: 1px solid var(--line-strong); border-right: 0;
+  border-radius: 22px 0 0 22px; background: var(--sunk); color: var(--muted); font: 14.5px var(--mono);
+  transition: border-color 120ms var(--ease), color 120ms var(--ease);
+}
+.input-group input { flex: 1; min-width: 0; border-radius: 0 22px 22px 0; }
+.input-group:hover .input-prefix { border-color: var(--muted); }
+.input-group:focus-within { box-shadow: 0 0 0 3px var(--ring); }
+.input-group:focus-within .input-prefix { border-color: var(--navy); color: var(--ink-2); }
+.input-group:focus-within input:focus-visible { box-shadow: none; }
+
+/* Workspace forms and settings (K-212): components/Form.tsx. Every settings form is one box with
+   its fields, then its buttons on one row under a rule; a table's box can end in a small form row. */
+.form-box .field:last-child { margin-bottom: 0; }
+.form-box input[type="text"], .form-box input[type="email"], .form-box input[type="url"], .form-box textarea { width: 100%; box-sizing: border-box; }
+.form-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 24px; }
+.form-grid > .span-2 { grid-column: 1 / -1; }
+.form-actions { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin-top: 24px; padding-top: 16px; border-top: 1px solid var(--line); }
+.form-actions .note, .form-actions .error { margin: 0; }
+.field-help { margin: 4px 0 0; }
+label.check-field { font-size: var(--text-row); margin: 0; }
+.check-help { display: block; margin-top: 4px; font-weight: 400; }
+.check-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 8px 24px; }
+.check-list label.check { margin: 0; font-size: var(--text-row); font-weight: 400; }
+/* A field and its button (components/FieldRow.tsx, K-452): the label 6 px above, then one row of
+   the 44 px field, which takes the room left, and its button 8 px after it. In a column too narrow
+   for both (a 320 px aside, a phone) the button wraps under the field at its own width. */
+.field-row { min-width: 0; }
+.field-row > :is(label, .label) { margin: 0 0 6px; }
+.field-row-line { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.field-row-field { flex: 1 1 12rem; min-width: 0; }
+.field-row-field > :is(input, select, .sel), .field-row-field .sel-sizer, .field-row-field .sel > button { width: 100%; box-sizing: border-box; }
+.field-row-field .sel-sizer { grid-template-columns: minmax(0, 1fr); }
+.field-row-line > .btn { flex: none; }
+/* One form row (K-465, decision 0518): a label over one run of controls (a field, a menu, a button),
+   --space-2 apart as in a field row, wrapping whole controls onto the next line when the column is
+   narrow. A refusal shows on its own line under the run. */
+.form-row { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-2); margin: 0; }
+.form-row > :is(label, .label) { flex: 1 1 100%; margin: 0 0 -2px; }
+.form-row > input { flex: 1 1 12rem; min-width: 0; max-width: 24rem; margin: 0; }
+.form-row > .sel { flex: 0 1 auto; min-width: 0; max-width: 100%; }
+.form-row > .btn { flex: none; }
+.form-row > .error { flex: 1 1 100%; margin: 0; }
+.box-foot { padding: 16px 0 0; }
+.box-foot form { display: flex; flex-wrap: wrap; gap: 12px; align-items: flex-end; margin: 0; }
+.box-foot .field { margin: 0; flex: 1 1 240px; }
+.box-foot .field-row { flex: 1 1 100%; }
+.box-foot input[type="text"] { width: 100%; box-sizing: border-box; }
+.member-initials {
+  display: inline-flex; align-items: center; justify-content: center; flex: none; width: 32px; height: 32px; overflow: hidden; border-radius: 50%;
+  background: var(--sunk); border: 1px solid var(--line); color: var(--muted); font: 600 var(--text-small)/1 var(--sans);
+}
+.member-initials img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.person-cell { display: flex; align-items: center; gap: 12px; min-width: 220px; }
+.person-cell .note { display: block; }
+.you-tag { margin-left: 8px; padding: 1px 6px; border: 1px solid var(--line-strong); border-radius: 3px; font-size: var(--text-small); color: var(--muted); font-weight: 500; }
+.t td.cell-mid { vertical-align: middle; }
+.t .col-role { width: 280px; }
+.t .col-act { width: 1%; white-space: nowrap; text-align: right; }
+.role-form { display: flex; gap: 8px; align-items: center; margin: 0; }
+.row-forms { display: inline-flex; gap: 16px; align-items: center; justify-content: flex-end; }
+.row-forms form { margin: 0; }
+.settings-tabs { display: flex; flex-wrap: wrap; gap: 4px 24px; border-bottom: 1px solid var(--line); margin: 0 0 24px; }
+.settings-tabs a { padding: 8px 0; margin-bottom: -1px; border-bottom: 2px solid transparent; color: var(--muted); font-size: var(--text-row); font-weight: 500; text-decoration: none; transition: color 120ms var(--ease), border-color 120ms var(--ease); }
+.settings-tabs a:hover { color: var(--ink); }
+.settings-tabs a[aria-current="page"] { color: var(--ink); border-bottom-color: var(--ink); }
+/* K-1031: the quiet line under the tab the pointer or the focus is on, as .tablist draws it. */
+.settings-tabs.glide-group::before { box-sizing: border-box; border-radius: 0; background: none; border-bottom: 2px solid var(--line-strong); }
+/* K-946: every upgrade card has the rounded, bordered shape of the box beside it (SeenBar). */
+[data-upgrade] { border: 1px solid var(--line); border-radius: 14px; }
+.plan-now { display: flex; flex-wrap: wrap; gap: 8px 24px; align-items: center; justify-content: space-between; min-width: 0; }
+.plan-now > * { min-width: 0; max-width: 100%; }
+.plan-now .plan-name { font: 600 var(--text-lede)/1.3 var(--serif); margin: 0 0 4px; }
+.plan-now p { margin: 0; }
+.plan-now .row { flex-wrap: wrap; max-width: 100%; }
+.settings-tabs + .section, .settings-tabs + .note + .section { margin-top: 0; }
+.settings-tabs + .note { margin: 0 0 24px; }
+.invite-status:empty { display: none; }
+.invite-status p { margin: 0; }
+/* Your alerts: each row names the list, bill, or legislator, then its alert form in columns. */
+/* No side inset: the rows sit in the column, not in a card (K-628, decision 0652). */
+.alert-rows .follow-alert-row { padding: 16px 0; }
+.alert-rows .follow-alert-name { margin-bottom: 12px; font-weight: 600; }
+.alert-rows .follow-alert-name .note { font-weight: 400; }
+.alert-rows .follow-alert { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 14px 32px; align-items: start; margin: 0; }
+.alert-rows .follow-alert > label.check:first-of-type, .alert-rows .follow-alert > button { grid-column: 1 / -1; }
+.alert-rows .follow-alert > label.check:first-of-type { font-size: var(--text-row); font-weight: 500; }
+.alert-rows .follow-alert > button { justify-self: start; }
+.alert-rows .follow-alert fieldset { margin: 0; display: grid; gap: 10px; }
+.alert-rows .follow-alert fieldset legend { margin-bottom: 4px; }
+.alert-rows .follow-alert fieldset label.check { font-size: var(--text-row); font-weight: 400; margin: 0; }
+/* Topic alerts (K-634, decision 0653): the sentence and its button on one row, then what Kestrel
+   read from it in two columns, the week's preview, and the saved alerts as plain rows. */
+.topic-say > label { display: block; margin-bottom: 8px; font-weight: 500; }
+.topic-say-row { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 12px; align-items: end; }
+.topic-say-row textarea { min-height: 64px; }
+.topic-try { margin: 10px 0 0; }
+.topic-try .btn.link { font-weight: 400; text-align: left; white-space: normal; }
+.topic-editor { padding: 20px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.topic-editor > .note:first-child { margin: 0 0 16px; }
+.topic-fields { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 4px 32px; align-items: start; }
+.topic-fields .field { margin: 0 0 16px; }
+/* A field's heading is a <label> or, for the jurisdiction chips, a span.label: both start flush with the
+   column top, so Keywords and Jurisdictions line up. A checkbox label keeps its flex row (K-636). */
+.topic-fields .field > label:not(.check) { display: block; margin-bottom: 6px; }
+.topic-fields .field > .label { margin-top: 0; }
+.topic-fields .field input[type="text"], .topic-fields select { width: 100%; }
+.topic-fields .field > .note { margin: 6px 0 10px; }
+.topic-fields fieldset { margin: 0 0 16px; }
+.topic-fields .check-list { grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); }
+/* A row or the sentence box the page brings back into view after the editor closes clears the
+   sticky header (K-638). */
+.topic-said, .topic-say textarea { scroll-margin: 96px 0 24px; }
+.topic-places { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin-top: 10px; }
+.topic-place { display: inline-flex; align-items: center; gap: 2px; height: 30px; padding: 0 4px 0 12px; border-radius: 15px; background: var(--track); font-size: var(--text-small); }
+.topic-place button { width: 24px; height: 24px; border: 0; border-radius: 12px; background: none; color: var(--ink-2); cursor: pointer; font-size: var(--text-lede); line-height: 1; }
+.topic-place button:hover { background: var(--line); color: var(--ink); }
+.topic-preview { margin: 4px 0 16px; padding-top: 16px; border-top: 1px solid var(--line); }
+.topic-preview > .label-inline { display: block; margin-bottom: 4px; font-size: var(--text-small); font-weight: 500; color: var(--ink-2); }
+.topic-preview > p { margin: 0 0 8px; }
+.topic-examples { margin: 0; padding: 0; list-style: none; display: grid; gap: 6px; }
+.topic-examples li { min-width: 0; overflow-wrap: anywhere; }
+.topic-error { color: var(--ink); margin: 0 0 12px; }
+.topic-buttons { gap: 8px; }
+/* Each row has both its lines and lies 1 px over the one before, so no row's own line comes or goes in
+   one frame as another is added or leaves (K-1206). */
+.topic-list { margin: 16px 0 0; padding: 1px 0 0; list-style: none; }
+.topic-row { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 8px 24px; align-items: start; margin-top: -1px; padding: 14px 0; border: solid var(--line); border-width: 1px 0; }
+.topic-row.is-off .topic-said { color: var(--ink-2); }
+.topic-said { margin: 0 0 4px; font-weight: 500; overflow-wrap: anywhere; }
+.topic-row-text .note { margin: 0; overflow-wrap: anywhere; }
+.topic-q { font-family: var(--mono); font-size: 0.95em; }
+.topic-row-actions { gap: 16px; flex-wrap: wrap; justify-content: flex-end; }
+.topic-alerts > .empty { margin-top: 16px; }
+label.check.check-stack { gap: 10px; }
+.check-copy { display: grid; gap: 2px; min-width: 0; }
+.check-copy > span:first-child { font-weight: 500; color: var(--ink); }
+@media (max-width: 640px) {
+  .alert-rows .follow-alert { grid-template-columns: minmax(0, 1fr); }
+  .form-grid { grid-template-columns: minmax(0, 1fr); }
+  .topic-say-row, .topic-fields { grid-template-columns: minmax(0, 1fr); }
+  .topic-row { grid-template-columns: minmax(0, 1fr); }
+  .t .col-role { width: auto; }
+}
+/* Search dialog, search button, and keyboard help (design spec sections 4 and 10; decision 0041; the
+   Controls board, K-384). Dialogs sit on --raised, 680 px wide with 16 px corners and the deep
+   shadow, fade and drop 4 px in 120 ms, and stop moving with reduced motion. */
+kbd {
+  font: 500 11.5px/18px var(--mono); padding: 0 6px; border: 1px solid var(--line); border-bottom-width: 2px;
+  border-radius: 5px; background: var(--surface); color: var(--ink-2);
+}
+.modal {
+  border: 0; border-radius: 16px; background: var(--raised); color: var(--ink); padding: 0; overflow: hidden;
+  box-shadow: var(--shadow-dialog); width: min(680px, calc(100vw - 32px));
+  max-height: calc(100dvh - 120px); margin: 80px auto auto;
+}
+.modal[open] { display: flex; flex-direction: column; animation: drop 120ms var(--ease); }
+.modal[open][data-closing] { animation: drop-out 120ms var(--ease) forwards; pointer-events: none; }
+.modal::backdrop { background: rgb(18 21 26 / 0.4); animation: fade 120ms var(--ease); }
+.modal[open][data-closing]::backdrop { animation: fade-out 120ms var(--ease) forwards; }
+/* K-1235 (decision 1003): in the search dialog a key acts at once and only the mouse animates
+   (lib/inputMode.ts). It opens still when a key opened it; while the keyboard is in use nothing slides or
+   fades. The spinner still turns, because it says a search is running. */
+.modal.search[data-opened="keys"]:not([data-closing]), .modal.search[data-opened="keys"]:not([data-closing])::backdrop { animation: none; }
+.modal.search[data-by="keys"] *, .modal.search[data-by="keys"] *::before, .modal.search[data-by="keys"] *::after { transition: none; }
+/* The confirm dialog (components/ConfirmDialog.tsx, K-1067, decision 0931): the question in the middle
+   of the screen, what it changes under it, and its two buttons at the end, the action last. It
+   opens with every word it will hold (K-1076). */
+/* K-1067 (components/InPlace.tsx): the parts of a page that wait for a new choice, as .list-panel does. */
+[data-in-place] { transition: opacity 120ms; }
+main[data-pending] [data-in-place]:not(.topic-answer) { opacity: 0.55; }
+.confirm-dialog { width: min(440px, calc(100vw - 32px)); }
+/* The middle of the screen at every width; other dialogs hang from the top on a phone. */
+dialog.confirm-dialog { margin: auto; }
+.confirm-dialog[open] { display: grid; gap: 12px; padding: 24px; box-sizing: border-box; overflow-y: auto; }
+.confirm-dialog h2 { margin: 0; font: 600 var(--text-sub)/1.3 var(--serif); text-wrap: balance; overflow-wrap: anywhere; }
+.confirm-dialog-body { color: var(--ink-2); font-size: var(--text-row); line-height: 1.5; overflow-wrap: anywhere; }
+.confirm-dialog .error { margin: 0; }
+.confirm-dialog-actions { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 12px; margin-top: 8px; }
+.confirm-dialog .confirm-danger { background: var(--ink); border-color: var(--ink); color: var(--bg); }
+.confirm-dialog .confirm-danger:not([disabled]):hover { background: var(--ink-2); border-color: var(--ink-2); }
+@media (max-width: 640px) {
+  .confirm-dialog { margin: auto; }
+  .confirm-dialog-actions .btn { flex: 1 1 0; }
+}
+@keyframes fade { from { opacity: 0; } }
+@keyframes fade-out { to { opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .modal::backdrop { animation: none; } }
+/* The field (K-433, decision 0491): a rounded field inside the dialog, with one rim and no rule under
+   it, so the top of the dialog does not read as a separate bar. The rim is quiet, and navy while the
+   field has focus, drawn 2 px wide by a shadow of the same navy so nothing moves. */
+.search-field {
+  display: flex; flex: none; align-items: center; gap: 12px; min-height: 52px; box-sizing: border-box;
+  margin: 10px 10px 4px; padding: 0 8px 0 14px; border: 1px solid var(--line-strong); border-radius: 12px; color: var(--muted);
+}
+.search-field:focus-within { border-color: var(--navy); box-shadow: 0 0 0 1px var(--navy); }
+.search-field input[type="search"] {
+  flex: 1; min-width: 0; height: auto; border: 0; border-radius: 0; background: transparent; color: var(--ink); font: 17px var(--sans);
+  padding: 4px 0; outline: none; box-shadow: none; appearance: none;
+}
+.search-field input[type="search"]::-webkit-search-cancel-button { appearance: none; }
+.search-field input::placeholder { color: var(--muted); }
+.search-icon { color: var(--muted); flex: none; }
+.search-close.btn.link { flex: none; font: 600 var(--text-row) var(--sans); }
+.search-results { overflow-y: auto; flex: 1 1 auto; overscroll-behavior: contain; padding: 6px; }
+.search-results:empty { display: none; }
+.search-results[aria-busy="true"] { opacity: 0.7; }
+/* Groups are told apart by their heads and space, not rules. */
+.search-group-head { padding: 12px 12px 6px; font-size: var(--text-small); font-weight: 600; color: var(--muted); }
+.search-option {
+  display: block; border-radius: 10px; padding: 9px 12px; color: var(--ink); text-decoration: none;
+  transition: background-color 120ms var(--ease);
+}
+.search-option[aria-selected="true"] { background: var(--sunk); }
+/* The Ask row (K-765) is a button with the results' own row look: same padding, radius and shade,
+   a plain line with no second context line, and no border of its own. */
+button.search-option {
+  width: 100%; border: 0; background: transparent; text-align: left; font: inherit; cursor: pointer;
+}
+.search-ask .search-title { font-weight: 500; }
+.search-line { display: flex; gap: 10px; align-items: baseline; min-width: 0; }
+.search-line .bill-no { color: var(--ink); flex: none; font-size: 0.93em; letter-spacing: -0.03em; }
+.search-title { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: var(--text-body); }
+.search-suffix { font-size: var(--text-small); font-weight: 500; white-space: nowrap; flex: none; }
+.search-context { display: block; margin-top: 2px; font-size: var(--text-small); color: var(--muted); }
+.hit { font-weight: 700; color: var(--ink); }
+.search-note { flex: none; margin: 0; padding: 12px 18px; font-size: var(--text-control); color: var(--ink-2); }
+.search-note + .search-note { padding-top: 0; }
+/* K-1026: the see-all links share one wrapping row, so they never push the results off the screen. */
+.search-more { display: flex; flex-wrap: wrap; gap: 4px 20px; }
+.search-note a { color: var(--navy); font-weight: 500; text-decoration: none; }
+.search-note a:hover { text-decoration: underline; }
+.search-keys {
+  display: flex; flex: none; flex-wrap: wrap; gap: 8px 18px; margin: 0; padding: 12px 18px; border-top: 1px solid var(--line);
+  font-size: var(--text-small); color: var(--muted);
+}
+/* Keyboard shortcuts: the heading and a quiet Close on one line, then one ruled row per shortcut. */
+.keys-help { width: min(680px, calc(100vw - 32px)); }
+.keys-help[open] { overflow-y: auto; }
+.keys-help-head { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 16px 18px 8px; }
+.keys-help-head h2 { margin: 0; font: 600 var(--text-lede)/1.3 var(--serif); }
+.keys-help-head .btn.link { font: 600 var(--text-row) var(--sans); }
+.keys-help .keys-table td { padding: 9px 18px; border-top: 1px solid var(--line); border-bottom: 0; vertical-align: top; }
+.keys-help .keys-table td:first-child { width: 1%; white-space: nowrap; }
+.keys-then { font-size: var(--text-small); color: var(--muted); }
+.keys-help .keys-note { margin: 0; padding: 12px 18px; border-top: 1px solid var(--line); font-size: var(--text-control); color: var(--ink-2); }
+@media (max-width: 900px) {
+  .search-line { flex-wrap: wrap; }
+  .search-title { white-space: normal; }
+  .search-close.btn.link { display: inline-flex; align-items: center; min-height: 44px; }
+  .keys-help-head .btn.link { display: inline-flex; align-items: center; min-height: 44px; }
+}
+@media (max-width: 640px) {
+  .modal { margin-top: 16px; max-height: calc(100dvh - 32px); }
+  /* On a phone the search dialog takes the full width at the top of the screen (K-433). */
+  .modal.search { width: 100%; max-width: none; margin: 0 0 auto; max-height: 100dvh; border-radius: 0 0 16px 16px; }
+  .search-keys, .search-btn kbd { display: none; }
+}
+
+/* The alert bell's panel (components/AlertBell.tsx, decision 0132) as a menu card (decision 0447, the
+   Controls board): 14 px corners, the menu shadow, rows rounded and told apart by space, the button a
+   round 44 px target at 900 px and below. Its base rules are in workspace.css, which loads first. */
+.bell-button { border-radius: 999px; transition: background-color 120ms var(--ease), color 120ms var(--ease); }
+.bell-panel {
+  display: flex; flex-direction: column; padding: 0; overflow: hidden;
+  border-radius: 14px; box-shadow: var(--shadow-menu); animation: drop 120ms var(--ease);
+}
+.bell-panel[data-closing] { animation: drop-out 120ms var(--ease) forwards; pointer-events: none; }
+/* K-949: the Bell panel is portaled to the document body, so it paints above the top bar and the
+   other header controls at every width. It anchors to the bell button on a wide screen and is the
+   full-screen dialog at 640 px and below. */
+.bell-panel[data-portal] {
+  position: fixed; top: var(--bell-top, 60px); right: var(--bell-right, 16px); z-index: 60;
+}
+@media (max-width: 640px) {
+  .bell-panel[data-portal] { top: 0; right: 0; inset: 0; width: auto; max-width: none; max-height: none; border-radius: 0; padding: 0; }
+}
+.bell-head { display: flex; align-items: center; gap: 12px; margin: 0; padding: 12px 14px 10px; border-bottom: 1px solid var(--line); flex: none; }
+.bell-head h2 { font: 600 var(--text-small)/1.4 var(--sans); color: var(--muted); }
+.bell-head .btn.link { font-size: var(--text-small); }
+/* The list never scrolls sideways: each row takes the panel's width and its title ends in an
+   ellipsis (decision 0650). A grid track's default minimum is the row's longest unbroken line,
+   which pushed rows past the panel's right edge. */
+.bell-scroll { overflow-x: hidden; overflow-y: auto; overscroll-behavior: contain; padding: 6px; }
+.bell-scroll > .note, .bell-panel > .note { margin: 0; padding: 10px 10px; }
+.bell-foot-note { margin: 0; padding: 8px 10px 4px; border-top: 1px solid var(--line); }
+.bell-list { display: grid; grid-template-columns: minmax(0, 1fr); gap: 2px; }
+.bell-list li { min-width: 0; display: flex; align-items: flex-start; gap: 4px; border-radius: 9px; transition: background-color 120ms var(--ease); }
+.bell-list li + li { border-top: 0; }
+.bell-list li:hover { background: var(--sunk); }
+.bell-list[data-glide] li:hover { background: transparent; }
+.bell-list a { flex: 1; min-width: 0; padding: 8px 6px 8px 10px; border-radius: 9px; transition: background-color 120ms var(--ease); }
+.bell-list a:hover { background: transparent; }
+.bell-list .bill-no { color: var(--ink); }
+.bell-toggle {
+  flex: none; display: inline-flex; align-items: center; justify-content: center;
+  width: 28px; height: 28px; margin: 8px 6px 0 0; padding: 0; border: 0; border-radius: 999px;
+  background: transparent; cursor: pointer; opacity: 0;
+  transition: opacity 120ms var(--ease), background-color 120ms var(--ease);
+}
+.bell-list li.unread .bell-toggle,
+.bell-list li:hover .bell-toggle,
+.bell-list li:focus-within .bell-toggle,
+.bell-toggle:focus-visible { opacity: 1; }
+.bell-toggle:hover { background: var(--track); }
+.bell-dot { display: block; width: 8px; height: 8px; border-radius: 50%; border: 1.5px solid var(--muted); background: transparent; pointer-events: none; transition: background-color 120ms var(--ease), border-color 120ms var(--ease); }
+.bell-list li.unread .bell-dot { border-color: var(--navy); background: var(--navy); }
+.bell-toggle:hover .bell-dot { border-color: var(--navy); }
+@media (max-width: 900px) {
+  .bell-button { min-width: 44px; min-height: 44px; }
+  .bell-head .btn.link { display: inline-flex; align-items: center; min-height: 44px; }
+  .bell-toggle { opacity: 1; width: 36px; height: 36px; }
+}
+@media (max-width: 640px) {
+  .bell-panel { border-radius: 0; padding: 0; }
+  .bell-head { padding: 14px 16px; }
+  .bell-scroll { padding: 8px; }
+}
+
+/* Side panel (K-35, design spec sections 4 and 10): 480 px from the right over a scrim, sliding in
+   over 200 ms; a full-width sheet at 640 px and below. Reduced motion stops the slide (above). */
+html.panel-open { overflow: hidden; }
+.panel-layer { position: fixed; inset: 0; z-index: 40; }
+.panel-scrim { position: absolute; inset: 0; background: var(--scrim); animation: panel-fade 200ms ease-out; }
+.side-panel {
+  position: absolute; top: 0; right: 0; bottom: 0; width: 480px; max-width: 100%;
+  display: flex; flex-direction: column; background: var(--surface); color: var(--ink);
+  border-left: 1px solid var(--line-strong); box-shadow: -8px 0 32px rgb(0 0 0 / 0.14);
+  animation: panel-in 200ms ease-out;
+}
+.side-panel:focus { outline: none; }
+@keyframes panel-in { from { transform: translateX(100%); } }
+@keyframes panel-sheet { from { transform: translateY(100%); } }
+@keyframes panel-fade { from { opacity: 0; } }
+.panel-head { padding: 16px 24px 16px; border-bottom: 2px solid var(--ink); }
+.panel-bar { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: 12px; font-size: var(--text-small); }
+.panel-bar .panel-skip { margin-right: auto; }
+.panel-head .meta { margin: 0 0 4px; }
+.panel-head h2 { font-size: var(--text-section); line-height: 1.25; }
+.panel-close { display: inline-flex; padding: 4px; margin: -4px -4px -4px 0; border: 0; border-radius: 8px; background: none; color: var(--muted); cursor: pointer; transition: color 120ms var(--ease), background-color 120ms var(--ease); }
+.panel-close:hover { color: var(--ink); background: var(--sunk); }
+.panel-body { flex: 1; overflow-y: auto; overscroll-behavior: contain; padding: 16px 24px 40px; font-size: var(--text-row); }
+.panel-body > .stage { margin-top: 4px; }
+.panel-section { margin-top: 24px; }
+.panel-section .section-head { margin-bottom: 4px; }
+.panel-list li { padding: 8px 0; border-bottom: 1px solid var(--line); }
+.panel-list li:last-child { border-bottom: 0; }
+.panel-sk-short { width: 60%; }
+tr[data-panel-row] { cursor: pointer; }
+/* The row under the pointer is the rounded row shade (globals.css, --row-shade). In the workspace list's
+   Table view one highlight slides between the rows instead (K-473, components/RowGlide.tsx), as in
+   the folder tree: the wrapper's ::before, the size of the row. The wrapper scrolls and clips its rows anyway, so isolating it changes no menu's layering. */
+.row-glide { isolation: isolate; }
+.row-glide::before { content: ""; position: absolute; top: 0; left: 0; z-index: -1; width: var(--glide-w, 0px); height: var(--glide-h, 0px); transform: translate(var(--glide-x, 0px), var(--glide-y, 0px)); border-radius: 8px; background: var(--sunk); pointer-events: none; opacity: 0; transition: transform 200ms var(--ease), width 200ms var(--ease), height 200ms var(--ease), opacity 120ms var(--ease); }
+.row-glide[data-glide="on"]::before { opacity: 1; }
+.row-glide[data-glide-still]::before { transition: opacity 120ms var(--ease); }
+.row-glide[data-glide] tr[data-panel-row]:hover { --row-shade: transparent; }
+@media (max-width: 640px) {
+  .side-panel { width: 100%; border-left: 0; box-shadow: none; animation-name: panel-sheet; }
+  .panel-head, .panel-body { padding-left: 16px; padding-right: 16px; }
+}
+@media (max-width: 640px) {
+  .invite-card { margin: 16px var(--gutter) var(--section-gap); padding: 28px 20px; border-radius: 14px; }
+  .invite-card > .row > .btn { flex: 1 1 100%; }
+}
+
+/* The shared editor (K-213, decision 0295): a unified bordered frame (toolbar + writing surface +
+   status footer) styled in Kestrel's warm paper/navy palette. Before scripts run it is only the
+   textarea and its hint line; the bar above it comes with scripts. "Side by side" shows only where
+   the field is wide enough for two columns of text. */
+.md-editor {
+  container-type: inline-size; display: grid; gap: 0; min-width: 0;
+  background: var(--raised); border: 1px solid var(--line-strong); border-radius: 14px; overflow: hidden;
+  box-shadow: inset 0 1px 2px rgb(26 35 50 / 0.03);
+  transition: border-color 120ms var(--ease), box-shadow 120ms var(--ease);
+}
+.md-editor:hover { border-color: var(--muted); }
+.md-editor:focus-within { border-color: var(--navy); box-shadow: 0 0 0 3px var(--ring); }
+.md-bar {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px 12px;
+  padding: 6px 10px; background: var(--surface); border-bottom: 1px solid var(--line);
+}
+.md-bar .seg { padding: 2px; border-radius: 999px; }
+.md-bar .seg button { min-height: 28px; padding: 0 10px; font-size: var(--text-small); }
+.md-tools { display: flex; flex-wrap: wrap; align-items: center; gap: 2px; }
+.md-tool-wrap { display: inline-flex; align-items: center; }
+.md-sep { display: inline-block; width: 1px; height: 16px; margin: 0 6px; background: var(--line); flex: none; }
+.md-tool {
+  display: inline-flex; align-items: center; justify-content: center; box-sizing: border-box;
+  width: 30px; height: 30px; padding: 0; color: var(--ink-2); background: transparent; cursor: pointer;
+  border: 0; border-radius: 8px; transition: background-color 120ms var(--ease), color 120ms var(--ease);
+}
+.md-tool:hover { background: var(--sunk); color: var(--ink); }
+.md-tool[disabled] { cursor: default; opacity: 0.4; }
+.md-tool[disabled]:hover { background: transparent; color: var(--ink-2); }
+.md-field {
+  display: block; box-sizing: border-box; width: 100%; min-height: 112px; padding: 12px 14px;
+  border: 0; border-radius: 0; background: transparent; box-shadow: none; resize: none;
+  field-sizing: content; line-height: 1.55; tab-size: 2;
+}
+.md-field:hover, .md-field:focus-visible { border-color: transparent; box-shadow: none; outline-color: transparent; }
+.md-panes { display: grid; gap: 0; min-width: 0; }
+.md-preview {
+  box-sizing: border-box; min-height: 112px; max-height: 480px; overflow: auto; padding: 12px 14px;
+  background: var(--raised); border: 0; border-radius: 0; font-size: var(--text-row);
+}
+.md-editor[data-mode="split"] .md-panes { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+.md-editor[data-mode="split"] .md-preview { border-left: 1px solid var(--line); background: var(--surface); }
+.md-foot {
+  display: flex; align-items: center; justify-content: space-between; gap: 12px; margin: 0;
+  padding: 6px 14px; background: var(--surface); border-top: 1px solid var(--line);
+  font-size: var(--text-small); color: var(--muted);
+}
+.md-count { font-variant-numeric: tabular-nums; white-space: nowrap; }
+@container (max-width: 559px) {
+  .md-split { display: none !important; }
+  .md-editor[data-mode="split"] .md-panes { grid-template-columns: minmax(0, 1fr); }
+  .md-editor[data-mode="split"] .md-preview { border-left: 0; border-top: 1px solid var(--line); }
+}
+
+/* A note drawn from its Markdown: small headings, no box inside a box, links in navy. */
+.md { overflow-wrap: anywhere; line-height: 1.5; }
+.md > :first-child { margin-top: 0; }
+.md > :last-child { margin-bottom: 0; }
+.md p, .md ul, .md ol, .md blockquote, .md pre, .md .md-table { margin: 0 0 8px; }
+.md ul, .md ol { padding-left: 24px; }
+.md li > ul, .md li > ol { margin: 4px 0 0; }
+.md li.md-task { list-style: none; margin-left: -20px; }
+.md li.md-task > input { margin: 0 6px 0 0; vertical-align: -1px; }
+.md h4, .md h5, .md h6 { margin: 12px 0 4px; color: var(--ink); }
+.md h4 { font: 600 var(--text-lede)/1.4 var(--serif); }
+.md h5 { font: 600 var(--text-row)/1.4 var(--sans); }
+.md h6 { font: 600 var(--text-small)/1.4 var(--sans); color: var(--muted); }
+.md blockquote { padding-left: 12px; border-left: 2px solid var(--line-strong); color: var(--muted); }
+.md code { font: 0.92em var(--mono); background: var(--sunk); border-radius: 3px; padding: 1px 4px; }
+.md pre { background: var(--sunk); border-radius: 4px; padding: 8px 12px; overflow-x: auto; }
+.md pre code { background: none; padding: 0; white-space: pre; }
+.md hr { border: 0; border-top: 1px solid var(--line); margin: 12px 0; }
+.md .md-table { overflow-x: auto; }
+.md table { border-collapse: collapse; font-size: var(--text-small); }
+.md th, .md td { border: 1px solid var(--line); padding: 4px 8px; text-align: left; vertical-align: top; }
+.md th { font-weight: 600; background-color: var(--sunk); }
+.md .md-center { text-align: center; }
+.md .md-right { text-align: right; }
+
+/* The confirm step of a destructive action (copy C-11, K-324): the question and its two buttons in
+   the place of the first button, wrapping under each other in a narrow table cell. */
+.confirm { display: inline-flex; flex-wrap: wrap; gap: 8px 12px; align-items: center; justify-content: flex-end; }
+.confirm-line { font-size: var(--text-small); color: var(--ink); }
+.confirm-buttons { display: inline-flex; gap: 8px; }
+
+/* Sign in (components/SignInForm.tsx): the two provider buttons and the form's fields and button run
+   the card's width, one under the other. */
+.signin { margin-top: 28px; }
+.signin .grid-2 { gap: 12px; }
+.signin .btn { width: 100%; }
+.signin form label { margin: 0; }
+.signin form input { width: 100%; }
+.signin form .btn.primary { margin-top: 8px; }
+.signin .error { margin: 16px 0 0; }
+
+/* The account, health, For organizations, and crawler pages (K-384, decision 0447): no boards of their
+   own, so they take the boards' language. Sections are told apart by space; tables lose their outer
+   box; a white band runs the window's width (drawn as .pp-band is, by a border image of its own
+   color drawn out sideways only, so nothing scrolls sideways, K-414). */
+.ac-page > .section { margin-top: 56px; }
+.ac-page > .section:first-child { margin-top: 16px; }
+.ac-page > .lede + .section { margin-top: 40px; }
+.ac-page .section-head { margin-bottom: 16px; }
+.ac-page .section-head + .note { margin: -8px 0 16px; }
+/* A table without a box: 1 px rules between rows, 14 px above and below each cell. */
+.ac-flat > table.t { font-size: var(--text-body); }
+.ac-flat .t th { padding: 0 20px 10px 0; border-bottom: 0; white-space: nowrap; }
+.ac-flat .t td { padding: 14px 20px 14px 0; border-top: 1px solid var(--line); border-bottom: 0; vertical-align: baseline; }
+.ac-flat .t tr:last-child td { border-bottom: 1px solid var(--line); }
+.ac-flat .t :is(th, td):last-child { padding-right: 0; }
+/* An empty panel is a rounded outline on the page, not a filled box. */
+.ac-empty { margin: 0; padding: 20px 24px; border: 1px solid var(--line); border-radius: 14px; color: var(--ink-2); max-width: 760px; }
+/* Facts as label and value rows: the label muted on the left, a rule between rows. */
+.ac-dl { display: grid; grid-template-columns: max-content minmax(0, 1fr); margin: 0; font-size: var(--text-body); }
+.ac-dl > div { display: contents; }
+.ac-dl dt, .ac-dl dd { margin: 0; padding: 12px 0; border-top: 1px solid var(--line); }
+.ac-dl dt { padding-right: 32px; color: var(--muted); }
+.ac-dl > div:last-child :is(dt, dd) { border-bottom: 1px solid var(--line); }
+.ac-dl dd { overflow-wrap: anywhere; }
+/* Connecting an assistant (K-436, decision 0494): the address and each command in a code box with
+   Copy, then one client's numbered steps under a segmented control. Without scripts the control and
+   the Copy buttons are hidden and every client's steps show in order under its own heading. */
+.as-setup { max-width: 760px; }
+.as-intro { margin: 0 0 20px; color: var(--ink-2); }
+.as-label { margin: 0 0 6px; font-weight: 600; }
+.as-code { display: flex; align-items: flex-start; gap: 8px; margin: 8px 0 0; }
+.as-code pre { flex: 1; min-width: 0; margin: 0; padding: 8px 12px; background: var(--sunk); border-radius: 4px; overflow-x: auto; }
+.as-code pre code { background: none; padding: 0; white-space: pre-wrap; overflow-wrap: anywhere; }
+.as-copy, .as-seg { display: none; }
+.as-seg { margin: 24px 0 4px; }
+.as-panel h3 { margin: 24px 0 8px; }
+.as-panel ol, .as-examples { margin: 0; padding-left: 1.5em; }
+.as-panel li, .as-examples li { padding: 4px 0; }
+.as-examples-h { margin: 24px 0 8px; }
+.as-revoke { margin: 24px 0 16px; color: var(--ink-2); }
+@media (scripting: enabled) {
+  .as-copy { display: inline-flex; }
+  .as-seg { display: inline-grid; }
+  .as-panel[data-off] { display: none; }
+  .as-panel h3 { position: absolute; width: 1px; height: 1px; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  .as-panel ol { margin-top: 16px; }
+}
+/* On a phone the four clients take two rows of two. */
+@media (max-width: 480px) and (scripting: enabled) {
+  .as-seg { display: grid; grid-auto-flow: row; grid-template-columns: 1fr 1fr; }
+}
+/* The plan a law-firm feature starts on (K-869): its own line under the text, small and muted. */
+.ac-plan-tag { display: block; margin-top: 6px; font-size: var(--text-small); color: var(--muted); }
+/* A page's closing line: body size, the second ink, its link in navy. */
+.ac-close { margin: 56px 0 0; font-size: var(--text-lede); line-height: 1.5; color: var(--ink-2); }
+@media (max-width: 900px) {
+  .ac-page > .section { margin-top: 40px; }
+}
+@media (max-width: 640px) {
+  .ac-dl { grid-template-columns: minmax(0, 1fr); }
+  .ac-dl dt { padding: 12px 0 0; }
+  .ac-dl dd { padding-top: 2px; border-top: 0; }
+  .ac-dl > div:last-child dt { border-bottom: 0; }
+}
+
+/* The pager (design spec section 4, "Pages and lists"; K-452, decision 0508): one line under a long
+   list, drawn by components/Pager.tsx everywhere. The summary on the left in small muted type, the
+   page links on the right as small plain pills, 36 px (44 px at 900 px and below, spec "Controls").
+   A link with nowhere to go stays in its place, disabled, so Next never moves between pages. The
+   current page number is the one filled pill. On a phone the summary sits over the links, the links
+   share the full width, and "Page 2 of 9" stands in for the numbers.
+   The pill rules carry .pager .pager-links so they win over older per-page pager rules. */
+/* Nothing moves as a reader pages (K-474, decision 0526): the summary takes the free width and wraps
+   inside it, the links keep one row at the right, the numbers fill slots of one width (the last
+   page's number), and "Page 2 of 9" keeps the width of the longest it can read. lib/pagerHold.ts
+   puts the row back where it was clicked. */
+.pager { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: start; gap: 12px 24px; margin: 24px 0 0; font-size: var(--text-small); color: var(--muted); }
+.pager-summary { margin: 0; min-height: var(--control-h-sm); display: flex; align-items: center; font-variant-numeric: tabular-nums; }
+.pager-links { grid-column: 2; display: flex; flex-wrap: nowrap; align-items: center; gap: 8px; }
+.pager .pager-links .btn {
+  position: relative; height: var(--control-h-sm); min-height: 0; padding: 0 14px; border: 1px solid var(--line-strong); border-radius: 999px;
+  background: transparent; color: var(--ink); font: 600 var(--text-small)/1.4 var(--sans); text-decoration: none; font-variant-numeric: tabular-nums;
+}
+.pager .pager-links a.btn:hover { border-color: var(--navy); color: var(--navy); }
+/* The spinner sits in the pill's right padding, so the label stays centered and nothing moves. */
+.pager .pager-links .link-pending { position: absolute; right: 3px; top: calc(50% - 4px); width: 8px; height: 8px; margin: 0; }
+.pager-nums { display: flex; align-items: center; gap: 4px; margin: 0; padding: 0; list-style: none; }
+.pager-nums > li { flex: none; display: flex; justify-content: center; width: max(var(--control-h-sm), calc(var(--pager-digits, 1) * 1ch + 18px)); }
+.pager .pager-links .pager-num { width: 100%; min-width: 0; padding: 0 4px; justify-content: center; }
+.pager .pager-links .pager-num[aria-current="page"] { background: var(--navy); border-color: var(--navy); color: var(--raised); cursor: default; }
+.pager .pager-links .pager-num .link-pending { right: 2px; top: 2px; width: 7px; height: 7px; }
+.pager-gap { min-width: 16px; text-align: center; color: var(--muted); }
+.pager-count { display: none; min-width: calc(var(--pager-count, 0) * 1ch); text-align: center; color: var(--ink-2); font-weight: 600; font-variant-numeric: tabular-nums; white-space: nowrap; }
+@media (max-width: 900px) {
+  .pager .pager-links .btn { height: var(--control-h); }
+  .pager-nums > li { width: max(var(--control-h), calc(var(--pager-digits, 1) * 1ch + 18px)); }
+}
+@media (max-width: 640px) {
+  .pager { grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  .pager-links { grid-column: 1; }
+  .pager .pager-links .btn { flex: 1 1 0; min-width: 0; padding: 0 12px; }
+  .pager-nums { display: none; }
+  .pager-count { display: block; flex: none; padding: 0 4px; }
+}
+/* On the narrowest phones equal thirds are narrower than "Previous page", so each pill starts from
+   its own words and shares what is left. The words are the same on every page, so nothing moves. */
+@media (max-width: 360px) {
+  .pager .pager-links .btn { flex-basis: auto; padding: 0 4px; }
+}
+
+/* The report viewer (K-466, decision 0519): the PDF full width under a bar with its date and the
+   Download action, tall enough to read a page without scrolling the frame first. */
+.pdf-view { display: flex; flex-direction: column; gap: 16px; }
+.pdf-bar { display: flex; flex-wrap: wrap; gap: 12px 24px; align-items: center; justify-content: space-between; }
+.pdf-bar .row-forms { flex-wrap: wrap; justify-content: flex-start; gap: 8px 12px; }
+.pdf-viewer { display: flex; flex-direction: column; border: 1px solid var(--line); border-radius: 14px; background: var(--sunk); overflow: hidden; }
+.pdf-toolbar {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px;
+  padding: 10px 14px; background: var(--surface); border-bottom: 1px solid var(--line);
+}
+.pdf-zoom { display: inline-flex; align-items: center; gap: 6px; }
+.pdf-zoom-val { min-width: 44px; text-align: center; font-size: var(--text-small); color: var(--ink-2); font-variant-numeric: tabular-nums; }
+.pdf-stage {
+  display: flex; flex-direction: column; align-items: center; gap: 16px;
+  padding: 24px; overflow: auto; max-height: calc(100vh - var(--sticky-top, 64px) - 140px); min-height: 480px;
+}
+.pdf-page { display: block; max-width: none; background: var(--raised); border-radius: 4px; box-shadow: var(--shadow-raise); }
+.pdf-status { margin: 48px 0; }
+.pdf-frame { display: block; width: 100%; height: calc(100vh - var(--sticky-top, 64px) - 96px); min-height: 480px; border: 1px solid var(--line); border-radius: 12px; background: var(--raised); }
+.pdf-phone { display: none; }
+/* With scripts disabled, a narrow or touch screen uses its own tab rather than a one-page iframe. */
+@media (max-width: 767px) and (scripting: none), (pointer: coarse) and (scripting: none) {
+  .pdf-frame, .pdf-newtab { display: none; }
+  .pdf-phone { display: flex; flex-direction: column; align-items: flex-start; gap: 12px; padding: 20px; border: 1px solid var(--line); border-radius: 12px; background: var(--raised); }
+  .pdf-phone p { margin: 0; }
+}
+/* A saved report's PDF: the file opens in the viewer, and Download sits beside it. */
+.run-file { display: inline-flex; flex-wrap: wrap; gap: 4px 12px; }
+
+/* Small text controls still take a 44 px touch target at 900 px and below (design spec section
+   4; audit finding F22): "View all N sources", "Show all N sponsors", "Show N unchanged words",
+   "Embed this box". Their drawn size stays the same; an invisible layer 44 px tall, centered on the
+   control, takes the tap. Button heights stay in the rules decision 0508 allows. */
+@media (max-width: 900px) {
+  .btn.link, .source-toggle-row, .fold-btn, .embed-toggle { position: relative; }
+  .btn.link::after, .source-toggle-row::after, .fold-btn::after, .embed-toggle::after {
+    content: ""; position: absolute; left: 0; right: 0; top: calc(50% - 22px); bottom: calc(50% - 22px);
+  }
+}
+
+/* A long list on a phone (K-931, components/PhoneRows.tsx): its later rows wait under "Show all".
+   The !important beats the stacked tables' own display rules. Print and no-script show every row. */
+.btn.link.phone-rows-more, .phone-rows-folded { display: none; }
+@media screen and (max-width: 900px) and (scripting: enabled) {
+  .phone-rows:not([data-open]) [data-later], .phone-rows:not([data-open]) .phone-rows-full { display: none !important; }
+  .phone-rows:not([data-open]) .phone-rows-folded { display: inline; }
+  .btn.link.phone-rows-more { display: inline-flex; margin-top: 12px; }
+}
+
+/* The lists that slide one highlight between their rows (K-473, decision 0525), as the menus and the
+   site Menu do (K-463, lib/glide.ts): the alert bell's rows, the search dialog's results and the
+   address suggestions. Each list is the highlight's host; its ::before sits under the rows, and while
+   it is placed (`data-glide`) the rows' own shade steps aside. */
+.bell-list, .search-results, .addr-combo-pop ul { position: relative; isolation: isolate; }
+.bell-list::before, .search-results::before, .addr-combo-pop ul::before { content: ""; position: absolute; top: 0; left: 0; z-index: -1; width: var(--glide-w, 0); height: var(--glide-h, 0); transform: translate(var(--glide-x, 0), var(--glide-y, 0)); border-radius: 9px; background: var(--sunk); pointer-events: none; opacity: 0; transition: transform 200ms var(--ease), width 200ms var(--ease), height 200ms var(--ease), opacity 120ms var(--ease); }
+.bell-list[data-glide="on"]::before, .search-results[data-glide="on"]::before, .addr-combo-pop ul[data-glide="on"]::before { opacity: 1; }
+.bell-list[data-glide-still]::before, .search-results[data-glide-still]::before, .addr-combo-pop ul[data-glide-still]::before { transition: opacity 120ms var(--ease); }
+.bell-list[data-glide] a:hover { background: transparent; }
+.search-results[data-glide] .search-option[aria-selected="true"], .addr-combo-pop ul[data-glide] li[aria-selected="true"] { background: transparent; }
+
+/* Ask Kestrel: the header capsule (K-737) and the lazy drawer. A pill holds the alert bell and the
+   Ask button under one border and radius, with a thin divider and a focus ring on each button. The
+   drawer is a fixed overlay: a side drawer over the page, a full-height sheet at 767 px and below. */
+
+/* The capsule is exactly as tall as the Search pill beside it (K-768): the same --control-h-sm token
+   (36 px, 44 px at 900 px and below), the same 1 px border, and the same 14 px side padding. */
+.ask-capsule {
+  display: inline-flex;
+  align-items: stretch;
+  box-sizing: border-box;
+  height: var(--control-h-sm);
+  border: 1px solid var(--line-strong);
+  border-radius: 999px;
+  background: var(--raised);
+}
+
+/* Each cell is the box its shade is drawn in, so a shade stops 2 px inside the border and the
+   divider. At 900 px and below a button's 44 px target runs a pixel past the 42 px inside of the
+   capsule, unseen, and draws nothing there. */
+.ask-capsule-cell {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  min-width: 0;
+}
+
+.ask-capsule-cell + .ask-capsule-cell {
+  border-left: 1px solid var(--line);
+}
+
+.ask-capsule .bell {
+  align-self: stretch;
+  display: inline-flex;
+  align-items: center;
+}
+
+.ask-capsule .bell-button {
+  /* Static, so its shade and its badge are placed in the bell's box, which is the cell's height,
+     not in a taller target. */
+  position: static;
+  box-sizing: border-box;
+  height: 100%;
+  /* The badge is absolute; a fixed width reserves its room, so a count that appears or grows
+     (0 to 9 to 99) never changes the capsule's width. */
+  width: 56px;
+  min-width: 56px;
+  min-height: 44px;
+  border-radius: 999px;
+}
+
+.ask-capsule .bell-count {
+  top: 2px;
+  right: 4px;
+}
+
+.ask-capsule .bell-button:focus-visible {
+  outline: 2px solid var(--navy);
+  outline-offset: -4px;
+}
+
+.ask-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  box-sizing: border-box;
+  height: 100%;
+  min-height: 44px;
+  padding: 0 14px;
+  border: 0;
+  border-radius: 999px;
+  background: none;
+  color: var(--ink);
+  font: 600 var(--text-control) var(--sans);
+  cursor: pointer;
+  transition: color 120ms var(--ease);
+}
+
+.ask-button:hover {
+  color: var(--navy);
+}
+
+.ask-button:active {
+  color: var(--navy);
+}
+
+.ask-button:focus-visible {
+  outline: 2px solid var(--navy);
+  outline-offset: -4px;
+}
+
+/* The hover, press and focus shade (K-768): a pill inset 2 px from the capsule's border and from
+   the divider, never a block against either, as in the segmented control (K-473: every shade sits
+   on a pill). The icon and the label sit above it. */
+.ask-capsule .bell-button::before,
+.ask-button::before {
+  content: "";
+  position: absolute;
+  inset: 2px;
+  border-radius: 999px;
+  background: transparent;
+  pointer-events: none;
+  transition: background-color 120ms var(--ease);
+}
+
+.ask-capsule .bell-button > svg,
+.ask-button > svg,
+.ask-button-label {
+  position: relative;
+}
+
+.ask-capsule .bell-button:hover,
+.ask-capsule .bell-button:active {
+  background: transparent;
+}
+
+.ask-capsule .bell-button:hover::before,
+.ask-button:hover::before {
+  background: var(--sunk);
+}
+
+.ask-capsule .bell-button:active::before,
+.ask-button:active::before {
+  background: var(--track);
+}
+
+/* Above 900 px, as for every header control there (decision 0447), each part is exactly its
+   cell's height, so its focus ring (2 px, 4 px inside the button) traces the shade's edge and never
+   crosses the border. At 900 px and below each part keeps its 44 px finger target. */
+@media (min-width: 901px) {
+  .ask-capsule .bell-button,
+  .ask-button {
+    min-height: 0;
+  }
+}
+
+.ask-button-label {
+  white-space: nowrap;
+}
+
+/* The bills page's one button above the results (K-765), only for a question-shaped search. */
+.ask-about { margin: 0 0 12px; }
+
+/* The Ask Kestrel dialog (K-795): a modal that grows from the Ask button's own corner, with a
+   saved-chats sidebar and the conversation beside it. It is fixed and sized from two custom
+   properties (the button's bottom plus 8 px and its right edge), so opening or closing it moves
+   neither the page nor the footer; the drawer locks the page's scroll in the markup. */
+.ask-drawer {
+  position: fixed;
+  top: min(var(--ask-anchor-top, 72px), calc(100vh - min(720px, 86vh) - 8px));
+  right: min(var(--ask-anchor-right, 16px), calc(100vw - min(960px, 94vw) - 16px));
+  bottom: auto;
+  left: auto;
+  box-sizing: border-box;
+  width: min(960px, 94vw);
+  height: min(720px, 86vh);
+  max-width: min(100%, calc(100vw - 24px));
+  max-height: none;
+  margin: 0;
+  padding: 0;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--surface);
+  color: var(--ink);
+  box-shadow: var(--shadow-dialog);
+  transform-origin: top right;
+  overflow: hidden;
+}
+
+/* A lighter scrim than the old side drawer's: the page stays visible behind the dialog. */
+.ask-drawer::backdrop {
+  background: var(--scrim);
+}
+
+.ask-drawer[open] {
+  animation: ask-drawer-in 260ms var(--ease);
+}
+
+.ask-drawer[open]::backdrop {
+  animation: ask-scrim-in 260ms var(--ease);
+}
+
+/* After the first-open shell, the loaded drawer takes its place without growing again. */
+.ask-drawer[data-settled][open]:not([data-closing]),
+.ask-drawer[data-settled][open]:not([data-closing])::backdrop {
+  animation: none;
+}
+/* K-827: a drawer that replaced the shell mid-grow finishes the same animation from where the
+   shell was, by a negative delay the drawer sets. */
+.ask-drawer[data-settled][data-continue][open]:not([data-closing]) {
+  animation: ask-drawer-in 260ms var(--ease) var(--ask-in-delay, 0ms) both;
+}
+.ask-drawer[data-settled][data-continue][open]:not([data-closing])::backdrop {
+  animation: ask-scrim-in 260ms var(--ease) var(--ask-in-delay, 0ms) both;
+}
+.ask-drawer[data-closing] {
+  animation: ask-drawer-out 260ms var(--ease) forwards;
+  pointer-events: none;
+}
+
+.ask-drawer[data-closing]::backdrop {
+  animation: ask-scrim-out 260ms var(--ease) forwards;
+}
+
+@keyframes ask-drawer-in {
+  from {
+    opacity: 0;
+    transform: scale(0.92);
+  }
+}
+
+@keyframes ask-drawer-out {
+  to {
+    opacity: 0;
+    transform: scale(0.92);
+  }
+}
+
+@keyframes ask-sheet-in {
+  from {
+    transform: translateY(100%);
+  }
+}
+
+@keyframes ask-sheet-out {
+  to {
+    transform: translateY(100%);
+  }
+}
+
+@keyframes ask-scrim-in {
+  from {
+    opacity: 0;
+  }
+}
+
+@keyframes ask-scrim-out {
+  to {
+    opacity: 0;
+  }
+}
+
+/* Two columns above 768 px (K-795): the saved-chats sidebar and the conversation. The column
+   switches at zero only at the end of the sidebar's slide, never during it. */
+.ask-dialog {
+  position: relative;
+  display: grid;
+  grid-template-columns: 260px minmax(0, 1fr);
+  grid-template-rows: minmax(0, 1fr);
+  height: 100%;
+  min-height: 0;
+}
+
+.ask-dialog[data-side="closed"] {
+  grid-template-columns: 0 minmax(0, 1fr);
+}
+
+.ask-side {
+  grid-column: 1;
+  min-width: 0;
+  min-height: 0;
+  overflow: hidden;
+  border-right: 1px solid var(--line);
+  background: var(--bg);
+}
+
+.ask-dialog[data-side="closed"] .ask-side {
+  border-right-color: transparent;
+}
+
+.ask-dialog[data-side="open"] .ask-side {
+  animation: ask-side-in 180ms var(--ease);
+}
+
+.ask-dialog[data-side-closing] .ask-side {
+  animation: ask-side-out 180ms var(--ease) forwards;
+}
+
+@keyframes ask-side-in {
+  from {
+    opacity: 0;
+    transform: translateX(-12px);
+  }
+}
+
+@keyframes ask-side-out {
+  to {
+    opacity: 0;
+    transform: translateX(-100%);
+  }
+}
+
+.ask-side-list {
+  box-sizing: border-box;
+  height: 100%;
+  min-height: 0;
+  overflow: hidden;
+  padding: 8px;
+}
+
+/* New chat stays at the top because only the list below it scrolls; no sticky block, so the
+   site's sticky-top rule (k408) does not apply. */
+.ask-side .ask-chats {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  min-height: 0;
+}
+
+.ask-side .ask-chats-list {
+  flex: 1 1 auto;
+  /* The list is a grid: rows keep their own height instead of stretching to fill the column. */
+  align-content: start;
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+
+.ask-side .ask-chats {
+  gap: 8px;
+}
+
+/* New chat stays at the top while the saved chats scroll under it. */
+.ask-side .ask-chats-actions {
+  flex: none;
+  padding: 4px 0 8px;
+}
+
+/* The action trigger occupies the same space whether visible or hidden. */
+.ask-side .ask-chat-row {
+  position: relative;
+  gap: 0;
+  padding: 2px 0;
+}
+
+.ask-side .ask-chat-title {
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.ask-side .ask-chat-title {
+  font-weight: 500;
+}
+
+.ask-side .ask-chat-row-actions {
+  position: absolute;
+  right: 4px;
+  top: 50%;
+  transform: translateY(-50%);
+  opacity: 0;
+  transition: opacity 120ms var(--ease);
+}
+
+.ask-side .ask-chat-row:hover .ask-chat-row-actions,
+.ask-side .ask-chat-row:focus-within .ask-chat-row-actions {
+  opacity: 1;
+}
+
+@media (hover: none) {
+  .ask-side .ask-chat-row-actions {
+    opacity: 1;
+  }
+}
+
+.ask-side-scrim { display: none; }
+
+.ask-main {
+  background: var(--raised);
+  grid-column: 2;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  min-height: 0;
+}
+
+.ask-drawer-body {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  min-height: 0;
+}
+
+/* The phone sheet's grab bar. It is drawn only at 767 px and below, where the head can be dragged. */
+.ask-drawer-handle {
+  display: none;
+  flex: none;
+  width: 36px;
+  height: 4px;
+  margin: 8px auto 0;
+  border-radius: 2px;
+  background: var(--line-strong);
+}
+
+/* The first-open shell's skeleton lines, in the dialog's own frame. */
+.ask-shell {
+  display: grid;
+  align-content: start;
+  gap: 12px;
+}
+
+.ask-shell-line {
+  width: 100%;
+  height: 14px;
+}
+
+.ask-shell-line.short {
+  width: 62%;
+}
+
+.ask-shell-input {
+  width: 100%;
+  height: var(--control-h);
+  border-radius: 22px;
+}
+
+.ask-drawer-head {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex: none;
+  padding: 10px 12px;
+  border-bottom: 1px solid var(--line);
+}
+
+.ask-drawer-head h2 {
+  margin: 0;
+  margin-right: auto;
+  flex: none;
+  white-space: nowrap;
+  font: 600 var(--text-sub) / 1.25 var(--serif);
+}
+
+.ask-side-toggle,
+.ask-close {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+  box-sizing: border-box;
+  width: var(--control-h-sm);
+  height: var(--control-h-sm);
+  min-width: var(--control-h-sm);
+  padding: 0;
+  border-radius: 8px;
+}
+
+.ask-side-toggle:hover,
+.ask-close:hover {
+  background: var(--sunk);
+}
+
+.ask-drawer-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex: none;
+}
+
+.ask-export-icon {
+  display: block;
+}
+
+.ask-export:disabled {
+  color: var(--muted);
+  cursor: default;
+}
+
+.ask-help {
+  display: inline-flex;
+  position: relative;
+  flex: none;
+}
+
+.ask-help-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+  box-sizing: border-box;
+  width: var(--control-h-sm);
+  height: var(--control-h-sm);
+  min-width: var(--control-h-sm);
+  padding: 0;
+  border-radius: 8px;
+}
+
+.ask-help-button:hover,
+.ask-help-button[aria-expanded="true"] {
+  background: var(--sunk);
+}
+
+/* The popover is absolute, so opening it moves nothing. Its right edge lines up with Close, and
+   its width fits a 320 px phone with the dialog's own 16 px padding on both sides. */
+.ask-help-pop {
+  position: absolute;
+  top: calc(100% + 6px);
+  right: calc(-1 * (var(--control-h-sm) + 8px));
+  z-index: 5;
+  width: min(280px, calc(100vw - 32px));
+  padding: 10px 12px;
+  border: 1px solid var(--line-strong);
+  border-radius: 10px;
+  background: var(--surface);
+  box-shadow: var(--shadow-dialog);
+  font-size: var(--text-small);
+  color: var(--ink-2);
+  animation: ask-rise 120ms var(--ease);
+}
+
+.ask-help-pop[hidden] {
+  display: none;
+}
+
+.ask-help-list {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 6px 12px;
+  margin: 0;
+}
+
+.ask-help-row {
+  display: contents;
+}
+
+.ask-help-list dt {
+  margin: 0;
+  font: 600 var(--text-small) / 1.35 var(--mono);
+  white-space: nowrap;
+  color: var(--ink);
+}
+
+.ask-help-list dd {
+  margin: 0;
+  min-width: 0;
+}
+
+.ask-drawer-scroll {
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow-y: auto;
+  scrollbar-gutter: stable both-edges;
+  overscroll-behavior: contain;
+  padding: 16px;
+}
+
+.ask-main[data-empty] .ask-drawer-scroll {
+  display: flex;
+  flex-direction: column;
+  padding-bottom: 0;
+}
+
+.ask-main[data-empty] .ask-conversation {
+  min-height: auto;
+  margin-block: auto 0;
+}
+
+.ask-main[data-empty] .ask-drawer-scroll { flex: 1 1 0; }
+.ask-main[data-empty] .ask-drawer-foot { flex: 1 0 auto; }
+.ask-drawer-foot { position: relative; }
+
+.ask-conversation h3 {
+  margin: 0;
+  text-align: center;
+  font: 600 var(--text-section) / 1.1 var(--serif);
+}
+
+.ask-conversation, .ask-drawer-foot {
+  width: 100%;
+  max-width: 680px;
+  margin-inline: auto;
+}
+
+.ask-conversation {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  min-height: 100%;
+}
+
+.ask-empty {
+  display: flex;
+  justify-content: center;
+  margin-top: auto;
+  padding: 8px 0;
+}
+
+.ask-drawer-foot {
+  flex: none;
+  padding: 12px 16px max(12px, env(safe-area-inset-bottom));
+  box-sizing: border-box;
+}
+
+/* The page context chip (K-796): one control-height pill above the composer. Its row is reserved
+   for the dialog's life, so removing the chip fades it without moving the conversation. */
+.ask-page-context {
+  flex: 1 0 100%;
+  order: -2;
+  display: flex;
+  align-items: center;
+  min-width: 0;
+  min-height: var(--control-h-sm);
+  margin-bottom: 8px;
+}
+
+.ask-page-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  box-sizing: border-box;
+  height: var(--control-h-sm);
+  max-width: 100%;
+  min-width: 0;
+  padding: 0 6px 0 10px;
+  border: 1px solid var(--line-strong);
+  border-radius: 999px;
+  background: var(--raised);
+  color: var(--ink-2);
+  font-size: var(--text-small);
+  white-space: nowrap;
+  transition: opacity 160ms var(--ease), transform 160ms var(--ease);
+}
+
+.ask-page-context[data-removed] .ask-page-chip {
+  opacity: 0;
+  transform: scale(0.96);
+  pointer-events: none;
+}
+
+.ask-page-icon {
+  flex: none;
+  color: var(--muted);
+}
+
+.ask-page-title {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.ask-page-remove {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+  width: 24px;
+  height: 100%;
+  padding: 0;
+  border: 0;
+  border-radius: 999px;
+  background: none;
+  color: var(--muted);
+  cursor: pointer;
+  transition: background-color 120ms var(--ease), color 120ms var(--ease);
+}
+
+.ask-page-remove:hover {
+  background: var(--sunk);
+  color: var(--ink);
+}
+
+.ask-page-remove:disabled {
+  cursor: default;
+}
+
+.ask-state,
+.ask-stopped,
+.ask-working,
+.ask-meta,
+.ask-download,
+.ask-outcome {
+  margin: 0 0 8px;
+  font-size: var(--text-small);
+  color: var(--ink-2);
+}
+
+.ask-state .btn.link,
+.ask-stopped .btn.link {
+  font-size: var(--text-small);
+}
+
+.ask-transcript,
+.ask-steps,
+.ask-sources ul,
+.ask-checks ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.ask-transcript {
+  display: grid;
+  gap: 20px;
+}
+
+.ask-turn {
+  display: grid;
+  gap: 8px;
+}
+
+.ask-transcript, .ask-turn {
+  grid-template-columns: minmax(0, 1fr);
+  overflow-wrap: anywhere;
+}
+
+.ask-user {
+  display: flex;
+  flex-direction: row-reverse;
+  align-items: center;
+  gap: 4px;
+}
+
+.ask-question {
+  margin: 0;
+  padding: 10px 16px;
+  max-width: 80%;
+  box-sizing: border-box;
+  white-space: pre-wrap;
+  border-radius: 20px;
+  background: var(--bg);
+  font: 400 var(--text-body) / 1.5 var(--sans);
+}
+
+.ask-icon, .ask-copy {
+  border: 0;
+  border-radius: 8px;
+  background: transparent;
+  color: var(--muted);
+  cursor: pointer;
+  padding: 0;
+}
+
+.ask-icon:hover, .ask-copy:hover { background: var(--sunk); }
+@media (hover: hover) {
+  .ask-user:not(:hover):not(:focus-within) .ask-icon { opacity: 0; }
+}
+
+/* Keep the answer actions in one reserved row. */
+.ask-turn-actions {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  min-height: var(--control-h-sm);
+}
+
+/* Copy, Copied, and Copy failed swap inside one slot reserved by the longer word. */
+.ask-copy { position: relative; }
+.ask-copy[data-status="idle"] .ask-copy-label { clip-path: inset(50%); }
+.ask-copy-label {
+  position: absolute;
+  left: 0;
+  bottom: 100%;
+  border-radius: 6px;
+  padding: 4px 8px;
+  background: var(--ink);
+  color: var(--raised);
+  pointer-events: none;
+  min-width: 11ch;
+  text-align: left;
+}
+
+/* One collapsed row per turn (K-795): the count outside, one plain tool line per step inside. */
+.ask-worked {
+  margin: 0;
+  font-size: var(--text-small);
+  color: var(--muted);
+}
+
+:is(.ask-worked, .ask-sources) > summary {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 24px;
+  border-radius: 8px;
+  color: var(--muted);
+  cursor: pointer;
+  list-style: none;
+}
+
+:is(.ask-worked, .ask-sources) > summary::-webkit-details-marker {
+  display: none;
+}
+
+:is(.ask-worked, .ask-sources) > summary:hover {
+  color: var(--ink-2);
+}
+
+/* A small chevron says the row opens; it turns by transform only. */
+:is(.ask-worked, .ask-sources) > summary::after {
+  content: "";
+  width: 5px;
+  height: 5px;
+  margin: 0 2px 2px 2px;
+  border-right: 1.5px solid currentColor;
+  border-bottom: 1.5px solid currentColor;
+  transform: rotate(45deg);
+  transition: transform 160ms var(--ease);
+}
+
+:is(.ask-worked, .ask-sources)[open] > summary::after {
+  transform: translateY(2px) rotate(-135deg);
+}
+
+.ask-steps {
+  display: grid;
+  gap: 3px;
+  margin-top: 4px;
+  color: var(--muted);
+}
+
+.ask-step {
+  display: flex;
+  align-items: flex-start;
+  gap: 6px;
+}
+
+.ask-step-icon {
+  flex: none;
+  margin-top: 2px;
+}
+
+.ask-steps li,
+.ask-answer,
+.ask-download,
+.ask-outcome {
+  animation: ask-rise 160ms var(--ease);
+}
+
+/* The answer's box exists from the turn's start, one line tall, so the first token never moves
+   anything (decision 0682's reserve). */
+.ask-answer {
+  min-height: calc(var(--text-body) * 1.5);
+}
+
+/* Chrome's model download (K-766): the bar moves only by scaleX from its left edge, so the
+   compositor draws it and the line above it never reflows. */
+.ask-download-bar {
+  display: block;
+  width: 100%;
+  height: 2px;
+  margin: 0 0 8px;
+  background: var(--ink-2);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 160ms var(--ease);
+}
+
+@keyframes ask-rise {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+}
+
+/* The model and time fade into a reserved line. */
+.ask-status {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-items: start;
+  min-height: calc(1.5 * var(--text-small) + 36px);
+  font-size: var(--text-small);
+  color: var(--muted);
+}
+
+.ask-status > * {
+  grid-area: 1 / 1;
+  transition: opacity 160ms var(--ease);
+}
+
+.ask-working {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 24px;
+  margin: 0;
+}
+
+.ask-meta {
+  color: var(--muted);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.ask-status[data-running] .ask-status-done {
+  opacity: 0;
+}
+
+.ask-spinner {
+  flex: none;
+  animation: ask-spin 900ms linear infinite;
+}
+
+@keyframes ask-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.ask-answer-md {
+  animation: ask-rise 160ms var(--ease);
+  overflow-wrap: anywhere;
+  font-size: var(--text-body);
+  line-height: 1.6;
+  color: var(--ink);
+}
+
+/* A fenced code block carries its own Copy icon in the top-right corner (K-798). The wrapper is
+   full width and relative, so the icon sits in the answer column's corner at every width; the pre
+   scrolls horizontally on its own and its right padding reserves the icon, so no text runs under
+   it. The wrapper carries the block's bottom margin so its height matches the old pre exactly. */
+.ask-answer-md .ask-code-wrap {
+  position: relative;
+  display: block;
+  margin: 0 0 8px;
+}
+
+.ask-answer-md .ask-code-wrap .ask-code {
+  margin: 0;
+  padding-right: calc(var(--control-h-sm) + 84px);
+  overflow-x: auto;
+}
+
+.ask-code-copy {
+  position: absolute;
+  top: 6px;
+  right: 6px;
+  display: inline-flex;
+  flex-direction: row-reverse;
+  align-items: center;
+  gap: 4px;
+  height: var(--control-h-sm);
+  padding: 0 6px;
+  border: 0;
+  border-radius: 6px;
+  background: none;
+  /* Full opacity: muted at 80% fell to 3.4:1 on a code block, under the 4.5:1 text floor (K-868). */
+  color: var(--muted);
+  cursor: pointer;
+  transition: color 120ms var(--ease), background-color 120ms var(--ease);
+}
+
+.ask-code-copy:hover,
+.ask-code-copy:focus-visible {
+  background: var(--raised);
+  color: var(--ink);
+}
+
+.ask-code-copy-label {
+  display: inline-block;
+  min-width: 11ch;
+  font-size: var(--text-small);
+  text-align: right;
+}
+
+/* The cell stays reserved while idle; only its words come and go. */
+.ask-code-copy-label:empty {
+  min-width: 11ch;
+}
+
+.ask-answer-md > :first-child {
+  margin-top: 0;
+}
+
+.ask-answer-md > :last-child {
+  margin-bottom: 0;
+}
+
+.ask-checks {
+  border-top: 1px solid var(--line);
+  padding-top: 8px;
+}
+
+.ask-checks p,
+.ask-checks ul {
+  margin: 0;
+}
+
+.ask-checks ul {
+  display: grid;
+  gap: 2px;
+}
+
+.ask-sources {
+  border-top: 1px solid var(--line);
+  padding-top: 8px;
+}
+
+.ask-sources > summary:focus-visible { outline: 2px solid var(--navy); outline-offset: 2px; }
+
+.ask-sources ul {
+  display: grid;
+  gap: 2px;
+  font-size: var(--text-small);
+}
+
+.ask-suggestion {
+  max-width: 100%;
+  min-height: var(--control-h);
+  height: auto;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  text-align: left;
+}
+
+/* An action card in a turn (K-739): the workspace, one checked row per action, Confirm and Not
+   now. It rises with the answer's own motion; a row's hover shade keeps an 8 px corner. */
+.ask-card {
+  display: grid;
+  gap: 10px;
+  padding: 12px;
+  border: 1px solid var(--line-strong);
+  border-radius: 14px;
+  background: var(--surface);
+  animation: ask-rise 160ms var(--ease);
+}
+
+.ask-card-head {
+  margin: 0;
+  font: 600 var(--text-small) / 1.3 var(--sans);
+  color: var(--ink);
+}
+
+.ask-card-items {
+  list-style: none;
+  display: grid;
+  gap: 4px;
+  margin: 0;
+  padding: 0;
+}
+
+.ask-card-item {
+  display: grid;
+  gap: 2px;
+  border-radius: 8px;
+  transition: background-color 120ms var(--ease);
+}
+
+.ask-card-item[data-checked] {
+  background: var(--sunk);
+}
+
+.ask-card-check,
+label.check.ask-card-check {
+  display: grid;
+  grid-template-columns: 16px minmax(0, 1fr);
+  align-items: start;
+  margin: 0;
+  line-height: 20px;
+  gap: 8px;
+  padding: 8px;
+  border-radius: 8px;
+  font-size: var(--text-small);
+  color: var(--ink);
+}
+
+label.ask-card-check { cursor: pointer; min-height: 44px; align-content: center; }
+.ask-card-check input, .ask-card-mark { margin: 2px 0 0; }
+.ask-card-mark svg { display: block; width: 16px; height: 16px; }
+.ask-card-item [data-failed] { color: var(--warn); }
+.ask-card-actions[hidden] { display: none; }
+.ask-card-result .btn.link { padding: 0; }
+
+.ask-card-result {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 4px 12px;
+  margin: 0;
+  padding: 0 8px 8px 32px;
+  font-size: var(--text-small);
+  color: var(--ink-2);
+}
+
+/* A report card says where the file will arrive (K-740). */
+.ask-card-note {
+  margin: 0;
+  padding: 0 8px 4px 32px;
+  font-size: var(--text-small);
+  color: var(--ink-2);
+}
+
+.ask-card-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.ask-card-actions .btn {
+  min-width: 76px;
+}
+
+.ask-composer:focus-within { border-color: var(--navy); box-shadow: 0 0 0 3px var(--ring); }
+.ask-dialog .ask-composer textarea:focus-visible { outline-color: transparent; box-shadow: none; }
+.ask-composer {
+  display: flex;
+  flex-wrap: wrap;
+  padding: 10px 12px;
+  border: 1px solid var(--line-strong);
+  border-radius: 24px;
+  background: var(--raised);
+  box-shadow: var(--shadow-menu);
+  align-items: flex-end;
+  gap: 8px;
+}
+
+/* K-798: edit mode's note keeps one reserved line above the composer, empty or not. */
+.ask-composer-note {
+  min-height: calc(var(--text-small) * 1.4);
+  margin: 0 0 4px;
+  font-size: var(--text-small);
+  line-height: 1.4;
+  color: var(--muted);
+}
+
+.ask-model {
+  flex: 0 1 auto;
+  min-width: 0;
+  max-width: calc(40% - var(--control-h) - 16px);
+  margin: 0;
+}
+
+/* K-841: the model picker is the themed menu (MenuSelect) inside this box, sized to the
+   composer's controls like every other menu on the site. */
+.ask-model-select {
+  box-sizing: border-box;
+  width: 100%;
+  height: var(--ask-ctl, var(--control-h));
+  max-width: 100%;
+  font-size: var(--text-small);
+}
+
+.ask-model-select .sel,
+.ask-model-select .sel > button {
+  box-sizing: border-box;
+  width: 100%;
+  height: 100%;
+  max-width: 100%;
+  font-size: inherit;
+}
+
+.ask-composer textarea {
+  flex: 1 1 60%;
+  min-width: 60%;
+  min-height: var(--control-h);
+  max-height: min(160px, 24dvh);
+  box-sizing: border-box;
+  resize: none;
+  field-sizing: fixed;
+  box-shadow: none;
+  border: 0;
+  background: transparent;
+  padding: 10px 4px;
+  color: var(--ink);
+  font: 400 var(--text-body) / 1.5 var(--sans);
+}
+
+.ask-swap {
+  animation: ask-swap-in 160ms var(--ease);
+}
+
+@keyframes ask-swap-in {
+  from {
+    opacity: 0;
+    transform: translateX(12px);
+  }
+}
+
+.ask-chats {
+  display: grid;
+  gap: 12px;
+}
+
+/* K-798: the search field and its one-line state row keep their height, so typing a query never
+   moves the list below. */
+.ask-new, .ask-chats-search button, .ask-delete-all {
+  width: 100%;
+  min-height: var(--control-h-sm);
+  padding: 0 12px;
+  border: 0;
+  border-radius: 8px;
+  background: transparent;
+  text-align: left;
+  color: var(--ink-2);
+  font: 500 var(--text-control) var(--sans);
+  cursor: pointer;
+}
+
+.ask-new, .ask-chats-search button:not([hidden]) {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.ask-new, .ask-chats-search button:hover, .ask-delete-all:hover { background: var(--track); }
+.ask-delete-all { color: var(--muted); }
+.ask-chats-list ul { padding: 0; margin: 0; list-style: none; }
+.ask-chats-list h3 {
+  margin: 12px 8px 4px;
+  font: 500 var(--text-small) / 1.5 var(--sans);
+  color: var(--muted);
+}
+
+.ask-chat-menu {
+  position: fixed;
+  inset: auto;
+  margin: 0;
+  padding: 6px;
+  width: 152px;
+  max-height: 90dvh;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--raised);
+  box-shadow: var(--shadow-menu);
+}
+.ask-chat-menu button {
+  border-radius: 8px;
+  display: flex;
+  width: 100%;
+  justify-content: flex-start;
+  gap: 8px;
+  padding: 0 12px;
+  color: var(--ink);
+}
+.ask-chat-menu button:hover, .ask-chat-menu button:focus-visible { background: var(--sunk); }
+.ask-chats-search {
+  flex: none;
+}
+
+.ask-chats-search input {
+  box-sizing: border-box;
+  width: 100%;
+  height: var(--control-h-sm);
+  padding: 0 12px;
+  border: 1px solid var(--line-strong);
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--ink);
+  font: 500 var(--text-small) / 1 var(--sans);
+  appearance: none;
+}
+
+.ask-chats-search input:focus-visible {
+  outline: 2px solid var(--navy);
+  outline-offset: 1px;
+}
+
+.ask-chats-search input::placeholder {
+  color: var(--muted);
+}
+
+.ask-chats-search input::-webkit-search-cancel-button {
+  appearance: none;
+}
+
+.ask-chats-search-state {
+  min-height: calc(var(--text-small) * 1.5);
+}
+
+.ask-chat-search-note {
+  margin: 0;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.ask-chat-search-line {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px 6px;
+  min-width: 0;
+  align-items: baseline;
+}
+
+/* The title keeps its line beside the 12 px pin slot and 6 px gap; the excerpt goes under it (K-1042). */
+.ask-chat-search-line .ask-chat-title {
+  flex: 1 1 0;
+  min-width: calc(100% - 18px);
+}
+
+.ask-chat-snippet {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  flex: 1 0 100%;
+  box-sizing: border-box;
+  max-width: 100%;
+  padding-left: 18px;
+  overflow: hidden;
+  /* K-1046: a word breaks only when it is wider than the line, never one that fits on its own. */
+  overflow-wrap: break-word;
+  text-overflow: ellipsis;
+  color: var(--muted);
+  font-family: var(--sans);
+  font-size: var(--text-small);
+  line-height: 1.4;
+}
+
+/* The pin toggle sits with Rename and Delete; a pinned chat's pin is filled and navy. */
+.ask-chat-pin {
+  display: inline-flex;
+  align-items: center;
+  padding: 0;
+  color: var(--muted);
+}
+
+.ask-chat-pin[aria-checked="true"] {
+  color: var(--navy);
+}
+
+.ask-chat-pin-icon {
+  display: block;
+}
+
+/* Every title line starts with the same 12 px slot, empty on an unpinned row, so a pin's quiet
+   mark appears at rest without moving the title when it is toggled (K-798). */
+.ask-chat-title-line {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-width: 0;
+}
+
+.ask-chat-title-line .ask-chat-title {
+  min-width: 0;
+}
+
+.ask-chat-pin-slot {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  align-self: center;
+  flex: none;
+  width: 12px;
+  height: 12px;
+  color: var(--muted);
+}
+
+.ask-chat-pin-mark {
+  display: block;
+}
+
+/* K-798: the undo toast keeps one reserved row, so no row moves when a delete starts or ends. */
+.ask-chats-toast {
+  display: flex;
+  align-items: center;
+  min-height: var(--control-h-sm);
+}
+
+.ask-chat-toast-line {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: var(--text-small);
+  color: var(--ink);
+}
+
+.ask-chat-note,
+.ask-chat-status {
+  margin: 0;
+}
+.ask-side .ask-chat-status {
+  padding: 6px 10px;
+  font-size: var(--text-small);
+  color: var(--muted);
+}
+
+.ask-chat-status:empty {
+  display: none;
+}
+
+.ask-chats-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.ask-chats-list {
+  grid-template-columns: minmax(0, 1fr);
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 2px;
+}
+
+.ask-chat-row {
+  grid-template-columns: minmax(0, 1fr);
+  display: grid;
+  gap: 6px;
+  padding: 6px 8px;
+  border-radius: 8px;
+  animation: ask-rise 160ms var(--ease);
+}
+
+.ask-chat-row:hover {
+  background: var(--sunk);
+}
+
+.ask-chat-open {
+  display: grid;
+  align-items: center;
+  grid-template-columns: minmax(0, 1fr);
+  min-width: 0;
+  min-height: var(--control-h-sm);
+  width: 100%;
+  padding: 4px 40px 4px 4px;
+  border: 0;
+  border-radius: 8px;
+  background: none;
+  color: var(--ink);
+  text-align: left;
+  cursor: pointer;
+}
+
+.ask-chat-open:hover {
+  background: var(--track);
+}
+
+.ask-chat-open[aria-current="true"] {
+  background: var(--track);
+}
+
+.ask-chat-open:focus-visible {
+  outline: 2px solid var(--navy);
+  outline-offset: -2px;
+}
+
+.ask-chat-title {
+  font: 600 var(--text-body) / 1.35 var(--sans);
+  overflow-wrap: anywhere;
+}
+
+.ask-chat-row-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.ask-chat-rename input {
+  width: 100%;
+}
+
+/* The More slot keeps its height whether the button is there, on its way, or gone
+   (decision 0526). */
+.ask-chats-more {
+  display: flex;
+  align-items: flex-start;
+  min-height: 44px;
+}
+
+@media (max-width: 767px) {
+  .ask-drawer {
+    inset: 0;
+    width: 100vw;
+    max-width: 100vw;
+    height: 100dvh;
+    max-height: 100dvh;
+    border: 0;
+    border-radius: 0;
+    transform-origin: bottom center;
+    transition: transform 220ms var(--ease);
+  }
+
+  .ask-drawer[open] {
+    animation-name: ask-sheet-in;
+  }
+
+  .ask-drawer[data-closing] {
+    animation-name: ask-sheet-out;
+  }
+
+  /* A drag follows the finger with no easing; the release springs back on the site's curve. */
+  .ask-drawer[data-dragging] {
+    transition: none;
+  }
+
+  .ask-drawer-handle {
+    touch-action: none;
+    display: block;
+    position: absolute;
+    top: 0;
+    left: 50%;
+    z-index: 4;
+    margin-left: -18px;
+  }
+
+  /* On a phone the model picker takes its own row above the input, so the input keeps its width. */
+  .ask-composer {
+    flex-wrap: wrap;
+  }
+
+  .ask-model {
+    order: -1;
+    flex: 1 0 100%;
+    max-width: 100%;
+  }
+
+  /* The sidebar is an overlay over the conversation on a phone (K-795). */
+  .ask-dialog {
+    display: block;
+  }
+
+  .ask-main {
+    height: 100%;
+  }
+
+  .ask-side-scrim {
+    display: block;
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    border: 0;
+    background: var(--scrim);
+  }
+
+  .ask-side {
+    position: absolute;
+    inset: 0 auto 0 0;
+    z-index: 2;
+    width: min(280px, 86vw);
+    max-width: 86vw;
+    border-right: 1px solid var(--line);
+    opacity: 0;
+    transform: translateX(-100%);
+    transition: transform 180ms var(--ease), opacity 180ms var(--ease);
+  }
+
+  .ask-dialog[data-side="open"] .ask-side {
+    animation: none;
+    opacity: 1;
+    transform: none;
+  }
+
+  .ask-dialog[data-side-closing] .ask-side {
+    animation: none;
+  }
+
+  .ask-side-list {
+    padding-top: calc(var(--control-h-sm) + 28px);
+  }
+
+  .ask-drawer-head {
+    position: relative;
+    z-index: 3;
+    padding: 10px 8px;
+    gap: 4px;
+    background: var(--surface);
+    touch-action: none;
+  }
+
+  .ask-drawer-actions { gap: 0; }
+  .ask-help-pop { right: calc(-1 * var(--control-h-sm)); }
+  .ask-drawer-head h2 { font-size: var(--text-lede); }
+
+  .ask-drawer-scroll {
+    padding: 12px 16px;
+  }
+
+  .ask-drawer-foot {
+    padding: 10px 16px max(10px, env(safe-area-inset-bottom));
+  }
+}
+
+/* Only the Ask label may collapse to its icon at 640 px and below; its accessible name stays. Every
+   other header item keeps its main-sheet rule and width. */
+@media (max-width: 640px) {
+  .ask-button-label {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+    border: 0;
+  }
+
+  .ask-button {
+    width: 44px;
+    padding: 0;
+  }
+
+  /* Icons only on a phone: the bell takes the Ask part's 44 px, its badge in the corner still
+     inside that fixed width (K-768). */
+  .ask-capsule .bell-button {
+    width: 44px;
+    min-width: 44px;
+  }
+
+  .ask-capsule .bell-count {
+    top: 1px;
+    right: 1px;
+  }
+}
+
+/* A 320 px phone: each part takes 40 px so the header row fits (K-768). */
+@media (max-width: 360px) {
+  .ask-capsule .bell-button,
+  .ask-button {
+    width: 40px;
+    min-width: 40px;
+  }
+}
+
+/* At 400 px and below a signed-in public header runs 20 px over with the capsule. The Workspace text
+   link steps aside there; the avatar menu's Workspaces item still leads to /w (decision 0727). */
+@media (max-width: 400px) {
+  .pub-nav .btn.link[href="/w"] {
+    display: none;
+  }
+}
+
+@media (max-width: 900px) {
+  .ask-capsule .bell-button,
+  .ask-button {
+    min-height: 44px;
+  }
+}
+
+/* Reduced motion: no growth, no sidebar slide, no cross-fade, and no spinner; the dialog and
+   scrim appear at once. */
+@media (prefers-reduced-motion: reduce) {
+  .ask-drawer,
+  .ask-drawer[open],
+  .ask-drawer[data-closing],
+  .ask-drawer[open]::backdrop,
+  .ask-drawer[data-closing]::backdrop,
+  .ask-steps li,
+  .ask-answer,
+  .ask-answer-md,
+  .ask-download,
+  .ask-outcome,
+  .ask-side,
+  .ask-dialog[data-side="open"] .ask-side,
+  .ask-dialog[data-side-closing] .ask-side,
+  .ask-status > *,
+  .ask-spinner,
+  .ask-help-pop {
+    animation: none;
+  }
+
+  .ask-side,
+  .ask-side .ask-chat-row-actions,
+  .ask-status > *,
+  .ask-spinner,
+  :is(.ask-worked, .ask-sources) > summary::after {
+    transition: none;
+  }
+
+  .ask-download-bar {
+    transition: none;
+  }
+
+  .ask-chats-search input,
+  .ask-chats-toast,
+  .ask-chat-toast-line,
+  .ask-code-copy {
+    transition: none;
+  }
+
+  .ask-swap,
+  .ask-chat-row,
+  .ask-chat-result,
+  :is(.ask-worked, .ask-sources) > summary {
+    animation: none;
+  }
+
+  .ask-card {
+    animation: none;
+  }
+
+  .ask-card-item,
+  .ask-drawer,
+  .ask-button,
+  .ask-page-chip {
+    transition: none;
+  }
+}
+
+
+/* Shared centered hit targets: no inherited text-link offsets or pseudo hit areas. */
+.ask-icon-button,
+.ask-dialog .ask-icon-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 32px;
+  width: 32px;
+  height: 32px;
+  min-width: 32px;
+  min-height: 32px;
+  padding: 0;
+  margin: 0;
+  line-height: 1;
+  border-radius: 8px;
+  box-sizing: border-box;
+}
+.ask-icon-button::after, .ask-icon-button::before { display: none; }
+.ask-icon-button svg { display: block; flex-shrink: 0; margin: 0; }
+.ask-icon-button:hover, .ask-icon-button:focus-visible { background: var(--bg); }
+.ask-drawer-head .ask-header-icon { width: 36px; height: 36px; min-width: 36px; min-height: 36px; flex-basis: 36px; }
+.ask-drawer-head { align-items: center; }
+.ask-response { min-width: 0; }
+.ask-working { display: block; min-height: 64px; }
+.ask-steps { display: flex; flex-direction: column; gap: 7px; margin: 0; padding: 0; font-size: var(--text-small); color: var(--muted); }
+.ask-step { display: flex; align-items: baseline; gap: 8px; }
+.ask-step svg { flex: 0 0 14px; width: 14px; height: 14px; align-self: flex-start; margin-top: 3px; }
+.ask-ready-dot { width: 8px; height: 8px; margin: 5px; border-radius: 50%; background: var(--navy); }
+.ask-full { height: calc(100dvh - 56px); min-height: 420px; overflow: hidden; position: relative; background: var(--surface); }
+.ask-full .ask-dialog { height: 100%; }
+.ask-full .ask-drawer-handle { display: none; }
+/* Resize handles are invisible edge strips (K-802): only the cursor and a hairline on hover or focus
+   show them, so nothing is drawn over the sidebar or the composer. */
+.ask-resize { position: absolute; z-index: 5; touch-action: none; background: transparent; outline: none; }
+.ask-resize-left { left: -3px; top: 16px; bottom: 16px; width: 8px; cursor: ew-resize; }
+.ask-resize-bottom { bottom: -3px; left: 16px; right: 16px; height: 8px; cursor: ns-resize; }
+.ask-resize-corner { left: -3px; bottom: -3px; width: 16px; height: 16px; cursor: nesw-resize; z-index: 6; }
+.ask-resize-left:is(:hover, :focus-visible) { box-shadow: inset 3px 0 0 -1px var(--navy); }
+.ask-resize-bottom:is(:hover, :focus-visible) { box-shadow: inset 0 -3px 0 -1px var(--navy); }
+.ask-resize-corner:focus-visible { box-shadow: inset 3px -3px 0 -1px var(--navy); }
+@media (max-width: 767px) {
+  .ask-resize { display: none; }
+  .ask-full { min-height: 0; }
+}
+
+/* The header spans both columns so even a 560 px dialog keeps every label and action visible. */
+.ask-main { box-sizing: border-box; padding-top: 57px; }
+.ask-main .ask-drawer-head {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 57px;
+  box-sizing: border-box;
+  z-index: 3;
+  background: var(--surface);
+}
+.ask-side-list { padding-top: 65px; }
+.ask-drawer-head .ask-drawer-actions { gap: 4px; }
+.ask-drawer-head .ask-header-icon { margin: 0; padding: 0; }
+
+/* Send and Stop occupy one round, fixed slot, including the disabled empty-input state. */
+.ask-composer .ask-send { border-radius: 50%; }
+
+/* K-802: sidebar search, chat menu, composer and sources, in the same row language as the rest of
+   the dialog. */
+.ask-chats { gap: 2px; }
+.ask-chats-search input {
+  height: var(--control-h-sm);
+  padding: 0 12px 0 36px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--raised) no-repeat 12px 50% / 16px 16px;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%236b7280' stroke-width='1.5' stroke-linecap='round'%3E%3Cpath d='M11.5 7a4.5 4.5 0 1 1-9 0 4.5 4.5 0 1 1 9 0M10.5 10.5l3 3'/%3E%3C/svg%3E");
+  font: 500 var(--text-control) var(--sans);
+}
+.ask-chats-search-state { min-height: 0; }
+.ask-chats-search-state:has(.ask-chat-search-note:empty) { display: none; }
+.ask-chats-list h3 { margin: 16px 12px 4px; }
+
+.ask-chat-menu { width: 180px; padding: 4px; box-sizing: border-box; }
+.ask-chat-menu [role^="menuitem"] {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 10px;
+  width: 100%;
+  height: 36px;
+  padding: 0 10px;
+  border: 0;
+  border-radius: 8px;
+  background: transparent;
+  color: var(--ink);
+  font: 500 var(--text-control) var(--sans);
+  text-align: left;
+  white-space: nowrap;
+  cursor: pointer;
+}
+.ask-chat-menu [role^="menuitem"] svg { flex: none; width: 16px; height: 16px; color: var(--muted); }
+.ask-chat-menu [role^="menuitem"]:hover, .ask-chat-menu [role^="menuitem"]:focus-visible { background: var(--sunk); }
+.ask-chat-menu [role^="menuitem"]:disabled { color: var(--muted); cursor: default; }
+
+/* The composer always spans the conversation column, at any dialog size. */
+/* The footer has the scroll area's 16 px side padding, so its 720 px box lines up with the answers. */
+.ask-drawer-foot { width: 100%; max-width: calc(min(720px, 76ch) + 32px); margin-inline: auto; box-sizing: border-box; container-type: inline-size; }
+/* K-850: below 640 px (the dialog, a tablet) the picker's 40% share cannot hold "Your key: Google
+   Gemini", so it takes its own row above the question, as on a phone. */
+@container (max-width: 639px) {
+  .ask-composer { flex-wrap: wrap; }
+  .ask-model { order: -1; flex: 1 0 100%; max-width: 100%; }
+}
+/* K-853: the picker and Send sit on the composer's bottom row, the same height as Send, so a long
+   question grows upward and never moves them. A one-line question stays centred on them. */
+.ask-composer { --ask-ctl: 32px; width: 100%; box-sizing: border-box; flex-wrap: wrap; align-items: flex-end; }
+.ask-composer > :is(.ask-model, .ask-send) { margin-bottom: calc((var(--control-h) - var(--ask-ctl)) / 2); }
+.ask-composer textarea { flex: 1 1 0; min-width: 0; }
+.ask-composer textarea:placeholder-shown { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.ask-composer textarea::placeholder { overflow: hidden; text-overflow: ellipsis; }
+.ask-conversation { width: 100%; max-width: min(720px, 76ch); margin-inline: auto; box-sizing: border-box; }
+
+/* Sources are one wrapping row of small labelled links, under the answer. */
+.ask-sources { border-top: 0; padding-top: 4px; }
+.ask-sources[open] > summary { margin-bottom: 6px; }
+.ask-sources ul { display: flex; flex-wrap: wrap; gap: 6px; }
+.ask-sources li { min-width: 0; max-width: 100%; }
+.ask-sources li a {
+  box-sizing: border-box;
+  display: inline-flex;
+  align-items: center;
+  max-width: 100%;
+  min-height: 28px;
+  padding: 0 10px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--raised);
+  color: var(--ink-2);
+  font-size: var(--text-small);
+  text-decoration: none;
+  overflow-wrap: anywhere;
+  white-space: normal;
+}
+.ask-sources li a:is(:hover, :focus-visible) { border-color: var(--line-strong); color: var(--ink); }
+.ask-meta { font-size: var(--text-small); white-space: normal; }
+
+/* GFM headings become h4 through h6 in the safe Markdown renderer. */
+
+.ask-answer-md :is(p, ul, ol, blockquote, .ask-code-wrap, .md-table) { margin: 0 0 16px; }
+.ask-answer-md :is(ul, ol) { padding-left: 24px; }
+.ask-answer-md li + li { margin-top: 4px; }
+.ask-answer-md :is(h4, h5, h6) { margin: 24px 0 12px; font: 600 var(--text-lede) / 1.3 var(--serif); color: var(--ink); }
+.ask-answer-md h6 { font: 600 var(--text-body) / 1.4 var(--sans); }
+.ask-answer-md strong { font-weight: 600; }
+.ask-answer-md blockquote { padding: 4px 16px; color: var(--ink-2); }
+.ask-answer-md :is(blockquote, li) > :last-child, .ask-answer-md > :last-child { margin-bottom: 0; }
+.ask-answer-md > :first-child { margin-top: 0; }
+.ask-answer-md .md-table { max-width: 100%; overflow-x: auto; overscroll-behavior-inline: contain; }
+/* K-850: a cell breaks only between words, never inside one ("membersh-ip"); a short cell such as
+   a date or a vote stays on one line, and a narrow screen scrolls the table instead. */
+.ask-answer-md .md-table :is(th, td) { overflow-wrap: normal; word-break: normal; }
+.ask-answer-md .md-table .md-nowrap { white-space: nowrap; }
+.ask-answer-md table { width: 100%; font-size: var(--text-row); }
+.ask-answer-md :is(th, td) {
+  min-width: 7ch;
+  border: 0;
+  border-bottom: 1px solid var(--line);
+  padding: 8px 12px;
+  vertical-align: baseline;
+}
+.ask-answer-md th { background-color: transparent; font-weight: 700; font-size: var(--text-small); }
+.ask-answer-md .md-right { font-variant-numeric: tabular-nums; text-align: right; }
+
+/* K-802: the site's motion conventions. One shade slides between rows in the chat list, the chat
+   menu and the header capsule (lib/glide.ts, as in the avatar menu and the alerts list), and every
+   control eases its colours over 120 ms. Zero specificity, so a control's own transition wins. */
+:where(.ask-dialog, .ask-full, .ask-chat-menu, .ask-capsule) :where(button, a, input, textarea, [role="menuitem"], [role="menuitemcheckbox"]) {
+  transition: background-color 120ms var(--ease), color 120ms var(--ease), border-color 120ms var(--ease), box-shadow 120ms var(--ease), opacity 120ms var(--ease);
+}
+
+.ask-chats-list ul { position: relative; isolation: isolate; }
+.ask-chat-menu { isolation: isolate; overscroll-behavior: contain; }
+.ask-chats-list ul::before, .ask-chat-menu::before, .ask-capsule::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 0;
+  width: var(--glide-w, 0);
+  height: var(--glide-h, 0);
+  transform: translate(var(--glide-x, 0), var(--glide-y, 0));
+  border-radius: 8px;
+  background: var(--sunk);
+  pointer-events: none;
+  opacity: 0;
+  transition: transform 200ms var(--ease), width 200ms var(--ease), height 200ms var(--ease), opacity 120ms var(--ease);
+}
+.ask-chats-list ul[data-glide="on"]::before, .ask-chat-menu[data-glide="on"]::before, .ask-capsule[data-glide="on"]::before { opacity: 1; }
+.ask-chats-list ul[data-glide-still]::before, .ask-chat-menu[data-glide-still]::before, .ask-capsule[data-glide-still]::before { transition: opacity 120ms var(--ease); }
+.ask-chats-list .ask-chat-row, .ask-chat-menu [role^="menuitem"] { position: relative; z-index: 1; }
+.ask-chats-list ul[data-glide] .ask-chat-row:hover,
+.ask-chats-list ul[data-glide] .ask-chat-open:hover,
+.ask-chat-menu[data-glide] [role^="menuitem"]:is(:hover, :focus-visible) { background: transparent; }
+.ask-chat-row:hover { background: transparent; }
+.ask-chat-open:hover { background: var(--sunk); }
+
+/* The capsule's shade is a pill inset 2 px from its border and divider, like its hover pills. */
+.ask-capsule { position: relative; isolation: isolate; }
+.ask-capsule::before {
+  width: max(0px, calc(var(--glide-w, 0px) - 4px));
+  height: max(0px, calc(var(--glide-h, 0px) - 4px));
+  transform: translate(calc(var(--glide-x, 0px) + 2px), calc(var(--glide-y, 0px) + 2px));
+  border-radius: 999px;
+}
+.ask-capsule-cell { z-index: 1; }
+.ask-capsule[data-glide] .bell-button:hover::before, .ask-capsule[data-glide] .ask-button:hover::before { background: transparent; }
+
+/* Keep model and time together where they fit. */
+.ask-meta { display: flex; flex-wrap: wrap; align-items: baseline; column-gap: 0; }
+.ask-meta > span + span::before { content: ", "; white-space: pre; color: var(--muted); }
+
+/* The page chip is a small tag above the text, not a second field. */
+.ask-page-context { min-height: 0; margin-bottom: 4px; }
+.ask-page-chip { height: 28px; padding: 0 4px 0 8px; gap: 4px; border-color: var(--line); background: var(--sunk); }
+
+/* K-802: the sidebar reads like Claude's and ChatGPT's. New chat and Search are plain rows with no
+   resting shade, the list starts right under them, rows are compact, the scrollbar shows only on
+   hover, and Delete all lives in the Recents menu instead of a footer. */
+.ask-side .ask-chats { gap: 0; }
+.ask-new { background: transparent; }
+.ask-new:hover, .ask-chats-search button:hover { background: var(--sunk); }
+.ask-new, .ask-chats-search button:not([hidden]) { padding: 0 10px; gap: 10px; border: 1px solid transparent; box-sizing: border-box; height: var(--control-h-sm); }
+.ask-chats-search-state { display: none; }
+.ask-chats:has(.ask-chats-search input:not([hidden])) .ask-chats-search-state:not(:has(.ask-chat-search-note:empty)) { display: block; padding: 2px 10px; }
+.ask-chat-status:empty, .ask-chat-note:empty, .ask-chats-toast:empty, .ask-chats-more:empty, .ask-side .ask-chats-actions:empty { display: none; }
+.ask-side .ask-chats-list { order: 1; margin-top: 6px; scrollbar-width: thin; scrollbar-color: transparent transparent; }
+.ask-side .ask-chats-list:hover, .ask-side .ask-chats-list:focus-within { scrollbar-color: var(--line-strong) transparent; }
+.ask-chats-toast { order: 2; }
+/* K-827: More ends the scrolling list, lined up with the chat titles, with room above and below. */
+/* As a grid item the slot's own height came out as its 44 px floor with the button overflowing it,
+   so the floor is the padded button's full height. */
+.ask-side .ask-chats-list .ask-chats-more { min-height: 56px; padding: 8px 0 12px 10px; }
+.ask-side .ask-chats-actions { padding: 6px 0 0; }
+.ask-side .ask-chats-actions .confirm { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; padding: 8px 10px; border-radius: 10px; background: var(--sunk); font-size: var(--text-small); }
+.ask-chats-heading { position: relative; display: flex; align-items: center; justify-content: space-between; gap: 4px; min-height: 28px; margin: 10px 0 2px; padding: 0 4px 0 10px; }
+.ask-chats-list section:first-child .ask-chats-heading { margin-top: 4px; }
+.ask-chats-list .ask-chats-heading h3 { margin: 0; }
+.ask-chats-heading .ask-chat-row-actions { position: static; transform: none; opacity: 0; transition: opacity 120ms var(--ease); }
+.ask-chats-heading:hover .ask-chat-row-actions, .ask-chats-heading:focus-within .ask-chat-row-actions { opacity: 1; }
+@media (hover: none) { .ask-chats-heading .ask-chat-row-actions { opacity: 1; } }
+.ask-side .ask-chat-row { padding: 0; }
+.ask-side .ask-chat-open { min-height: 34px; padding: 6px 36px 6px 10px; }
+.ask-side .ask-chat-title { font-weight: 400; }
+
+/* The page chip's remove button is a small round target inside the chip, not a square block. */
+.ask-page-remove { width: 22px; min-width: 22px; height: 22px; padding: 0; border-radius: 50%; }
+.ask-page-remove svg { width: 12px; height: 12px; }
+
+/* The search field is the Search chats row made editable (K-802): the same height, corners, icon
+   and text start, so clicking it only fades in a border instead of swapping in a different box. */
+.ask-chats-search { position: relative; }
+.ask-chats-search-icon { position: absolute; left: 11px; top: 50%; display: flex; color: var(--ink-2); transform: translateY(-50%); pointer-events: none; }
+.ask-chats-search input {
+  height: var(--control-h-sm);
+  padding: 0 10px 0 38px;
+  border: 1px solid transparent;
+  border-radius: 8px;
+  background: var(--sunk);
+  background-image: none;
+  color: var(--ink);
+  font: 500 var(--text-control) var(--sans);
+  transition: border-color 120ms var(--ease), background-color 120ms var(--ease);
+  animation: ask-search-in 120ms var(--ease);
+}
+.ask-chats-search input::placeholder { color: var(--ink-2); }
+.ask-chats-search input:focus { box-shadow: none; border-color: transparent; background: var(--raised); }
+.ask-chats-search input:focus-visible { outline: 2px solid var(--navy); outline-offset: -2px; }
+@keyframes ask-search-in { from { opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .ask-chats-search input { animation: none; } }
+
+/* K-1027 (decision 0898): Ask Kestrel stays open beside the page, and its sidebar moves smoothly.
+   - One shade (lib/glide.ts) slides between New chat, Search chats and the chat rows; it is the
+     sidebar's own ::before, clipped to the list's scroller by the hook. Keyboard rings stay.
+   - Search chats becomes its field in place: the icon and the words do not move (the label is the
+     placeholder, at the same x and y), and only the rim and the clear button fade, both ways.
+   - Above 768 px the dialog is docked: non-modal, under the header and its menus, above the page;
+     beside the bill side panel when that opens. It narrows to 360 px with the sidebar as an overlay.
+   - At 768 px and below a small bar keeps a minimized chat, with room reserved after the footer. */
+.ask-chats { position: relative; isolation: isolate; }
+.ask-chats::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 0;
+  width: var(--glide-w, 0);
+  height: var(--glide-h, 0);
+  transform: translate(var(--glide-x, 0), var(--glide-y, 0));
+  border-radius: 8px;
+  background: var(--sunk);
+  pointer-events: none;
+  opacity: 0;
+  transition: transform 200ms var(--ease), width 200ms var(--ease), height 200ms var(--ease), opacity 120ms var(--ease);
+}
+.ask-chats[data-glide="on"]::before { opacity: 1; }
+.ask-chats[data-glide-still]::before { transition: opacity 120ms var(--ease); }
+.ask-chats > * { position: relative; z-index: 1; }
+.ask-chats[data-glide] :is(.ask-new, .ask-chats-search button, .ask-chat-row, .ask-chat-open):hover { background: transparent; }
+
+.ask-chats-search { display: grid; }
+.ask-chats-search > :is(button:not(.ask-chats-search-clear), input) { grid-area: 1 / 1; }
+.ask-chats-search > button:not(.ask-chats-search-clear):not([hidden]) { padding-left: 38px; }
+/* The row's words never fade: the label and the placeholder take turns in one place, so only the
+   fill eases (the dialog's controls otherwise ease their colour and opacity too). */
+.ask-chats-search > :is(button:not(.ask-chats-search-clear), input) { position: relative; transition: background-color 120ms var(--ease); }
+.ask-chats-search-label { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.ask-chats-search-rim {
+  position: absolute;
+  inset: 0;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--raised);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 160ms var(--ease);
+}
+.ask-chats-search[data-open] .ask-chats-search-rim { opacity: 1; }
+.ask-chats-search-icon { z-index: 1; }
+.ask-chats-search input,
+.ask-chats-search input:focus {
+  position: relative;
+  padding: 0 36px 0 38px;
+  border-color: transparent;
+  background: transparent;
+  animation: none;
+}
+/* As every field: transparent, not absent, so Windows High Contrast Mode still draws a ring. */
+.ask-chats-search input:focus-visible { outline-color: transparent; }
+.ask-chats-search[data-key] input:focus-visible { outline: 2px solid var(--navy); outline-offset: -2px; }
+.ask-chats-search .ask-chats-search-clear {
+  position: absolute;
+  top: 50%;
+  right: 4px;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  min-height: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 8px;
+  color: var(--muted);
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(-50%);
+  transition: opacity 120ms var(--ease), background-color 120ms var(--ease), color 120ms var(--ease);
+}
+.ask-chats-search .ask-chats-search-clear[hidden] { display: none; }
+.ask-chats-search .ask-chats-search-clear[data-shown] { opacity: 1; pointer-events: auto; }
+.ask-chats-search .ask-chats-search-clear:hover { background: var(--sunk); color: var(--ink); }
+.ask-chats-search .ask-chats-search-clear svg { width: 14px; height: 14px; }
+.ask-chats-view { animation: ask-chats-view-in 160ms var(--ease); }
+@keyframes ask-chats-view-in { from { opacity: 0; } }
+
+/* The page line by the composer is quiet text, not a field (K-1027). */
+.ask-page-chip { border-color: transparent; background: transparent; color: var(--muted); padding-left: 2px; }
+.ask-turn-page { margin: 0 0 4px; font-size: var(--text-small); color: var(--muted); text-align: right; }
+
+/* Docked: above the page (its menus' z-index is 20), under the sticky header (30) and the header's
+   menus and the alert bell. Modals, popovers and the search dialog are in the top layer, above it. */
+.ask-drawer[data-dock] { z-index: 25; transition: translate 200ms var(--ease); }
+/* The bill side panel (480 px, z-index 40) opens beside it where both fit (888 px and wider,
+   BESIDE_QUERY in dock.ts): the dock moves left of the panel and above its scrim, so neither covers
+   the other's controls, and narrows to the room left (its sidebar becomes an overlay by the width
+   it is drawn at). Narrower, the panel is a true modal over the dock. */
+@media (min-width: 888px) {
+  html.panel-open .ask-drawer[data-dock] {
+    z-index: 41;
+    translate: min(0px, calc(var(--ask-dock-right, 16px) - 496px)) 0;
+    max-width: calc(100vw - 528px);
+  }
+}
+.ask-drawer[data-narrow] .ask-dialog { display: block; }
+.ask-drawer[data-narrow] .ask-main { height: 100%; }
+.ask-drawer[data-narrow] .ask-side-scrim { display: block; position: absolute; inset: 0; z-index: 1; border: 0; background: var(--scrim); }
+.ask-drawer[data-narrow] .ask-side {
+  position: absolute;
+  inset: 0 auto 0 0;
+  z-index: 2;
+  width: min(280px, 86%);
+  border-right: 1px solid var(--line);
+  opacity: 0;
+  transform: translateX(-100%);
+  transition: transform 180ms var(--ease), opacity 180ms var(--ease);
+}
+.ask-drawer[data-narrow] .ask-dialog[data-side="open"] .ask-side { animation: none; opacity: 1; transform: none; }
+.ask-drawer[data-narrow] .ask-dialog[data-side-closing] .ask-side { animation: none; }
+.ask-drawer[data-narrow] .ask-side-list { padding-top: calc(var(--control-h-sm) + 28px); }
+.ask-drawer[data-narrow] .ask-composer { flex-wrap: wrap; }
+.ask-drawer[data-narrow] .ask-model { order: -1; flex: 1 0 100%; max-width: 100%; }
+
+.ask-mini {
+  position: fixed;
+  right: 16px;
+  bottom: max(16px, env(safe-area-inset-bottom));
+  z-index: 25;
+  display: flex;
+  align-items: center;
+  height: 50px;
+  box-sizing: border-box;
+  padding: 2px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--raised);
+  box-shadow: var(--shadow-menu);
+  animation: ask-mini-in 200ms var(--ease);
+}
+.ask-mini button {
+  display: flex;
+  align-items: center;
+  height: 100%;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: var(--ink);
+  font: 500 var(--text-control) var(--sans);
+  cursor: pointer;
+  transition: background-color 120ms var(--ease), color 120ms var(--ease);
+}
+.ask-mini .ask-mini-open { gap: 8px; padding: 0 12px 0 14px; }
+.ask-mini .ask-mini-close { justify-content: center; width: 44px; color: var(--muted); }
+.ask-mini button:hover { background: var(--sunk); }
+.ask-mini button:focus-visible { outline: 2px solid var(--navy); outline-offset: -2px; }
+.ask-mini-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--navy); }
+@keyframes ask-mini-in { from { opacity: 0; transform: translateY(8px); } }
+/* Room after the footer, so the bar never covers its last line or a control at the page's end. */
+body:has(.ask-mini)::after { content: ""; flex: none; height: 76px; }
+body:has(.ask-mini) .toast { bottom: 76px; }
+
+@media (prefers-reduced-motion: reduce) {
+  .ask-chats::before, .ask-chats-search-rim, .ask-chats-search .ask-chats-search-clear,
+  .ask-drawer[data-dock], .ask-drawer[data-narrow] .ask-side, .ask-mini button { transition: none; }
+  .ask-chats-view, .ask-mini { animation: none; }
+}
+
+/* K-802: the title is a quiet label, as in Claude and ChatGPT, not a page heading. */
+.ask-drawer-head h2, .ask-main .ask-drawer-head h2 { font: 600 var(--text-body) / 1.25 var(--serif); letter-spacing: 0; }
+
+/* The full view is laid out like the workspace (workspace.css .ws and .tree): the same 1,240 px
+   column as the header, a 256 px sidebar on the page tone under the account bar, and no second
+   header bar. The title and help button share the reserved top row. */
+.ask-full { max-width: 1240px; width: 100%; margin: 0 auto; padding-inline: 0; height: calc(100dvh - var(--ws-bar-h, 57px)); background: transparent; }
+.ask-full .ask-dialog { grid-template-columns: 256px minmax(0, 1fr); background: transparent; }
+.ask-full .ask-side { background: transparent; border-right: 1px solid var(--line); }
+.ask-full .ask-side-list { padding: 24px 16px 24px calc(var(--gutter) - 8px); }
+.ask-full .ask-main { position: relative; background: transparent; }
+.ask-full .ask-drawer-head { padding-inline: 16px; border: 0; background: var(--bg); }
+.ask-full .ask-side-toggle { display: none; }
+.ask-full .ask-new, .ask-full .ask-chats-search button:not([hidden]) { padding: 0 8px; font-size: var(--text-row); }
+/* The search icon and words sit exactly under New chat's: 8 px, an 18 px icon and a 10 px gap (K-1042). */
+.ask-full .ask-chats-search-icon { left: 9px; }
+.ask-full .ask-chats-search > button:not(.ask-chats-search-clear):not([hidden]) { padding-left: 36px; }
+.ask-full .ask-chats-search > input, .ask-full .ask-chats-search > input:focus { padding-left: 36px; font-size: var(--text-row); }
+.ask-full .ask-chats-heading { margin: 22px 0 6px; padding: 0 4px 0 8px; min-height: 0; }
+.ask-full .ask-chats-heading h3 { font-size: var(--text-small); font-weight: 500; }
+.ask-full .ask-side .ask-chat-open { min-height: 0; padding: 8px 36px 8px 8px; }
+.ask-full .ask-side .ask-chat-title { font-size: var(--text-row); }
+.ask-full .ask-chats-list li + li { margin-top: 4px; }
+.ask-full .ask-question { background: var(--track); }
+@media (max-width: 767px) {
+  .ask-full .ask-side-toggle { display: inline-flex; }
+  .ask-full .ask-side { background: var(--bg); }
+  .ask-full .ask-side-list { padding-top: 65px; }
+}
+
+/* Every sidebar text edge lines up: icons, Recents, and chat titles. Pinned chats already sit under
+   their own Pinned heading, so a row keeps no space for a pin mark. */
+.ask-side .ask-chat-pin-slot { display: none; }
+.ask-side .ask-chat-snippet { padding-left: 0; }
+
+/* The answer's actions are equal 32 px targets, pulled left so the first icon lines up with the text. */
+.ask-turn-actions { margin-left: -8px; gap: 2px; }
+.ask-turn-actions .ask-icon-button { box-sizing: border-box; width: 32px; min-width: 32px; height: 32px; min-height: 32px; padding: 0; display: inline-flex; align-items: center; justify-content: center; border-radius: 8px; }
+.ask-turn-actions .ask-icon-button svg { width: 16px; height: 16px; }
+
+/* K-808: the chat list's scrollbar overlays its rows (macOS overlay scrollbars take no width), so
+   the row's ⋯ button sat under it. The list reaches 8 px into the sidebar's padding and keeps that
+   8 px for the scrollbar: rows stay as wide as New chat and Search chats above them. */
+.ask-side .ask-chats-list { margin-right: -8px; padding-right: 8px; }
+
+/* Menus open and close like the site's own (globals.css .pick-menu, workspace.css .drop): the
+   menu shadow and a 120 ms drop. The chat menu is a native popover and the shortcuts list uses
+   [hidden], so both animate in with @starting-style and out by keeping display and the top layer
+   for the 120 ms the fade takes. */
+.ask-chat-menu {
+  opacity: 0;
+  transform: translateY(-4px);
+  transition: opacity 120ms var(--ease), transform 120ms var(--ease), overlay 120ms var(--ease) allow-discrete, display 120ms var(--ease) allow-discrete;
+}
+.ask-chat-menu:popover-open { opacity: 1; transform: translateY(0); }
+@starting-style { .ask-chat-menu:popover-open { opacity: 0; transform: translateY(-4px); } }
+/* Opened with the pointer, the menu itself holds focus, so no item shows a keyboard ring. */
+.ask-chat-menu:focus { outline: none; }
+
+/* The shortcuts list hangs from its own ? button: the full view has no Close button beside it,
+   so lining up with Close put it past the page edge, where it and its shadow were cut off. */
+.ask-help-pop, .ask-help-pop:not(#_) {
+  right: 0;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  box-shadow: var(--shadow-menu);
+  animation: none;
+  opacity: 1;
+  transform: translateY(0);
+  transition: opacity 120ms var(--ease), transform 120ms var(--ease), display 120ms var(--ease) allow-discrete;
+}
+.ask-help-pop[hidden]:not(#_) { display: none; opacity: 0; transform: translateY(-4px); }
+@starting-style { .ask-help-pop:not([hidden]) { opacity: 0; transform: translateY(-4px); } }
+
+/* The full view hid its overflow, which cut menu shadows off at its right edge. Clipping with a
+   margin keeps the page from scrolling and lets a shadow show past the edge. */
+.ask-full { overflow: clip; overflow-clip-margin: 48px; }
+
+@media (prefers-reduced-motion: reduce) {
+  .ask-chat-menu, .ask-help-pop:not(#_) { transition: none; }
+}
+
+/* K-849. The title shrinks before any of the fixed header controls. */
+.ask-heading { min-width: 0; margin-right: auto; font: 600 var(--text-body) / 1.25 var(--serif); }
+.ask-title-button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  max-width: 100%;
+  min-height: var(--control-h-sm);
+  padding: 0 12px;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: var(--ink);
+  font: inherit;
+  cursor: pointer;
+}
+.ask-title-button span { overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+.ask-title-button::after {
+  content: "";
+  flex: none;
+  width: 6px;
+  height: 6px;
+  margin-bottom: 4px;
+  border: solid currentColor;
+  border-width: 0 1.5px 1.5px 0;
+  transform: rotate(45deg);
+}
+/* The shade is a pill inset 2 px inside the button, like the header capsule's (decision 0735). */
+.ask-title-button { position: relative; isolation: isolate; }
+.ask-title-button::before { content: ""; position: absolute; inset: 2px; z-index: -1; border-radius: 999px; transition: background-color 120ms var(--ease); }
+.ask-title-button:hover::before, .ask-title-button[aria-expanded="true"]::before { background: var(--sunk); }
+.ask-title-menu .ask-chat-menu { width: min(248px, 100vw - 16px); }
+.ask-chat-menu .ask-chat-menu-item.danger, .ask-chat-menu .ask-chat-menu-item.danger svg { color: var(--bad); }
+.ask-heading .ask-chat-rename input { min-width: 0; height: var(--control-h-sm); }
+.ask-feedback {
+  position: absolute;
+  inset: auto 16px 100% auto;
+  padding: 4px 12px;
+  border-radius: 14px;
+  background: var(--raised);
+  box-shadow: var(--shadow-menu);
+  font-size: var(--text-small);
+}
+
+/* The transparent edges reveal the actual surface in either theme. Keep the last
+   action row above the mask and the floating arrow outside the scroller. */
+.ask-main:not([data-empty]) .ask-fade {
+  --fade-top: 0px;
+  padding-bottom: 48px;
+  scroll-padding-block: 24px 48px;
+  mask-image: linear-gradient(transparent, black var(--fade-top), black calc(100% - 40px), transparent);
+}
+.ask-main .ask-fade[data-scrolled] { --fade-top: 24px; }
+/* K-853: answers scroll right up to the composer, as in leading chat apps. The footer's padding
+   and the edit note's reserved line overlap the scroller's faded edge instead of adding an empty
+   band; only the footer's own controls take clicks. */
+.ask-main:not([data-empty]) .ask-drawer-foot { margin-top: -36px; z-index: 1; pointer-events: none; }
+.ask-main:not([data-empty]) .ask-drawer-foot > * { pointer-events: auto; }
+.ask-jump {
+  position: absolute;
+  left: 50%;
+  bottom: 100%;
+  transform: translateX(-50%);
+  display: grid;
+  place-items: center;
+  width: var(--control-h-sm);
+  height: var(--control-h-sm);
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  color: var(--ink);
+  background: var(--raised);
+  box-shadow: var(--shadow-menu);
+  cursor: pointer;
+  transition: opacity 160ms var(--ease);
+}
+.ask-jump svg { transform: rotate(180deg); }
+.ask-jump:hover { background: var(--sunk); }
+.ask-dialog .ask-jump:disabled { opacity: 0; pointer-events: none; }
+
+@media (max-width: 900px) {
+  .ask-composer { --ask-ctl: 44px; }
+  .ask-dialog :is(.ask-turn-actions, .ask-drawer-head) .ask-icon-button,
+  .ask-dialog .ask-composer .ask-send {
+    flex-basis: 44px;
+    min-width: 44px;
+    min-height: 44px;
+  }
+  .ask-turn-actions { margin-left: -14px; }
+  .ask-dialog .ask-page-chip { height: 44px; }
+  .ask-dialog .ask-page-remove { min-height: 44px; flex-basis: 44px; }
+  .ask-side .ask-chat-row .ask-chat-open, .ask-side .ask-chat-row-actions .ask-icon-button,
+  .ask-chat-menu [role^="menuitem"], .ask-sources > summary, .ask-sources li a { min-height: 44px; }
+  .ask-status { min-height: calc(3 * var(--text-small) + 56px); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ask-jump { transition: none; }
+  .ask-chats-list ul::before, .ask-chat-menu::before, .ask-capsule::before,
+  .ask-chats-heading .ask-chat-row-actions { transition: none; }
+}
+
+/* Public previews use the same native disclosures on paper and raised bands. */
+.preview-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 24px; }
+.ask-preview, .ac-preview { max-width: 48rem; overflow-wrap: anywhere; }
+.ask-preview .lede { margin-top: 0; }
+.ask-preview h3, .ask-conversation .ask-preview h3 { margin: 24px 0 12px; font-size: var(--text-sub); text-align: left; }
+:is(.ask-preview, .ac-preview) details { border-top: 1px solid var(--line); }
+:is(.ask-preview, .ac-preview) summary {
+  cursor: pointer;
+  padding-block: 12px;
+  color: var(--navy);
+  font-weight: 500;
+  transition: color 120ms var(--ease);
+}
+:is(.ask-preview, .ac-preview) summary:hover { color: var(--navy-hover); }
+:is(.ask-preview, .ac-preview) details p { margin: 0 0 16px; color: var(--ink-2); }
+.ask-main:has(.ask-preview) .ask-conversation { margin-block: 0; padding-bottom: 24px; }
+.ac-page code { overflow-wrap: anywhere; }
+@media (prefers-reduced-motion: reduce) {
+  :is(.ask-preview, .ac-preview) summary { transition: none; }
+}
+@media (max-width: 640px) {
+}
+
+/* Track or Follow beside a result in the command search (K-940, decision 0841; decision 0993), on the
+   row's right. K-1026 (decision 0897): the option spans the whole row, so its shade reaches the same
+   right edge as every other row, and its right padding keeps the title clear of the button, which
+   sits inside the shade, centred, 12 px from the edge. Every button is one width, as wide as the
+   longest word, so they line up and a press moves nothing. */
+.search-row { position: relative; --search-act-w: 108px; }
+.search-row > .search-option { padding-right: calc(var(--search-act-w) + 24px); }
+.search-act { position: absolute; right: 12px; top: 50%; transform: translateY(-50%); width: var(--search-act-w); }
+.search-act > .pick { display: flex; }
+/* On the narrowest phones a bill's number takes its own line, so the title keeps the row's width. */
+@media (max-width: 480px) { .search-row .search-line .bill-no { flex-basis: 100%; } }
+.search-act .btn { width: 100%; min-width: 0; padding: 0 4px; justify-content: center; font-weight: 400; background: var(--raised); }
+.search-act .btn:hover { background: color-mix(in srgb, var(--ink) 8%, var(--raised)); }
+
+/* The hands-on demo on For organizations (K-940, decision 0841): the lines it writes read as text, not as a form. */
+.position-demo { margin: 0; }
+.position-demo select { max-width: 100%; }
+.position-demo .demo-head { margin: 20px 0 4px; font: 600 var(--text-row)/1.3 var(--sans); }
+.position-demo .demo-line { margin: 0; max-width: 62ch; }
+
+/* K-949: the account tree's generic form rules stop at the upgrade card, so its buttons stay
+   inside the card and wrap cleanly in the 256 px column. */
+/* K-946, K-1026 (decision 0897): a sideways-scrolling table fades at an edge with more to see, so
+   cut columns are visibly reachable. The fade is a mask, not a painted cover, so it needs no
+   background colour and leaves no strip on any band or box. A scroll timeline drives two registered
+   lengths that are 0 by default: a table that does not overflow has an inactive timeline and no
+   fade; at the start only the right edge fades, at the end only the left, and both in between.
+   Without support, with reduced motion (the site rule stops every animation), in print and in
+   forced colours there is no mask, and the scrollbar stays either way. An open menu inside the
+   scroller is never cut. */
+@property --scroll-fade-l { syntax: "<length>"; inherits: false; initial-value: 0px; }
+@property --scroll-fade-r { syntax: "<length>"; inherits: false; initial-value: 0px; }
+@keyframes scroll-x-fade {
+  0% { --scroll-fade-l: 0px; --scroll-fade-r: 24px; }
+  8% { --scroll-fade-l: 24px; }
+  92% { --scroll-fade-r: 24px; }
+  100% { --scroll-fade-l: 24px; --scroll-fade-r: 0px; }
+}
+@supports (animation-timeline: scroll(self x)) {
+  .scroll-x {
+    animation: scroll-x-fade auto linear both;
+    animation-timeline: scroll(self x);
+    -webkit-mask-image: linear-gradient(to right, transparent, black var(--scroll-fade-l), black calc(100% - var(--scroll-fade-r)), transparent);
+    mask-image: linear-gradient(to right, transparent, black var(--scroll-fade-l), black calc(100% - var(--scroll-fade-r)), transparent);
+  }
+  .scroll-x:has(.pick-menu, [aria-expanded="true"]) { -webkit-mask-image: none; mask-image: none; }
+}
+@media (prefers-reduced-motion: reduce), print, (forced-colors: active) {
+  .scroll-x { animation: none; -webkit-mask-image: none; mask-image: none; }
+}
+.tree [data-upgrade] { padding: 14px; border: 1px solid var(--line); border-radius: 14px; }
+.tree [data-upgrade] form { display: inline-flex; flex-direction: row; align-items: center; padding: 0; width: auto; gap: 8px; }
+.tree [data-upgrade] .btn { width: auto; max-width: 100%; }
+.tree [data-upgrade] .plan-now { gap: 8px 12px; }
+.tree [data-upgrade] .row { gap: 8px 12px; align-items: center; }
+
+/* Kestrel's own check box (CheckBox.tsx, K-944): the input draws the square, the mark lies on it. */
+.kbox { position: relative; display: inline-flex; flex: none; width: 18px; height: 18px; }
+.kbox input[type="checkbox"] { appearance: none; -webkit-appearance: none; width: 18px; height: 18px; margin: 0; box-sizing: border-box; border: 1px solid var(--line-strong); border-radius: 5px; background: var(--raised); cursor: pointer; transition: background-color 120ms var(--ease), border-color 120ms var(--ease); }
+.kbox input[type="checkbox"]:hover { border-color: var(--muted); }
+.kbox input[type="checkbox"]:checked { background: var(--navy); border-color: var(--navy); }
+.kbox input[type="checkbox"]:disabled { cursor: default; opacity: 0.45; }
+.kbox svg { position: absolute; inset: 3px; width: 12px; height: 12px; fill: none; stroke: var(--raised); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; pointer-events: none; visibility: hidden; }
+.kbox input:checked + svg { visibility: inherit; }
+.kbox input:disabled + svg { opacity: 0.6; }
+@media (forced-colors: active) {
+  .kbox input[type="checkbox"] { border-color: CanvasText; }
+  .kbox input[type="checkbox"]:checked { background: Highlight; border-color: Highlight; forced-color-adjust: none; }
+  .kbox svg { stroke: HighlightText; }
+}
+/* A check box row, and a form of them (the rule alert, K-944): each row is a whole target. */
+.kbox-row { display: flex; align-items: center; gap: 10px; min-height: 32px; margin: 0; font-size: var(--text-row); font-weight: 400; color: var(--ink); cursor: pointer; }
+.rule-fields { display: flex; flex-wrap: wrap; align-items: flex-end; gap: var(--space-3); margin-top: var(--space-3); }
+.rule-field { display: grid; gap: 6px; min-width: 0; max-width: 100%; margin: 0; }
+/* In a list row the form takes its own full line, so its fields wrap (K-944). */
+.row-list > li > form.rule-fields { flex: 1 1 100%; min-width: 0; }
+.rule-field > span:first-child { font-size: var(--text-small); font-weight: 500; color: var(--ink-2); }
+.rule-field input[type="text"] { width: 16rem; max-width: 100%; }
+@media (max-width: 900px) {
+  .kbox-row { min-height: 44px; }
+  .rule-field input[type="text"] { width: 100%; }
+  .rule-fields > label.rule-field { flex: 1 1 100%; }
+  /* Links that stand alone in a row are touch targets (design spec, Accessibility). */
+  .tap { display: inline-flex; align-items: center; min-height: 44px; }
+}
+
+/* Touch sizes on the alert settings rows and the date field's calendar button (K-944). */
+@media (max-width: 900px) {
+  .alert-rows label.check, .alert-details label.check { min-height: 44px; margin: 0; }
+  .alert-rows summary, .alert-details summary { padding-block: 11px; }
+  .date-pick-btn::after { content: ""; position: absolute; inset: -9px; }
+}
+/* K-1037 (decision 0907): above 900 px a bill title whose first match is past its one line shows
+   the part holding it; below, the title wraps in full. One of the two is shown, so a screen reader
+   meets one. Where a bill matched when its title shows none of the words: one muted line, wrapped
+   to two at most, marks as in the title. */
+.search-title-cut { display: none; }
+@media (min-width: 901px) {
+  .search-title-full { display: none; }
+  .search-title-cut { display: inline; }
+}
+.search-match {
+  display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden;
+  margin-top: 2px; font-size: var(--text-small); color: var(--muted); overflow-wrap: anywhere;
+}
+
+/* A chart in the chat (K-1071, decision 0935): a ruled panel in the answer's own column. Bars are the
+   map's darkest step; a party's line takes the party's color, and no other line does. */
+.chat-chart { margin: 8px 0 16px; padding: 16px; border: 1px solid var(--line); border-radius: 14px; background: var(--surface); min-width: 0; animation: ask-rise 160ms var(--ease); }
+.chat-chart figcaption { margin: 0 0 12px; font-size: var(--text-body); font-weight: 600; line-height: 1.4; color: var(--ink); }
+.chat-chart .source { margin: 12px 0 0; font-size: var(--text-small); line-height: 1.5; color: var(--muted); }
+.chat-chart > details > summary { display: inline-flex; align-items: center; min-height: var(--control-h-sm); margin-top: 8px; font-size: var(--text-small); font-weight: 600; color: var(--navy); cursor: pointer; }
+.chat-bars { display: grid; gap: 8px; margin: 0; padding: 0; list-style: none; font-size: var(--text-row); }
+.chat-bars li { display: grid; grid-template-columns: minmax(72px, 34%) minmax(0, 1fr) auto; gap: 12px; align-items: center; margin: 0; }
+.chat-bars-name { line-height: 1.35; overflow-wrap: anywhere; }
+.chat-bars-track { display: block; height: 12px; }
+.chat-bars-track i { display: block; height: 100%; min-width: 2px; border-radius: 0 4px 4px 0; background: var(--map-s4); }
+.chat-bars-value { min-width: 4ch; text-align: right; font-variant-numeric: tabular-nums; }
+.chat-line { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 4px 8px; font-size: var(--text-small); color: var(--muted); font-variant-numeric: tabular-nums; }
+.chat-line-y { display: flex; flex-direction: column; justify-content: space-between; margin-block: -0.6em; text-align: right; line-height: 1.2; }
+.chat-line-plot { position: relative; height: 200px; touch-action: pan-y; }
+.chat-line-plot svg { display: block; width: 100%; height: 100%; overflow: visible; }
+.chat-line-plot .grid { stroke: var(--line); }
+.chat-line-plot .at { stroke: var(--line-strong); }
+.chat-line-x { grid-column: 2; display: flex; justify-content: space-between; gap: 12px; }
+.chat-line-path { fill: none; stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
+.chat-line-keys { display: flex; flex-wrap: wrap; gap: 4px 16px; margin: 0 0 12px; padding: 0; list-style: none; font-size: var(--text-small); color: var(--ink-2); }
+.chat-line-keys li { display: inline-flex; align-items: center; gap: 8px; margin: 0; }
+.chat-line-now { min-height: 1.5em; margin: 8px 0 0; font-size: var(--text-small); color: var(--ink-2); }
+.chat-chart .kmap-frame { height: clamp(300px, 46vh, 420px); }
+.chat-chart .topic-states-map { margin-top: 0; }
+.topic-map-keys { display: flex; flex-wrap: wrap; gap: 4px 16px; margin: 8px 0 0; padding: 0; list-style: none; font-size: var(--text-small); color: var(--ink-2); }
+.topic-map-keys li { display: inline-flex; align-items: center; margin: 0; }
+.chat-chart-table { max-height: 420px; overflow: auto; }

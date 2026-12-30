@@ -1,0 +1,478 @@
+/* The dashboards map (K-27). Every part keeps its size when the mode, layer, overlay, or selection
+   changes, so nothing on the page moves (design spec section 10). The map's own colors are the
+   --map-* tokens in app/globals.css, with a light and a dark value each (decision 0088). */
+.kmap {
+  display: grid; gap: 8px;
+  /* The zoom buttons' corner, kept clear of the details panel (K-475): their 12 px inset, their
+     width or height, and a 12 px gap. MapParts.ZOOM_CLEAR holds the same numbers. */
+  --kmap-zoom-x: 70px;
+  --kmap-zoom-y: 106px;
+  /* A map never makes its page scroll sideways at 375 px (audit 2026-12-06, finding 1). */
+  max-width: 100%; min-width: 0; box-sizing: border-box;
+}
+.kmap-controls, .kmap-tb, .kmap-range, .krange, .kmap-find, .kmap-frame {
+  max-width: 100%; min-width: 0; box-sizing: border-box;
+}
+/* The toolbar (K-475, decision 0527): three groups, what to map, how to measure, and the view
+   actions, each a row of controls --control-h tall centered on one line. The rows are set by the
+   map's own width (a container query, so the workspace map in its narrower column lays out the same
+   way): one row when all three fit, what to map and the view actions over how to measure on a laptop,
+   and one group to a row below that. The rows never depend on the view, so switching views never
+   moves the frame. */
+.kmap { container: kmap / inline-size; }
+.kmap-controls {
+  display: grid; grid-template-columns: minmax(0, 1fr); grid-template-areas: "what" "measure" "view";
+  gap: var(--space-3) var(--space-5); align-items: center;
+}
+.kmap-tb { display: flex; flex-wrap: wrap; gap: var(--space-2); align-items: center; min-width: 0; }
+.kmap-tb[data-tb="what"] { grid-area: what; }
+.kmap-tb[data-tb="measure"] { grid-area: measure; }
+.kmap-tb[data-tb="view"] { grid-area: view; flex-wrap: nowrap; }
+.kmap-tb > *, .kmap-group > *, .kmap-slot > * { min-height: var(--control-h); }
+.kmap-tb .btn { height: var(--control-h); }
+@container kmap (min-width: 820px) {
+  .kmap-controls { grid-template-columns: minmax(0, 1fr) auto; grid-template-areas: "what view" "measure measure"; }
+}
+@container kmap (min-width: 1440px) {
+  .kmap-controls { grid-template-columns: auto minmax(0, 1fr) auto; grid-template-areas: "what measure view"; }
+}
+/* A stack holds the states control and the districts control in one grid cell, as wide as the
+   wider, so switching views never re-wraps the row. The hidden one keeps its size, unseen. */
+.kmap-stack { display: inline-grid; align-items: center; justify-items: start; }
+.kmap-stack > * { grid-area: 1 / 1; }
+/* The mode and district-layer menus share a stack: both take its full width, so the bill type menu
+   after them sits the same gap away in either view. */
+.kmap-tb[data-tb="what"] .kmap-stack { justify-items: stretch; }
+.kmap-tb[data-tb="what"] .kmap-group > .sel { flex: 1 1 auto; }
+.kmap-tb[data-tb="what"] .kmap-group > .sel > button { width: 100%; justify-content: space-between; }
+.kmap-group { display: flex; flex-wrap: wrap; gap: var(--space-2); align-items: center; }
+.kmap-group[hidden] { display: flex; visibility: hidden; }
+.kmap-slot { display: inline-flex; align-items: center; visibility: hidden; }
+.kmap-slot[data-shown] { visibility: inherit; }
+/* A menu sets its own label visible, so hide every part of an unused group or slot. */
+.kmap-group[hidden] *, .kmap-slot:not([data-shown]) * { visibility: hidden !important; }
+/* On a phone the groups wrap to several lines, and a hidden control's kept space would leave an empty
+   line or two in the toolbar; there a hidden control takes no space, and the line of words under the
+   toolbar keeps its own room (K-475). */
+@container kmap (max-width: 599px) {
+  .kmap-group[hidden], .kmap-slot:not([data-shown]) { display: none; }
+}
+/* The line under the controls keeps room for its longest wording at each width (K-409), so switching
+   views or modes never moves the frame: two lines on a desktop, three on a tablet, five on a phone. */
+.kmap-words { min-height: calc(2 * 1.5em); margin: 0; line-height: 1.5; }
+@media (max-width: 1100px) { .kmap-words { min-height: calc(3 * 1.5em); } }
+@media (max-width: 640px) { .kmap-words { min-height: calc(5 * 1.5em); } }
+.kmap-senators { list-style: none; margin: 4px 0 8px; padding: 0; display: grid; gap: 4px; }
+
+/* Full screen: the whole map block fills the screen and the frame takes every row the controls,
+   words, and search leave. data-full pins the block where the browser has no element full screen. */
+.kmap:fullscreen, .kmap[data-full] {
+  grid-template-rows: auto auto minmax(0, 1fr) auto;
+  padding: 12px 16px;
+  background: var(--bg);
+  overflow: auto;
+}
+.kmap[data-full] { position: fixed; inset: 0; z-index: 1000; }
+.kmap:fullscreen .kmap-frame, .kmap[data-full] .kmap-frame { height: auto; min-height: 320px; }
+
+/* The frame: the sea color, which the map draws first, so nothing flashes while the tiles load. Its
+   height is fixed and contained (K-409): an open panel, the legend, loading, and a map that cannot be
+   drawn all sit inside it, so the frame never grows and the page under it never moves. */
+.kmap-frame {
+  position: relative;
+  height: clamp(360px, 62vh, 640px);
+  contain: strict;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--map-water);
+  overflow: hidden;
+  isolation: isolate;
+}
+.kmap-canvas { position: absolute; inset: 0; }
+.kmap-canvas .maplibregl-canvas:focus-visible { outline: 2px solid var(--navy); outline-offset: -2px; }
+
+/* Loading and a layer that did not load: one small card in the middle of the frame. */
+.kmap-loading {
+  position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); z-index: 3;
+  max-width: calc(100% - 32px); margin: 0; padding: 8px 14px;
+  background: var(--raised); border: 1px solid var(--line); border-radius: 999px;
+  color: var(--ink); font-size: var(--text-small); text-align: center; pointer-events: none;
+}
+/* A national layer loading in parts (K-643): over the map at the frame's top once the first part is
+   in, so the page never moves as parts arrive. Its button takes clicks; the rest of it does not. */
+.kmap-parts {
+  position: absolute; top: 12px; left: 50%; transform: translateX(-50%); z-index: 3;
+  display: flex; align-items: center; gap: 10px; max-width: calc(100% - 120px); margin: 0; padding: 6px 14px;
+  background: var(--raised); border: 1px solid var(--line); border-radius: 999px;
+  color: var(--ink); font-size: var(--text-small); font-variant-numeric: tabular-nums; pointer-events: none;
+}
+.kmap-parts-first { display: flex; align-items: center; gap: 10px; font-variant-numeric: tabular-nums; }
+.kmap-parts .btn, .kmap-parts-first .btn { pointer-events: auto; min-height: 0; padding: 2px 10px; }
+/* No map at all (no WebGL, no tiles, or a load error): the frame keeps its height, on the sunk color,
+   with the reason in the middle of it. */
+.kmap-frame[data-map-fallback] { display: grid; place-items: center; padding: 16px; background: var(--sunk); }
+.kmap-fallback { max-width: 52ch; margin: 0; color: var(--ink); text-align: center; }
+
+/* Floating cards over the map share one look with the site's menus (decision 0447): raised, rounded,
+   a soft shadow (K-378). */
+.kmap-legend, .kmap-panel, .kmap-tip {
+  background: var(--raised); color: var(--ink);
+  border: 1px solid var(--line); border-radius: 14px;
+}
+
+/* The legend (K-409): a compact key in the frame's lower-left corner, one width in every mode, so it
+   never jumps. A title naming the measure, then a sequential scale as one bar with its edges labeled
+   under it, then the category swatches in one column with their labels aligned beside them. */
+.kmap-legend {
+  position: absolute; left: 12px; bottom: 32px; z-index: 2;
+  width: 248px; max-width: calc(100% - 24px); box-sizing: border-box;
+  padding: 8px 12px 12px; border-radius: 12px;
+  font-size: var(--text-small); line-height: 1.35;
+}
+.kmap-legend-body { gap: 8px; }
+.kmap-legend-summary { display: none; cursor: pointer; list-style: none; font-weight: 600; }
+.kmap-legend-summary::-webkit-details-marker { display: none; }
+/* Desktop: the disclosure is always open, so the summary is hidden and the body shows even
+   without the open attribute. A closed details hides its content through ::details-content
+   (content-visibility: hidden), whatever the body's display, so that is opened too (K-612). */
+@media (min-width: 641px) {
+  .kmap-legend > .kmap-legend-body { display: grid; }
+  .kmap-legend::details-content { content-visibility: visible; }
+}
+.kmap-legend-title { margin: 0; font-weight: 600; overflow-wrap: break-word; }
+.kmap-legend-sub { font-weight: 400; color: var(--muted); }
+.kmap-legend-note { margin: 0; color: var(--muted); }
+.kmap-scale { display: grid; gap: 4px; }
+/* The steps sit edge to edge as one bar, outlined in --map-line as the shapes are. */
+.kmap-scale-bar {
+  display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); height: 12px;
+  border: 1px solid var(--map-line); border-radius: 3px; overflow: hidden;
+}
+.kmap-step { display: block; }
+.kmap-step.map-s1 { background: var(--map-s1); }
+.kmap-step.map-s2 { background: var(--map-s2); }
+.kmap-step.map-s3 { background: var(--map-s3); }
+.kmap-step.map-s4 { background: var(--map-s4); }
+/* Tick labels under the bar: the two ends flush with its ends, the others centered on their edge. */
+.kmap-scale-ticks { position: relative; height: calc(1.35em + 4px); font-variant-numeric: tabular-nums; }
+.kmap-tick { position: absolute; top: 4px; transform: translateX(-50%); white-space: nowrap; }
+.kmap-tick::before { content: ""; position: absolute; top: -4px; left: 50%; width: 1px; height: 4px; background: var(--map-line); }
+.kmap-tick:first-child { transform: none; }
+.kmap-tick:first-child::before { left: 0; }
+.kmap-tick:last-child { transform: translateX(-100%); }
+.kmap-tick:last-child::before { left: auto; right: 0; }
+.kmap-tick:only-child { transform: translateX(-50%); }
+.kmap-tick:only-child::before { left: 50%; right: auto; }
+/* Category keys: a swatch column and a label column, the swatch centered on the label's first line. */
+.kmap-keys { list-style: none; margin: 0; padding: 0; display: grid; gap: 4px; }
+.kmap-keys .legend-item {
+  display: grid; grid-template-columns: 14px minmax(0, 1fr); column-gap: 8px; align-items: start;
+}
+.kmap-keys .legend-item > span { overflow-wrap: break-word; }
+/* Swatches: the map's own fill colors, each outlined in --map-line so a pale step still stands
+   out from the card at 3:1 or more, the same square for every key. */
+.kmap-legend .swatch {
+  width: 14px; height: 14px; box-sizing: border-box; margin-top: calc((1.35em - 14px) / 2);
+  border: 1px solid var(--map-line); border-radius: 3px; flex: none;
+}
+.kmap-legend .swatch.party-dem { background: var(--dem); }
+.kmap-legend .swatch.party-rep { background: var(--rep); }
+.kmap-legend .swatch.party-dem-pale { background: var(--dem-pale); }
+.kmap-legend .swatch.party-rep-pale { background: var(--rep-pale); }
+.kmap-legend .swatch.party-even { background: var(--ind-pale); }
+.kmap-legend .swatch.party-ind { background: var(--ind); }
+.kmap-legend .swatch.map-vacant { background: var(--map-vacant); }
+.kmap-legend .swatch.map-s1 { background: var(--map-s1); }
+.kmap-legend .swatch.map-s2 { background: var(--map-s2); }
+.kmap-legend .swatch.map-s3 { background: var(--map-s3); }
+.kmap-legend .swatch.map-s4 { background: var(--map-s4); }
+.kmap-legend .swatch.map-k1 { background: var(--map-k1); }
+.kmap-legend .swatch.map-k2 { background: var(--map-k2); }
+.kmap-legend .swatch.map-k3 { background: var(--map-k3); }
+.kmap-legend .swatch.map-k4 { background: var(--map-k4); }
+.kmap-legend .swatch.map-k5 { background: var(--map-k5); }
+.kmap-legend .swatch.tile-empty { background: var(--map-land); }
+.kmap-legend .swatch.tile-stale { background: var(--map-land); border: 1.5px dashed var(--ink); }
+.kmap-legend .swatch.kmap-split {
+  background: repeating-linear-gradient(135deg, var(--dem) 0 3.5px, var(--rep) 3.5px 7px);
+}
+/* With the side panel open, the legend keeps to the map left of it and never sits under it. */
+.kmap-frame[data-panel-open] .kmap-legend { max-width: calc(100% - min(340px, calc(100% - var(--kmap-zoom-x))) - 36px); }
+
+/* The hover note: the shape's name and what it is drawn as. Mouse only; the panel and the table
+   carry the same words for everyone. */
+.kmap-tip {
+  position: absolute; top: 0; left: 0; z-index: 4; display: grid; gap: 2px;
+  max-width: 260px; padding: 6px 10px; pointer-events: none; border-radius: 9px;
+  box-shadow: var(--shadow-menu);
+  font-size: var(--text-small); line-height: 1.35;
+}
+.kmap-tip[hidden] { display: none; }
+.kmap-tip strong { font-weight: 600; }
+.kmap-tip span { color: var(--muted); }
+
+/* The details panel. */
+.kmap-panel {
+  /* It stops above the map credits, which must stay readable. */
+  position: absolute; top: 12px; right: 12px; bottom: 32px; z-index: 5;
+  /* It never reaches the zoom buttons' column (K-475). */
+  width: min(340px, calc(100% - var(--kmap-zoom-x)));
+  box-sizing: border-box;
+  overflow-y: auto; overscroll-behavior: contain;
+  /* The redesign's panel padding (controls.css .panel-body). */
+  padding: var(--space-4) var(--space-5);
+  box-shadow: var(--shadow-menu);
+  font-size: var(--text-row);
+}
+/* The panel head (K-409): the title in its own column and Close in a fixed column beside it, 12 px
+   apart, so a long name wraps on its words under itself and never runs under the button. The title's
+   first line is centered on the button. */
+.kmap-panel-head {
+  display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: 12px; align-items: center;
+  margin: 0 0 var(--space-3); min-height: var(--control-h-sm);
+}
+.kmap-panel-title { margin: 0; min-width: 0; overflow-wrap: break-word; }
+/* A long title wraps under itself; Close stays on its first line. */
+.kmap-close { align-self: start; }
+.kmap-panel p { margin: 8px 0; }
+/* The side panel's Ask AI links are full-size touch targets too, even though .btn.link is inline
+   by default (K-728, finding 15). */
+.kmap-ask-ai { display: inline-flex; align-items: center; min-height: 44px; }
+.kmap-figures { display: grid; margin: 12px 0; border-top: 1px solid var(--line); }
+.kmap-figures > div {
+  display: flex; justify-content: space-between; align-items: baseline; gap: 12px;
+  padding: 6px 0; border-bottom: 1px solid var(--line);
+}
+.kmap-figures > div[data-current] dt { font-weight: 600; }
+.kmap-figures dd { margin: 0; text-align: right; }
+.kmap-seats { margin: 4px 0; }
+.kmap-panel .source { margin-top: 12px; }
+
+/* Zoom buttons: MapLibre's control, drawn as the site's buttons, with icons in the ink color. */
+.kmap .maplibregl-ctrl-top-left { top: 12px; left: 12px; }
+.kmap .maplibregl-ctrl-top-left .maplibregl-ctrl { margin: 0; }
+.kmap .maplibregl-ctrl-group {
+  background: var(--raised); border: 1px solid var(--line-strong); border-radius: 12px;
+  box-shadow: none; overflow: hidden;
+}
+.kmap .maplibregl-ctrl-group button { width: 34px; height: 34px; background: transparent; color: var(--ink); }
+.kmap .maplibregl-ctrl-group button + button { border-top: 1px solid var(--line); }
+.kmap .maplibregl-ctrl-group button:not(:disabled):hover { background: var(--sunk); }
+.kmap .maplibregl-ctrl-group button:focus-visible {
+  outline: 2px solid var(--navy); outline-offset: -2px; box-shadow: none;
+}
+.kmap .maplibregl-ctrl-group button:focus:not(:focus-visible) { box-shadow: none; }
+.kmap .maplibregl-ctrl-group button .maplibregl-ctrl-icon {
+  background: currentColor none;
+  -webkit-mask: var(--kmap-icon) center / 14px 14px no-repeat;
+  mask: var(--kmap-icon) center / 14px 14px no-repeat;
+}
+.kmap .maplibregl-ctrl-zoom-in {
+  --kmap-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 14 14'%3E%3Cpath \
+d='M7 1v12M1 7h12' stroke='black' stroke-width='1.8' stroke-linecap='round'/%3E%3C/svg%3E");
+}
+.kmap .maplibregl-ctrl-zoom-out {
+  --kmap-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 14 14'%3E%3Cpath \
+d='M1 7h12' stroke='black' stroke-width='1.8' stroke-linecap='round'/%3E%3C/svg%3E");
+}
+.kmap .maplibregl-ctrl-group button:disabled .maplibregl-ctrl-icon { opacity: 0.35; }
+
+/* "Use Ctrl + scroll to zoom": a card on the scrim, not MapLibre's white text on gray. */
+.kmap .maplibregl-cooperative-gesture-screen { background: var(--scrim); padding: 16px; z-index: 6; }
+.kmap .maplibregl-cooperative-gesture-screen .maplibregl-desktop-message,
+.kmap .maplibregl-cooperative-gesture-screen .maplibregl-mobile-message {
+  padding: 8px 14px; background: var(--surface); color: var(--ink);
+  border: 1px solid var(--line-strong); border-radius: 12px; font: var(--text-small) / 1.4 var(--sans);
+}
+
+/* Credits: small, muted, on the card color so they read over any fill. */
+.kmap .maplibregl-ctrl-bottom-right .maplibregl-ctrl-attrib {
+  margin: 0; padding: 2px 8px; font-size: var(--text-small); line-height: 1.5;
+  background: var(--surface); color: var(--muted); border-top-left-radius: 4px;
+}
+.kmap .maplibregl-ctrl-attrib a { color: var(--muted); }
+
+/* Address search and the pin, under the map. */
+.kmap-find { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.kmap-find .input { flex: 1 1 220px; min-width: 0; }
+.kmap-find .btn[aria-pressed="true"] { background: var(--navy); border-color: var(--navy); color: var(--bg); }
+.kmap-find .geo-choices { flex-basis: 100%; margin-top: 0; }
+.kmap-message { flex-basis: 100%; min-height: 1.5em; margin: 0; font-size: var(--text-small); color: var(--muted); }
+
+/* Zoom buttons a finger can hit at 900 px and below (decision 0447's 44 px controls, K-378). */
+@media (max-width: 900px) {
+  .kmap { --kmap-zoom-x: 80px; --kmap-zoom-y: 126px; }
+  .kmap .maplibregl-ctrl-group button { width: 44px; height: 44px; }
+}
+
+@media (max-width: 640px) {
+  /* On a phone the legend folds under a "Legend" summary in the lower corner, and the panel is a
+     sheet over the lower part of the map. */
+  .kmap-legend { left: 8px; bottom: 26px; width: auto; max-width: calc(100% - 16px); padding: 0; }
+  .kmap-legend[open] { width: min(248px, calc(100% - 16px)); padding: 8px; }
+  .kmap-legend-summary { display: flex; align-items: center; min-height: var(--control-h); padding: 0 14px; }
+  .kmap-legend-body { gap: 4px; }
+  /* Keys go two to a row, so the card stays low over the map. */
+  .kmap-keys { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 12px; }
+  /* Only the ends and the middle of the scale are labeled at this width. */
+  .kmap-tick[data-tick="inner"] { display: none; }
+  /* The panel is a bottom sheet here, drawn over the legend, so the legend keeps its full width. */
+  .kmap-frame[data-panel-open] .kmap-legend { max-width: calc(100% - 16px); }
+  .kmap .maplibregl-ctrl-top-left { top: 8px; left: 8px; }
+  /* The credits wrap to two lines here, so they move to the empty top corner, clear of the legend. */
+  .kmap .maplibregl-ctrl-bottom-right { top: 0; bottom: auto; max-width: calc(100% - 64px); }
+  .kmap .maplibregl-ctrl-bottom-right .maplibregl-ctrl-attrib { border-radius: 0 0 0 4px; }
+  /* The zoom buttons sit 8 px in here: two 44 px buttons and their borders, then an 8 px gap. */
+  .kmap { --kmap-zoom-y: 110px; }
+  /* A sheet over the foot of the map that stops under the zoom buttons, whatever the frame's height. */
+  .kmap-panel {
+    top: auto; left: 0; right: 0; bottom: 0; width: auto; max-height: min(62%, calc(100% - var(--kmap-zoom-y)));
+    padding: var(--space-4);
+    border-width: 1px 0 0; border-radius: 14px 14px 0 0;
+  }
+  /* The toolbar on a phone: the view actions share their row evenly, and any group that no
+     longer fits wraps instead of running past the page edge (audit 2026-12-06, finding 1). */
+  .kmap-controls { gap: var(--space-2); grid-template-columns: minmax(0, 1fr); }
+  .kmap-tb, .kmap-tb[data-tb="view"] { flex-wrap: wrap; }
+  .kmap-tb[data-tb="view"] .btn { flex: 1 1 0; min-width: 0; }
+  .kmap-find .input { flex-basis: 100%; }
+  .kmap-find .btn { flex: 1 1 0; min-width: 0; }
+  .kmap-message { overflow-wrap: anywhere; }
+  /* The two date fields share the row, each allowed to shrink below its text's width. */
+  .krange {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    grid-template-areas: "from to" "track track";
+    gap: 0 var(--space-3);
+  }
+  .krange-end { min-width: 0; white-space: normal; flex-wrap: wrap; }
+  .krange-lbl { flex: 1 0 100%; }
+  .krange-field { min-width: 0; max-width: 100%; flex: 1 1 auto; }
+  .krange-field input[type="text"].krange-date { width: auto; flex: 1 1 6ch; min-width: 0; }
+  .kmap .maplibregl-ctrl-attrib { max-width: 100%; }
+}
+/* The date picker's controls are 44 px on a touch screen, like every other control (design spec
+   section 4; audit 2026-12-06, finding 22). */
+@media (max-width: 900px) {
+  .krange-field { height: var(--control-h); }
+  .krange-cal-btn, .krange-cal-nav { width: var(--control-h); height: var(--control-h); }
+  .krange-cal-day { height: var(--control-h); }
+}
+
+/* The vote page's district shapes (K-226): the hatch swatch of a district or state whose seats
+   voted apart, and the tile grid kept under the map as the keyboard path. */
+.kmap-legend .swatch.vote-hatch {
+  background: repeating-linear-gradient(135deg, var(--yea) 0 3.5px, var(--nay) 3.5px 7px);
+}
+.vote-tiles > summary { cursor: pointer; font-size: var(--text-small); color: var(--muted); padding: 4px 0; }
+.vote-tiles[open] > summary { margin-bottom: 8px; }
+
+/* The time slider (K-475, decision 0527): "From <date>", one track with two handles, "To <date>", on
+   one line at the control height. On a phone the dates sit over the track. The row keeps its place
+   when the slider does not apply, so the frame under it never moves. */
+.krange {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  grid-template-areas: "from track to";
+  align-items: center;
+  gap: var(--space-3);
+  min-height: var(--control-h);
+  font-size: var(--text-small);
+  color: var(--ink-2);
+}
+.krange[data-off] { opacity: 0.55; }
+.krange[hidden] { display: grid; visibility: hidden; }
+.krange-end { position: relative; display: inline-flex; align-items: center; gap: 8px; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.krange-lbl { color: var(--muted); }
+.krange-field { display: inline-flex; align-items: center; gap: 4px; border: 1px solid var(--line-strong); border-radius: 999px; background: var(--raised); padding: 0 6px 0 12px; height: var(--control-h-sm); box-sizing: border-box; transition: border-color 120ms var(--ease), box-shadow 120ms var(--ease); }
+.krange-field:hover { border-color: var(--muted); }
+.krange-field:focus-within { border-color: var(--navy); box-shadow: 0 0 0 3px var(--ring); }
+/* Beat globals.css's input[type="text"] (0,1,1) and its :hover/:focus-visible (0,2,1) so the inner
+   date input never draws a second pill border or 44 px height inside .krange-field. */
+.krange-field input[type="text"].krange-date,
+.krange-field input[type="text"].krange-date:hover,
+.krange-field input[type="text"].krange-date:focus-visible { width: 11ch; min-width: 0; height: 100%; border: 0; border-radius: 0; background: transparent; box-shadow: none; color: var(--ink); font: 500 var(--text-small) var(--sans); font-variant-numeric: tabular-nums; padding: 0; outline: none; }
+.krange-cal-btn { display: inline-flex; align-items: center; justify-content: center; width: 24px; height: 24px; border: 0; border-radius: 999px; background: transparent; color: var(--muted); cursor: pointer; transition: background-color 120ms var(--ease), color 120ms var(--ease); }
+.krange-cal-btn:hover:not(:disabled) { background: var(--sunk); color: var(--navy); }
+.krange-cal { position: absolute; top: calc(100% + 6px); left: 0; z-index: 45; width: 248px; padding: 10px; border: 1px solid var(--line); border-radius: 14px; background: var(--raised); box-shadow: var(--shadow-menu); animation: drop 120ms var(--ease); }
+.krange-cal[data-closing] { animation: drop-out 120ms var(--ease) forwards; pointer-events: none; }
+.krange-end[data-end="to"] .krange-cal { left: auto; right: 0; }
+.krange-cal-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 8px; }
+.krange-cal-title { font-size: var(--text-small); font-weight: 600; color: var(--ink); }
+.krange-cal-nav { display: inline-flex; align-items: center; justify-content: center; width: 26px; height: 26px; border: 1px solid var(--line); border-radius: 999px; background: var(--surface); color: var(--ink); cursor: pointer; font-size: var(--text-control); line-height: 1; }
+.krange-cal-nav:hover { border-color: var(--line-strong); background: var(--sunk); }
+.krange-cal-grid { display: grid; grid-template-columns: repeat(7, 1fr); gap: 2px; text-align: center; }
+.krange-cal-wk { font-size: var(--text-small); font-weight: 500; color: var(--muted); padding: 4px 0; }
+.krange-cal-day { height: 28px; border: 0; border-radius: 8px; background: transparent; color: var(--ink); font: 500 var(--text-small) var(--sans); font-variant-numeric: tabular-nums; cursor: pointer; transition: background-color 120ms var(--ease), color 120ms var(--ease); }
+.krange-cal-day:hover:not(:disabled) { background: var(--sunk); color: var(--navy); }
+.krange-cal-grid { position: relative; isolation: isolate; }
+.krange-cal-grid::before { content: ""; position: absolute; top: 0; left: 0; z-index: -1; width: var(--glide-w, 0); height: var(--glide-h, 0); transform: translate(var(--glide-x, 0), var(--glide-y, 0)); border-radius: 8px; background: var(--sunk); pointer-events: none; opacity: 0; transition: transform 200ms var(--ease), opacity 120ms var(--ease); }
+.krange-cal-grid[data-glide="on"]::before { opacity: 1; }
+.krange-cal-grid[data-glide-still]::before { transition: opacity 120ms var(--ease); }
+.krange-cal-grid[data-glide] .krange-cal-day:not(.active):hover { background: transparent; }
+.krange-cal-day.active { background: var(--navy); color: var(--raised); }
+.krange-cal-day:disabled { color: var(--line-strong); cursor: default; }
+.krange-end[data-end="from"] { grid-area: from; }
+.krange-end[data-end="to"] { grid-area: to; justify-content: flex-end; }
+.krange-track { grid-area: track; position: relative; height: var(--control-h); min-width: 120px; }
+.krange-track::before,
+.krange-fill {
+  content: "";
+  position: absolute;
+  top: 50%;
+  height: 4px;
+  margin-top: -2px;
+  border-radius: 2px;
+  pointer-events: none;
+}
+.krange-track::before { left: 0; right: 0; background: var(--line-strong); }
+.krange-fill { left: var(--lo); right: calc(100% - var(--hi)); background: var(--ink); }
+/* Two inputs share the track; only their handles take the pointer, so either can be grabbed. */
+.krange-track input {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  background: none;
+  appearance: none;
+  -webkit-appearance: none;
+  pointer-events: none;
+  /* The focus ring goes on the handle, not the whole track. */
+  outline: none;
+}
+.krange-track input::-webkit-slider-runnable-track { background: none; border: 0; }
+.krange-track input::-moz-range-track { background: none; border: 0; }
+.krange-track input::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  pointer-events: auto;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  border: 2px solid var(--ink);
+  background: var(--raised);
+  box-shadow: var(--shadow-raise);
+  cursor: grab;
+}
+.krange-track input::-moz-range-thumb {
+  pointer-events: auto;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  border: 2px solid var(--ink);
+  background: var(--raised);
+  cursor: grab;
+}
+.krange-track input:focus-visible::-webkit-slider-thumb { outline: 2px solid var(--ink); outline-offset: 2px; }
+.krange-track input:focus-visible::-moz-range-thumb { outline: 2px solid var(--ink); outline-offset: 2px; }
+.krange-track input:disabled::-webkit-slider-thumb { cursor: default; }
+@media (max-width: 640px) {
+  .krange { grid-template-columns: 1fr 1fr; grid-template-areas: "from to" "track track"; gap: 0 var(--space-3); }
+  .krange-end output { min-width: 0; }
+  .krange-track input::-webkit-slider-thumb { width: 26px; height: 26px; }
+  .krange-track input::-moz-range-thumb { width: 22px; height: 22px; }
+}
+.kmap-range[hidden] { display: block; visibility: hidden; }
+/* K-1063: who leads a measure, over the map, and who holds a selected district. */
+.kmap-leaders { margin: 0 0 12px; font-size: var(--text-small); }
+.kmap-members { margin: 8px 0 0; }

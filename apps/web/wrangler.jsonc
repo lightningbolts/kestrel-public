@@ -1,0 +1,99 @@
+{
+  // Cloudflare Workers config for the web app. Postgres goes through Hyperdrive, one config per
+  // login role (docs/decisions/0031-hyperdrive.md); lib/db/connection.ts reads the bindings.
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "kestrel-web",
+  // worker.ts puts the edge cache for anonymous public pages in front of OpenNext's
+  // .open-next/worker.js (K-415, decision 0473).
+  "main": "worker.ts",
+  "compatibility_date": "2026-11-01",
+  "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
+  // K-950: a smaller script, so Cloudflare fetches, compiles and starts a new copy sooner.
+  // Minified code loses function names; uploaded source maps keep stack traces readable.
+  "minify": true,
+  "keep_names": false,
+  "upload_source_maps": true,
+  "assets": { "directory": ".open-next/assets", "binding": "ASSETS" },
+  // The deployed version's id, part of each cached page's key (K-933, decision 0834).
+  "version_metadata": { "binding": "CF_VERSION_METADATA" },
+  // Run next to the database (Supabase us-east-2, decision 0022). A page makes several queries in
+  // turn, and each one otherwise crosses the country from the visitor's colo (decision 0037).
+  "placement": { "mode": "targeted", "region": "aws:us-east-2" },
+  // The site lives on a subdomain of the Click Platforms zone (docs/decisions/0027). The first
+  // deploy creates the DNS record and certificate for it.
+  "routes": [{ "pattern": "kestrel.joinclick.co", "custom_domain": true }],
+  // APP_URL is the address in invitation and billing links. KESTREL_BOT_DOMAIN and
+  // SCRAPER_CONTACT_EMAIL are the bot identity (AGENTS.md rule 13) for the address lookup; the
+  // contact address forwards through Cloudflare Email Routing (decision 0027). Sign-in goes through Click's Supabase Auth
+  // (docs/decisions/0028-click-sign-in.md); its URL and publishable key are public values. A
+  // deploy replaces any variable set only in the dashboard.
+  "vars": {
+    "APP_URL": "https://kestrel.joinclick.co",
+    "KESTREL_BOT_DOMAIN": "kestrel.joinclick.co",
+    "SCRAPER_CONTACT_EMAIL": "bot@kestrel.joinclick.co",
+    "CLICK_SUPABASE_URL": "https://lrgcwnmcscimkmslihxp.supabase.co",
+    "CLICK_SUPABASE_PUBLISHABLE_KEY": "sb_publishable_jJ7PIx7o_wIZcs8GNho4Kw_1TFn6Zcs",
+    // One session with joinclick.co (decision 0028). click-web writes the same domain once its
+    // build variable AUTH_COOKIE_DOMAIN is set (lightningbolts/click-web#175).
+    "AUTH_COOKIE_DOMAIN": ".joinclick.co",
+    // Invitation email goes through Resend from the sending subdomain (decision 0027).
+    // RESEND_API_KEY is a Worker secret. KESTREL_ENV stays a secret too (lib/billing/env.ts).
+    "EMAIL_DRIVER": "resend",
+    "EMAIL_FROM": "Kestrel <alerts@kestrel.joinclick.co>",
+    // The map's tiles: the R2 bucket kestrel-tiles on its own domain (decision 0082).
+    "TILES_URL": "https://tiles.joinclick.co"
+  },
+  // kestrel_web and kestrel_billing through the Supabase session pooler. Both configs have query
+  // caching off, because row-level security depends on app.user_id, which a cache key ignores.
+  // localConnectionString is the local database (decision 0001). OpenNext's deploy and preview
+  // load bindings through Wrangler's local proxy, which refuses a Hyperdrive binding without one.
+  "hyperdrive": [
+    {
+      "binding": "HYPERDRIVE_WEB",
+      "id": "d36b812f91e94af3a1459146b1dd9830",
+      "localConnectionString": "postgres://kestrel_web:kestrel_web@localhost:5432/kestrel"
+    },
+    {
+      "binding": "HYPERDRIVE_BILLING",
+      "id": "394f687ad91c46849ff7e465d216b543",
+      "localConnectionString": "postgres://kestrel_billing:kestrel_billing@localhost:5432/kestrel"
+    }
+  ],
+  // Rate limits (AGENTS.md rule 17; docs/decisions/0006): lib/ratelimit.ts reads these bindings.
+  // Rendered reports (K-16, docs/decisions/0021): the report worker writes them, and
+  // lib/reports/store.ts reads them for the authorized download route. Read only from here.
+  "r2_buckets": [
+    { "binding": "REPORTS", "bucket_name": "kestrel-reports" },
+    // Some results kept until their data changes (lib/kept.ts, decisions 0920 and 0946). The Next.js data cache is
+    // no longer here (decision 0944): R2 charges for every write.
+    { "binding": "NEXT_INC_CACHE_R2_BUCKET", "bucket_name": "kestrel-next-cache" },
+  ],
+  // Tag revalidation times for the shared cache (decision 0036). Create the database with
+  // `wrangler d1 create kestrel-next-tags` and put its id here; deploy creates the table.
+  "d1_databases": [
+    { "binding": "NEXT_TAG_CACHE_D1", "database_name": "kestrel-next-tags", "database_id": "b7d51be1-9568-49e7-8044-0618bd8c1c41" },
+  ],
+  "ratelimits": [
+    { "name": "USER_RATE_LIMITER", "namespace_id": "1001", "simple": { "limit": 300, "period": 60 } },
+    { "name": "PUBLIC_RATE_LIMITER", "namespace_id": "1002", "simple": { "limit": 120, "period": 60 } },
+    // Link and speculation prefetches (decision 0037).
+    { "name": "PREFETCH_RATE_LIMITER", "namespace_id": "1003", "simple": { "limit": 600, "period": 60 } },
+    // MCP tool calls per user (decision 0157, point 5): paid plans, then the free plan.
+    { "name": "MCP_RATE_LIMITER", "namespace_id": "1004", "simple": { "limit": 60, "period": 60 } },
+    { "name": "MCP_FREE_RATE_LIMITER", "namespace_id": "1005", "simple": { "limit": 20, "period": 60 } }
+  ],
+  // The MCP server (K-160, decision 0157): OAUTH_KV holds the assistants' grants and tokens
+  // (@cloudflare/workers-oauth-provider), MCP_USAGE the daily call counts. They have no id here:
+  // the first deploy creates both namespaces (Wrangler's automatic provisioning) and keeps them.
+  // Live sync (K-438, decision 0496): one Durable Object per workspace holds its open tabs'
+  // WebSockets (Hibernation API, so an idle socket costs nothing) and passes each change notice on.
+  // worker.ts exports the class. It stores nothing; SQLite-backed, as Cloudflare advises for a new class.
+  "durable_objects": {
+    "bindings": [{ "name": "WORKSPACE_LIVE", "class_name": "WorkspaceLive" }]
+  },
+  "migrations": [{ "tag": "k438-workspace-live", "new_sqlite_classes": ["WorkspaceLive"] }],
+  "kv_namespaces": [
+    { "binding": "OAUTH_KV" },
+    { "binding": "MCP_USAGE" }
+  ]
+}

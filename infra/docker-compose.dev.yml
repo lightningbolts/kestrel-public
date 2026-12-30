@@ -1,0 +1,46 @@
+# Local development database. `make db-up` starts it; `make db-down` stops it.
+name: kestrel
+services:
+  db:
+    build:
+      context: ./postgres
+    platform: linux/amd64
+    image: kestrel-postgres:17
+    shm_size: 1g
+    environment:
+      POSTGRES_USER: kestrel
+      POSTGRES_PASSWORD: kestrel
+      POSTGRES_DB: kestrel
+    ports:
+      - "127.0.0.1:5432:5432"
+    volumes:
+      - kestrel-pg:/var/lib/postgresql/data
+    healthcheck:
+      # TCP, not the socket: the first boot runs init scripts on a socket-only server, then restarts.
+      test: ["CMD-SHELL", "pg_isready -h 127.0.0.1 -U kestrel -d kestrel"]
+      interval: 2s
+      timeout: 3s
+      retries: 30
+  # Staging copy of the Open States dump (K-03), started only with `make staging-up`.
+  # The full restore belongs on the worker server; locally this holds small test dumps.
+  staging:
+    profiles: ["staging"]
+    platform: linux/amd64
+    image: kestrel-postgres:17
+    shm_size: 1g
+    environment:
+      POSTGRES_USER: kestrel
+      POSTGRES_PASSWORD: kestrel
+      POSTGRES_DB: openstates
+    ports:
+      - "127.0.0.1:5433:5432"
+    volumes:
+      - kestrel-staging:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -h 127.0.0.1 -U kestrel -d openstates"]
+      interval: 2s
+      timeout: 3s
+      retries: 30
+volumes:
+  kestrel-pg:
+  kestrel-staging:

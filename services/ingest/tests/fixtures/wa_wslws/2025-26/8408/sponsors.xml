@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfSponsor xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://WSLWebServices.leg.wa.gov/">
+  <Sponsor>
+    <Id>15706</Id>
+    <Name>Riccelli</Name>
+    <LongName>Senator Riccelli</LongName>
+    <Agency>Senate</Agency>
+    <Acronym>RICC</Acronym>
+    <Type>Primary</Type>
+    <Order>0</Order>
+    <Phone>(360) 786-7604</Phone>
+    <Email>marcus.riccelli@leg.wa.gov</Email>
+    <FirstName>Marcus</FirstName>
+    <LastName>Riccelli</LastName>
+  </Sponsor>
+  <Sponsor>
+    <Id>31536</Id>
+    <Name>Nobles</Name>
+    <LongName>Senator Nobles</LongName>
+    <Agency>Senate</Agency>
+    <Acronym>NOBL</Acronym>
+    <Type>Secondary</Type>
+    <Order>1</Order>
+    <Phone>(360) 786-7654</Phone>
+    <Email>T'wina.Nobles@leg.wa.gov</Email>
+    <FirstName>T'wina</FirstName>
+    <LastName>Nobles</LastName>
+  </Sponsor>
+  <Sponsor>
+    <Id>29090</Id>
+    <Name>C. Wilson</Name>
+    <LongName>Senator C. Wilson</LongName>
+    <Agency>Senate</Agency>
+    <Acronym>WICL</Acronym>
+    <Type>Secondary</Type>
+    <Order>2</Order>
+    <Phone>(360) 786-7658</Phone>
+    <Email>claire.wilson@leg.wa.gov</Email>
+    <FirstName>Claire</FirstName>
+    <LastName>Wilson</LastName>
+  </Sponsor>
+</ArrayOfSponsor>

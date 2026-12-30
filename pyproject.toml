@@ -1,0 +1,66 @@
+[project]
+name = "kestrel"
+version = "0.0.0"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "alembic==1.20.1",
+    "kestrel-ingest",
+    "kestrel-ml",
+    "pg8000==1.31.6",
+    "sqlalchemy==2.1.9",
+]
+
+[dependency-groups]
+# K-857 (decision 0765): the worker-only embedding model, installed only by the embed cron job.
+embeddings = ["fastembed==0.9.1"]
+dev = [
+  "mypy==2.4.1",
+  "pytest==9.2.0",
+  "pytest-xdist==3.8.0",
+  "ruff==0.17.6",
+  "types-pyyaml==6.0.12.20261113",
+]
+
+[tool.uv]
+package = false
+
+[tool.uv.workspace]
+members = ["services/*"]
+
+[tool.uv.sources]
+kestrel-ingest = { workspace = true }
+kestrel-ml = { workspace = true }
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+extend-exclude = ["docs", "infra/openstates", "scripts/checks/tests/fixtures"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP"]
+
+[tool.mypy]
+python_version = "3.12"
+strict = true
+files = ["scripts/checks", "scripts/db/restore_test.py", "services/ingest/src", "services/ml/src"]
+exclude = ["scripts/checks/tests/fixtures/"]
+
+# pg8000 ships no type information.
+[[tool.mypy.overrides]]
+module = ["pg8000", "pg8000.*"]
+ignore_missing_imports = true
+
+# pyshp (the shapefile module) ships no type information either.
+[[tool.mypy.overrides]]
+module = ["shapefile"]
+ignore_missing_imports = true
+
+# pypdfium2 (page rendering for OCR, decision 0103) ships no type information either.
+[[tool.mypy.overrides]]
+module = ["pypdfium2", "pypdfium2.*"]
+ignore_missing_imports = true
+
+[tool.pytest.ini_options]
+testpaths = ["scripts/checks/tests", "services/ingest/tests", "services/ml/tests"]
+addopts = "-q"
+pythonpath = ["."]

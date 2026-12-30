@@ -1,0 +1,29 @@
+{
+  "items": [
+    {
+      "billName": "HB1001",
+      "displayName": "HB 1001",
+      "link": "/2027/bills/hb1001",
+      "type": "BILL"
+    },
+    {
+      "billName": "HB1002",
+      "displayName": "HB 1002",
+      "link": "/2027/bills/hb1002",
+      "type": "BILL"
+    },
+    {
+      "billName": "SB0001",
+      "displayName": "SB 1",
+      "link": "/2027/bills/sb0001",
+      "type": "BILL"
+    },
+    {
+      "billName": "HC0001",
+      "displayName": "HC 1",
+      "link": "/2027/bills/hc0001",
+      "type": "CRES"
+    }
+  ],
+  "nextLink": "/2027/bills?page=2&per_page=50"
+}

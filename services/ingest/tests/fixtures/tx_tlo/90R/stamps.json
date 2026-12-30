@@ -1,0 +1,22 @@
+{
+ "HB 1200.xml": {
+  "mdtm": "20261118080006",
+  "path": "/bills/90R/billhistory/house_bills/HB01200_HB01299/HB 1200.xml"
+ },
+ "HB 1208.xml": {
+  "mdtm": "20261121080006",
+  "path": "/bills/90R/billhistory/house_bills/HB01200_HB01299/HB 1208.xml"
+ },
+ "SB 31.xml": {
+  "mdtm": "20261110080038",
+  "path": "/bills/90R/billhistory/senate_bills/SB00001_SB00099/SB 31.xml"
+ },
+ "history.xml": {
+  "mdtm": "20261126080009",
+  "path": "/bills/90R/billhistory/history.xml"
+ },
+ "history_periodic.xml": {
+  "mdtm": "20261127060027",
+  "path": "/bills/90R/billhistory/history_periodic.xml"
+ }
+}

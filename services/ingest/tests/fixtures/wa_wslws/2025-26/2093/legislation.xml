@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfLegislation xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://WSLWebServices.leg.wa.gov/">
+  <Legislation>
+    <Biennium>2025-26</Biennium>
+    <BillId>HB 2093</BillId>
+    <BillNumber>2093</BillNumber>
+    <SubstituteVersion>0</SubstituteVersion>
+    <EngrossedVersion>0</EngrossedVersion>
+    <ShortLegislationType>
+      <ShortLegislationType>B</ShortLegislationType>
+      <LongLegislationType>Bill</LongLegislationType>
+    </ShortLegislationType>
+    <OriginalAgency>House</OriginalAgency>
+    <Active>true</Active>
+    <StateFiscalNote>true</StateFiscalNote>
+    <LocalFiscalNote>true</LocalFiscalNote>
+    <Appropriations>false</Appropriations>
+    <RequestedByGovernor>false</RequestedByGovernor>
+    <RequestedByBudgetCommittee>false</RequestedByBudgetCommittee>
+    <RequestedByDepartment>false</RequestedByDepartment>
+    <RequestedByOther>false</RequestedByOther>
+    <ShortDescription>Precious metals tax exempt.</ShortDescription>
+    <Request>H-2397.2</Request>
+    <IntroducedDate>2026-01-12T00:00:00</IntroducedDate>
+    <CurrentStatus>
+      <BillId>HB 2093</BillId>
+      <HistoryLine>First reading, referred to Finance.</HistoryLine>
+      <ActionDate>2026-01-12T00:00:00</ActionDate>
+      <AmendedByOppositeBody>false</AmendedByOppositeBody>
+      <PartialVeto>false</PartialVeto>
+      <Veto>false</Veto>
+      <AmendmentsExist>false</AmendmentsExist>
+      <Status>H Finance</Status>
+    </CurrentStatus>
+    <Sponsor>(Dufault)</Sponsor>
+    <PrimeSponsorID>29098</PrimeSponsorID>
+    <LongDescription>Reinstating the tax exemptions for the sale of precious metals and bullion.</LongDescription>
+    <LegalTitle>AN ACT Relating to reinstating the tax exemptions for the sale of precious metals and bullion;</LegalTitle>
+    <Companions />
+  </Legislation>
+</ArrayOfLegislation>

@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfLegislativeStatus xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://WSLWebServices.leg.wa.gov/">
+  <LegislativeStatus>
+    <BillId>SGA 9018</BillId>
+    <HistoryLine>First reading, referred to Higher Education &amp; Workforce Development.</HistoryLine>
+    <ActionDate>2025-01-15T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>SConfirmed     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>SGA 9018</BillId>
+    <HistoryLine>HEWD - Majority; do confirm.</HistoryLine>
+    <ActionDate>2025-02-03T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>SConfirmed     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>SGA 9018</BillId>
+    <HistoryLine>Passed to Rules.</HistoryLine>
+    <ActionDate>2025-02-05T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>SConfirmed     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>SGA 9018</BillId>
+    <HistoryLine>Placed on confirmation calendar.</HistoryLine>
+    <ActionDate>2025-04-11T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>SConfirmed     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>SGA 9018</BillId>
+    <HistoryLine>Returned to Rules.</HistoryLine>
+    <ActionDate>2025-04-27T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>SConfirmed     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>SGA 9018</BillId>
+    <HistoryLine>By resolution, reintroduced and retained in present status.</HistoryLine>
+    <ActionDate>2026-01-12T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>SConfirmed     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>SGA 9018</BillId>
+    <HistoryLine>Placed on confirmation calendar.</HistoryLine>
+    <ActionDate>2026-01-13T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>SConfirmed     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>SGA 9018</BillId>
+    <HistoryLine>Confirmed; yeas, 49; nays, 0; absent, 0; excused, 0.</HistoryLine>
+    <ActionDate>2026-01-21T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>SConfirmed     </Status>
+  </LegislativeStatus>
+</ArrayOfLegislativeStatus>

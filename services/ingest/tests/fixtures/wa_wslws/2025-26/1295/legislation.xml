@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfLegislation xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://WSLWebServices.leg.wa.gov/">
+  <Legislation>
+    <Biennium>2025-26</Biennium>
+    <BillId>HB 1295</BillId>
+    <BillNumber>1295</BillNumber>
+    <SubstituteVersion>0</SubstituteVersion>
+    <EngrossedVersion>0</EngrossedVersion>
+    <ShortLegislationType>
+      <ShortLegislationType>B</ShortLegislationType>
+      <LongLegislationType>Bill</LongLegislationType>
+    </ShortLegislationType>
+    <OriginalAgency>House</OriginalAgency>
+    <Active>false</Active>
+    <StateFiscalNote>true</StateFiscalNote>
+    <LocalFiscalNote>false</LocalFiscalNote>
+    <Appropriations>false</Appropriations>
+    <RequestedByGovernor>false</RequestedByGovernor>
+    <RequestedByBudgetCommittee>false</RequestedByBudgetCommittee>
+    <RequestedByDepartment>false</RequestedByDepartment>
+    <RequestedByOther>false</RequestedByOther>
+    <ShortDescription>Reading and writing literacy</ShortDescription>
+    <Request>H-0244.2</Request>
+    <IntroducedDate>2025-01-14T00:00:00</IntroducedDate>
+    <CurrentStatus>
+      <BillId>HB 1295</BillId>
+      <HistoryLine>1st substitute bill substituted.</HistoryLine>
+      <ActionDate>2026-02-17T00:00:00</ActionDate>
+      <AmendedByOppositeBody>false</AmendedByOppositeBody>
+      <PartialVeto>false</PartialVeto>
+      <Veto>false</Veto>
+      <AmendmentsExist>false</AmendmentsExist>
+      <Status>H subst for</Status>
+    </CurrentStatus>
+    <Sponsor>(Pollet)</Sponsor>
+    <PrimeSponsorID>16596</PrimeSponsorID>
+    <LongDescription>Using evidence-based instructional practices in reading and writing literacy for public elementary students.</LongDescription>
+    <LegalTitle>AN ACT Relating to using evidence-based instructional practices in reading and writing literacy for public elementary students;</LegalTitle>
+    <Companions />
+  </Legislation>
+  <Legislation>
+    <Biennium>2025-26</Biennium>
+    <BillId>ESHB 1295</BillId>
+    <BillNumber>1295</BillNumber>
+    <SubstituteVersion>1</SubstituteVersion>
+    <EngrossedVersion>1</EngrossedVersion>
+    <ShortLegislationType>
+      <ShortLegislationType>B</ShortLegislationType>
+      <LongLegislationType>Bill</LongLegislationType>
+    </ShortLegislationType>
+    <OriginalAgency>House</OriginalAgency>
+    <Active>true</Active>
+    <StateFiscalNote>true</StateFiscalNote>
+    <LocalFiscalNote>false</LocalFiscalNote>
+    <Appropriations>false</Appropriations>
+    <RequestedByGovernor>false</RequestedByGovernor>
+    <RequestedByBudgetCommittee>false</RequestedByBudgetCommittee>
+    <RequestedByDepartment>false</RequestedByDepartment>
+    <RequestedByOther>false</RequestedByOther>
+    <ShortDescription>Reading and writing literacy</ShortDescription>
+    <Request>H-3425.1</Request>
+    <IntroducedDate>2026-02-03T00:00:00</IntroducedDate>
+    <CurrentStatus>
+      <BillId>ESHB 1295</BillId>
+      <HistoryLine>Effective date 6/11/2026.</HistoryLine>
+      <ActionDate>2026-03-24T00:00:00</ActionDate>
+      <AmendedByOppositeBody>true</AmendedByOppositeBody>
+      <PartialVeto>false</PartialVeto>
+      <Veto>false</Veto>
+      <AmendmentsExist>true</AmendmentsExist>
+      <Status>C 190 L 26</Status>
+    </CurrentStatus>
+    <Sponsor>ED(Pollet)</Sponsor>
+    <PrimeSponsorID>16596</PrimeSponsorID>
+    <LongDescription>Using evidence-based instructional practices in reading and writing literacy for public elementary students.</LongDescription>
+    <LegalTitle>AN ACT Relating to using evidence-based instructional practices in reading and writing literacy for public elementary students;</LegalTitle>
+    <Companions />
+  </Legislation>
+  <Legislation>
+    <Biennium>2025-26</Biennium>
+    <BillId>SHB 1295</BillId>
+    <BillNumber>1295</BillNumber>
+    <SubstituteVersion>1</SubstituteVersion>
+    <EngrossedVersion>0</EngrossedVersion>
+    <ShortLegislationType>
+      <ShortLegislationType>B</ShortLegislationType>
+      <LongLegislationType>Bill</LongLegislationType>
+    </ShortLegislationType>
+    <OriginalAgency>House</OriginalAgency>
+    <Active>false</Active>
+    <StateFiscalNote>true</StateFiscalNote>
+    <LocalFiscalNote>false</LocalFiscalNote>
+    <Appropriations>false</Appropriations>
+    <RequestedByGovernor>false</RequestedByGovernor>
+    <RequestedByBudgetCommittee>false</RequestedByBudgetCommittee>
+    <RequestedByDepartment>false</RequestedByDepartment>
+    <RequestedByOther>false</RequestedByOther>
+    <ShortDescription>Reading and writing literacy</ShortDescription>
+    <IntroducedDate>2026-02-03T00:00:00</IntroducedDate>
+    <CurrentStatus>
+      <BillId>SHB 1295</BillId>
+      <ActionDate>0001-01-01T00:00:00</ActionDate>
+      <AmendedByOppositeBody>false</AmendedByOppositeBody>
+      <PartialVeto>false</PartialVeto>
+      <Veto>false</Veto>
+      <AmendmentsExist>false</AmendmentsExist>
+      <Status>H subst for</Status>
+    </CurrentStatus>
+    <Sponsor>ED(Pollet)</Sponsor>
+    <PrimeSponsorID>16596</PrimeSponsorID>
+    <LongDescription>Using evidence-based instructional practices in reading and writing literacy for public elementary students.</LongDescription>
+    <LegalTitle>AN ACT Relating to using evidence-based instructional practices in reading and writing literacy for public elementary students;</LegalTitle>
+    <Companions />
+  </Legislation>
+</ArrayOfLegislation>

@@ -1,0 +1,673 @@
+HOUSE BILL NO. 2
+"An Act establishing the driving while under the influence diversion program for
+eligible persons charged with driving while under the influence or refusal to submit to a
+chemical test; relating to judgment for restitution; relating to suspended imposition of
+sentence; relating to records kept by the Department of Administration; relating to
+operating a vehicle, aircraft, or watercraft while under the influence of an alcoholic
+beverage, inhalant, or controlled substance; relating to refusal to submit to a chemical
+test; amending Rule 9, Alaska Rules of Administration, and Rule 39, Alaska Rules of
+Criminal Procedure; and providing for an effective date."
+BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF ALASKA:
+* Section 1. AS 04.16.160(a) is amended to read:
+(a) Except as otherwise provided by law, a person who is 21 years of age or
+older may not purchase alcoholic beverages if the person has been ordered to refrain
+from consuming alcoholic beverages under AS 12.55.015(a)(13) or as part of a
+sentence for conviction of a crime under AS 28.35.030, 28.35.032, or a similar
+municipal ordinance, as part of the driving while under the influence diversion
+program under AS 28.35.043, as a condition of probation or parole from a conviction
+under AS 28.35.030, 28.35.032, or a similar municipal ordinance, or as a condition of
+probation or parole for any other crime. The restriction on purchasing alcoholic
+beverages applies during the period that the person is required to refrain from
+consuming alcoholic beverages under the sentence or condition of probation or parole.
+* Sec. 2. AS 09.38.500(8) is amended to read:
+(8) "judgment of restitution"
+(A) includes restitution ordered
+(i) under AS 47.12.120 that is considered as a civil
+judgment enforceable by execution under AS 47.12.170; [AND]
+(ii) as part of a sentence under AS 12.55.025(f) that is
+considered as a judgment for money entered in a civil action; and
+(iii) as part of the diversion agreement under
+AS 28.35.043;
+(B) does not include a judgment for
+(i) civil damages for torts under state law; or
+(ii) restitution as a result of a violation of state law that
+is not a felony or misdemeanor;
+* Sec. 3. AS 12.55.039(b) is amended to read:
+(b) A court may not fail to impose the surcharge required under this section.
+The surcharge may not be waived, deferred, or suspended, unless the defendant is a
+participant in the driving while under the influence diversion program under
+AS 28.35.043. A court may allow a defendant who is unable to pay the surcharge
+required to be imposed under this section to perform community work under
+AS 12.55.055(c) in lieu of the surcharge.
+* Sec. 4. AS 12.55.078(a) is amended to read:
+(a) Except as provided in AS 28.35.043 or (f) of this section, if a person is
+found guilty or pleads guilty to a crime, the court may, with the consent of the
+defendant and the prosecution and without imposing or entering a judgment of guilt,
+defer further proceedings and place the person on probation. The period of probation
+may not exceed the applicable terms set out in AS 12.55.090(c). The court may not
+impose a sentence of imprisonment under this subsection.
+* Sec. 5. AS 12.55.155(d) is amended to read:
+(d) The following factors shall be considered by the sentencing court if proven
+in accordance with this section, and may allow imposition of a sentence below the
+presumptive range set out in AS 12.55.125:
+(1) the offense was principally accomplished by another person, and
+the defendant manifested extreme caution or sincere concern for the safety or well-
+being of the victim;
+(2) the defendant, although an accomplice, played only a minor role in
+the commission of the offense;
+(3) the defendant committed the offense under some degree of duress,
+coercion, threat, or compulsion insufficient to constitute a complete defense, but that
+significantly affected the defendant's conduct;
+(4) the conduct of a youthful defendant was substantially influenced by
+another person more mature than the defendant;
+(5) the conduct of an aged defendant was substantially a product of
+physical or mental infirmities resulting from the defendant's age;
+(6) in a conviction for assault under AS 11.41.200 - 11.41.220, the
+defendant acted with serious provocation from the victim;
+(7) except in the case of a crime defined by AS 11.41.410 - 11.41.470,
+the victim provoked the crime to a significant degree;
+(8) before the defendant knew that the criminal conduct had been
+discovered, the defendant fully compensated or made a good faith effort to fully
+compensate the victim of the defendant's criminal conduct for any damage or injury
+sustained;
+(9) the conduct constituting the offense was among the least serious
+conduct included in the definition of the offense;
+(10) the defendant was motivated to commit the offense solely by an
+overwhelming compulsion to provide for emergency necessities for the defendant's
+immediate family;
+(11) after commission of the offense for which the defendant is being
+sentenced, the defendant assisted authorities to detect, apprehend, or prosecute other
+persons who committed an offense;
+(12) the facts surrounding the commission of the offense and any
+previous offenses by the defendant establish that the harm caused by the defendant's
+conduct is consistently minor and inconsistent with the imposition of a substantial
+period of imprisonment;
+(13) the defendant is convicted of an offense specified in AS 11.71 and
+the offense involved small quantities of a controlled substance;
+(14) the defendant is convicted of an offense specified in AS 11.71 and
+the offense involved the distribution of a controlled substance, other than a schedule
+IA controlled substance, to a personal acquaintance who is 19 years of age or older for
+no profit;
+(15) the defendant is convicted of an offense specified in AS 11.71 and
+the offense involved the possession of a small amount of a controlled substance for
+personal use in the defendant's home;
+(16) in a conviction for assault or attempted assault or for homicide or
+attempted homicide, the defendant acted in response to domestic violence perpetrated
+by the victim against the defendant and the domestic violence consisted of aggravated
+or repeated instances of assaultive behavior;
+(17) except in the case of an offense defined by AS 11.41 or
+AS 11.46.400, the defendant has been convicted of a class B or C felony, and, at the
+time of sentencing, has successfully completed a court-ordered treatment program as
+defined in AS 28.35.028 that was begun after the offense was committed;
+(18) except in the case of an offense defined under AS 11.41 or
+AS 11.46.400 or a defendant who has previously been convicted of a felony, the
+defendant committed the offense while suffering from a mental disease or defect as
+defined in AS 12.47.130 that was insufficient to constitute a complete defense but that
+significantly affected the defendant's conduct;
+(19) the defendant is convicted of an offense under AS 11.71, and the
+defendant sought medical assistance for another person who was experiencing a drug
+overdose contemporaneously with the commission of the offense;
+(20) except in the case of an offense defined under AS 11.41 or
+AS 11.46.400, the defendant committed the offense while suffering from a condition
+diagnosed
+(A) as a fetal alcohol spectrum disorder, the fetal alcohol
+spectrum disorder substantially impaired the defendant's judgment, behavior,
+capacity to recognize reality, or ability to cope with the ordinary demands of
+life, and the fetal alcohol spectrum disorder, though insufficient to constitute a
+complete defense, significantly affected the defendant's conduct; in this
+subparagraph, "fetal alcohol spectrum disorder" means a condition of impaired
+brain function in the range of permanent birth defects caused by maternal
+consumption of alcohol during pregnancy; or
+(B) as combat-related post-traumatic stress disorder or combat-
+related traumatic brain injury, the combat-related post-traumatic stress disorder
+or combat-related traumatic brain injury substantially impaired the defendant's
+judgment, behavior, capacity to recognize reality, or ability to cope with the
+ordinary demands of life, and the combat-related post-traumatic stress disorder
+or combat-related traumatic brain injury, though insufficient to constitute a
+complete defense, significantly affected the defendant's conduct; in this
+subparagraph, "combat-related post-traumatic stress disorder or combat-related
+traumatic brain injury" means post-traumatic stress disorder or traumatic brain
+injury resulting from combat with an enemy of the United States in the line of
+duty while on active duty as a member of the armed forces of the United
+States; nothing in this subparagraph is intended to limit the application of (18)
+of this subsection;
+(21) the defendant
+(A) [,] as a condition of release ordered by the court,
+successfully completed an alcohol and substance abuse monitoring program
+established under AS 47.38.020;
+(B) successfully completed the driving while under the
+influence diversion program under AS 28.35.043.
+* Sec. 6. AS 12.61.010(a) is amended to read:
+(a) Victims of crimes have the following rights:
+(1) the right to be present during any proceeding in
+(A) the prosecution and sentencing of a defendant if the
+defendant has the right to be present, including being present during testimony
+even if the victim is likely to be called as a witness;
+(B) the adjudication of a minor as provided under
+AS 47.12.110;
+(2) the right to be notified by the appropriate law enforcement agency
+or the prosecuting attorney of any request for a continuance that may substantially
+delay the prosecution and of the date of trial, sentencing, including a proceeding
+before a three-judge panel under AS 12.55.175, an appeal, and any hearing in which
+the defendant's release from custody is considered;
+(3) the right to be notified that a sentencing hearing or a court
+proceeding to which the victim has been subpoenaed will not occur as scheduled;
+(4) the right to receive protection from harm and threats of harm
+arising out of cooperation with law enforcement and prosecution efforts and to be
+provided with information as to the protection available;
+(5) the right to be notified of the procedure to be followed to apply for
+and receive any compensation under AS 18.67;
+(6) at the request of the prosecution or a law enforcement agency, the
+right to cooperate with the criminal justice process without loss of pay and other
+employee benefits except as authorized by AS 12.61.017 and without interference in
+any form by the employer of the victim of crime;
+(7) the right to obtain access to immediate medical assistance and not
+to be detained for an unreasonable length of time by a law enforcement agency before
+having medical assistance administered; however, an employee of the law
+enforcement agency may, if necessary, accompany the person to a medical facility to
+question the person about the criminal incident if the questioning does not hinder the
+administration of medical assistance;
+(8) the right to make a written or oral statement for use in preparation
+of the presentence report of a felony defendant;
+(9) the right to appear personally at the defendant's sentencing hearing
+to present a written statement and to give sworn testimony or an unsworn oral
+presentation;
+(10) the right to be informed by the prosecuting attorney, at any time
+after the defendant's conviction, about the complete record of the defendant's
+convictions;
+(11) the right to notice under AS 12.47.095 concerning the status of the
+defendant found not guilty by reason of insanity;
+(12) the right to notice under AS 33.16.087 of a hearing concerning
+special medical parole of the defendant;
+(13) the right to notice under AS 33.16.120 of a hearing to consider or
+review discretionary parole of the defendant;
+(14) the right to notice under AS 33.30.013 of the release or escape of
+the defendant; [AND]
+(15) the right to be notified orally and in writing of and receive
+information about the office of victims' rights from the law enforcement officer
+initially investigating the crime and from the prosecuting attorney assigned to the
+offense; at a minimum, the information provided must include the address, telephone
+number, and Internet address of the office of victims' rights; this paragraph
+(A) applies only to victims of felonies and to victims of class A
+misdemeanors if the class A misdemeanor is a crime involving domestic
+violence or a crime against a person under AS 11.41; if the victim is an
+unemancipated minor, the law enforcement officer and the prosecuting
+attorney shall also provide the notice required by this paragraph to the parent
+or guardian of the minor;
+(B) is satisfied if, at the time of initial contact with the crime
+victim, the investigating officer and prosecuting attorney each give each crime
+victim a brochure or other written material prepared by the office of victims'
+rights and provided to law enforcement agencies for that purpose; and
+(16) the right to notice under AS 28.35.043 of a hearing on a
+petition for diversion agreement and the right to make a written or oral
+statement on the petition.
+* Sec. 7. AS 18.85.100(a) is amended to read:
+(a) An indigent person who is under formal charge of having committed a
+serious crime and the crime has been the subject of an initial appearance or subsequent
+proceeding, or is being detained under a conviction of a serious crime, or is on
+probation or parole, or is entitled to representation under the Supreme Court
+Delinquency or Child in Need of Aid Rules, as a participant in the driving while
+under the influence diversion program under AS 28.35.043, or at a review hearing
+under AS 47.12.105(d), or is isolated, quarantined, or required to be tested under an
+order issued under AS 18.15.355 - 18.15.395, or is a respondent in a proceeding under
+AS 47.30, is entitled
+(1) to be represented, in connection with the crime or proceeding, by
+an attorney to the same extent as a person retaining an attorney is entitled; and
+(2) to be provided with the necessary services and facilities of this
+representation, including investigation and other preparation.
+* Sec. 8. AS 28.15.151(a) is amended to read:
+(a) The department shall maintain a file of
+(1) every driver's license application, license or permit, and duplicate
+driver's license issued by it;
+(2) every license that has been suspended, revoked, canceled, limited,
+restricted, or denied, and the reasons for those actions;
+(3) all accident reports required to be forwarded to the department
+under this title; [AND]
+(4) every disqualification of an individual from operating a
+commercial motor vehicle; and
+(5) every diversion agreement entered into by an individual under
+AS 28.35.043.
+* Sec. 9. AS 28.35.030(b) is amended to read:
+(b) Except as provided under (n) of this section, driving while under the
+influence of an alcoholic beverage, inhalant, or controlled substance is a class A
+misdemeanor. Upon conviction,
+(1) the court shall impose a minimum sentence of imprisonment of
+(A) not less than 72 consecutive hours, require the person to
+use an ignition interlock device after the person regains the privilege, including
+any limited privilege, to operate a motor vehicle for a minimum of six months,
+and impose a fine of not less than $1,500 if the person has not been previously
+convicted and the person did not complete the driving while under the
+influence diversion program under AS 28.35.043;
+(B) not less than 20 days, require the person to use an ignition
+interlock device after the person regains the privilege, including any limited
+privilege, to operate a motor vehicle for a minimum of 12 months, and impose
+a fine of not less than $3,000 if the person has been previously convicted once;
+(C) not less than 60 days, require the person to use an ignition
+interlock device after the person regains the privilege, including any limited
+privilege, to operate a motor vehicle for a minimum of 18 months, and impose
+a fine of not less than $4,000 if the person has been previously convicted twice
+and is not subject to punishment under (n) of this section;
+(D) not less than 120 days, require the person to use an ignition
+interlock device after the person regains the privilege, including any limited
+privilege, to operate a motor vehicle for a minimum of 24 months, and impose
+a fine of not less than $5,000 if the person has been previously convicted three
+times and is not subject to punishment under (n) of this section;
+(E) not less than 240 days, require the person to use an ignition
+interlock device after the person regains the privilege, including any limited
+privilege, to operate a motor vehicle for a minimum of 30 months, and impose
+a fine of not less than $6,000 if the person has been previously convicted four
+times and is not subject to punishment under (n) of this section;
+(F) not less than 360 days, require the person to use an ignition
+interlock device after the person regains the privilege, including any limited
+privilege, to operate a motor vehicle for a minimum of 36 months, and impose
+a fine of not less than $7,000 if the person has been previously convicted more
+than four times and is not subject to punishment under (n) of this section;
+(2) the court may not
+(A) suspend execution of sentence or grant probation except on
+condition that the person
+(i) serve the minimum imprisonment under (1) of this
+subsection;
+(ii) pay the minimum fine required under (1) of this
+subsection;
+(B) suspend imposition of sentence; or
+(C) suspend the requirement for an ignition interlock device for
+a violation of (a)(1) of this section involving an alcoholic beverage or
+intoxicating liquor, singly or in combination, or a violation of (a)(2) of this
+section;
+(3) the court shall revoke the person's driver's license, privilege to
+drive, or privilege to obtain a license under AS 28.15.181, and may order that the
+motor vehicle, aircraft, or watercraft that was used in commission of the offense be
+forfeited under AS 28.35.036; and
+(4) the court may order that the person, while incarcerated or as a
+condition of probation or parole, take a drug or combination of drugs intended to
+prevent the consumption of an alcoholic beverage; a condition of probation or parole
+imposed under this paragraph is in addition to any other condition authorized under
+another provision of law.
+* Sec. 10. AS 28.35.032(g) is amended to read:
+(g) Upon conviction under this section,
+(1) the court shall impose a minimum sentence of imprisonment of
+(A) not less than 72 consecutive hours, require the person to
+use an ignition interlock device after the person regains the privilege to operate
+a motor vehicle for a minimum of six months, and impose a fine of not less
+than $1,500 if the person has not been previously convicted and the person
+did not complete the driving while under the influence diversion program
+under AS 28.35.043;
+(B) not less than 20 days, require the person to use an ignition
+interlock device after the person regains the privilege to operate a motor
+vehicle for a minimum of 12 months, and impose a fine of not less than $3,000
+if the person has been previously convicted once;
+(C) not less than 60 days, require the person to use an ignition
+interlock device after the person regains the privilege to operate a motor
+vehicle for a minimum of 18 months, and impose a fine of not less than $4,000
+if the person has been previously convicted twice and is not subject to
+punishment under (p) of this section;
+(D) not less than 120 days, require the person to use an ignition
+interlock device after the person regains the privilege to operate a motor
+vehicle for a minimum of 24 months, and impose a fine of not less than $5,000
+if the person has been previously convicted three times and is not subject to
+punishment under (p) of this section;
+(E) not less than 240 days, require the person to use an ignition
+interlock device after the person regains the privilege to operate a motor
+vehicle for a minimum of 30 months, and impose a fine of not less than $6,000
+if the person has been previously convicted four times and is not subject to
+punishment under (p) of this section;
+(F) not less than 360 days, require the person to use an ignition
+interlock device after the person regains the privilege to operate a motor
+vehicle for a minimum of 36 months, and impose a fine of not less than $7,000
+if the person has been previously convicted more than four times and is not
+subject to punishment under (p) of this section;
+(2) the court may not
+(A) suspend execution of the sentence required by (1) of this
+subsection or grant probation, except on condition that the person
+(i) serve the minimum imprisonment under (1) of this
+subsection;
+(ii) pay the minimum fine required under (1) of this
+subsection;
+(B) suspend imposition of sentence, except for a person who
+is a participant in the driving while under the influence diversion program
+under AS 28.35.043; or
+(C) suspend the requirement for an ignition interlock device;
+(3) the court shall revoke the person's driver's license, privilege to
+drive, or privilege to obtain a license under AS 28.15.181, and may order that the
+motor vehicle, aircraft, or watercraft that was used in commission of the offense be
+forfeited under AS 28.35.036;
+(4) the court may order that the person, while incarcerated or as a
+condition of probation or parole, take a drug or combination of drugs intended to
+prevent the consumption of an alcoholic beverage; a condition of probation or parole
+imposed under this paragraph is in addition to any other condition authorized under
+another provision of law; and
+(5) the sentence imposed by the court under this subsection shall run
+consecutively with any other sentence of imprisonment imposed on the person.
+* Sec. 11. AS 28.35 is amended by adding new sections to read:
+Sec. 28.35.043. Driving while under the influence diversion program. (a)
+The driving while under the influence diversion program is established in the Alaska
+Court System.
+(b) At the initial court appearance or arraignment of a person for an offense
+under AS 28.35.030 or 28.35.032, the court shall inform a defendant charged under
+AS 28.35.030 or 28.35.032 that the defendant may be eligible for participation in the
+driving while under the influence diversion program. A defendant is eligible if the
+defendant
+(1) has never been convicted under AS 28.35.030, 28.35.032, or a
+similar law in another jurisdiction; for purposes of this paragraph, a prior conviction
+does not include a violation under AS 04.16.050 or a similar law in another
+jurisdiction;
+(2) does not have a pending charge under AS 28.35.030, 28.35.032, or
+a similar law in another jurisdiction;
+(3) was not charged with any other criminal charges in the present
+offense and the present offense did not involve an accident resulting in death or in
+physical injury to any person other than the defendant;
+(4) does not have a pending charge under AS 11.41.100 - 11.41.140 or
+AS 11.41.200 - 11.41.230, or a similar law in another jurisdiction, that resulted from
+the defendant's operation of a motor vehicle;
+(5) at the time of the commission of the present offense, was not
+participating in the driving while under the influence diversion program under this
+section or in a similar program in another jurisdiction;
+(6) has not, within 15 years before the date of the commission of the
+present offense, participated in the driving while under the influence diversion
+program in this state or a similar program in another jurisdiction;
+(7) did not hold a commercial driver's license on the date of the
+commission of the present offense;
+(8) was not operating a commercial motor vehicle at the time of the
+commission of the present offense.
+(c) A defendant who is eligible for the driving while under the influence
+diversion program shall file a petition and a filing fee in the amount of $490 with the
+court to request admittance to the diversion program. The petition shall be filed within
+30 days after the date of the defendant's first appearance before a judicial officer,
+unless a later filing date is allowed by the court for good cause. For purposes of this
+subsection, an objection to the complaint, a motion to suppress, or a motion for an
+omnibus hearing do not constitute good cause. A petition may not be filed after entry
+of a guilty plea or a no contest plea or after the commencement of a trial on the charge.
+(d) Notwithstanding (c) of this section, a petition may be filed up to 14 days
+after the date the prosecuting attorney sends laboratory test results of the defendant's
+urine or blood sample analysis to the defendant's attorney, or to the defendant if the
+defendant is unrepresented, if
+(1) the charging document alleges the defendant was driving under the
+influence of an alcoholic beverage, inhalant, or controlled substance;
+(2) the defendant has not received notice of what the defendant's blood
+alcohol content was at the time the conduct occurred or if at the time the conduct
+occurred the defendant had less than 0.08 percent by weight of alcohol in the blood;
+and
+(3) a police officer obtained a urine or blood sample from the
+defendant.
+(e) A petition for admittance into the driving while under the influence
+diversion program shall be made using a form prescribed by the Alaska Court System
+and made available to a defendant at the initial court appearance or arraignment and
+include
+(1) a plea of guilty or no contest to the charge of
+(A) driving while under the influence of an alcoholic beverage,
+inhalant, or controlled substance under AS 28.35.030, signed by the defendant;
+or
+(B) refusal to submit to a chemical test under AS 28.35.032,
+signed by the defendant;
+(2) a sworn statement by the defendant that the defendant is eligible to
+enter into the driving while under the influence diversion program;
+(3) an agreement by the defendant to complete a screening interview to
+determine the possible existence and degree of an alcohol or substance abuse problem
+at an agency or organization designated by the court;
+(4) an agreement by the defendant to complete, at the defendant's
+expense, the program of treatment indicated necessary by the screening interview
+under (3) of this subsection or if, following two negative screening reports of an
+alcohol or substance abuse problem, ordered by the court;
+(5) an agreement by the defendant not to use alcoholic beverages,
+inhalants, or controlled substances during the driving while under the influence
+diversion program; this agreement does not preclude
+(A) the consumption of sacramental wine given or provided as
+part of a religious rite or service;
+(B) the defendant's use of a prescription drug prescribed for the
+defendant if the defendant uses the prescribed drug as directed;
+(C) the defendant's use of a nonprescription drug used as
+directed on the nonprescription drug's label;
+(6) a notice to the defendant that, if the court receives notice during the
+course of the diversion program that the defendant committed an offense under
+AS 28.35.029, 28.35.030, or 28.35.032, the defendant will be in violation of the
+diversion agreement;
+(7) an agreement by the defendant to keep the court advised of the
+defendant's current mailing address during the course of the diversion program;
+(8) an acknowledgment by the defendant that failure to complete the
+diversion program will result in subsequent action upon the charge, or may result in
+the filing of other charges based on the same criminal episode, and that by
+participation in the diversion program, the defendant has not been placed in jeopardy
+for the same offense until completion of the program and dismissal of the charge with
+prejudice;
+(9) an agreement by the defendant to pay court-appointed attorney fees
+as determined by the court before the completion of the diversion program; and
+(10) an agreement by the defendant to pay restitution if ordered by the
+court, during the diversion period on a schedule determined by the court.
+(f) The court may allow installment payments for the filing fee for a petition
+under (c) of this section or may waive all or part of the filing fee or court-appointed
+attorney fees if a defendant is indigent.
+(g) The prosecuting attorney may, within 15 days after the date of service, file
+a written objection to the petition and a request for a hearing.
+(h) If the commission of the offense resulted in damage to the property of a
+person other than the defendant, the victim of the property damage has a right to be
+present and heard at any hearing on a petition for diversion.
+(i) After the time requested for a hearing has expired or after a hearing
+requested under (g) of this section has occurred, the court shall determine whether to
+grant or deny a petition for admittance into the driving while under the influence
+diversion program under this section. In making a determination under this section, the
+court
+(1) shall consider whether a diversion agreement will benefit the
+defendant and the community;
+(2) may take into consideration whether
+(A) there was an early recognition by the defendant during any
+previous court proceedings that a course of diagnosis and treatment of problem
+drinking, alcoholism, or substance abuse would be beneficial;
+(B) there is reasonable probability that the defendant will
+cooperate with the diagnostic assessment and treatment agencies;
+(C) the defendant will observe the restrictions contained in the
+diversion agreement;
+(D) the offense was committed in a motor vehicle and there
+was a passenger in the motor vehicle who was under 18 years of age and at
+least three years younger than the defendant;
+(3) shall deny the petition if
+(A) after the date the defendant filed the petition, the defendant
+was charged or convicted under AS 28.35.030, 28.35.032, or a similar law in
+another jurisdiction for a different criminal episode;
+(B) the defendant failed to appear at an arraignment on the
+present offense without good cause;
+(C) after the date the defendant filed the petition, the defendant
+entered into the driving while under the influence diversion program or any
+similar court-ordered alcohol or drug rehabilitation program, other than a
+program entered into as a result of the charge for the present offense, in this
+state or in another jurisdiction;
+(D) after the date the defendant filed the petition, the defendant
+was charged with or convicted of an offense under AS 11.41.100 - 11.41.230
+that resulted from the operation of a motor vehicle in this state or in another
+jurisdiction;
+(E) the defendant has been convicted of a prior offense under
+AS 28.35.030 or 28.35.032;
+(4) may not deny the petition because the defendant is a member of the
+military and has been called or might be called to active duty and the military service
+will impair the defendant's ability to complete the diversion program;
+(5) may not deny the petition because the defendant has sought out or
+entered into a treatment program that is not court-ordered, before the court issues a
+decision on the petition, or because the defendant has participated in court-ordered
+treatment in another case.
+(j) If a court grants a petition for admittance into the driving while under the
+influence diversion program, the court shall accept the guilty plea or no contest plea
+filed as part of the petition under (e) of this section, but shall withhold entry of a
+judgment of conviction. The court shall sign the petition and indicate the date the
+diversion period begins and ends and the date on which the driving while under the
+influence offense occurred. A diversion agreement shall be for a period of one year
+after the date the court grants the petition. During the diversion period, the court shall
+stay further criminal offense proceedings pending completion of the diversion
+agreement or termination of the diversion agreement. If the defendant has not already
+been processed by the Department of Corrections or a municipal correctional facility
+on the charge of driving while under the influence of an alcoholic beverage, inhalant,
+or controlled substance under AS 28.35.030 or refusal to submit to a chemical test
+under AS 28.35.032, the court shall require the defendant to submit to processing.
+(k) The signed and dated petition is the diversion agreement between the
+defendant and the court. The court shall make the diversion agreement part of the
+record of the case. The court shall notify the Department of Administration of the
+diversion agreement within 48 hours after granting the petition.
+(l) If the court denies a petition submitted under (e) of this section, the court
+shall proceed with the criminal case on the charges brought against the defendant. The
+guilty plea or no contest plea filed as part of the petition for admittance into the
+driving while under the influence diversion program under (e) of this section may not
+be used in the offense proceeding. A statement by the defendant about the offense
+made during the course of screening or a treatment program to a person employed by
+the treatment program may not be offered or received as evidence in any criminal or
+civil action or proceeding arising out of the conduct on which the charge of driving
+while under the influence of an alcoholic beverage, inhalant, or controlled substance
+under AS 28.35.030, or the charge of refusal to submit to a chemical test under
+AS 28.35.032, is based.
+(m) The court may allow a defendant who is an active duty member of the
+military to participate in a comparable treatment program conducted by or authorized
+by a government entity in another jurisdiction to satisfy a treatment program
+requirement as part of the defendant's diversion agreement.
+(n) If a victim impact program exists in the community in which the defendant
+resides, a court may order the defendant to attend a victim impact treatment session as
+part of the defendant's diversion agreement. If the court orders attendance under this
+subsection, the court may require the defendant to pay a fee of not less than $5 and not
+more than $50 to the victim impact program to offset the cost of the defendant's
+participation.
+(o) A defendant may file a motion for an extension of the diversion period
+within 30 days before the end of the diversion period or, if the defendant is an active
+duty member of the military, at any time before the end of the diversion period.
+(p) The court may grant a motion for extension of the driving while under the
+influence diversion program if the court finds the defendant made a good faith effort
+to complete the conditions of the diversion agreement and the defendant is able to
+complete the conditions of the diversion agreement within the requested extended
+diversion period. Only one extension may be granted for not more than 180 days from
+the date the original diversion period ended, unless the defendant is an active duty
+member of the military or is a member of the military that has received active duty
+orders and the defendant demonstrates the military service will impair the defendant's
+ability to complete the conditions of the diversion agreement and no comparable
+treatment program is available.
+(q) If the court grants a motion for extension, the defendant shall fully comply
+with the conditions of the diversion agreement within the extended diversion period. If
+the court finds the defendant failed to comply with the diversion agreement within the
+extended diversion period, the court shall enter a guilty plea or no contest plea filed as
+part of the petition under (e) of this section, shall enter a judgment of conviction, and
+shall sentence the defendant.
+(r) If the court denies a motion for extension, the court shall enter the guilty
+plea or no contest plea included in the petition under (e) of this section, shall enter a
+judgment of conviction, and shall sentence the defendant.
+(s) At any time before the completion of a defendant's diversion period and
+dismissal with prejudice, the court may, on its own motion or on the motion of the
+prosecuting attorney, issue an order requiring the defendant to appear and show cause
+as to why the court should not terminate the diversion agreement. The order to show
+cause must
+(1) state the reasons for the proposed termination;
+(2) specify the amount of any fees owed and, if the amount owed is
+$500 or less, inform the defendant that the court may dismiss with prejudice the
+charge of driving while under the influence if the person has complied with and
+performed all of the conditions of the diversion agreement and pays the remaining
+amount before or on the date of the hearing; and
+(3) set an appearance date.
+(t) At an order to show cause hearing, the court
+(1) shall terminate the diversion agreement and
+(A) enter the guilty plea or no contest plea that was filed as part
+of the petition under (e) of this section if
+(i) the defendant fails to appear at a hearing on the order
+to show cause;
+(ii) the court finds by a preponderance of the evidence
+that the defendant no longer qualifies for diversion under the conditions
+described in (b) of this section; or
+(iii) the court finds by a preponderance of the evidence
+that the defendant failed to fulfill the terms of the diversion agreement;
+(B) dismiss the charge with prejudice if the defendant has
+complied with and performed all of the conditions of the defendant's diversion
+agreement, except that the defendant owes $500 or less of the fees required,
+and the defendant pays the balance of any fees owed before the hearing;
+(2) may not terminate a diversion agreement for failure to pay
+restitution if the defendant has otherwise complied with and performed all of the
+conditions of the diversion agreement.
+(u) If the court terminates the diversion agreement, the court may take into
+account any time toward partial fulfillment of the diversion agreement by the
+defendant at sentencing.
+(v) After the conclusion of the defendant's diversion period, a defendant who
+has complied with and satisfied the conditions of the diversion agreement may apply
+by motion to the court for an order dismissing the charge with prejudice.
+(w) If a defendant does not file a motion for dismissal within six months after
+the conclusion of the defendant's diversion period, the court may enter an order
+dismissing the charge with prejudice if the court finds that the defendant fully
+complied with and performed the conditions of the diversion agreement. Before a
+court enters an order dismissing the charge with prejudice, the court shall enter a
+judgment for any remaining amount of restitution owed by the defendant.
+(x) If a defendant is an active duty member of the military or is a member of
+the military, the court shall allow the defendant's appearance by telephone or by other
+means, if the defendant's military service authorizes the appearance. If the defendant's
+military service prohibits the defendant's appearance by telephone or other means and
+prohibits the defendant from aiding and assisting the attorney who would appear on
+the defendant's behalf, the court shall stay a termination proceeding.
+(y) Except as prohibited by federal law or regulation, every provider of a
+screening interview and subsequent treatment programs to which persons are ordered
+under this section shall supply the judge, prosecutor, defendant, and an agency
+involved in the defendant's treatment with information and reports concerning the
+defendant's past and present assessment, treatment, and progress. Information
+compiled under this subsection is confidential and may only be used in connection
+with court proceedings involving the defendant's treatment, including use by a court in
+sentencing a person convicted under this section, or by an officer of the court in
+preparing a presentence report for the use of the court in sentencing a person convicted
+under this section. Monitoring of a defendant's progress under a diversion agreement
+shall be the responsibility of the agency or organization that conducted the screening
+interview. The agency or organization shall make a report to the court stating the
+defendant's successful completion or failure to complete all or any part of the
+treatment program specified by the screening interview. The form of the report shall
+be determined by agreement between the court and the agency or organization
+performing the screening interview. The court shall make the report of the agency or
+organization performing the screening interview that is required by this subsection a
+part of the record of the case.
+Sec. 28.35.099. Definitions. In AS 28.35.029 - 28.35.099,
+(1) "alcohol safety action program" means a program for alcohol and
+substance abuse screening, referral, and monitoring developed and implemented or
+approved by the Department of Health under AS 47.37;
+(2) "controlled substance" has the meaning given in AS 28.33.190;
+(3) "military" means the armed forces of the United States, the United
+States Coast Guard, or the Alaska National Guard.
+* Sec. 12. AS 43.23.140(b) is amended to read:
+(b) An exemption is not available under this section for permanent fund
+dividends taken to satisfy
+(1) child support obligations required by court order or decision of the
+child support services agency under AS 25.27.140 - 25.27.220;
+(2) court ordered restitution under AS 12.55.045 - 12.55.051,
+12.55.100, AS 28.35.043, or AS 47.12.120(b)(4);
+(3) claims on defaulted education loans under AS 43.23.160;
+(4) court ordered fines;
+(5) writs of execution under AS 09.35 of a judgment that is entered
+(A) against a minor in a civil action to recover damages and
+court costs;
+(B) under AS 09.65.255 against the parent, parents, or legal
+guardian of an unemancipated minor;
+(6) a debt owed by an eligible individual to an agency of the state,
+including the University of Alaska, unless the debt is contested and an appeal is
+pending, or the time limit for filing an appeal has not expired;
+(7) a debt owed to a person for a program for the rehabilitation of
+perpetrators of domestic violence required under AS 12.55.101, AS 18.66.100(c)(15),
+AS 25.20.061(3), or AS 33.16.150(f)(2);
+(8) a judgment for unpaid rent or damage owed to a landlord by an
+eligible individual that was a tenant of the landlord; in this paragraph, "tenant" has the
+meaning given in AS 34.03.360;
+(9) court-ordered forfeiture of an appearance or performance bond
+under AS 12.30.075.
+* Sec. 13. AS 47.37.210(a) is amended to read:
+(a) Except as required by AS 28.35.030(d) or 28.35.043(z), the registration
+and other records of treatment facilities shall remain confidential and are privileged to
+the patient.
+* Sec. 14. AS 28.35.039 is repealed.
+* Sec. 15. The uncodified law of the State of Alaska is amended by adding a new section to
+read:
+INDIRECT COURT RULE AMENDMENT. (a) AS 18.85.100(a), as amended by sec.
+7 of this Act, has the effect of changing Rule 39, Alaska Rules of Criminal Procedure, by
+authorizing court-appointed counsel to a defendant who is participating in the driving while
+under the influence diversion program under AS 28.35.043, enacted by sec. 11 of this Act.
+(b) AS 28.35.043(c), enacted by sec. 11 of this Act, has the effect of changing Rule 9,
+Alaska Rules of Administration, by setting a filing fee amount for participation in the driving
+while under the influence diversion program.
+* Sec. 16. The uncodified law of the State of Alaska is amended by adding a new section to
+read:
+TRANSITION: REGULATIONS. The Department of Administration may adopt
+regulations necessary to implement the changes made by this Act. The regulations take effect
+under AS 44.62 (Administrative Procedure Act), but not before the effective date of the law
+implemented by the regulation.
+* Sec. 17. The uncodified law of the State of Alaska is amended by adding a new section to
+read:
+CONDITIONAL EFFECT. (a) AS 18.85.100(a), as amended by sec. 7 of this Act,
+takes effect only if sec. 15(a) of this Act receives the two-thirds majority vote of each house
+required by art. IV, sec. 15, Constitution of the State of Alaska.
+(b) AS 28.35.043(c), enacted by sec. 11 of this Act, takes effect only if sec. 15(b) of
+this Act receives the two-thirds majority vote of each house required by art. IV, sec. 15,
+Constitution of the State of Alaska.
+* Sec. 18. Section 16 of this Act takes effect immediately under AS 01.10.070(c).
+* Sec. 19. Except as provided in sec. 18 of this Act, this Act takes effect July 1, 2025.

@@ -1,0 +1,37 @@
+{
+  "10400HB1016.htm": {
+    "fetched_at": "2026-11-29T06:12:41+00:00",
+    "media_type": "text/html",
+    "sha256": "74d5c6d170ac913afd9ed4d0c938704880c138c4d655cfcc13853a2d1166363c",
+    "url": "https://ftp.ilga.gov/Legislation/104/HB/10400HB1016.htm",
+    "user_agent": "Kestrel/0.0.0 (+https://github.com/lightningbolts/kestrel)"
+  },
+  "10400HB1016.pdf": {
+    "fetched_at": "2026-11-29T06:13:12+00:00",
+    "media_type": "application/pdf",
+    "sha256": "925180b43e313a1b6a49cd25fac75ab072dd6de64ca492d406d4dc5c3bd0d314",
+    "url": "https://www.ilga.gov/documents/legislation/104/HB/PDF/10400HB1016.pdf",
+    "user_agent": "Kestrel/0.0.0 (+https://github.com/lightningbolts/kestrel)"
+  },
+  "10400HB1016ham001.htm": {
+    "fetched_at": "2026-11-29T06:12:51+00:00",
+    "media_type": "text/html",
+    "sha256": "065c24f80dd49d13da4811027220ab52a131495f92466310703eb5131eab43b6",
+    "url": "https://ftp.ilga.gov/Legislation/104/HB/10400HB1016ham001.htm",
+    "user_agent": "Kestrel/0.0.0 (+https://github.com/lightningbolts/kestrel)"
+  },
+  "10400HB1016ham001.pdf": {
+    "fetched_at": "2026-11-29T06:13:22+00:00",
+    "media_type": "application/pdf",
+    "sha256": "538cdf17e72f01ca5e978e32c2ca118f9342c365bdf1a78c8e0e46479d856b45",
+    "url": "https://www.ilga.gov/documents/legislation/104/HB/PDF/10400HB1016ham001.pdf",
+    "user_agent": "Kestrel/0.0.0 (+https://github.com/lightningbolts/kestrel)"
+  },
+  "10400HB1026.htm": {
+    "fetched_at": "2026-11-29T06:13:01+00:00",
+    "media_type": "text/html",
+    "sha256": "ae2912df1479fc51f60f9ccbcc2b2c94d0c92b934a3739e6cd4fe611c68ec7eb",
+    "url": "https://ftp.ilga.gov/Legislation/104/HB/10400HB1026.htm",
+    "user_agent": "Kestrel/0.0.0 (+https://github.com/lightningbolts/kestrel)"
+  }
+}

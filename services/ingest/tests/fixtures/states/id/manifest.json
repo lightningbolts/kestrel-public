@@ -1,0 +1,8 @@
+{
+  "000.gz": "https://api-sunshine.voteidaho.gov/api/PublicLobGridsElastic/GetPublicLobbyistElasticData#lobbyists",
+  "001.gz": "https://api-sunshine.voteidaho.gov/api/PublicLobGrids/GetPublicExpenditureData#expenditures",
+  "002.gz": "https://api-sunshine.voteidaho.gov/api/ExportData/GetExportData#bills-2025",
+  "003.gz": "https://api-sunshine.voteidaho.gov/api/ExportData/GetExportData#bills-2026",
+  "004.gz": "https://api-sunshine.voteidaho.gov/api/ExportData/GetExportData#bills-2027",
+  "note": "Cut from the real answers to four employers: totalItems and totalRows are the rows kept, numberOfEmployers is no more than the childRecords kept, and contacts and third parties are replaced."
+}

@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfLegislation xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://WSLWebServices.leg.wa.gov/">
+  <Legislation>
+    <Biennium>2025-26</Biennium>
+    <BillId>HJM 4001</BillId>
+    <BillNumber>4001</BillNumber>
+    <SubstituteVersion>0</SubstituteVersion>
+    <EngrossedVersion>0</EngrossedVersion>
+    <ShortLegislationType>
+      <ShortLegislationType>JM</ShortLegislationType>
+      <LongLegislationType>Joint Memorial</LongLegislationType>
+    </ShortLegislationType>
+    <OriginalAgency>House</OriginalAgency>
+    <Active>false</Active>
+    <StateFiscalNote>false</StateFiscalNote>
+    <LocalFiscalNote>false</LocalFiscalNote>
+    <Appropriations>false</Appropriations>
+    <RequestedByGovernor>false</RequestedByGovernor>
+    <RequestedByBudgetCommittee>false</RequestedByBudgetCommittee>
+    <RequestedByDepartment>false</RequestedByDepartment>
+    <RequestedByOther>false</RequestedByOther>
+    <ShortDescription>Russ Blount memorial bridge</ShortDescription>
+    <Request>H-0274.1</Request>
+    <IntroducedDate>2025-01-16T00:00:00</IntroducedDate>
+    <CurrentStatus>
+      <BillId>HJM 4001</BillId>
+      <HistoryLine>1st substitute bill substituted.</HistoryLine>
+      <ActionDate>2025-03-07T00:00:00</ActionDate>
+      <AmendedByOppositeBody>false</AmendedByOppositeBody>
+      <PartialVeto>false</PartialVeto>
+      <Veto>false</Veto>
+      <AmendmentsExist>false</AmendmentsExist>
+      <Status>H subst for</Status>
+    </CurrentStatus>
+    <Sponsor>(Fey)</Sponsor>
+    <PrimeSponsorID>17241</PrimeSponsorID>
+    <LongDescription>Concerning Russ Blount memorial bridge naming.</LongDescription>
+    <LegalTitle />
+    <Companions />
+  </Legislation>
+  <Legislation>
+    <Biennium>2025-26</Biennium>
+    <BillId>SHJM 4001</BillId>
+    <BillNumber>4001</BillNumber>
+    <SubstituteVersion>1</SubstituteVersion>
+    <EngrossedVersion>0</EngrossedVersion>
+    <ShortLegislationType>
+      <ShortLegislationType>JM</ShortLegislationType>
+      <LongLegislationType>Joint Memorial</LongLegislationType>
+    </ShortLegislationType>
+    <OriginalAgency>House</OriginalAgency>
+    <Active>true</Active>
+    <StateFiscalNote>false</StateFiscalNote>
+    <LocalFiscalNote>false</LocalFiscalNote>
+    <Appropriations>false</Appropriations>
+    <RequestedByGovernor>false</RequestedByGovernor>
+    <RequestedByBudgetCommittee>false</RequestedByBudgetCommittee>
+    <RequestedByDepartment>false</RequestedByDepartment>
+    <RequestedByOther>false</RequestedByOther>
+    <ShortDescription>Russ Blount memorial bridge</ShortDescription>
+    <Request>H-1326.1</Request>
+    <IntroducedDate>2025-01-29T00:00:00</IntroducedDate>
+    <CurrentStatus>
+      <BillId>SHJM 4001</BillId>
+      <HistoryLine>Filed with Secretary of State.</HistoryLine>
+      <ActionDate>2026-03-12T00:00:00</ActionDate>
+      <AmendedByOppositeBody>false</AmendedByOppositeBody>
+      <PartialVeto>false</PartialVeto>
+      <Veto>false</Veto>
+      <AmendmentsExist>false</AmendmentsExist>
+      <Status>H Filed Sec/St</Status>
+    </CurrentStatus>
+    <Sponsor>TR(Fey)</Sponsor>
+    <PrimeSponsorID>17241</PrimeSponsorID>
+    <LongDescription>Concerning Russ Blount memorial bridge naming.</LongDescription>
+    <LegalTitle />
+    <Companions />
+  </Legislation>
+</ArrayOfLegislation>

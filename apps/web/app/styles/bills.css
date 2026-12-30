@@ -1,0 +1,747 @@
+/* The bill list and bill pages: text, versions, history, and the timeline (K-377). */
+/* Bill text: summaries and the version diff. Inserted words underlined, removed words struck
+   through and muted (design spec section 8); never red or blue. */
+.summary { font: var(--text-lede)/1.6 var(--serif); margin: 0 0 4px; }
+/* A cited summary's line reference (K-72): small and muted after each sentence; the cited
+   paragraph is marked when the reference opens it. */
+.cite-ref { font: var(--text-small)/1.4 var(--sans); color: var(--muted); white-space: nowrap; }
+.cited-es { margin: 4px 0; }
+.bill-body p:target { background: var(--sunk); }
+.redline { font: 17px/1.7 var(--serif); margin: 4px 0 0; white-space: pre-wrap; overflow-wrap: anywhere; }
+.redline del { text-decoration: line-through; color: var(--muted); }
+.redline ins { text-decoration: underline; text-decoration-thickness: 1.5px; }
+.places { display: flex; flex-wrap: wrap; gap: 4px 12px; align-items: baseline; margin: 8px 0 12px; font-size: var(--text-small); font-variant-numeric: tabular-nums; }
+.pager.step-nav { margin-top: 0; }
+/* K-719, decision 0698: in the comparison's sticky toolbar the step pager is one row, so a phone
+   keeps most of the screen for the changes. Its summary is the step, then the word counts (K-1180). */
+.diff-bar .pager.step-nav { margin: 0 0 12px; align-items: center; }
+.diff-bar .step-nav .pager-summary { display: block; min-height: 0; min-width: 0; line-height: 20px; color: var(--ink); }
+.diff-bar .diff-step, .diff-bar .step-nav .diff-sum { display: block; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.diff-bar .diff-step { font-weight: 600; }
+.diff-bar .step-nav .diff-sum { margin: 0; }
+@media (max-width: 640px) {
+  /* K-1180: a phone has no room for the versions' names beside the buttons, and each change below
+     names them, so the bar says "Step 1 of 2" whole and gives the word counts the full width. */
+  .diff-bar .pager.step-nav { grid-template-columns: minmax(0, 1fr) auto; gap: 4px 8px; }
+  .diff-bar .step-nav .pager-summary { display: contents; }
+  .diff-bar .diff-step { white-space: normal; line-height: 20px; }
+  .diff-bar .diff-step-names { display: none; }
+  .diff-bar .step-nav .diff-sum { grid-row: 2; grid-column: 1 / -1; line-height: 20px; white-space: normal; }
+  .diff-bar .step-nav .pager-links { grid-row: 1; grid-column: 2; }
+  .diff-bar .step-nav .pager-links .btn { flex: none; padding: 0 8px; }
+  /* The layout switch and "Change 2 of 3" share a row, and the two change buttons the next one,
+     so the stuck toolbar leaves most of a phone's screen to the changes. */
+  .diff-tools .diff-pos { flex: 1 1 0; min-width: 0; text-align: right; }
+  .diff-tools .diff-nav { flex: 1 1 100%; min-width: 0; }
+  .diff-tools .diff-nav > .btn { flex: 1 1 calc(50% - 4px); min-width: 0; padding: 0 8px; }
+}
+
+/* K-194, decision 0282: the comparison, drawn like a code review's diff in Kestrel's marks. Added
+   words keep their underline on a pale green ground (the passed color, mixed thin), removed words
+   their strike and muted ink on a pale gray one; party red and blue, navy, and amber keep their
+   meanings (AGENTS.md section 8). Both grounds come from theme tokens, so dark mode follows. */
+.diffview { --diff-add: color-mix(in srgb, var(--ok) 15%, transparent); --diff-del: color-mix(in srgb, var(--muted) 16%, transparent); --diff-bar-h: 92px; }
+.diffview .redline ins { background: var(--diff-add); text-decoration-color: var(--ok); border-radius: 2px; }
+.diffview .redline del { background: var(--diff-del); border-radius: 2px; }
+/* The toolbar sticks just under the site header (K-408, decision 0466) while the reader scrolls the changes. In the side by
+   side layout it carries the two version names over their columns. K-1180: it takes the color of the
+   band it lies on (--graph-halo), so it is never a gray slab on a white band, and its top pixel is
+   tucked under the header, so no zoom level opens a line of text between them. */
+.diff-bar { position: sticky; top: calc(var(--sticky-top) - 1px); z-index: 2; background: var(--graph-halo, var(--bg)); border-bottom: 1px solid var(--line-strong); padding: 13px 0 0; }
+.diff-sum { display: block; margin: 0 0 12px; font-size: var(--text-small); color: var(--muted); font-variant-numeric: tabular-nums; }
+.diff-tools { display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: center; padding-bottom: 12px; }
+.diff-pos { font-size: var(--text-small); font-variant-numeric: tabular-nums; margin-left: auto; text-align: right; }
+/* K-946: Previous and Next change travel together, never one per row. */
+.diff-nav { display: inline-flex; flex-wrap: nowrap; align-items: center; gap: 8px; }
+.diff-nav > .btn { flex: none; }
+.diff-keys kbd { margin: 0 2px; }
+/* The key hint goes when the controls would wrap to make room for it (K-1180). */
+.diff-bar { container-type: inline-size; }
+@container (max-width: 790px) { .diff-keys { display: none; } }
+.diff-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 0; border: 1px solid var(--line); border-bottom: 0; border-radius: 4px 4px 0 0; background: var(--sunk); font-size: var(--text-small); font-weight: 600; color: var(--muted); }
+.diff-cols span { padding: 6px 12px; }
+.diff-cols span + span { border-left: 1px solid var(--line); }
+/* One change: a header naming where it starts in each version, then the words. */
+.hunk { margin-top: 12px; border: 1px solid var(--line); border-radius: 4px; background: var(--surface); scroll-margin-top: var(--diff-bar-h); }
+.hunk:focus { outline: none; }
+.hunk:focus-visible { outline: 2px solid var(--navy); outline-offset: 2px; }
+.hunk-head { padding: 6px 12px; font-size: var(--text-small); color: var(--muted); background: var(--sunk); border-bottom: 1px solid var(--line); border-radius: 4px 4px 0 0; font-variant-numeric: tabular-nums; }
+.hunk-head .place-no { color: var(--ink); font-weight: 600; }
+.hunk-cols { display: grid; grid-template-columns: 1fr 1fr; }
+.hunk-side { padding: 4px 12px 8px; min-width: 0; }
+.hunk-side.old { box-shadow: inset 3px 0 0 var(--line-strong); }
+.hunk-side.new { box-shadow: inset 3px 0 0 var(--ok); border-left: 1px solid var(--line); }
+.hunk-inline { padding: 4px 12px 8px; }
+.fold-btn { font: var(--text-small) var(--sans); color: var(--muted); background: var(--sunk); border: 1px dashed var(--line-strong); border-radius: 3px; padding: 0 6px; margin: 0 2px; cursor: pointer; vertical-align: 1px; }
+.fold-btn:hover { color: var(--ink); }
+/* Workspace notes under a change (never on a public page). */
+.hunk-notes { border-top: 1px solid var(--line); padding: 8px 12px; }
+/* A column, so a note takes the gap over it with it as it folds away; a margin under it would only join
+   the list's own once the note had left, and the page would step up then (K-1206). */
+.hunk-note-list { display: flex; flex-direction: column; gap: 8px; list-style: none; margin: 0 0 8px; padding: 0; }
+.hunk-note { --k-gap: 8px; flex: none; padding: 6px 0 6px 12px; border-left: 2px solid var(--line-strong); }
+.hunk-note-body { margin: 0; font-size: var(--text-row); }
+.hunk-note-meta { display: flex; flex-wrap: wrap; gap: 4px 12px; align-items: baseline; margin-top: 2px; }
+.hunk-note-meta .inline-form { display: inline; }
+.hunk-note-form .md-field { min-height: 4.8em; }
+.hunk-note-form .note { margin: 4px 0; }
+.hunk-elsewhere { margin-top: 24px; }
+/* At 640 px and below each change stacks: the earlier version's words, then the later one's, each
+   under its version's name, since two columns of serif text do not fit a phone. */
+@media (max-width: 640px) {
+    .diff-cols { display: none; }
+  .diff-keys { display: none; }
+  .hunk-cols { grid-template-columns: 1fr; }
+  .hunk-side.new { border-left: 0; border-top: 1px solid var(--line); }
+  .hunk-side::before { content: attr(data-label); display: block; padding-top: 4px; font: 600 var(--text-small) var(--sans); color: var(--muted); }
+}
+
+/* K-84, decision 0099: the text page's list of versions, oldest first, on one rail. A dot marks
+   each version (filled for the one shown); the step between two dots carries its word counts and
+   a heavier ink rail when it is the comparison shown. Selection shows by color and rule only. */
+.vpath { list-style: none; margin: 0; padding: 0; font-size: var(--text-row); }
+ol.vpath li { position: relative; padding-left: 24px; }
+ol.vpath li::before { content: ""; position: absolute; left: 5px; top: 0; bottom: 0; width: 2px; background: var(--line-strong); }
+ol.vpath li:first-child::before { top: 14px; }
+ol.vpath li:last-child::before { bottom: auto; height: 14px; }
+.vpath .vp-version { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; padding-top: 4px; padding-bottom: 4px; }
+.vpath .vp-version::after { content: ""; position: absolute; left: 0; top: 9px; width: 12px; height: 12px; box-sizing: border-box; border-radius: 50%; border: 2px solid var(--line-strong); background: var(--bg); }
+.vpath .vp-version[aria-current] a { color: var(--ink); text-decoration: none; }
+.vpath .vp-version[aria-current]::after { background: var(--ink); border-color: var(--ink); }
+.vpath .vp-step { padding-top: 6px; padding-bottom: 6px; font-size: var(--text-small); color: var(--muted); font-variant-numeric: tabular-nums; }
+.vpath .vp-step[aria-current]::before { left: 4px; width: 4px; background: var(--ink); }
+.vpath .vp-step[aria-current] a { color: var(--ink); }
+@media (min-width: 901px) {
+  .path-aside { position: sticky; top: calc(var(--sticky-top) + 24px); max-height: calc(100vh - var(--sticky-top) - 48px); overflow-y: auto; }
+}
+/* The rail beside "What changed" (K-719) is for a wide screen; where the columns stack, the step
+   pager in the comparison's toolbar does its job, and the rail above the text stays the only one. */
+@media (max-width: 900px) { .diff-aside { display: none; } }
+@media (max-width: 900px) {
+  .path-layout { row-gap: 40px; }
+  .path-aside { order: -1; }
+}
+.bill-body { font: 18px/1.7 var(--serif); }
+.bill-body p { margin: 0 0 12px; white-space: pre-wrap; overflow-wrap: anywhere; }
+/* A list title holds two lines; the full words stay in its title attribute (K-596, decision 0624). */
+.clamp-2 { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.bill-body section + section { margin-top: 20px; }
+.bill-open { display: inline-flex; align-items: center; gap: 8px; }
+.filter-fields { display: flex; flex-wrap: wrap; gap: 16px 24px; align-items: flex-start; margin-top: 16px; }
+/* A field never runs past the panel on a 320 px phone (UI test 2026-11-25). */
+.filter-fields .field { margin: 0; max-width: 100%; min-width: 0; }
+/* Every filter's label, whichever class it carries, has one size, line height, and gap, so fields
+   side by side start their controls on one line (K-858: the global .label's 12 px top margin and
+   taller line set Chamber below Legislature). */
+.filter-fields .field > :is(.label, .label-inline) { display: block; margin: 0 0 6px; font-size: var(--text-small); font-weight: 500; line-height: 1.2; color: var(--ink-2); }
+.filter-fields > noscript { align-self: flex-end; }
+.filter-fields .row { flex-wrap: nowrap; }
+/* The sponsor menu and its role switch (K-49) wrap under each other on a narrow screen. */
+.filter-fields .row.sponsor-pick { flex-wrap: wrap; }
+.gap-8 { gap: 8px; }
+/* A date field sits in the site's picker (K-722, decision 0700). The wrapper takes the field's place in
+   its row; the field fills it, with sides narrow enough that "12/07/2026" and the calendar button both
+   fit (the 16 px sides cut the year off). The site's calendar button replaces the browser's
+   only once scripts run, and only in a browser that can hide its own (not Firefox). */
+.date-pick { position: relative; display: inline-flex; width: 156px; flex: 0 1 156px; min-width: 156px; }
+.date-field { font-variant-numeric: tabular-nums; }
+/* K-731: at the controls' 14 px, with 10 px and 30 px sides, both "12/07/2026" and the empty
+   "mm/dd/yyyy" (84 px) fit. K-922: 156 px wide, because 128 px left the placeholder only 2 px to spare. */
+.date-pick > .date-field { width: 100%; min-width: 0; flex: 1 1 auto; font-size: var(--text-control); padding-left: 10px; padding-right: 8px; }
+.date-pick.on > .date-field { padding-right: 30px; }
+.date-pick.on > .date-field::-webkit-calendar-picker-indicator { display: none; }
+.bill-fold .field > .date-pick { width: 100%; min-width: 156px; }
+.date-pick-btn, .date-pop-nav {
+  display: inline-flex; align-items: center; justify-content: center; width: 28px; height: 28px; padding: 0;
+  border: 0; border-radius: 50%; background: transparent; color: var(--ink-2); cursor: pointer;
+  transition: background-color 120ms var(--ease), color 120ms var(--ease);
+}
+.date-pick-btn { position: absolute; right: 3px; top: 50%; translate: 0 -50%; width: 26px; height: 26px; }
+.date-pick-btn:hover, .date-pop-nav:hover, .date-pick-btn[aria-expanded="true"] { background: var(--sunk); color: var(--ink); }
+.date-pick-btn:focus-visible, .date-pop-nav:focus-visible, .date-pop td button:focus-visible { outline: 2px solid var(--navy); outline-offset: 1px; }
+/* The calendar: the menus' panel (radius, rim, shadow, drop-in), a navy chosen day, and a navy ring on
+   today. Six weeks always, so it keeps one height from month to month. */
+.date-pop {
+  position: absolute; z-index: 30; left: 0; top: 100%; margin-top: 8px; padding: 12px; width: 280px;
+  max-width: calc(100vw - 16px); box-sizing: border-box; background: var(--raised); color: var(--ink);
+  border: 1px solid var(--line); border-radius: 14px; box-shadow: var(--shadow-menu); animation: drop 120ms var(--ease);
+}
+.date-pop[data-closing] { animation: drop-out 120ms var(--ease) forwards; pointer-events: none; }
+/* One highlight slides from day to day (K-1031), placed by lib/glide.ts as in the menus. */
+.date-pop table { position: relative; isolation: isolate; }
+.date-pop table::before { content: ""; position: absolute; top: 0; left: 0; z-index: -1; width: var(--glide-w, 0); height: var(--glide-h, 0); transform: translate(var(--glide-x, 0), var(--glide-y, 0)); border-radius: 50%; background: var(--sunk); pointer-events: none; opacity: 0; transition: transform 200ms var(--ease), opacity 120ms var(--ease); }
+.date-pop table[data-glide="on"]::before { opacity: 1; }
+.date-pop table[data-glide-still]::before { transition: opacity 120ms var(--ease); }
+.date-pop table[data-glide] td button:not([aria-pressed="true"]):hover { background-color: transparent; }
+.date-pop[data-up] { top: auto; bottom: 100%; margin: 0 0 8px; }
+.date-pop[data-end] { left: auto; right: 0; }
+.date-pop-head { display: flex; align-items: center; justify-content: space-between; margin: 0 0 8px 6px; }
+.date-pop-head strong { font-size: var(--text-row); font-weight: 600; }
+.date-pop table { width: 100%; border-collapse: collapse; table-layout: fixed; }
+.date-pop th { padding: 4px 0; font-size: var(--text-small); font-weight: 500; color: var(--muted); text-align: center; }
+.date-pop td { padding: 1px 0; text-align: center; }
+.date-pop td button {
+  width: 34px; height: 34px; padding: 0; border: 0; border-radius: 50%; background-color: transparent; color: var(--ink);
+  font: var(--text-control) var(--sans); font-variant-numeric: tabular-nums; cursor: pointer;
+}
+.date-pop td button:hover { background-color: var(--sunk); }
+.date-pop td button.out { color: var(--muted); }
+.date-pop td button[aria-current="date"] { box-shadow: inset 0 0 0 1px var(--navy); }
+.date-pop td button[aria-pressed="true"] { background-color: var(--navy); color: var(--raised); }
+.date-pop-foot { display: flex; justify-content: space-between; margin: 8px 6px 0; }
+.date-pop-foot .btn.link:disabled { color: var(--muted); }
+.filter-fields label.note { font-weight: 400; margin: 0; }
+/* A filter's segmented control, on the bills and hearings pages alike (K-452): still one row (the
+   owner's rule, 2026-12-02), but each segment is sized to its label instead of an equal share, with
+   12 px sides, so "Both chambers", "House", and "Senate" fit the 270 px sidebar on one line each. A
+   label takes a second line only when the row truly cannot hold it ("House / Assembly" across
+   every legislature). */
+.filter-fields .seg { grid-auto-columns: auto; }
+.filter-fields .seg > a { padding-left: 12px; padding-right: 12px; }
+.list-head .row > .label { margin: 0; }
+/* K-317 (decision 0390): nothing in a list panel moves while the next list loads or when it
+   arrives. The summary takes a set share of the line and two lines of height, so a longer or
+   shorter sentence neither pushes the table down nor sends the sort menu to its own line. The old
+   rows stay in place, dimmed, until the new ones replace them. */
+.list-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 12px 24px; margin-bottom: 12px; }
+.list-summary { margin: 0; font-size: var(--text-body); max-width: 72ch; flex: 1 1 20rem; min-height: 3em; min-height: 2lh; }
+.list-panel { transition: opacity 120ms; }
+.list-panel[aria-busy="true"] { opacity: 0.55; }
+/* K-1035 (components/ListPanel.tsx): an answer that comes at once never dims the list. After a longer
+   wait the site's spinner shows by the control that was used, and the new rows ease in. */
+section.list-panel[aria-busy="true"] { transition-delay: 150ms; }
+/* Reduced motion turns transitions off, and their delay with them, so there the wait is read from the panel. */
+@media (prefers-reduced-motion: reduce) {
+  section.list-panel[aria-busy="true"]:not([data-slow]) { opacity: 1; }
+}
+.list-panel[data-fresh] { transition: opacity 240ms var(--ease); }
+/* A field that shows the sign always keeps its space, so words never run under it or move for it: 14 px
+   from the edge in a plain field, and before the clear button in a search field. */
+.bill-search input[type="text"] { padding-right: 36px; }
+:is(.filter-row, .find-field) input[type="search"]::-webkit-search-cancel-button { margin-left: 30px; }
+@supports (-moz-appearance: none) {
+  :is(.filter-row, .find-field) input[type="search"] { padding-right: 62px; }
+}
+.list-searching { position: absolute; z-index: 5; display: block; width: 14px; height: 14px; line-height: 0; pointer-events: none; animation: list-sign 120ms var(--ease); }
+.list-searching .search-spinner { box-sizing: border-box; }
+@keyframes list-sign { from { opacity: 0; } }
+/* Fixed column widths, taken from the header row, so a new page of rows never moves a column:
+   the narrow columns have set widths and the wide ones share the rest. */
+.list-panel table.t { table-layout: fixed; }
+.t.bill-list .col-bill { width: 11.5rem; }
+.t.bill-list .col-stage { width: 13rem; }
+.t.bill-list .col-track { width: 10rem; }
+.t.bill-list .col-title, .t.bill-list .col-action { min-width: 0; }
+.t.bill-list .bill-no { overflow-wrap: anywhere; }
+.t.bill-list .when { display: block; color: var(--muted); font-size: var(--text-small); margin-top: 4px; white-space: nowrap; }
+/* K-967: the search words a bill matched, by weight alone (--hl means only "new since you last
+   looked"), and a short excerpt naming where the match is when the title has none. */
+.t.bill-list b.match, .match-line b.match { font-weight: 650; color: var(--ink); }
+.t.bill-list .match-line { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden;
+  margin-top: 4px; color: var(--muted); font-size: var(--text-small); overflow-wrap: anywhere; min-width: 0; max-width: 100%; }
+.list-panel table.t td { overflow-wrap: anywhere; }
+@media (max-width: 1024px) and (min-width: 821px) {
+  .t.bill-list .col-bill { width: 8.5rem; }
+  .t.bill-list .col-stage { width: 8.5rem; }
+  .t.bill-list .col-track { width: 9rem; }
+  .t.bill-list .when { white-space: normal; }
+}
+@media (max-width: 820px) {
+  .t.bill-list thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+  .t.bill-list, .t.bill-list tbody { display: block; }
+  .t.bill-list tr {
+    display: grid; grid-template-columns: minmax(0, 1fr) auto; grid-template-areas: "bill stage" "title title" "action track";
+    gap: 4px 12px; padding: 12px 16px; border-bottom: 1px solid var(--line);
+  }
+  .t.bill-list tr:last-child { border-bottom: 0; }
+  .t.bill-list td { display: block; padding: 0; border: 0; min-width: 0; width: auto; }
+  .t.bill-list .col-bill { grid-area: bill; width: auto; }
+  .t.bill-list .col-stage { grid-area: stage; justify-self: end; width: auto; min-width: 0; }
+  .t.bill-list .stage { flex-wrap: wrap; white-space: normal; justify-content: flex-end; gap: 4px 8px; }
+  .t.bill-list .col-title { grid-area: title; }
+  .t.bill-list .col-action { grid-area: action; }
+  .t.bill-list .col-track { grid-area: track; justify-self: end; align-self: end; width: auto; text-align: right; }
+  .t.bill-list .col-action .clamp-3 { color: var(--muted); }
+}
+@media (max-width: 640px) {
+  .filter-fields { gap: 12px 16px; }
+}
+/* Between phone and desktop widths the bill list keeps its columns: the title and last action give
+   up their minimum widths and the stage name wraps under its pips, so the page never scrolls
+   sideways (the list sits in a plain box so Track's menu is not clipped). */
+@media (max-width: 1024px) and (min-width: 821px) {
+  .t.bill-list .col-title, .t.bill-list .col-action { min-width: 0; }
+  .t.bill-list .stage { flex-wrap: wrap; white-space: normal; gap: 4px 8px; min-width: 96px; }
+}
+
+/* K-98 (decision 0142): the bill timeline (components/Timeline.tsx). Lanes are HTML rows: the
+   chamber name, then a track where each dot sits at its date. A dot with a number holds that many
+   actions on one day. Stage names stack into up to three rows above the lanes. */
+.btl-box { padding: 8px 0 4px; border: 0; border-radius: 0; background: transparent; }
+.btl { min-width: 520px; font-size: var(--text-small); --btl-name: 148px; }
+.btl-stages, .btl-lane, .btl-axis { display: flex; }
+.btl-name { flex: none; width: var(--btl-name); padding-right: 12px; box-sizing: border-box; color: var(--muted); display: flex; align-items: center; line-height: 1.3; }
+.btl-track { flex: 1; position: relative; margin-right: 12px; }
+.btl-stages { height: 24px; }
+.btl.rows-2 .btl-stages { height: 44px; }
+.btl.rows-3 .btl-stages { height: 64px; }
+.btl-stage.row-1 { top: 20px; }
+.btl-stage.row-2 { top: 40px; }
+.btl-stage { position: absolute; top: 0; white-space: nowrap; color: var(--ink); line-height: 18px; padding-left: 4px; border-left: 1px dotted var(--ink); }
+.btl-stage.end { transform: translateX(-100%); padding: 0 4px 0 0; border-left: 0; border-right: 1px dotted var(--ink); }
+.btl-body { position: relative; }
+.btl-lines { position: absolute; top: 0; bottom: 0; left: var(--btl-name); right: 12px; pointer-events: none; }
+.btl-mline, .btl-sline { position: absolute; top: 0; bottom: 0; }
+.btl-mline { border-left: 1px solid var(--line); }
+.btl-sline { border-left: 1px dotted var(--ink); }
+.btl-lane { height: 44px; border-bottom: 1px solid var(--line); }
+.btl-lane:first-of-type { border-top: 1px solid var(--line); }
+.btl-lane .btl-track::before { content: ""; position: absolute; left: 0; right: 0; top: 50%; border-top: 1px solid var(--line-strong); }
+.btl-dot { position: absolute; top: 50%; width: 10px; height: 10px; margin: -5px 0 0 -5px; border-radius: 50%; background: var(--navy); box-shadow: 0 0 0 1.5px var(--surface); z-index: 1;
+  display: flex; align-items: center; justify-content: center; color: var(--surface); font-size: var(--text-small); font-weight: 600; font-variant-numeric: tabular-nums; line-height: 1; }
+.btl-dot.many { width: 22px; height: 22px; margin: -11px 0 0 -11px; }
+.btl-axis { height: 24px; }
+.btl-month { position: absolute; top: 6px; white-space: nowrap; color: var(--muted); padding-left: 4px; }
+/* K-1046: the last date sits on the axis's second line, so two close dates never run over each other. */
+.btl-month.end { left: auto; right: 0; padding: 0; top: 24px; }
+.btl-axis:has(.btl-month.end) { height: 44px; }
+.btl-month.at { transform: translateX(-50%); padding: 0; }
+@media (max-width: 640px) {
+  .btl-box { padding: 12px 16px; }
+  .btl { --btl-name: 112px; min-width: 644px; }
+}
+
+/* K-98 (decision 0142): a bill's history groups actions by day. The date prints on a day's first
+   row; the rows after it in that day sit closer, with no rule between them. */
+.t.history tr:has(+ tr.same-day) td { border-bottom-color: transparent; padding-bottom: 2px; }
+.t.history tr.same-day td { padding-top: 2px; }
+@media (max-width: 640px) {
+  .t.log.history tr:has(+ tr.same-day) { border-bottom-color: transparent; padding-bottom: 2px; }
+  .t.log.history tr.same-day { padding-top: 2px; }
+  .t.log.history tr.same-day td:first-child { display: contents; }
+}
+
+/* K-69 How to weigh in: the embed code under the box, and the link card's own page. */
+textarea.embed-code { font: var(--text-small)/1.5 var(--mono); resize: vertical; field-sizing: fixed; }
+.t.bill-hearings .when { display: block; color: var(--muted); font-size: var(--text-small); margin-top: 2px; }
+.embed-card { margin: 0; padding: 8px; background: var(--bg); }
+.embed-card .weigh-in { max-width: 420px; }
+
+/* K-379 (decision 0450): the bill list, bill, text, compare, and embed pages in the redesign's look.
+   Borders become spacing and tone: inside these pages a box loses its frame and fill, tables lose
+   their outer box and take a rule above each row, and each section's source sits in its head. Only
+   the theme tokens are used, so the dark theme follows. */
+.bill-area .box { background: transparent; border: 0; }
+.bill-area .box.pad, .bill-area .box.empty, .bill-area .box .pad { padding: 0; }
+.bill-area .empty { color: var(--muted); }
+/* Uniform fiscal note cards across public and workspace bill views. */
+.fn-pkg + .fn-pkg { margin-top: 20px; }
+/* A fiscal note sits in the main column: a ruled block, not a card (decision 0652). */
+.fn-card, .bill-area .box.fn-card { padding: 20px 0; border-top: 1px solid var(--line); }
+.fn-title { font: 600 var(--text-row)/1.3 var(--serif); color: var(--ink); }
+.fn-meta { font-size: var(--text-small); color: var(--muted); }
+.fn-agencies { display: flex; flex-direction: column; gap: 16px; margin-top: 4px; }
+.fn-agency { padding-top: 14px; border-top: 1px solid var(--line); }
+.fn-agency-name { font: 600 var(--text-body)/1.35 var(--sans); color: var(--ink); }
+.fn-pkg > .source { margin-top: 8px; }
+
+/* Boxes stacked in a list (fiscal packages, the votes after the fold) part with a rule and space. */
+.bill-area :is(.stack, .box-list) > .box + .box { border-top: 1px solid var(--line); padding-top: 24px; margin-top: 24px; }
+.bill-area .t { font-size: var(--text-body); }
+.bill-area .t th { padding: 0 20px 10px 0; }
+.bill-area .t td { padding: 14px 20px 14px 0; border-bottom: 0; border-top: 1px solid var(--line); }
+.bill-area .t thead th { border-bottom: 0; }
+.bill-area .t tbody th { border-bottom: 0; border-top: 1px solid var(--line); padding: 14px 20px 14px 0; }
+.bill-area .t tr:last-child :is(td, tbody th) { border-bottom: 1px solid var(--line); }
+.bill-area .t :is(th, td):last-child { padding-right: 0; }
+.bill-area details.more { border-top: 0; }
+.bill-area details.more > summary { padding: 12px 0; }
+.bill-area details.more > summary:hover { background: transparent; text-decoration: underline; }
+.bill-area .section { margin-top: 72px; }
+.bill-area > .section:first-child, .bill-area .bill-cols > div > .section:first-child { margin-top: 0; }
+/* A section head (K-408, decision 0466): the heading, then its count in the muted style 12 px after it,
+   then the source line at the right, all on the heading's baseline. When the line is full the source
+   wraps under the heading at the left edge; at 640 px and below it always takes its own line. */
+.bill-area .section-head { margin-bottom: 24px; justify-content: flex-start; gap: 8px 12px; }
+.bill-area :is(section, .section) > h2 { margin-bottom: 24px; }
+.bill-area .section-head .source { margin: 0; }
+.bill-area .section-head > :has(+ .source) { margin-right: auto; }
+.head-count { font-variant-numeric: tabular-nums; white-space: nowrap; }
+.bill-area .aside.cards { gap: 40px; }
+.bill-area .aside h3 { font-size: var(--text-lede); line-height: 1.3; border-bottom: 1px solid var(--ink); padding-bottom: 8px; margin-bottom: 12px; }
+.bill-area .aside .source { margin-top: 12px; }
+.bill-area .row-actions { margin-top: 24px; gap: 10px; }
+@media (max-width: 900px) {
+  .bill-area .section { margin-top: 48px; }
+}
+/* At 640 px and below a log or stack table's rows become blocks: the row carries the rule, its
+   cells none, and the row sits flush with the page edge like the rest of the unboxed page. */
+@media (max-width: 640px) {
+  .bill-area .section-head .source { flex-basis: 100%; margin-left: 0; }
+  .bill-area :is(.t.log, .t.stack) tr { padding: 12px 0; border-bottom: 0; border-top: 1px solid var(--line); }
+  .bill-area :is(.t.log, .t.stack) tr:last-child { border-bottom: 1px solid var(--line); }
+  .bill-area :is(.t.log, .t.stack) td, .bill-area :is(.t.log, .t.stack) tr:last-child td { border: 0; }
+  .bill-area .t.log td { padding: 0; }
+  .bill-area .t.stack td { padding: 4px 0; }
+  .bill-area .t.log.history tr.same-day { border-top: 0; padding-top: 2px; }
+}
+
+/* The bill page's head: the number in mono in the line above the title, the lede, then the track.
+   K-408 (decision 0466): one grid. The line above, the title, the official title, and the lede share
+   the left column's edge; the Track button sits in the right column on the title's first baseline,
+   not at the foot of the lede. At 640 px and below it drops under the lede at the same left edge. */
+main:has(.bill-page, .text-page) .head { margin-top: 36px; display: grid; grid-template-columns: minmax(0, 1fr) fit-content(60%); column-gap: 24px; row-gap: 0; align-items: start; }
+main:has(.bill-page, .text-page) .head > div:not(.actions) { display: contents; }
+/* K-953: the actions never take more than 60% of the head, so nothing opened in them can squeeze the
+   title. Copy citation is the one control; its text is there without scripts, or when a copy fails,
+   on a line of its own under the buttons. */
+.head > .actions > .citation-fallback { min-width: 0; }
+.head > .actions > .citation-fallback > summary { min-height: var(--control-h); display: inline-flex; align-items: center; cursor: pointer; }
+.head > .actions > .citation-fallback[open] { order: 1; flex: 1 1 100%; }
+.head > .actions > .citation-fallback > .note { overflow-wrap: anywhere; }
+@media (scripting: enabled) {
+  .head > .actions > .citation-fallback:not([open]) { display: none; }
+}
+main:has(.bill-page, .text-page) .head > div:not(.actions) > * { grid-column: 1; }
+main:has(.bill-page, .text-page) .head > div:not(.actions) > h1 { grid-row: 2; align-self: baseline; }
+main:has(.bill-page, .text-page) .head > .actions { grid-column: 2; grid-row: 2; align-self: baseline; justify-content: flex-end; }
+@media (max-width: 1024px) {
+  main:has(.bill-page, .text-page) .head { grid-template-columns: minmax(0, 1fr); }
+  main:has(.bill-page, .text-page) .head > .actions { grid-column: 1; grid-row: auto; justify-content: flex-start; margin-top: 16px; }
+}
+main:has(.bill-page, .text-page) .eyebrow { font-size: var(--text-control); color: var(--muted); margin: 0 0 12px; grid-row: 1; }
+main:has(.bill-page, .text-page) .eyebrow .bill-no { font: 600 0.93em var(--mono); letter-spacing: -0.03em; }
+main:has(.bill-page, .text-page) .head h1 { max-width: 860px; }
+main:has(.text-page) .head { margin-bottom: 56px; }
+@media (max-width: 900px) { main:has(.text-page) .head { margin-bottom: 40px; } }
+main:has(.bill-page) .head .meta:not(.eyebrow) { font-size: var(--text-body); color: var(--ink-2); max-width: 52em; margin: 12px 0 0; }
+.bill-lede { margin: 16px 0 0; max-width: 40em; }
+.bill-lede .person-link { color: var(--ink); text-decoration-color: var(--line-strong); text-underline-offset: 3px; }
+.bill-lede .person-link:hover { color: var(--navy); text-decoration-color: var(--navy); }
+.bill-cols { grid-template-columns: minmax(0, 1fr) 300px; gap: 72px; margin-top: 72px; }
+.bill-page > .stage-track + .bill-cols { margin-top: 80px; }
+@media (max-width: 900px) {
+  .bill-cols { grid-template-columns: minmax(0, 1fr); gap: 48px; margin-top: 48px; }
+  .bill-page > .stage-track + .bill-cols { margin-top: 48px; }
+}
+
+/* The track: one step per stage, a bar over its name and day. Reached steps fill navy; the step the
+   bill stands at carries its name in ink at weight 600 (a fixed state, never a selection). At 900 px
+   and below the steps stack, each bar a short upright rule beside its name. */
+.stage-track { list-style: none; margin: 56px 0 0; padding: 0; display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: 6px; }
+.stage-track li { min-width: 0; color: var(--muted); }
+.stage-track .st-bar { display: block; height: 6px; border-radius: 3px; background: var(--nv); }
+.stage-track li.on .st-bar { background: var(--navy); }
+.stage-track .st-name { display: block; margin-top: 12px; font-size: var(--text-control); color: var(--muted); }
+.stage-track li.on .st-name { color: var(--ink); }
+.stage-track li.now .st-name { font-weight: 600; }
+.stage-track .st-when { display: block; font-size: var(--text-small); color: var(--muted); font-variant-numeric: tabular-nums; }
+@media (max-width: 900px) {
+  .stage-track { grid-auto-flow: row; grid-template-columns: minmax(0, 1fr); gap: 0; margin-top: 40px; }
+  .stage-track li { display: grid; grid-template-columns: 4px minmax(0, 1fr) auto; column-gap: 14px; align-items: center; padding: 7px 0; }
+  .stage-track .st-bar { width: 4px; height: 100%; min-height: 24px; }
+  .stage-track .st-name { margin: 0; }
+}
+
+/* A bill page's body is one band stack (decision 0636): the section margin above must not add to
+   the band's own padding. The track above it keeps the head-to-first-section gap. */
+.bill-area .bands > * { margin-top: 0; }
+.bill-page > .stage-track + .bands { margin-top: calc(var(--section-gap) - 40px); }
+/* K-967: the section links under the stage track sit in plain flow, never sticky, and keep the
+   first band at the same gap it had under the track. Wide screens show an open row. Below 901 px,
+   where the stage track stacks, a second copy sits inside the site's own disclosure (K-964),
+   closed at first and working without scripts: it opens with the site's drop and closes at once,
+   as every other disclosure does (decision 0525). */
+.jump-links.bill-jump-row { margin: 24px 0 0; }
+.bill-jump-fold { display: none; margin: 24px 0 0; border-block: 1px solid var(--line); }
+.bill-jump-fold > summary { display: flex; align-items: center; justify-content: space-between; gap: 12px;
+  list-style: none; cursor: pointer; min-height: 44px; box-sizing: border-box; padding: 0;
+  font: 500 var(--text-control)/1.3 var(--sans); color: var(--navy); }
+.bill-jump-fold > summary::-webkit-details-marker { display: none; }
+.bill-jump-fold > summary::after { content: ""; flex: none; width: 12px; height: 12px;
+  background: var(--caret) no-repeat center / 12px 12px; transform: rotate(180deg); }
+.bill-jump-fold:not([open]) > summary::after { transform: none; }
+.bill-jump-fold[open] > summary { border-bottom: 1px solid var(--line); }
+.bill-jump-fold > summary:hover { color: var(--navy-hover); }
+.bill-jump-fold > summary:focus-visible { outline: 2px solid var(--navy); outline-offset: 2px; }
+.bill-jump-fold > .bill-jump { margin: 0; border-block: 0; padding-block: 12px; }
+.bill-jump-fold[open] > .bill-jump { animation: drop 120ms var(--ease); }
+@media (max-width: 900px) {
+  .jump-links.bill-jump-row { display: none; }
+  .bill-jump-fold { display: block; }
+}
+.bill-page > .stage-track + .bill-jump-row + .bill-jump-fold + .bands { margin-top: calc(var(--section-gap) - 40px); }
+
+/* The bill list (the Bills board): the search runs across the top, the filters fold in a 270 px
+   column on the left, and the list takes the rest. The form spans both columns as a subgrid, so its
+   search row and filter column sit in the page's grid while the list stays outside the form. Below
+   1,120 px, where the list would lose its columns, the filters sit above the list instead. */
+.bill-browse { display: block; }
+/* The search field and its button are the shared 44 px pair (design spec section 4, "Controls"; K-452
+   dropped the board's own 52 px row so it lines up with every other field and button). */
+.bill-search { max-width: 760px; flex-wrap: nowrap; gap: 8px; }
+.bill-fold { margin: 40px 0 32px; }
+.bill-fold > summary { display: flex; align-items: center; justify-content: space-between; gap: 12px; list-style: none; cursor: pointer; min-height: 44px;
+  font: 600 var(--text-lede)/1.3 var(--serif); color: var(--ink); border-bottom: 1px solid var(--ink); padding: 0; box-sizing: border-box; }
+.bill-fold > summary::-webkit-details-marker { display: none; }
+.bill-fold > summary::after { content: ""; flex: none; width: 12px; height: 12px; background: var(--caret) no-repeat center / 12px 12px; transform: rotate(180deg); }
+.bill-fold:not([open]) > summary::after { transform: none; }
+.bill-fold > summary:focus-visible { outline: 2px solid var(--navy); outline-offset: 2px; }
+.bill-fold .filter-fields { margin-top: 20px; gap: 20px 24px; }
+/* The folding lists' fields stay hidden on a phone until useFoldOnPhone has closed them (K-927). */
+@media (max-width: 900px) and (scripting: enabled) {
+  .bill-fold[data-fold-on-phone=""] > .filter-fields { display: none; }
+}
+.bill-browse .list-head { align-items: center; min-height: 44px; margin-bottom: 20px; }
+.bill-browse .list-summary { display: flex; flex-wrap: wrap; align-items: center; align-content: center; gap: 0 0.35em; color: var(--ink-2); min-height: 2lh; line-height: 1.45; }
+.bill-browse .menu-form { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; }
+.bill-browse .t.bill-list td { padding-top: 16px; padding-bottom: 16px; }
+/* The board's narrower number, stage, and Track columns give the title the room. */
+.bill-browse .t.bill-list .col-bill { width: 7.5rem; }
+.bill-browse .t.bill-list .col-stage { width: 11rem; }
+.bill-browse .t.bill-list .col-track { width: 9.5rem; }
+.bill-browse .t.bill-list .when { white-space: normal; }
+.bill-browse .t.bill-list .bill-no { font-size: var(--text-row); }
+.bill-browse .t.bill-list .stage { flex-direction: column; align-items: flex-start; gap: 6px; white-space: normal; color: var(--ink-2); }
+.bill-browse .pager { margin-top: 24px; }
+@media (min-width: 1121px) {
+  .bill-browse { display: grid; grid-template-columns: 270px minmax(0, 1fr); grid-template-rows: auto 1fr; column-gap: 56px; align-items: start; }
+  .bill-filter-form { grid-column: 1 / -1; grid-row: 1 / span 2; display: grid; grid-template-columns: subgrid; grid-template-rows: subgrid; align-items: start; }
+  .bill-filter-form > .bill-search { grid-column: 1 / -1; grid-row: 1; }
+  .bill-filter-form > .bill-fold { grid-column: 1; grid-row: 2; margin: 48px 0 0; }
+  .bill-filter-form > .error { grid-column: 1; grid-row: 2; align-self: end; }
+  .bill-browse > .order-search { grid-column: 1 / -1; grid-row: 1; }
+  .bill-browse > .bill-fold { grid-column: 1; grid-row: 2; margin: 48px 0 0; }
+  .bill-browse > .list-panel { grid-column: 2; grid-row: 2; margin-top: 48px; }
+  .bill-fold .filter-fields { flex-direction: column; flex-wrap: nowrap; align-items: stretch; }
+  .bill-fold .filter-fields .field, .bill-fold .filter-fields .sel, .bill-fold .filter-fields .sel-sizer,
+  .bill-fold .filter-fields .sel > button { width: 100%; }
+  .bill-fold .filter-fields .sel-sizer { grid-template-columns: minmax(0, 1fr); }
+  .bill-fold .filter-fields .seg { width: 100%; }
+  .bill-fold .filter-fields .row.sponsor-pick { flex-direction: column; align-items: stretch; gap: 8px; }
+  .bill-fold .date-pick { flex: 1 1 0; width: auto; min-width: 0; }
+}
+@media (max-width: 900px) {
+  .bill-fold { margin: 32px 0 24px; }
+  /* K-931: a chamber's name stays on one line in its pill, as in the Hearings filters. */
+  .bill-fold .filter-fields .seg > a { white-space: nowrap; padding-left: 6px; padding-right: 6px; font-size: var(--text-small); }
+}
+@media (max-width: 820px) {
+  .bill-browse .t.bill-list tr { padding-left: 0; padding-right: 0; border-bottom: 0; border-top: 1px solid var(--line); }
+  .bill-browse .t.bill-list tr:last-child { border-bottom: 1px solid var(--line); }
+  .bill-browse .t.bill-list td { padding: 0; border: 0; }
+  .bill-browse .t.bill-list .stage { flex-direction: row; align-items: center; }
+}
+
+/* The text page, compare, and the embed card take the bill page's look. */
+.text-page .bill-body { font: 18px/1.7 var(--serif); }
+.text-page .path-aside h3, .bill-area .aside h3 { font-family: var(--serif); }
+.compare-page .t th[scope="row"] { font-weight: 500; color: var(--ink-2); }
+.embed-card .weigh-in { background: var(--raised); border: 1px solid var(--line); border-radius: 14px; padding: 20px; }
+
+/* The stage bar's pips (components/StageBar.tsx, on every page that lists bills): the board's short
+   rounded bars, reached ones navy, the rest the pale step. The stage name always stands beside them. */
+.pips { gap: 3px; }
+.pip { width: 12px; height: 6px; border: 0; border-radius: 2px; background: var(--nv); }
+.pip.on { background: var(--navy); }
+
+/* Bill connections graph and grouped list (K-576, decision 0612): neutral ink nodes, never red or
+   blue outside party meaning; workspace positions use navy support, amber oppose, pale blue no
+   position, neutral untracked. */
+.bill-conn-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 16px; margin: 8px 0 12px; }
+.bill-conn-groups { display: grid; gap: 16px; }
+.bill-conn-group h3 { margin: 0 0 6px; font-family: var(--serif); font-size: var(--text-sub); }
+.bill-conn-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; font-size: var(--text-row); }
+/* The panel of lobbying, sign-ins and rules under the map (components/BillConnectionsLobbyRules.tsx,
+   K-1029): a section's space above it, each group a table like the Lobbying section's, its count and
+   one link on the heading's line, each note on its own line. The skeleton holds the same rows. */
+.blr { display: grid; gap: var(--space-5); margin-top: var(--space-6); }
+.section > .blr:first-child, .section-head + .blr { margin-top: 0; }
+.blr-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; margin: 0 0 8px; min-height: 1.5em; }
+.blr-head h3 { margin: 0; font-family: var(--serif); font-size: var(--text-sub); }
+.blr-all { margin-left: auto; font-size: var(--text-row); }
+.blr-table { table-layout: fixed; font-size: var(--text-row); }
+.blr-table td, .blr-table th { vertical-align: top; overflow-wrap: anywhere; }
+.blr-table .blr-num { width: 11%; }
+.blr-table .blr-pos { width: 20%; }
+.blr-table .blr-latest { width: 14%; }
+.blr-table .blr-filer { width: 26%; }
+.blr-line { margin: 6px 0 0; }
+.blr-group > .blr-line { margin-top: 8px; }
+.blr-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; font-size: var(--text-row); }
+.blr-record { display: block; }
+.blr-sk { display: grid; gap: var(--space-5); }
+/* A grid item is as wide as its widest line by default; with one-line cells that pushed a phone page
+   to 682 px. Every item may shrink to the column, and its cells end in an ellipsis instead. */
+.blr > *, .blr-sk > *, .blr-list > li { min-width: 0; }
+/* Each cell is one line, ending in an ellipsis, so a row is as tall at every width as the
+   skeleton's (K-1029). */
+.blr-one { display: block; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+/* A position is never cut short: more than one, with what came earlier, takes a second line (K-1110). */
+.blr-table td[data-label="Position"] .blr-one { white-space: normal; overflow: visible; }
+.blr-list li > .blr-one + .blr-one { margin-top: 2px; }
+/* The skeleton is the panel itself with its words hidden under the shared shimmer (.sk); the
+   headings stay, since they are known. */
+.blr-sk :is(.blr-one, .blr-count, .blr-all, .blr-line, .source) {
+  color: transparent; border-radius: 4px; text-decoration: none;
+  --sk-glow: color-mix(in srgb, var(--sunk), var(--line) 55%);
+  background: linear-gradient(100deg, var(--sunk) 35%, var(--sk-glow) 50%, var(--sunk) 65%) var(--sunk);
+  background-size: 200% 100%; background-attachment: fixed; animation: sk-shimmer 2.4s ease-in-out infinite;
+}
+.blr-sk :is(.blr-one, .blr-count, .blr-all, .blr-line, .source) * { color: transparent; }
+@media (prefers-reduced-motion: reduce) { .blr-sk :is(.blr-one, .blr-count, .blr-all, .blr-line, .source) { animation: none; background: var(--sunk); } }
+/* In a narrow panel a name and who filed take two lines, held for every row and by the skeleton
+   too, so the panel keeps its height when it loads (K-1098). */
+.blr-group { container-type: inline-size; }
+@container (max-width: 899px) {
+  .blr-table .blr-num { width: 10%; }
+  .blr-table .blr-pos { width: 26%; }
+  .blr-table .blr-latest { width: 12%; }
+  .blr-table .blr-filer { width: 25%; }
+  .blr-table td:first-child .blr-one, .blr-table td[data-label="Filed by"] .blr-one {
+    display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; white-space: normal; min-height: 2lh;
+  }
+}
+@media (max-width: 640px) {
+  .blr-all { margin-left: 0; flex-basis: 100%; }
+  /* A stacked cell's value is one line too: the label column keeps its width, the value the rest. */
+  .blr-table.t.stack td[data-label]:not([data-label=""]) { table-layout: fixed; }
+  /* A phone's stacked rows stay one line. */
+  .blr-table td:first-child .blr-one, .blr-table td[data-label="Filed by"] .blr-one { display: block; white-space: nowrap; min-height: 0; }
+}
+.bill-graph-fallback { margin-top: 4px; }
+.bill-graph-svg { display: block; width: 100%; height: auto; background: var(--raised); border: 1px solid var(--line); border-radius: 10px; margin-top: 8px; }
+.bill-graph-edge { stroke: var(--line-strong); stroke-width: 1.5; fill: none; }
+.bill-graph-edge-companion { stroke: var(--ink-2); stroke-width: 2; }
+.bill-graph-edge-prior { stroke: var(--ink-2); stroke-width: 1.75; stroke-dasharray: 6 4; }
+.bill-graph-edge-replaces { stroke: var(--muted); stroke-width: 1.5; stroke-dasharray: 8 3 2 3; }
+.bill-graph-edge-policy { stroke: var(--muted); stroke-width: 1.5; stroke-dasharray: 9 4; }
+.bill-graph-edge-similar-state { stroke: var(--muted); stroke-width: 1.5; stroke-dasharray: 2 3; }
+.bill-graph-edge-similar-other { stroke: var(--muted); stroke-width: 1.5; stroke-dasharray: 1 5; stroke-linecap: round; }
+.bill-graph-center-ring { fill: none; stroke: var(--ink); stroke-width: 2; }
+.bill-graph-node { fill: var(--ink-2); stroke: var(--raised); stroke-width: 2; }
+.bill-graph-node.center { fill: var(--ink); stroke: var(--graph-halo, var(--bg)); stroke-width: 2.5; }
+.bill-graph-node.open { stroke: var(--ink); stroke-width: 2; }
+.bill-graph-pos-support { fill: var(--navy); background: var(--navy); }
+.bill-graph-pos-oppose { fill: var(--amber); background: var(--amber); }
+.bill-graph-pos-none { fill: var(--s1); background: var(--s1); }
+.bill-graph-pos-untracked { fill: var(--ink-2); background: var(--ink-2); }
+.bill-graph-label { font-size: var(--text-small); fill: var(--ink); paint-order: stroke; stroke: var(--graph-halo, var(--bg)); stroke-width: 4px; stroke-linejoin: round; pointer-events: none; }
+.bill-graph-label-id { font-weight: 700; font-size: var(--text-small); fill: var(--navy); }
+.bill-graph-label-sub { font-weight: 400; font-size: var(--text-small); fill: var(--ink-2); }
+.bill-graph-edge-label { font-family: var(--sans); font-weight: 500; font-size: var(--text-small); fill: var(--muted); paint-order: stroke; stroke: var(--graph-halo, var(--bg)); stroke-width: 4px; stroke-linejoin: round; pointer-events: none; }
+.bill-graph-hit { cursor: pointer; }
+.bill-graph-hit:focus-visible { outline: 2px solid var(--navy); outline-offset: 2px; }
+.bill-graph-hit:focus-visible circle { stroke: var(--navy); stroke-width: 3; }
+.bill-graph-detail { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 12px; margin-top: 12px; padding-top: 10px; border-top: 1px solid var(--line); font-size: var(--text-row); }
+.bill-graph-detail-title { color: var(--ink-2); }
+.bill-graph-open { color: var(--navy); font-weight: 500; margin-left: auto; }
+.bill-graph-legends { display: flex; flex-wrap: wrap; gap: 8px 24px; margin-top: 12px; }
+.bill-graph-legend { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; font-size: var(--text-small); color: var(--ink-2); }
+.bill-graph-legend li { display: inline-flex; align-items: center; gap: 6px; }
+.bill-graph-swatch { display: block; flex: none; }
+.bill-graph-dot { display: inline-block; width: 10px; height: 10px; border-radius: 50%; border: 1px solid var(--line); }
+
+/* K-946: the two dates sit side by side wherever the field has room for both, wrapping only when
+   it truly does not; the old 160 px minimum forced them into a column even in a 270 px filter. */
+.date-range { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+.date-range .date-pick { flex: 1 1 120px; min-width: 0; width: auto; max-width: 100%; }
+.date-range .date-field { padding-left: 8px; }
+.date-range .date-pick.on > .date-field { padding-right: 28px; }
+.date-range .label { margin: 0; color: var(--ink-2); font-size: var(--text-small); line-height: 1; }
+/* K-990: two dates share a 270 px filter, about 124 px each. The small size, and none of the browser's
+   padding inside the date, show the whole year; at 14 px it read "mm/dd/yyy". A phone gives each date more room. */
+@media (min-width: 761px) {
+  .date-range { gap: 4px; }
+  .date-range .date-field { font-size: var(--text-small); padding-left: 10px; }
+  .date-range .date-pick.on > .date-field { padding-right: 26px; }
+  .date-range .date-field::-webkit-datetime-edit, .date-range .date-field::-webkit-datetime-edit-fields-wrapper,
+  .date-range .date-field::-webkit-datetime-edit-text, .date-range .date-field::-webkit-datetime-edit-month-field,
+  .date-range .date-field::-webkit-datetime-edit-day-field, .date-range .date-field::-webkit-datetime-edit-year-field { padding: 0; }
+}
+@media (max-width: 820px) {
+  .bill-browse .t.bill-list .col-track { width: auto; justify-self: stretch; align-self: stretch; }
+  .bill-browse .t.bill-list tbody tr > td { border-bottom: 0; }
+}
+
+/* K-949: a refused Track card takes its own row below the bill header and above the stage track,
+   so it never covers the title or the stage track and leaves both columns at their own widths. */
+[data-track-upgrade-slot] { margin: 0 0 24px; }
+[data-track-upgrade-slot]:empty { display: none; }
+[data-track-upgrade-slot] > .track-upgrade { display: block; width: 100%; margin: 0; }
+/* Rules pages (K-941, decision 0842): the WAC browse tree, filings, agencies, the deferred bill
+   section, and code text with paragraphs and tables. Uses only the design tokens; no new color
+   families. */
+.rules-jurisdictions { list-style: none; margin: 0; padding: 0; }
+.rules-jurisdictions li { padding: 8px 0; border-top: 1px solid var(--line); }
+.rules-jurisdictions li:first-child { border-top: 0; }
+.rules-jurisdictions a[aria-current="page"] { color: var(--ink); text-decoration: none; }
+.rules-kind { display: inline; overflow-wrap: anywhere; }
+.rules-kind b { font-weight: 600; color: var(--ink); }
+.rules-kind-name { color: var(--muted); font-size: var(--text-small); }
+.rules-kind-inline { font-weight: 600; }
+.rules-kind-key { margin: 12px 0 0; display: grid; gap: 8px; }
+.rules-kind-key > div { display: grid; grid-template-columns: minmax(0, 7rem) minmax(0, 1fr); gap: 12px; padding-top: 8px; border-top: 1px solid var(--line); }
+.rules-kind-key > div:first-child { border-top: 0; padding-top: 0; }
+.rules-kind-key dt { font-weight: 600; color: var(--ink); }
+.rules-kind-key dd { margin: 0; font-size: var(--text-small); color: var(--ink-2); }
+.rules-table td, .rules-table th { overflow-wrap: anywhere; }
+.rules-table th.rules-title-col { width: 32%; }
+/* Agency names hold long words, such as Superintendent, that must not break mid-word. */
+.rules-table th.rules-agency-col { width: 18%; }
+.rules-cite-list { list-style: none; margin: 0; padding: 0; font-size: var(--text-row); }
+.rules-cite-list li { padding: 8px 0; border-top: 1px solid var(--line); overflow-wrap: anywhere; }
+.rules-cite-list li:first-child { border-top: 0; }
+.rules-body { font-family: var(--serif); font-size: var(--text-lede); line-height: 1.55; overflow-wrap: anywhere; }
+.rules-body > p { margin: 0 0 14px; max-width: 68ch; }
+.rules-body > p:last-child { margin-bottom: 0; }
+.rules-body > .scroll-x { margin: 16px 0; }
+.rules-body > .scroll-x:last-child { margin-bottom: 0; }
+.rules-text-table { width: 100%; border-collapse: collapse; font-family: var(--sans); font-size: var(--text-row); line-height: 1.45; }
+.rules-text-table td { padding: 8px 12px 8px 0; border-bottom: 1px solid var(--line); vertical-align: top; overflow-wrap: anywhere; }
+.rules-text-table tr:last-child td { border-bottom: 0; }
+.rules-summary { max-width: 68ch; font-size: var(--text-body); line-height: 1.55; white-space: pre-line; overflow-wrap: anywhere; }
+.rules-stage { list-style: none; margin: 0; padding: 0; }
+.rules-stage-step { padding: 12px 0 12px 14px; border-top: 1px solid var(--line); border-left: 2px solid transparent; }
+.rules-stage-step:first-child { border-top: 0; }
+.rules-stage-step[aria-current="step"] { border-left-color: var(--navy); }
+.rules-stage-head { display: flex; flex-wrap: wrap; gap: 4px 16px; align-items: baseline; justify-content: space-between; }
+.rules-stage-kind { font-size: var(--text-row); overflow-wrap: anywhere; }
+.rules-stage-kind b { font-weight: 600; }
+.rules-stage-doc { font-family: var(--mono); font-size: var(--text-small); white-space: nowrap; }
+.rules-stage-title { margin: 4px 0 0; font-size: var(--text-row); color: var(--ink-2); overflow-wrap: anywhere; }
+.rules-bill-list { list-style: none; margin: 0; padding: 0; }
+.rules-bill-list li { padding: 10px 0; border-top: 1px solid var(--line); overflow-wrap: anywhere; }
+.rules-bill-list li:first-child { border-top: 0; }
+.rules-statute h3 { margin: 20px 0 8px; font-size: var(--text-body); }
+.rules-statute h3:first-child { margin-top: 0; }
+/* The /rules filters repeat the /bills and /hearings column; a phone stacks every field. */
+.rules-browse .list-panel > .section:first-of-type { margin-top: 0; }
+/* A cut rules list says how many it shows and links to the rest (K-954). */
+.rules-cut { margin: 12px 0 0; }
+@media (max-width: 640px) {
+  .rules-kind-key > div { grid-template-columns: minmax(0, 1fr); gap: 2px; }
+  .filter-fields:is(.rules-filter-fields, .lobby-filter-fields) { flex-direction: column; flex-wrap: nowrap; align-items: stretch; }
+  :is(.rules-filter-fields, .lobby-filter-fields) .field, :is(.rules-filter-fields, .lobby-filter-fields) .sel, :is(.rules-filter-fields, .lobby-filter-fields) .sel-sizer,
+  :is(.rules-filter-fields, .lobby-filter-fields) .sel > button, :is(.rules-filter-fields, .lobby-filter-fields) .date-pick { width: 100%; }
+  :is(.rules-filter-fields, .lobby-filter-fields) .sel-sizer { grid-template-columns: minmax(0, 1fr); }
+}
+/* The "All legislatures" views of the lobbying and rules pages (K-1049, decision 0918). */
+/* A place's name is short, so its column gives its room to the total and the words under it. */
+.lobby-browse .list-panel table.lobby-table.lobby-all th:first-child { width: 17%; }
+.lobby-browse .list-panel table.lobby-table.lobby-newest th:first-child { width: 30%; }
+.lobby-all-total { display: block; }
+.lobby-all-total .note { max-width: 24ch; margin-left: auto; }
+@media (max-width: 640px) { .lobby-all-total .note { max-width: none; } }
+/* A filing's date and number stay on one line, so their columns are never narrower than them. */
+@media (min-width: 641px) {
+  /* "Add deadline to calendar" under a date is wider than the date. */
+  .rules-table td.nowrap .note { white-space: normal; }
+  .rules-table.rules-filings th.rules-title-col { width: 28%; }
+  .rules-table.rules-filings th.rules-agency-col { width: 14%; }
+  .rules-table.rules-filings-all th:nth-child(1), .rules-table.rules-filings-all th:nth-child(3) { width: 15%; }
+  .rules-table.rules-filings-all th:nth-child(2) { width: 16%; }
+  .rules-table.rules-filings-all th:nth-child(4) { width: 15%; }
+  .rules-table.rules-filings-all th.rules-title-col { width: 24%; }
+  .rules-table.rules-filings-all th.rules-agency-col { width: 15%; }
+}

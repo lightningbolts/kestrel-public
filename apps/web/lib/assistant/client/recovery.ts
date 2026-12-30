@@ -1,0 +1,20 @@
+import type { SavedKey } from "@/lib/ai/client/keys";
+import type { AssistantMessage } from "./turn";
+import type { PageSubject } from "./suggestion";
+import type { WorkspaceFields } from "./history";
+import type { JournalEntry } from "../journal";
+export type Recovery = {
+  turnId: string;
+  question: string;
+  provider: SavedKey["provider"] | "on_device";
+  model: string;
+  messages: AssistantMessage[];
+  page: string | null;
+  subject: PageSubject | null;
+  fields: WorkspaceFields;
+  origin: string;
+  stepCount: number;
+  body?: Record<string, unknown>;
+  entries: JournalEntry[];
+  serverEntries: Record<string, JournalEntry[]>;
+};

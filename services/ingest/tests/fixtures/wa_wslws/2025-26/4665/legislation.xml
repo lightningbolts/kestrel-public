@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfLegislation xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://WSLWebServices.leg.wa.gov/">
+  <Legislation>
+    <Biennium>2025-26</Biennium>
+    <BillId>HR 4665</BillId>
+    <BillNumber>4665</BillNumber>
+    <SubstituteVersion>0</SubstituteVersion>
+    <EngrossedVersion>0</EngrossedVersion>
+    <ShortLegislationType>
+      <ShortLegislationType>R</ShortLegislationType>
+      <LongLegislationType>Resolution</LongLegislationType>
+    </ShortLegislationType>
+    <OriginalAgency>House</OriginalAgency>
+    <Active>true</Active>
+    <StateFiscalNote>false</StateFiscalNote>
+    <LocalFiscalNote>false</LocalFiscalNote>
+    <Appropriations>false</Appropriations>
+    <RequestedByGovernor>false</RequestedByGovernor>
+    <RequestedByBudgetCommittee>false</RequestedByBudgetCommittee>
+    <RequestedByDepartment>false</RequestedByDepartment>
+    <RequestedByOther>false</RequestedByOther>
+    <ShortDescription>House organized, ready</ShortDescription>
+    <Request>H-2519.1</Request>
+    <IntroducedDate>2026-01-12T00:00:00</IntroducedDate>
+    <CurrentStatus>
+      <BillId>HR 4665</BillId>
+      <HistoryLine>Adopted.</HistoryLine>
+      <ActionDate>2026-01-12T00:00:00</ActionDate>
+      <AmendedByOppositeBody>false</AmendedByOppositeBody>
+      <PartialVeto>false</PartialVeto>
+      <Veto>false</Veto>
+      <AmendmentsExist>false</AmendmentsExist>
+      <Status>H Adopted</Status>
+    </CurrentStatus>
+    <Sponsor>(Fitzgibbon)</Sponsor>
+    <PrimeSponsorID>13198</PrimeSponsorID>
+    <LongDescription>Notifying the Governor that the House of Representatives is organized and ready to conduct business.</LongDescription>
+    <LegalTitle />
+    <Companions />
+  </Legislation>
+</ArrayOfLegislation>

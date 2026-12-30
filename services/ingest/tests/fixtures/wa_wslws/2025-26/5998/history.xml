@@ -1,0 +1,353 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfLegislativeStatus xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://WSLWebServices.leg.wa.gov/">
+  <LegislativeStatus>
+    <BillId>SB 5998</BillId>
+    <HistoryLine>Prefiled for introduction.</HistoryLine>
+    <ActionDate>2026-01-06T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>Ssubst for     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>SB 5998</BillId>
+    <HistoryLine>First reading, referred to Ways &amp; Means.</HistoryLine>
+    <ActionDate>2026-01-12T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>Ssubst for     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>SB 5998</BillId>
+    <HistoryLine>WM - Majority; 1st substitute bill be substituted, do pass.</HistoryLine>
+    <ActionDate>2026-02-25T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>Ssubst for     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>SB 5998</BillId>
+    <HistoryLine>Minority; do not pass.</HistoryLine>
+    <ActionDate>2026-02-25T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>Ssubst for     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>SB 5998</BillId>
+    <HistoryLine>Passed to Rules Committee for second reading.</HistoryLine>
+    <ActionDate>2026-02-25T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>Ssubst for     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>SB 5998</BillId>
+    <HistoryLine>Placed on second reading by Rules Committee.</HistoryLine>
+    <ActionDate>2026-02-26T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>Ssubst for     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>SB 5998</BillId>
+    <HistoryLine>1st substitute bill substituted.</HistoryLine>
+    <ActionDate>2026-02-27T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>Ssubst for     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>ESSB 5998</BillId>
+    <HistoryLine>WM - Majority; 1st substitute bill be substituted, do pass.</HistoryLine>
+    <ActionDate>2026-02-25T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>true</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 268 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>ESSB 5998</BillId>
+    <HistoryLine>Minority; do not pass.</HistoryLine>
+    <ActionDate>2026-02-25T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>true</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 268 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>ESSB 5998</BillId>
+    <HistoryLine>Passed to Rules Committee for second reading.</HistoryLine>
+    <ActionDate>2026-02-25T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>true</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 268 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>ESSB 5998</BillId>
+    <HistoryLine>Placed on second reading by Rules Committee.</HistoryLine>
+    <ActionDate>2026-02-26T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>true</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 268 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>ESSB 5998</BillId>
+    <HistoryLine>1st substitute bill substituted.</HistoryLine>
+    <ActionDate>2026-02-27T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>true</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 268 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>ESSB 5998</BillId>
+    <HistoryLine>Floor amendment(s) adopted.</HistoryLine>
+    <ActionDate>2026-02-27T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>true</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 268 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>ESSB 5998</BillId>
+    <HistoryLine>Rules suspended.  Placed on Third Reading.</HistoryLine>
+    <ActionDate>2026-02-27T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>true</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 268 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>ESSB 5998</BillId>
+    <HistoryLine>Third reading, passed; yeas, 30; nays, 19; absent, 0; excused, 0.</HistoryLine>
+    <ActionDate>2026-02-27T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>true</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 268 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>ESSB 5998</BillId>
+    <HistoryLine>Read first time, rules suspended, and placed on second reading calendar.</HistoryLine>
+    <ActionDate>2026-02-27T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>true</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 268 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>ESSB 5998</BillId>
+    <HistoryLine>Floor amendment(s) adopted.</HistoryLine>
+    <ActionDate>2026-02-28T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>true</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 268 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>ESSB 5998</BillId>
+    <HistoryLine>Rules suspended.  Placed on Third Reading.</HistoryLine>
+    <ActionDate>2026-02-28T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>true</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 268 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>ESSB 5998</BillId>
+    <HistoryLine>Third reading, passed; yeas, 52; nays, 41; absent, 0; excused, 5.</HistoryLine>
+    <ActionDate>2026-02-28T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>true</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 268 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>ESSB 5998</BillId>
+    <HistoryLine>Senate refuses to concur in House amendments.  Asks House for conference thereon.</HistoryLine>
+    <ActionDate>2026-03-03T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>true</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 268 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>ESSB 5998</BillId>
+    <HistoryLine>Conference committee appointed.  Senators Robinson, Stanford, Gildon.</HistoryLine>
+    <ActionDate>2026-03-03T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>true</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 268 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>ESSB 5998</BillId>
+    <HistoryLine>Conference committee request granted.</HistoryLine>
+    <ActionDate>2026-03-09T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>true</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 268 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>ESSB 5998</BillId>
+    <HistoryLine>Conference committee appointed.  Representatives Ormsby, Gregerson, Couture.</HistoryLine>
+    <ActionDate>2026-03-09T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>true</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 268 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>ESSB 5998</BillId>
+    <HistoryLine>Conference committee report; received 10:57 AM 3/11/2026.</HistoryLine>
+    <ActionDate>2026-03-11T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>true</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 268 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>ESSB 5998</BillId>
+    <HistoryLine>Conference committee report; received 11:20 AM 3/11/2026.</HistoryLine>
+    <ActionDate>2026-03-11T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>true</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 268 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>ESSB 5998</BillId>
+    <HistoryLine>Conference committee report adopted.</HistoryLine>
+    <ActionDate>2026-03-12T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>true</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 268 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>ESSB 5998</BillId>
+    <HistoryLine>Passed final passage as recommended by conference committee; yeas, 54; nays, 43; absent, 0; excused, 1.</HistoryLine>
+    <ActionDate>2026-03-12T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>true</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 268 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>ESSB 5998</BillId>
+    <HistoryLine>Conference committee report adopted.</HistoryLine>
+    <ActionDate>2026-03-12T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>true</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 268 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>ESSB 5998</BillId>
+    <HistoryLine>Passed final passage as recommended by conference committee; yeas, 28; nays, 21; absent, 0; excused, 0.</HistoryLine>
+    <ActionDate>2026-03-12T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>true</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 268 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>ESSB 5998</BillId>
+    <HistoryLine>President signed.</HistoryLine>
+    <ActionDate>2026-03-12T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>true</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 268 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>ESSB 5998</BillId>
+    <HistoryLine>Speaker signed.</HistoryLine>
+    <ActionDate>2026-03-12T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>true</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 268 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>ESSB 5998</BillId>
+    <HistoryLine>Delivered to Governor.</HistoryLine>
+    <ActionDate>2026-03-13T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>true</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 268 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>ESSB 5998</BillId>
+    <HistoryLine>Governor partially vetoed.</HistoryLine>
+    <ActionDate>2026-04-01T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>true</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 268 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>ESSB 5998</BillId>
+    <HistoryLine>Chapter 268, 2026 Laws PV.</HistoryLine>
+    <ActionDate>2026-04-01T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>true</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 268 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>ESSB 5998</BillId>
+    <HistoryLine>Effective date 4/1/2026.</HistoryLine>
+    <ActionDate>2026-04-01T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>true</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 268 L 26     </Status>
+  </LegislativeStatus>
+</ArrayOfLegislativeStatus>

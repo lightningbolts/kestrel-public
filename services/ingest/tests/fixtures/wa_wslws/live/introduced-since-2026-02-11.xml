@@ -1,0 +1,4200 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfLegislation xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://WSLWebServices.leg.wa.gov/">
+  <Legislation>
+    <Biennium>2025-26</Biennium>
+    <BillId>SHB 2289</BillId>
+    <BillNumber>2289</BillNumber>
+    <SubstituteVersion>1</SubstituteVersion>
+    <EngrossedVersion>0</EngrossedVersion>
+    <ShortLegislationType>
+      <ShortLegislationType>B</ShortLegislationType>
+      <LongLegislationType>Bill</LongLegislationType>
+    </ShortLegislationType>
+    <OriginalAgency>House</OriginalAgency>
+    <Active>true</Active>
+    <StateFiscalNote>false</StateFiscalNote>
+    <LocalFiscalNote>false</LocalFiscalNote>
+    <Appropriations>false</Appropriations>
+    <RequestedByGovernor>false</RequestedByGovernor>
+    <RequestedByBudgetCommittee>false</RequestedByBudgetCommittee>
+    <RequestedByDepartment>true</RequestedByDepartment>
+    <RequestedByOther>false</RequestedByOther>
+    <ShortDescription>Operating budget, supp.</ShortDescription>
+    <Request>H-3698.1</Request>
+    <IntroducedDate>2026-02-25T00:00:00</IntroducedDate>
+    <CurrentStatus>
+      <BillId>SHB 2289</BillId>
+      <HistoryLine>Referred to Rules 2 Review.</HistoryLine>
+      <ActionDate>2026-02-27T00:00:00</ActionDate>
+      <AmendedByOppositeBody>false</AmendedByOppositeBody>
+      <PartialVeto>false</PartialVeto>
+      <Veto>false</Veto>
+      <AmendmentsExist>false</AmendmentsExist>
+      <Status>H Rules R</Status>
+    </CurrentStatus>
+    <Sponsor>APP(Ormsby)</Sponsor>
+    <PrimeSponsorID>9207</PrimeSponsorID>
+    <LongDescription>Making 2025-2027 fiscal biennium supplemental operating appropriations.</LongDescription>
+    <LegalTitle>AN ACT Relating to fiscal matters;</LegalTitle>
+    <Companions />
+  </Legislation>
+  <Legislation>
+    <Biennium>2025-26</Biennium>
+    <BillId>SHB 2295</BillId>
+    <BillNumber>2295</BillNumber>
+    <SubstituteVersion>1</SubstituteVersion>
+    <EngrossedVersion>0</EngrossedVersion>
+    <ShortLegislationType>
+      <ShortLegislationType>B</ShortLegislationType>
+      <LongLegislationType>Bill</LongLegislationType>
+    </ShortLegislationType>
+    <OriginalAgency>House</OriginalAgency>
+    <Active>true</Active>
+    <StateFiscalNote>false</StateFiscalNote>
+    <LocalFiscalNote>false</LocalFiscalNote>
+    <Appropriations>false</Appropriations>
+    <RequestedByGovernor>false</RequestedByGovernor>
+    <RequestedByBudgetCommittee>false</RequestedByBudgetCommittee>
+    <RequestedByDepartment>true</RequestedByDepartment>
+    <RequestedByOther>false</RequestedByOther>
+    <ShortDescription>Capital budget, supplemental</ShortDescription>
+    <Request>H-3630.3</Request>
+    <IntroducedDate>2026-02-26T00:00:00</IntroducedDate>
+    <CurrentStatus>
+      <BillId>SHB 2295</BillId>
+      <HistoryLine>Referred to Rules 2 Review.</HistoryLine>
+      <ActionDate>2026-02-27T00:00:00</ActionDate>
+      <AmendedByOppositeBody>false</AmendedByOppositeBody>
+      <PartialVeto>false</PartialVeto>
+      <Veto>false</Veto>
+      <AmendmentsExist>false</AmendmentsExist>
+      <Status>H Rules R</Status>
+    </CurrentStatus>
+    <Sponsor>CB(Tharinger)</Sponsor>
+    <PrimeSponsorID>15816</PrimeSponsorID>
+    <LongDescription>Concerning the capital budget.</LongDescription>
+    <LegalTitle>AN ACT Relating to the capital budget;</LegalTitle>
+    <Companions />
+  </Legislation>
+  <Legislation>
+    <Biennium>2025-26</Biennium>
+    <BillId>SHB 2306</BillId>
+    <BillNumber>2306</BillNumber>
+    <SubstituteVersion>1</SubstituteVersion>
+    <EngrossedVersion>0</EngrossedVersion>
+    <ShortLegislationType>
+      <ShortLegislationType>B</ShortLegislationType>
+      <LongLegislationType>Bill</LongLegislationType>
+    </ShortLegislationType>
+    <OriginalAgency>House</OriginalAgency>
+    <Active>true</Active>
+    <StateFiscalNote>false</StateFiscalNote>
+    <LocalFiscalNote>false</LocalFiscalNote>
+    <Appropriations>false</Appropriations>
+    <RequestedByGovernor>false</RequestedByGovernor>
+    <RequestedByBudgetCommittee>false</RequestedByBudgetCommittee>
+    <RequestedByDepartment>true</RequestedByDepartment>
+    <RequestedByOther>false</RequestedByOther>
+    <ShortDescription>Transportation budget, supp.</ShortDescription>
+    <Request>H-3638.2</Request>
+    <IntroducedDate>2026-02-25T00:00:00</IntroducedDate>
+    <CurrentStatus>
+      <BillId>SHB 2306</BillId>
+      <HistoryLine>Referred to Rules 2 Review.</HistoryLine>
+      <ActionDate>2026-02-25T00:00:00</ActionDate>
+      <AmendedByOppositeBody>false</AmendedByOppositeBody>
+      <PartialVeto>false</PartialVeto>
+      <Veto>false</Veto>
+      <AmendmentsExist>false</AmendmentsExist>
+      <Status>H Rules R</Status>
+    </CurrentStatus>
+    <Sponsor>TR(Fey)</Sponsor>
+    <PrimeSponsorID>17241</PrimeSponsorID>
+    <LongDescription>Making supplemental transportation appropriations for the 2025-2027 fiscal biennium.</LongDescription>
+    <LegalTitle>AN ACT Relating to transportation funding and appropriations;</LegalTitle>
+    <Companions />
+  </Legislation>
+  <Legislation>
+    <Biennium>2025-26</Biennium>
+    <BillId>SHB 2689</BillId>
+    <BillNumber>2689</BillNumber>
+    <SubstituteVersion>1</SubstituteVersion>
+    <EngrossedVersion>0</EngrossedVersion>
+    <ShortLegislationType>
+      <ShortLegislationType>B</ShortLegislationType>
+      <LongLegislationType>Bill</LongLegislationType>
+    </ShortLegislationType>
+    <OriginalAgency>House</OriginalAgency>
+    <Active>true</Active>
+    <StateFiscalNote>true</StateFiscalNote>
+    <LocalFiscalNote>false</LocalFiscalNote>
+    <Appropriations>false</Appropriations>
+    <RequestedByGovernor>false</RequestedByGovernor>
+    <RequestedByBudgetCommittee>false</RequestedByBudgetCommittee>
+    <RequestedByDepartment>true</RequestedByDepartment>
+    <RequestedByOther>false</RequestedByOther>
+    <ShortDescription>Working connect. child care</ShortDescription>
+    <Request>H-3758.1</Request>
+    <IntroducedDate>2026-03-02T00:00:00</IntroducedDate>
+    <CurrentStatus>
+      <BillId>SHB 2689</BillId>
+      <HistoryLine>Effective date 4/1/2026*.</HistoryLine>
+      <ActionDate>2026-04-01T00:00:00</ActionDate>
+      <AmendedByOppositeBody>true</AmendedByOppositeBody>
+      <PartialVeto>false</PartialVeto>
+      <Veto>false</Veto>
+      <AmendmentsExist>true</AmendmentsExist>
+      <Status>C 264 L 26</Status>
+    </CurrentStatus>
+    <Sponsor>APP(Gregerson)</Sponsor>
+    <PrimeSponsorID>18264</PrimeSponsorID>
+    <LongDescription>Concerning the working connections child care program.</LongDescription>
+    <LegalTitle>AN ACT Relating to the working connections child care program;</LegalTitle>
+    <Companions />
+  </Legislation>
+  <Legislation>
+    <Biennium>2025-26</Biennium>
+    <BillId>SHB 2711</BillId>
+    <BillNumber>2711</BillNumber>
+    <SubstituteVersion>1</SubstituteVersion>
+    <EngrossedVersion>0</EngrossedVersion>
+    <ShortLegislationType>
+      <ShortLegislationType>B</ShortLegislationType>
+      <LongLegislationType>Bill</LongLegislationType>
+    </ShortLegislationType>
+    <OriginalAgency>House</OriginalAgency>
+    <Active>false</Active>
+    <StateFiscalNote>true</StateFiscalNote>
+    <LocalFiscalNote>true</LocalFiscalNote>
+    <Appropriations>false</Appropriations>
+    <RequestedByGovernor>false</RequestedByGovernor>
+    <RequestedByBudgetCommittee>false</RequestedByBudgetCommittee>
+    <RequestedByDepartment>false</RequestedByDepartment>
+    <RequestedByOther>false</RequestedByOther>
+    <ShortDescription>Transportation resources</ShortDescription>
+    <IntroducedDate>2026-02-25T00:00:00</IntroducedDate>
+    <CurrentStatus>
+      <BillId>SHB 2711</BillId>
+      <ActionDate>0001-01-01T00:00:00</ActionDate>
+      <AmendedByOppositeBody>false</AmendedByOppositeBody>
+      <PartialVeto>false</PartialVeto>
+      <Veto>false</Veto>
+      <AmendmentsExist>false</AmendmentsExist>
+      <Status>H subst for</Status>
+    </CurrentStatus>
+    <Sponsor>TR(Fey)</Sponsor>
+    <PrimeSponsorID>17241</PrimeSponsorID>
+    <LongDescription>Concerning transportation resources.</LongDescription>
+    <LegalTitle>AN ACT Relating to transportation resources;</LegalTitle>
+    <Companions />
+  </Legislation>
+  <Legislation>
+    <Biennium>2025-26</Biennium>
+    <BillId>ESHB 2711</BillId>
+    <BillNumber>2711</BillNumber>
+    <SubstituteVersion>1</SubstituteVersion>
+    <EngrossedVersion>1</EngrossedVersion>
+    <ShortLegislationType>
+      <ShortLegislationType>B</ShortLegislationType>
+      <LongLegislationType>Bill</LongLegislationType>
+    </ShortLegislationType>
+    <OriginalAgency>House</OriginalAgency>
+    <Active>true</Active>
+    <StateFiscalNote>true</StateFiscalNote>
+    <LocalFiscalNote>true</LocalFiscalNote>
+    <Appropriations>false</Appropriations>
+    <RequestedByGovernor>false</RequestedByGovernor>
+    <RequestedByBudgetCommittee>false</RequestedByBudgetCommittee>
+    <RequestedByDepartment>false</RequestedByDepartment>
+    <RequestedByOther>false</RequestedByOther>
+    <ShortDescription>Transportation resources</ShortDescription>
+    <Request>H-3614.5</Request>
+    <IntroducedDate>2026-02-25T00:00:00</IntroducedDate>
+    <CurrentStatus>
+      <BillId>ESHB 2711</BillId>
+      <HistoryLine>Effective date 6/11/2026*.</HistoryLine>
+      <ActionDate>2026-03-31T00:00:00</ActionDate>
+      <AmendedByOppositeBody>true</AmendedByOppositeBody>
+      <PartialVeto>false</PartialVeto>
+      <Veto>false</Veto>
+      <AmendmentsExist>true</AmendmentsExist>
+      <Status>C 255 L 26</Status>
+    </CurrentStatus>
+    <Sponsor>TR(Fey)</Sponsor>
+    <PrimeSponsorID>17241</PrimeSponsorID>
+    <LongDescription>Concerning transportation resources.</LongDescription>
+    <LegalTitle>AN ACT Relating to transportation resources;</LegalTitle>
+    <Companions />
+  </Legislation>
+  <Legislation>
+    <Biennium>2025-26</Biennium>
+    <BillId>HB 2735</BillId>
+    <BillNumber>2735</BillNumber>
+    <SubstituteVersion>0</SubstituteVersion>
+    <EngrossedVersion>0</EngrossedVersion>
+    <ShortLegislationType>
+      <ShortLegislationType>B</ShortLegislationType>
+      <LongLegislationType>Bill</LongLegislationType>
+    </ShortLegislationType>
+    <OriginalAgency>House</OriginalAgency>
+    <Active>true</Active>
+    <StateFiscalNote>false</StateFiscalNote>
+    <LocalFiscalNote>false</LocalFiscalNote>
+    <Appropriations>false</Appropriations>
+    <RequestedByGovernor>false</RequestedByGovernor>
+    <RequestedByBudgetCommittee>false</RequestedByBudgetCommittee>
+    <RequestedByDepartment>false</RequestedByDepartment>
+    <RequestedByOther>false</RequestedByOther>
+    <ShortDescription>Family law cases</ShortDescription>
+    <Request>H-3454.1</Request>
+    <IntroducedDate>2026-02-12T00:00:00</IntroducedDate>
+    <CurrentStatus>
+      <BillId>HB 2735</BillId>
+      <HistoryLine>First reading, referred to Civil Rights &amp; Judiciary.</HistoryLine>
+      <ActionDate>2026-02-12T00:00:00</ActionDate>
+      <AmendedByOppositeBody>false</AmendedByOppositeBody>
+      <PartialVeto>false</PartialVeto>
+      <Veto>false</Veto>
+      <AmendmentsExist>false</AmendmentsExist>
+      <Status>H Civil R &amp; Judi</Status>
+    </CurrentStatus>
+    <Sponsor>(Chase)</Sponsor>
+    <PrimeSponsorID>31521</PrimeSponsorID>
+    <LongDescription>Establishing a constitutional floor in family law cases.</LongDescription>
+    <LegalTitle>AN ACT Relating to establishing a constitutional floor in family law cases;</LegalTitle>
+    <Companions />
+  </Legislation>
+  <Legislation>
+    <Biennium>2025-26</Biennium>
+    <BillId>HB 2736</BillId>
+    <BillNumber>2736</BillNumber>
+    <SubstituteVersion>0</SubstituteVersion>
+    <EngrossedVersion>0</EngrossedVersion>
+    <ShortLegislationType>
+      <ShortLegislationType>B</ShortLegislationType>
+      <LongLegislationType>Bill</LongLegislationType>
+    </ShortLegislationType>
+    <OriginalAgency>House</OriginalAgency>
+    <Active>true</Active>
+    <StateFiscalNote>true</StateFiscalNote>
+    <LocalFiscalNote>false</LocalFiscalNote>
+    <Appropriations>false</Appropriations>
+    <RequestedByGovernor>false</RequestedByGovernor>
+    <RequestedByBudgetCommittee>false</RequestedByBudgetCommittee>
+    <RequestedByDepartment>false</RequestedByDepartment>
+    <RequestedByOther>false</RequestedByOther>
+    <ShortDescription>Estate tax rates</ShortDescription>
+    <Request>H-3543.1</Request>
+    <IntroducedDate>2026-02-12T00:00:00</IntroducedDate>
+    <CurrentStatus>
+      <BillId>HB 2736</BillId>
+      <HistoryLine>First reading, referred to Finance.</HistoryLine>
+      <ActionDate>2026-02-12T00:00:00</ActionDate>
+      <AmendedByOppositeBody>false</AmendedByOppositeBody>
+      <PartialVeto>false</PartialVeto>
+      <Veto>false</Veto>
+      <AmendmentsExist>false</AmendmentsExist>
+      <Status>H Finance</Status>
+    </CurrentStatus>
+    <Sponsor>(Springer)</Sponsor>
+    <PrimeSponsorID>10039</PrimeSponsorID>
+    <LongDescription>Reinstating estate tax rates that applied immediately before May 20, 2025, for estates of decedents dying on or after July 1, 2026.</LongDescription>
+    <LegalTitle>AN ACT Relating to reinstating estate tax rates that applied immediately before May 20, 2025, for estates of decedents dying on or after July 1, 2026;</LegalTitle>
+    <Companions />
+  </Legislation>
+  <Legislation>
+    <Biennium>2025-26</Biennium>
+    <BillId>HB 2737</BillId>
+    <BillNumber>2737</BillNumber>
+    <SubstituteVersion>0</SubstituteVersion>
+    <EngrossedVersion>0</EngrossedVersion>
+    <ShortLegislationType>
+      <ShortLegislationType>B</ShortLegislationType>
+      <LongLegislationType>Bill</LongLegislationType>
+    </ShortLegislationType>
+    <OriginalAgency>House</OriginalAgency>
+    <Active>true</Active>
+    <StateFiscalNote>true</StateFiscalNote>
+    <LocalFiscalNote>false</LocalFiscalNote>
+    <Appropriations>false</Appropriations>
+    <RequestedByGovernor>false</RequestedByGovernor>
+    <RequestedByBudgetCommittee>false</RequestedByBudgetCommittee>
+    <RequestedByDepartment>false</RequestedByDepartment>
+    <RequestedByOther>false</RequestedByOther>
+    <ShortDescription>Commercial shellfish fees</ShortDescription>
+    <Request>H-3221.1</Request>
+    <IntroducedDate>2026-02-13T00:00:00</IntroducedDate>
+    <CurrentStatus>
+      <BillId>HB 2737</BillId>
+      <HistoryLine>First reading, referred to Agriculture &amp; Natural Resources.</HistoryLine>
+      <ActionDate>2026-02-13T00:00:00</ActionDate>
+      <AmendedByOppositeBody>false</AmendedByOppositeBody>
+      <PartialVeto>false</PartialVeto>
+      <Veto>false</Veto>
+      <AmendmentsExist>false</AmendmentsExist>
+      <Status>H Ag&amp;Nr</Status>
+    </CurrentStatus>
+    <Sponsor>(Bernbaum)</Sponsor>
+    <PrimeSponsorID>34240</PrimeSponsorID>
+    <LongDescription>Concerning commercial shellfish fees.</LongDescription>
+    <LegalTitle>AN ACT Relating to commercial shellfish fees;</LegalTitle>
+    <Companions>
+      <Companion>
+        <Biennium>2025-26</Biennium>
+        <BillId>SB 6318</BillId>
+        <Status>SWays &amp; Means</Status>
+      </Companion>
+    </Companions>
+  </Legislation>
+  <Legislation>
+    <Biennium>2025-26</Biennium>
+    <BillId>HB 2738</BillId>
+    <BillNumber>2738</BillNumber>
+    <SubstituteVersion>0</SubstituteVersion>
+    <EngrossedVersion>0</EngrossedVersion>
+    <ShortLegislationType>
+      <ShortLegislationType>B</ShortLegislationType>
+      <LongLegislationType>Bill</LongLegislationType>
+    </ShortLegislationType>
+    <OriginalAgency>House</OriginalAgency>
+    <Active>true</Active>
+    <StateFiscalNote>false</StateFiscalNote>
+    <LocalFiscalNote>false</LocalFiscalNote>
+    <Appropriations>false</Appropriations>
+    <RequestedByGovernor>false</RequestedByGovernor>
+    <RequestedByBudgetCommittee>false</RequestedByBudgetCommittee>
+    <RequestedByDepartment>false</RequestedByDepartment>
+    <RequestedByOther>false</RequestedByOther>
+    <ShortDescription>Income tax</ShortDescription>
+    <Request>H-3582.2</Request>
+    <IntroducedDate>2026-02-19T00:00:00</IntroducedDate>
+    <CurrentStatus>
+      <BillId>HB 2738</BillId>
+      <HistoryLine>First reading, referred to Finance.</HistoryLine>
+      <ActionDate>2026-02-19T00:00:00</ActionDate>
+      <AmendedByOppositeBody>false</AmendedByOppositeBody>
+      <PartialVeto>false</PartialVeto>
+      <Veto>false</Veto>
+      <AmendmentsExist>false</AmendmentsExist>
+      <Status>H Finance</Status>
+    </CurrentStatus>
+    <Sponsor>(Walen)</Sponsor>
+    <PrimeSponsorID>29109</PrimeSponsorID>
+    <LongDescription>Establishing an income tax on individuals with Washington taxable income over $1,000,000 per year and households with income over $2,000,000 per year.</LongDescription>
+    <LegalTitle>AN ACT Relating to establishing an income tax on individuals with Washington taxable income over $1,000,000 per year and households with income over $2,000,000 per year, contingent on the passage of a constitutional amendment authorizing such an income tax;</LegalTitle>
+    <Companions />
+  </Legislation>
+  <Legislation>
+    <Biennium>2025-26</Biennium>
+    <BillId>HB 2739</BillId>
+    <BillNumber>2739</BillNumber>
+    <SubstituteVersion>0</SubstituteVersion>
+    <EngrossedVersion>0</EngrossedVersion>
+    <ShortLegislationType>
+      <ShortLegislationType>B</ShortLegislationType>
+      <LongLegislationType>Bill</LongLegislationType>
+    </ShortLegislationType>
+    <OriginalAgency>House</OriginalAgency>
+    <Active>true</Active>
+    <StateFiscalNote>false</StateFiscalNote>
+    <LocalFiscalNote>false</LocalFiscalNote>
+    <Appropriations>false</Appropriations>
+    <RequestedByGovernor>false</RequestedByGovernor>
+    <RequestedByBudgetCommittee>false</RequestedByBudgetCommittee>
+    <RequestedByDepartment>false</RequestedByDepartment>
+    <RequestedByOther>false</RequestedByOther>
+    <ShortDescription>Scientific research</ShortDescription>
+    <Request>H-3579.1</Request>
+    <IntroducedDate>2026-02-20T00:00:00</IntroducedDate>
+    <CurrentStatus>
+      <BillId>HB 2739</BillId>
+      <HistoryLine>Referred to Postsecondary Education &amp; Workforce.</HistoryLine>
+      <ActionDate>2026-02-24T00:00:00</ActionDate>
+      <AmendedByOppositeBody>false</AmendedByOppositeBody>
+      <PartialVeto>false</PartialVeto>
+      <Veto>false</Veto>
+      <AmendmentsExist>false</AmendmentsExist>
+      <Status>H Postsec Ed &amp; W</Status>
+    </CurrentStatus>
+    <Sponsor>(Stonier)</Sponsor>
+    <PrimeSponsorID>17279</PrimeSponsorID>
+    <LongDescription>Sustaining life-saving and prosperity-building scientific research in Washington by establishing the Washington institute for scientific advancement.</LongDescription>
+    <LegalTitle>AN ACT Relating to sustaining life-saving and prosperity-building scientific research in Washington by establishing the Washington institute for scientific advancement, funding scientific research, and raising revenue therefor;</LegalTitle>
+    <Companions>
+      <Companion>
+        <Biennium>2025-26</Biennium>
+        <BillId>SB 6321</BillId>
+        <Status>SHigher Ed &amp; Wo</Status>
+      </Companion>
+    </Companions>
+  </Legislation>
+  <Legislation>
+    <Biennium>2025-26</Biennium>
+    <BillId>HB 2740</BillId>
+    <BillNumber>2740</BillNumber>
+    <SubstituteVersion>0</SubstituteVersion>
+    <EngrossedVersion>0</EngrossedVersion>
+    <ShortLegislationType>
+      <ShortLegislationType>B</ShortLegislationType>
+      <LongLegislationType>Bill</LongLegislationType>
+    </ShortLegislationType>
+    <OriginalAgency>House</OriginalAgency>
+    <Active>true</Active>
+    <StateFiscalNote>true</StateFiscalNote>
+    <LocalFiscalNote>false</LocalFiscalNote>
+    <Appropriations>false</Appropriations>
+    <RequestedByGovernor>false</RequestedByGovernor>
+    <RequestedByBudgetCommittee>false</RequestedByBudgetCommittee>
+    <RequestedByDepartment>false</RequestedByDepartment>
+    <RequestedByOther>false</RequestedByOther>
+    <ShortDescription>Hemp-derived cannabinoids</ShortDescription>
+    <Request>H-3615.1</Request>
+    <IntroducedDate>2026-02-24T00:00:00</IntroducedDate>
+    <CurrentStatus>
+      <BillId>HB 2740</BillId>
+      <HistoryLine>First reading, referred to Consumer Protection &amp; Business.</HistoryLine>
+      <ActionDate>2026-02-24T00:00:00</ActionDate>
+      <AmendedByOppositeBody>false</AmendedByOppositeBody>
+      <PartialVeto>false</PartialVeto>
+      <Veto>false</Veto>
+      <AmendmentsExist>false</AmendmentsExist>
+      <Status>H ConsPro&amp;Bus</Status>
+    </CurrentStatus>
+    <Sponsor>(Reeves)</Sponsor>
+    <PrimeSponsorID>27182</PrimeSponsorID>
+    <LongDescription>Concerning hemp-derived cannabinoid products.</LongDescription>
+    <LegalTitle>AN ACT Relating to hemp-derived cannabinoid products;</LegalTitle>
+    <Companions />
+  </Legislation>
+  <Legislation>
+    <Biennium>2025-26</Biennium>
+    <BillId>HB 2741</BillId>
+    <BillNumber>2741</BillNumber>
+    <SubstituteVersion>0</SubstituteVersion>
+    <EngrossedVersion>0</EngrossedVersion>
+    <ShortLegislationType>
+      <ShortLegislationType>B</ShortLegislationType>
+      <LongLegislationType>Bill</LongLegislationType>
+    </ShortLegislationType>
+    <OriginalAgency>House</OriginalAgency>
+    <Active>true</Active>
+    <StateFiscalNote>true</StateFiscalNote>
+    <LocalFiscalNote>true</LocalFiscalNote>
+    <Appropriations>false</Appropriations>
+    <RequestedByGovernor>false</RequestedByGovernor>
+    <RequestedByBudgetCommittee>false</RequestedByBudgetCommittee>
+    <RequestedByDepartment>false</RequestedByDepartment>
+    <RequestedByOther>false</RequestedByOther>
+    <ShortDescription>Electric transmission system</ShortDescription>
+    <Request>H-3662.1</Request>
+    <IntroducedDate>2026-02-25T00:00:00</IntroducedDate>
+    <CurrentStatus>
+      <BillId>HB 2741</BillId>
+      <HistoryLine>First reading, referred to Environment &amp; Energy (Not Officially read and referred until adoption of Introduction report).</HistoryLine>
+      <ActionDate>2026-02-25T00:00:00</ActionDate>
+      <AmendedByOppositeBody>false</AmendedByOppositeBody>
+      <PartialVeto>false</PartialVeto>
+      <Veto>false</Veto>
+      <AmendmentsExist>false</AmendmentsExist>
+      <Status>H Env &amp; Energy</Status>
+    </CurrentStatus>
+    <Sponsor>(Bernbaum)</Sponsor>
+    <PrimeSponsorID>34240</PrimeSponsorID>
+    <LongDescription>Concerning the electric transmission system.</LongDescription>
+    <LegalTitle>AN ACT Relating to creating partnerships to improve the reliability and capacity of the electric transmission system, including through a Washington electric transmission authority;</LegalTitle>
+    <Companions>
+      <Companion>
+        <Biennium>2025-26</Biennium>
+        <BillId>SB 6355</BillId>
+        <Status>Ssubst for</Status>
+      </Companion>
+    </Companions>
+  </Legislation>
+  <Legislation>
+    <Biennium>2025-26</Biennium>
+    <BillId>HB 2742</BillId>
+    <BillNumber>2742</BillNumber>
+    <SubstituteVersion>0</SubstituteVersion>
+    <EngrossedVersion>0</EngrossedVersion>
+    <ShortLegislationType>
+      <ShortLegislationType>B</ShortLegislationType>
+      <LongLegislationType>Bill</LongLegislationType>
+    </ShortLegislationType>
+    <OriginalAgency>House</OriginalAgency>
+    <Active>true</Active>
+    <StateFiscalNote>false</StateFiscalNote>
+    <LocalFiscalNote>false</LocalFiscalNote>
+    <Appropriations>false</Appropriations>
+    <RequestedByGovernor>false</RequestedByGovernor>
+    <RequestedByBudgetCommittee>false</RequestedByBudgetCommittee>
+    <RequestedByDepartment>false</RequestedByDepartment>
+    <RequestedByOther>false</RequestedByOther>
+    <ShortDescription>Sales tax holiday</ShortDescription>
+    <Request>H-3607.1</Request>
+    <IntroducedDate>2026-02-26T00:00:00</IntroducedDate>
+    <CurrentStatus>
+      <BillId>HB 2742</BillId>
+      <HistoryLine>First reading, referred to Finance.</HistoryLine>
+      <ActionDate>2026-02-26T00:00:00</ActionDate>
+      <AmendedByOppositeBody>false</AmendedByOppositeBody>
+      <PartialVeto>false</PartialVeto>
+      <Veto>false</Veto>
+      <AmendmentsExist>false</AmendmentsExist>
+      <Status>H Finance</Status>
+    </CurrentStatus>
+    <Sponsor>(Couture)</Sponsor>
+    <PrimeSponsorID>34029</PrimeSponsorID>
+    <LongDescription>Providing financial relief for families by establishing a sales tax and use tax holiday.</LongDescription>
+    <LegalTitle>AN ACT Relating to providing financial relief for families by establishing a sales tax and use tax holiday;</LegalTitle>
+    <Companions />
+  </Legislation>
+  <Legislation>
+    <Biennium>2025-26</Biennium>
+    <BillId>HB 2743</BillId>
+    <BillNumber>2743</BillNumber>
+    <SubstituteVersion>0</SubstituteVersion>
+    <EngrossedVersion>0</EngrossedVersion>
+    <ShortLegislationType>
+      <ShortLegislationType>B</ShortLegislationType>
+      <LongLegislationType>Bill</LongLegislationType>
+    </ShortLegislationType>
+    <OriginalAgency>House</OriginalAgency>
+    <Active>true</Active>
+    <StateFiscalNote>false</StateFiscalNote>
+    <LocalFiscalNote>false</LocalFiscalNote>
+    <Appropriations>false</Appropriations>
+    <RequestedByGovernor>false</RequestedByGovernor>
+    <RequestedByBudgetCommittee>false</RequestedByBudgetCommittee>
+    <RequestedByDepartment>false</RequestedByDepartment>
+    <RequestedByOther>false</RequestedByOther>
+    <ShortDescription>State property tax reduction</ShortDescription>
+    <Request>H-3702.1</Request>
+    <IntroducedDate>2026-02-27T00:00:00</IntroducedDate>
+    <CurrentStatus>
+      <BillId>HB 2743</BillId>
+      <HistoryLine>First reading, referred to Finance.</HistoryLine>
+      <ActionDate>2026-02-27T00:00:00</ActionDate>
+      <AmendedByOppositeBody>false</AmendedByOppositeBody>
+      <PartialVeto>false</PartialVeto>
+      <Veto>false</Veto>
+      <AmendmentsExist>false</AmendmentsExist>
+      <Status>H Finance</Status>
+    </CurrentStatus>
+    <Sponsor>(Couture)</Sponsor>
+    <PrimeSponsorID>34029</PrimeSponsorID>
+    <LongDescription>Reducing state property taxes.</LongDescription>
+    <LegalTitle>AN ACT Relating to reducing state property taxes by $2,100,000,000;</LegalTitle>
+    <Companions />
+  </Legislation>
+  <Legislation>
+    <Biennium>2025-26</Biennium>
+    <BillId>HB 2744</BillId>
+    <BillNumber>2744</BillNumber>
+    <SubstituteVersion>0</SubstituteVersion>
+    <EngrossedVersion>0</EngrossedVersion>
+    <ShortLegislationType>
+      <ShortLegislationType>B</ShortLegislationType>
+      <LongLegislationType>Bill</LongLegislationType>
+    </ShortLegislationType>
+    <OriginalAgency>House</OriginalAgency>
+    <Active>true</Active>
+    <StateFiscalNote>false</StateFiscalNote>
+    <LocalFiscalNote>false</LocalFiscalNote>
+    <Appropriations>false</Appropriations>
+    <RequestedByGovernor>false</RequestedByGovernor>
+    <RequestedByBudgetCommittee>false</RequestedByBudgetCommittee>
+    <RequestedByDepartment>false</RequestedByDepartment>
+    <RequestedByOther>false</RequestedByOther>
+    <ShortDescription>Vehicle dealer sale reports</ShortDescription>
+    <Request>H-3597.1</Request>
+    <IntroducedDate>2026-02-28T00:00:00</IntroducedDate>
+    <CurrentStatus>
+      <BillId>HB 2744</BillId>
+      <HistoryLine>First reading, referred to Transportation.</HistoryLine>
+      <ActionDate>2026-02-28T00:00:00</ActionDate>
+      <AmendedByOppositeBody>false</AmendedByOppositeBody>
+      <PartialVeto>false</PartialVeto>
+      <Veto>false</Veto>
+      <AmendmentsExist>false</AmendmentsExist>
+      <Status>H Transportation</Status>
+    </CurrentStatus>
+    <Sponsor>(Bergquist)</Sponsor>
+    <PrimeSponsorID>17227</PrimeSponsorID>
+    <LongDescription>Concerning vehicle dealer reports of sale.</LongDescription>
+    <LegalTitle>AN ACT Relating to vehicle dealer reports of sale;</LegalTitle>
+    <Companions />
+  </Legislation>
+  <Legislation>
+    <Biennium>2025-26</Biennium>
+    <BillId>HB 2745</BillId>
+    <BillNumber>2745</BillNumber>
+    <SubstituteVersion>0</SubstituteVersion>
+    <EngrossedVersion>0</EngrossedVersion>
+    <ShortLegislationType>
+      <ShortLegislationType>B</ShortLegislationType>
+      <LongLegislationType>Bill</LongLegislationType>
+    </ShortLegislationType>
+    <OriginalAgency>House</OriginalAgency>
+    <Active>true</Active>
+    <StateFiscalNote>true</StateFiscalNote>
+    <LocalFiscalNote>false</LocalFiscalNote>
+    <Appropriations>false</Appropriations>
+    <RequestedByGovernor>false</RequestedByGovernor>
+    <RequestedByBudgetCommittee>false</RequestedByBudgetCommittee>
+    <RequestedByDepartment>false</RequestedByDepartment>
+    <RequestedByOther>false</RequestedByOther>
+    <ShortDescription>Insurance premium taxes</ShortDescription>
+    <Request>H-3719.1</Request>
+    <IntroducedDate>2026-02-28T00:00:00</IntroducedDate>
+    <CurrentStatus>
+      <BillId>HB 2745</BillId>
+      <HistoryLine>First reading, referred to Finance.</HistoryLine>
+      <ActionDate>2026-02-28T00:00:00</ActionDate>
+      <AmendedByOppositeBody>false</AmendedByOppositeBody>
+      <PartialVeto>false</PartialVeto>
+      <Veto>false</Veto>
+      <AmendmentsExist>false</AmendmentsExist>
+      <Status>H Finance</Status>
+    </CurrentStatus>
+    <Sponsor>(Parshley)</Sponsor>
+    <PrimeSponsorID>35415</PrimeSponsorID>
+    <LongDescription>Increasing temporarily insurance premium taxes on insurers to fund health insurance premium assistance.</LongDescription>
+    <LegalTitle>AN ACT Relating to temporarily increasing insurance premium taxes on insurers to fund health insurance premium assistance;</LegalTitle>
+    <Companions />
+  </Legislation>
+  <Legislation>
+    <Biennium>2025-26</Biennium>
+    <BillId>HB 2746</BillId>
+    <BillNumber>2746</BillNumber>
+    <SubstituteVersion>0</SubstituteVersion>
+    <EngrossedVersion>0</EngrossedVersion>
+    <ShortLegislationType>
+      <ShortLegislationType>B</ShortLegislationType>
+      <LongLegislationType>Bill</LongLegislationType>
+    </ShortLegislationType>
+    <OriginalAgency>House</OriginalAgency>
+    <Active>true</Active>
+    <StateFiscalNote>false</StateFiscalNote>
+    <LocalFiscalNote>false</LocalFiscalNote>
+    <Appropriations>false</Appropriations>
+    <RequestedByGovernor>false</RequestedByGovernor>
+    <RequestedByBudgetCommittee>false</RequestedByBudgetCommittee>
+    <RequestedByDepartment>false</RequestedByDepartment>
+    <RequestedByOther>false</RequestedByOther>
+    <ShortDescription>State property tax reduction</ShortDescription>
+    <Request>H-3702.2</Request>
+    <IntroducedDate>2026-02-28T00:00:00</IntroducedDate>
+    <CurrentStatus>
+      <BillId>HB 2746</BillId>
+      <HistoryLine>First reading, referred to Finance.</HistoryLine>
+      <ActionDate>2026-02-28T00:00:00</ActionDate>
+      <AmendedByOppositeBody>false</AmendedByOppositeBody>
+      <PartialVeto>false</PartialVeto>
+      <Veto>false</Veto>
+      <AmendmentsExist>false</AmendmentsExist>
+      <Status>H Finance</Status>
+    </CurrentStatus>
+    <Sponsor>(Couture)</Sponsor>
+    <PrimeSponsorID>34029</PrimeSponsorID>
+    <LongDescription>Reducing state property taxes.</LongDescription>
+    <LegalTitle>AN ACT Relating to reducing state property taxes by $2,100,000,000;</LegalTitle>
+    <Companions />
+  </Legislation>
+  <Legislation>
+    <Biennium>2025-26</Biennium>
+    <BillId>HB 2747</BillId>
+    <BillNumber>2747</BillNumber>
+    <SubstituteVersion>0</SubstituteVersion>
+    <EngrossedVersion>0</EngrossedVersion>
+    <ShortLegislationType>
+      <ShortLegislationType>B</ShortLegislationType>
+      <LongLegislationType>Bill</LongLegislationType>
+    </ShortLegislationType>
+    <OriginalAgency>House</OriginalAgency>
+    <Active>true</Active>
+    <StateFiscalNote>false</StateFiscalNote>
+    <LocalFiscalNote>false</LocalFiscalNote>
+    <Appropriations>false</Appropriations>
+    <RequestedByGovernor>false</RequestedByGovernor>
+    <RequestedByBudgetCommittee>false</RequestedByBudgetCommittee>
+    <RequestedByDepartment>false</RequestedByDepartment>
+    <RequestedByOther>false</RequestedByOther>
+    <ShortDescription>Budget sustainability</ShortDescription>
+    <Request>H-3751.1</Request>
+    <IntroducedDate>2026-03-03T00:00:00</IntroducedDate>
+    <CurrentStatus>
+      <BillId>HB 2747</BillId>
+      <HistoryLine>Referred to Rules 2 Review.</HistoryLine>
+      <ActionDate>2026-03-06T00:00:00</ActionDate>
+      <AmendedByOppositeBody>false</AmendedByOppositeBody>
+      <PartialVeto>false</PartialVeto>
+      <Veto>false</Veto>
+      <AmendmentsExist>false</AmendmentsExist>
+      <Status>H Rules R</Status>
+    </CurrentStatus>
+    <Sponsor>(Ormsby)</Sponsor>
+    <PrimeSponsorID>9207</PrimeSponsorID>
+    <LongDescription>Concerning budget sustainability.</LongDescription>
+    <LegalTitle>AN ACT Relating to budget sustainability;</LegalTitle>
+    <Companions>
+      <Companion>
+        <Biennium>2025-26</Biennium>
+        <BillId>SB 6357</BillId>
+        <Status>SWays &amp; Means</Status>
+      </Companion>
+    </Companions>
+  </Legislation>
+  <Legislation>
+    <Biennium>2025-26</Biennium>
+    <BillId>SHB 2747</BillId>
+    <BillNumber>2747</BillNumber>
+    <SubstituteVersion>1</SubstituteVersion>
+    <EngrossedVersion>0</EngrossedVersion>
+    <ShortLegislationType>
+      <ShortLegislationType>B</ShortLegislationType>
+      <LongLegislationType>Bill</LongLegislationType>
+    </ShortLegislationType>
+    <OriginalAgency>House</OriginalAgency>
+    <Active>true</Active>
+    <StateFiscalNote>false</StateFiscalNote>
+    <LocalFiscalNote>false</LocalFiscalNote>
+    <Appropriations>false</Appropriations>
+    <RequestedByGovernor>false</RequestedByGovernor>
+    <RequestedByBudgetCommittee>false</RequestedByBudgetCommittee>
+    <RequestedByDepartment>false</RequestedByDepartment>
+    <RequestedByOther>false</RequestedByOther>
+    <ShortDescription>Budget sustainability</ShortDescription>
+    <Request>H-3794.1</Request>
+    <IntroducedDate>2026-03-05T00:00:00</IntroducedDate>
+    <CurrentStatus>
+      <BillId>SHB 2747</BillId>
+      <HistoryLine>Referred to Rules 2 Review.</HistoryLine>
+      <ActionDate>2026-03-06T00:00:00</ActionDate>
+      <AmendedByOppositeBody>false</AmendedByOppositeBody>
+      <PartialVeto>false</PartialVeto>
+      <Veto>false</Veto>
+      <AmendmentsExist>true</AmendmentsExist>
+      <Status>H Rules R</Status>
+    </CurrentStatus>
+    <Sponsor>APP(Ormsby)</Sponsor>
+    <PrimeSponsorID>9207</PrimeSponsorID>
+    <LongDescription>Concerning budget sustainability.</LongDescription>
+    <LegalTitle>AN ACT Relating to budget sustainability;</LegalTitle>
+    <Companions />
+  </Legislation>
+  <Legislation>
+    <Biennium>2025-26</Biennium>
+    <BillId>HB 2748</BillId>
+    <BillNumber>2748</BillNumber>
+    <SubstituteVersion>0</SubstituteVersion>
+    <EngrossedVersion>0</EngrossedVersion>
+    <ShortLegislationType>
+      <ShortLegislationType>B</ShortLegislationType>
+      <LongLegislationType>Bill</LongLegislationType>
+    </ShortLegislationType>
+    <OriginalAgency>House</OriginalAgency>
+    <Active>true</Active>
+    <StateFiscalNote>false</StateFiscalNote>
+    <LocalFiscalNote>false</LocalFiscalNote>
+    <Appropriations>false</Appropriations>
+    <RequestedByGovernor>false</RequestedByGovernor>
+    <RequestedByBudgetCommittee>false</RequestedByBudgetCommittee>
+    <RequestedByDepartment>false</RequestedByDepartment>
+    <RequestedByOther>false</RequestedByOther>
+    <ShortDescription>Primary care preceptorships</ShortDescription>
+    <Request>H-3775.1</Request>
+    <IntroducedDate>2026-03-05T00:00:00</IntroducedDate>
+    <CurrentStatus>
+      <BillId>HB 2748</BillId>
+      <HistoryLine>First reading, referred to Health Care &amp; Wellness (Not Officially read and referred until adoption of Introduction report).</HistoryLine>
+      <ActionDate>2026-03-05T00:00:00</ActionDate>
+      <AmendedByOppositeBody>false</AmendedByOppositeBody>
+      <PartialVeto>false</PartialVeto>
+      <Veto>false</Veto>
+      <AmendmentsExist>false</AmendmentsExist>
+      <Status>H HC/Wellness</Status>
+    </CurrentStatus>
+    <Sponsor>(Dufault)</Sponsor>
+    <PrimeSponsorID>29098</PrimeSponsorID>
+    <LongDescription>Using preceptorships to train primary care physicians.</LongDescription>
+    <LegalTitle>AN ACT Relating to the use of preceptorships to train primary care physicians;</LegalTitle>
+    <Companions>
+      <Companion>
+        <Biennium>2025-26</Biennium>
+        <BillId>SB 6356</BillId>
+        <Status>SHealth &amp; Long-</Status>
+      </Companion>
+    </Companions>
+  </Legislation>
+  <Legislation>
+    <Biennium>2025-26</Biennium>
+    <BillId>HJM 4016</BillId>
+    <BillNumber>4016</BillNumber>
+    <SubstituteVersion>0</SubstituteVersion>
+    <EngrossedVersion>0</EngrossedVersion>
+    <ShortLegislationType>
+      <ShortLegislationType>JM</ShortLegislationType>
+      <LongLegislationType>Joint Memorial</LongLegislationType>
+    </ShortLegislationType>
+    <OriginalAgency>House</OriginalAgency>
+    <Active>true</Active>
+    <StateFiscalNote>false</StateFiscalNote>
+    <LocalFiscalNote>false</LocalFiscalNote>
+    <Appropriations>false</Appropriations>
+    <RequestedByGovernor>false</RequestedByGovernor>
+    <RequestedByBudgetCommittee>false</RequestedByBudgetCommittee>
+    <RequestedByDepartment>false</RequestedByDepartment>
+    <RequestedByOther>false</RequestedByOther>
+    <ShortDescription>Nuclear lifecycle innovation</ShortDescription>
+    <Request>H-3561.1</Request>
+    <IntroducedDate>2026-02-14T00:00:00</IntroducedDate>
+    <CurrentStatus>
+      <BillId>HJM 4016</BillId>
+      <HistoryLine>First reading, referred to Environment &amp; Energy.</HistoryLine>
+      <ActionDate>2026-02-14T00:00:00</ActionDate>
+      <AmendedByOppositeBody>false</AmendedByOppositeBody>
+      <PartialVeto>false</PartialVeto>
+      <Veto>false</Veto>
+      <AmendmentsExist>false</AmendmentsExist>
+      <Status>H Env &amp; Energy</Status>
+    </CurrentStatus>
+    <Sponsor>(Barnard)</Sponsor>
+    <PrimeSponsorID>34025</PrimeSponsorID>
+    <LongDescription>Supporting state interest in hosting a federal nuclear lifecycle innovation campus.</LongDescription>
+    <LegalTitle />
+    <Companions />
+  </Legislation>
+  <Legislation>
+    <Biennium>2025-26</Biennium>
+    <BillId>HJM 4017</BillId>
+    <BillNumber>4017</BillNumber>
+    <SubstituteVersion>0</SubstituteVersion>
+    <EngrossedVersion>0</EngrossedVersion>
+    <ShortLegislationType>
+      <ShortLegislationType>JM</ShortLegislationType>
+      <LongLegislationType>Joint Memorial</LongLegislationType>
+    </ShortLegislationType>
+    <OriginalAgency>House</OriginalAgency>
+    <Active>true</Active>
+    <StateFiscalNote>false</StateFiscalNote>
+    <LocalFiscalNote>false</LocalFiscalNote>
+    <Appropriations>false</Appropriations>
+    <RequestedByGovernor>false</RequestedByGovernor>
+    <RequestedByBudgetCommittee>false</RequestedByBudgetCommittee>
+    <RequestedByDepartment>false</RequestedByDepartment>
+    <RequestedByOther>false</RequestedByOther>
+    <ShortDescription>Iranian people</ShortDescription>
+    <Request>H-3602.1</Request>
+    <IntroducedDate>2026-02-23T00:00:00</IntroducedDate>
+    <CurrentStatus>
+      <BillId>HJM 4017</BillId>
+      <HistoryLine>First reading, referred to State Government &amp; Tribal Relations.</HistoryLine>
+      <ActionDate>2026-02-23T00:00:00</ActionDate>
+      <AmendedByOppositeBody>false</AmendedByOppositeBody>
+      <PartialVeto>false</PartialVeto>
+      <Veto>false</Veto>
+      <AmendmentsExist>false</AmendmentsExist>
+      <Status>H State Govt &amp; T</Status>
+    </CurrentStatus>
+    <Sponsor>(Farivar)</Sponsor>
+    <PrimeSponsorID>34030</PrimeSponsorID>
+    <LongDescription>Supporting the Iranian people’s pursuit of democracy and accountable governance.</LongDescription>
+    <LegalTitle />
+    <Companions />
+  </Legislation>
+  <Legislation>
+    <Biennium>2025-26</Biennium>
+    <BillId>HJR 4213</BillId>
+    <BillNumber>4213</BillNumber>
+    <SubstituteVersion>0</SubstituteVersion>
+    <EngrossedVersion>0</EngrossedVersion>
+    <ShortLegislationType>
+      <ShortLegislationType>JR</ShortLegislationType>
+      <LongLegislationType>Joint Resolution</LongLegislationType>
+    </ShortLegislationType>
+    <OriginalAgency>House</OriginalAgency>
+    <Active>true</Active>
+    <StateFiscalNote>true</StateFiscalNote>
+    <LocalFiscalNote>true</LocalFiscalNote>
+    <Appropriations>false</Appropriations>
+    <RequestedByGovernor>false</RequestedByGovernor>
+    <RequestedByBudgetCommittee>false</RequestedByBudgetCommittee>
+    <RequestedByDepartment>false</RequestedByDepartment>
+    <RequestedByOther>false</RequestedByOther>
+    <ShortDescription>Income tax</ShortDescription>
+    <Request>H-3433.4</Request>
+    <IntroducedDate>2026-02-19T00:00:00</IntroducedDate>
+    <CurrentStatus>
+      <BillId>HJR 4213</BillId>
+      <HistoryLine>First reading, referred to Finance.</HistoryLine>
+      <ActionDate>2026-02-19T00:00:00</ActionDate>
+      <AmendedByOppositeBody>false</AmendedByOppositeBody>
+      <PartialVeto>false</PartialVeto>
+      <Veto>false</Veto>
+      <AmendmentsExist>false</AmendmentsExist>
+      <Status>H Finance</Status>
+    </CurrentStatus>
+    <Sponsor>(Walen)</Sponsor>
+    <PrimeSponsorID>29109</PrimeSponsorID>
+    <LongDescription>Amending the Constitution to allow for an income tax.</LongDescription>
+    <LegalTitle />
+    <Companions />
+  </Legislation>
+  <Legislation>
+    <Biennium>2025-26</Biennium>
+    <BillId>HCR 4409</BillId>
+    <BillNumber>4409</BillNumber>
+    <SubstituteVersion>0</SubstituteVersion>
+    <EngrossedVersion>0</EngrossedVersion>
+    <ShortLegislationType>
+      <ShortLegislationType>CR</ShortLegislationType>
+      <LongLegislationType>Concurrent Resolution</LongLegislationType>
+    </ShortLegislationType>
+    <OriginalAgency>House</OriginalAgency>
+    <Active>true</Active>
+    <StateFiscalNote>false</StateFiscalNote>
+    <LocalFiscalNote>false</LocalFiscalNote>
+    <Appropriations>false</Appropriations>
+    <RequestedByGovernor>false</RequestedByGovernor>
+    <RequestedByBudgetCommittee>false</RequestedByBudgetCommittee>
+    <RequestedByDepartment>false</RequestedByDepartment>
+    <RequestedByOther>false</RequestedByOther>
+    <ShortDescription>Adjourning SINE DIE</ShortDescription>
+    <Request>H-3545.1</Request>
+    <IntroducedDate>2026-03-12T00:00:00</IntroducedDate>
+    <CurrentStatus>
+      <BillId>HCR 4409</BillId>
+      <HistoryLine>Filed with Secretary of State.</HistoryLine>
+      <ActionDate>2026-03-12T00:00:00</ActionDate>
+      <AmendedByOppositeBody>false</AmendedByOppositeBody>
+      <PartialVeto>false</PartialVeto>
+      <Veto>false</Veto>
+      <AmendmentsExist>false</AmendmentsExist>
+      <Status>H Filed Sec/St</Status>
+    </CurrentStatus>
+    <Sponsor>(Fitzgibbon)</Sponsor>
+    <PrimeSponsorID>13198</PrimeSponsorID>
+    <LongDescription>Adjourning SINE DIE.</LongDescription>
+    <LegalTitle />
+    <Companions />
+  </Legislation>
+  <Legislation>
+    <Biennium>2025-26</Biennium>
+    <BillId>HR 4671</BillId>
+    <BillNumber>4671</BillNumber>
+    <SubstituteVersion>0</SubstituteVersion>
+    <EngrossedVersion>0</EngrossedVersion>
+    <ShortLegislationType>
+      <ShortLegislationType>R</ShortLegislationType>
+      <LongLegislationType>Resolution</LongLegislationType>
+    </ShortLegislationType>
+    <OriginalAgency>House</OriginalAgency>
+    <Active>true</Active>
+    <StateFiscalNote>false</StateFiscalNote>
+    <LocalFiscalNote>false</LocalFiscalNote>
+    <Appropriations>false</Appropriations>
+    <RequestedByGovernor>false</RequestedByGovernor>
+    <RequestedByBudgetCommittee>false</RequestedByBudgetCommittee>
+    <RequestedByDepartment>false</RequestedByDepartment>
+    <RequestedByOther>false</RequestedByOther>
+    <ShortDescription>Daffodil festival</ShortDescription>
+    <Request>H-3017.2</Request>
+    <IntroducedDate>2026-02-20T00:00:00</IntroducedDate>
+    <CurrentStatus>
+      <BillId>HR 4671</BillId>
+      <HistoryLine>Adopted.</HistoryLine>
+      <ActionDate>2026-02-20T00:00:00</ActionDate>
+      <AmendedByOppositeBody>false</AmendedByOppositeBody>
+      <PartialVeto>false</PartialVeto>
+      <Veto>false</Veto>
+      <AmendmentsExist>false</AmendmentsExist>
+      <Status>H Adopted</Status>
+    </CurrentStatus>
+    <Sponsor>(Jacobsen)</Sponsor>
+    <PrimeSponsorID>31528</PrimeSponsorID>
+    <LongDescription>Recognizing the Daffodil Festival.</LongDescription>
+    <LegalTitle />
+    <Companions />
+  </Legislation>
+  <Legislation>
+    <Biennium>2025-26</Biennium>
+    <BillId>HR 4677</BillId>
+    <BillNumber>4677</BillNumber>
+    <SubstituteVersion>0</SubstituteVersion>
+    <EngrossedVersion>0</EngrossedVersion>
+    <ShortLegislationType>
+      <ShortLegislationType>R</ShortLegislationType>
+      <LongLegislationType>Resolution</LongLegislationType>
+    </ShortLegislationType>
+    <OriginalAgency>House</OriginalAgency>
+    <Active>true</Active>
+    <StateFiscalNote>false</StateFiscalNote>
+    <LocalFiscalNote>false</LocalFiscalNote>
+    <Appropriations>false</Appropriations>
+    <RequestedByGovernor>false</RequestedByGovernor>
+    <RequestedByBudgetCommittee>false</RequestedByBudgetCommittee>
+    <RequestedByDepartment>false</RequestedByDepartment>
+    <RequestedByOther>false</RequestedByOther>
+    <ShortDescription>Construction worker health</ShortDescription>
+    <Request>H-3325.1</Request>
+    <IntroducedDate>2026-02-18T00:00:00</IntroducedDate>
+    <CurrentStatus>
+      <BillId>HR 4677</BillId>
+      <HistoryLine>Adopted.</HistoryLine>
+      <ActionDate>2026-02-18T00:00:00</ActionDate>
+      <AmendedByOppositeBody>false</AmendedByOppositeBody>
+      <PartialVeto>false</PartialVeto>
+      <Veto>false</Veto>
+      <AmendmentsExist>false</AmendmentsExist>
+      <Status>H Adopted</Status>
+    </CurrentStatus>
+    <Sponsor>(Leavitt)</Sponsor>
+    <PrimeSponsorID>29102</PrimeSponsorID>
+    <LongDescription>Recognizing the importance of behavioral health for construction workers.</LongDescription>
+    <LegalTitle />
+    <Companions />
+  </Legislation>
+  <Legislation>
+    <Biennium>2025-26</Biennium>
+    <BillId>HR 4679</BillId>
+    <BillNumber>4679</BillNumber>
+    <SubstituteVersion>0</SubstituteVersion>
+    <EngrossedVersion>0</EngrossedVersion>
+    <ShortLegislationType>
+      <ShortLegislationType>R</ShortLegislationType>
+      <LongLegislationType>Resolution</LongLegislationType>
+    </ShortLegislationType>
+    <OriginalAgency>House</OriginalAgency>
+    <Active>true</Active>
+    <StateFiscalNote>false</StateFiscalNote>
+    <LocalFiscalNote>false</LocalFiscalNote>
+    <Appropriations>false</Appropriations>
+    <RequestedByGovernor>false</RequestedByGovernor>
+    <RequestedByBudgetCommittee>false</RequestedByBudgetCommittee>
+    <RequestedByDepartment>false</RequestedByDepartment>
+    <RequestedByOther>false</RequestedByOther>
+    <ShortDescription>Wapato S.D./Ichishkiin lang.</ShortDescription>
+    <Request>H-3380.2</Request>
+    <IntroducedDate>2026-02-20T00:00:00</IntroducedDate>
+    <CurrentStatus>
+      <BillId>HR 4679</BillId>
+      <HistoryLine>Adopted.</HistoryLine>
+      <ActionDate>2026-02-20T00:00:00</ActionDate>
+      <AmendedByOppositeBody>false</AmendedByOppositeBody>
+      <PartialVeto>false</PartialVeto>
+      <Veto>false</Veto>
+      <AmendmentsExist>false</AmendmentsExist>
+      <Status>H Adopted</Status>
+    </CurrentStatus>
+    <Sponsor>(Manjarrez)</Sponsor>
+    <PrimeSponsorID>35412</PrimeSponsorID>
+    <LongDescription>Commending the Wapato School District for its leadership in teaching the Ichishkiin language.</LongDescription>
+    <LegalTitle />
+    <Companions />
+  </Legislation>
+  <Legislation>
+    <Biennium>2025-26</Biennium>
+    <BillId>HR 4685</BillId>
+    <BillNumber>4685</BillNumber>
+    <SubstituteVersion>0</SubstituteVersion>
+    <EngrossedVersion>0</EngrossedVersion>
+    <ShortLegislationType>
+      <ShortLegislationType>R</ShortLegislationType>
+      <LongLegislationType>Resolution</LongLegislationType>
+    </ShortLegislationType>
+    <OriginalAgency>House</OriginalAgency>
+    <Active>true</Active>
+    <StateFiscalNote>false</StateFiscalNote>
+    <LocalFiscalNote>false</LocalFiscalNote>
+    <Appropriations>false</Appropriations>
+    <RequestedByGovernor>false</RequestedByGovernor>
+    <RequestedByBudgetCommittee>false</RequestedByBudgetCommittee>
+    <RequestedByDepartment>false</RequestedByDepartment>
+    <RequestedByOther>false</RequestedByOther>
+    <ShortDescription>Nowruz</ShortDescription>
+    <Request>H-3474.1</Request>
+    <IntroducedDate>2026-02-18T00:00:00</IntroducedDate>
+    <CurrentStatus>
+      <BillId>HR 4685</BillId>
+      <HistoryLine>Adopted.</HistoryLine>
+      <ActionDate>2026-02-18T00:00:00</ActionDate>
+      <AmendedByOppositeBody>false</AmendedByOppositeBody>
+      <PartialVeto>false</PartialVeto>
+      <Veto>false</Veto>
+      <AmendmentsExist>false</AmendmentsExist>
+      <Status>H Adopted</Status>
+    </CurrentStatus>
+    <Sponsor>(Farivar)</Sponsor>
+    <PrimeSponsorID>34030</PrimeSponsorID>
+    <LongDescription>Celebrating Nowruz.</LongDescription>
+    <LegalTitle />
+    <Companions />
+  </Legislation>
+  <Legislation>
+    <Biennium>2025-26</Biennium>
+    <BillId>HR 4686</BillId>
+    <BillNumber>4686</BillNumber>
+    <SubstituteVersion>0</SubstituteVersion>
+    <EngrossedVersion>0</EngrossedVersion>
+    <ShortLegislationType>
+      <ShortLegislationType>R</ShortLegislationType>
+      <LongLegislationType>Resolution</LongLegislationType>
+    </ShortLegislationType>
+    <OriginalAgency>House</OriginalAgency>
+    <Active>true</Active>
+    <StateFiscalNote>false</StateFiscalNote>
+    <LocalFiscalNote>false</LocalFiscalNote>
+    <Appropriations>false</Appropriations>
+    <RequestedByGovernor>false</RequestedByGovernor>
+    <RequestedByBudgetCommittee>false</RequestedByBudgetCommittee>
+    <RequestedByDepartment>false</RequestedByDepartment>
+    <RequestedByOther>false</RequestedByOther>
+    <ShortDescription>Robert Steven Masko</ShortDescription>
+    <Request>H-3471.2</Request>
+    <IntroducedDate>2026-02-20T00:00:00</IntroducedDate>
+    <CurrentStatus>
+      <BillId>HR 4686</BillId>
+      <HistoryLine>Adopted.</HistoryLine>
+      <ActionDate>2026-02-20T00:00:00</ActionDate>
+      <AmendedByOppositeBody>false</AmendedByOppositeBody>
+      <PartialVeto>false</PartialVeto>
+      <Veto>false</Veto>
+      <AmendmentsExist>false</AmendmentsExist>
+      <Status>H Adopted</Status>
+    </CurrentStatus>
+    <Sponsor>(Leavitt)</Sponsor>
+    <PrimeSponsorID>29102</PrimeSponsorID>
+    <LongDescription>Honoring Robert Steven Masko.</LongDescription>
+    <LegalTitle />
+    <Companions />
+  </Legislation>
+  <Legislation>
+    <Biennium>2025-26</Biennium>
+    <BillId>HR 4687</BillId>
+    <BillNumber>4687</BillNumber>
+    <SubstituteVersion>0</SubstituteVersion>
+    <EngrossedVersion>0</EngrossedVersion>
+    <ShortLegislationType>
+      <ShortLegislationType>R</ShortLegislationType>
+      <LongLegislationType>Resolution</LongLegislationType>
+    </ShortLegislationType>
+    <OriginalAgency>House</OriginalAgency>
+    <Active>true</Active>
+    <StateFiscalNote>false</StateFiscalNote>
+    <LocalFiscalNote>false</LocalFiscalNote>
+    <Appropriations>false</Appropriations>
+    <RequestedByGovernor>false</RequestedByGovernor>
+    <RequestedByBudgetCommittee>false</RequestedByBudgetCommittee>
+    <RequestedByDepartment>false</RequestedByDepartment>
+    <RequestedByOther>false</RequestedByOther>
+    <ShortDescription>Steve Nelsen</ShortDescription>
+    <Request>H-3477.1</Request>
+    <IntroducedDate>2026-02-24T00:00:00</IntroducedDate>
+    <CurrentStatus>
+      <BillId>HR 4687</BillId>
+      <HistoryLine>Adopted.</HistoryLine>
+      <ActionDate>2026-02-24T00:00:00</ActionDate>
+      <AmendedByOppositeBody>false</AmendedByOppositeBody>
+      <PartialVeto>false</PartialVeto>
+      <Veto>false</Veto>
+      <AmendmentsExist>false</AmendmentsExist>
+      <Status>H Adopted</Status>
+    </CurrentStatus>
+    <Sponsor>(Bergquist)</Sponsor>
+    <PrimeSponsorID>17227</PrimeSponsorID>
+    <LongDescription>Honoring and commending Steve Nelsen upon his retirement as Executive Director of the Law Enforcement Officers’ and Firefighters’ Plan 2 Retirement Board.</LongDescription>
+    <LegalTitle />
+    <Companions />
+  </Legislation>
+  <Legislation>
+    <Biennium>2025-26</Biennium>
+    <BillId>HR 4688</BillId>
+    <BillNumber>4688</BillNumber>
+    <SubstituteVersion>0</SubstituteVersion>
+    <EngrossedVersion>0</EngrossedVersion>
+    <ShortLegislationType>
+      <ShortLegislationType>R</ShortLegislationType>
+      <LongLegislationType>Resolution</LongLegislationType>
+    </ShortLegislationType>
+    <OriginalAgency>House</OriginalAgency>
+    <Active>true</Active>
+    <StateFiscalNote>false</StateFiscalNote>
+    <LocalFiscalNote>false</LocalFiscalNote>
+    <Appropriations>false</Appropriations>
+    <RequestedByGovernor>false</RequestedByGovernor>
+    <RequestedByBudgetCommittee>false</RequestedByBudgetCommittee>
+    <RequestedByDepartment>false</RequestedByDepartment>
+    <RequestedByOther>false</RequestedByOther>
+    <ShortDescription>Rod Hergesheimer</ShortDescription>
+    <Request>H-3511.2</Request>
+    <IntroducedDate>2026-02-24T00:00:00</IntroducedDate>
+    <CurrentStatus>
+      <BillId>HR 4688</BillId>
+      <HistoryLine>Adopted.</HistoryLine>
+      <ActionDate>2026-02-24T00:00:00</ActionDate>
+      <AmendedByOppositeBody>false</AmendedByOppositeBody>
+      <PartialVeto>false</PartialVeto>
+      <Veto>false</Veto>
+      <AmendmentsExist>false</AmendmentsExist>
+      <Status>H Adopted</Status>
+    </CurrentStatus>
+    <Sponsor>(Abell)</Sponsor>
+    <PrimeSponsorID>35407</PrimeSponsorID>
+    <LongDescription>Honoring Rod Hergesheimer.</LongDescription>
+    <LegalTitle />
+    <Companions />
+  </Legislation>
+  <Legislation>
+    <Biennium>2025-26</Biennium>
+    <BillId>HR 4689</BillId>
+    <BillNumber>4689</BillNumber>
+    <SubstituteVersion>0</SubstituteVersion>
+    <EngrossedVersion>0</EngrossedVersion>
+    <ShortLegislationType>
+      <ShortLegislationType>R</ShortLegislationType>
+      <LongLegislationType>Resolution</LongLegislationType>
+    </ShortLegislationType>
+    <OriginalAgency>House</OriginalAgency>
+    <Active>true</Active>
+    <StateFiscalNote>false</StateFiscalNote>
+    <LocalFiscalNote>false</LocalFiscalNote>
+    <Appropriations>false</Appropriations>
+    <RequestedByGovernor>false</RequestedByGovernor>
+    <RequestedByBudgetCommittee>false</RequestedByBudgetCommittee>
+    <RequestedByDepartment>false</RequestedByDepartment>
+    <RequestedByOther>false</RequestedByOther>
+    <ShortDescription>Seattle Seahawks</ShortDescription>
+    <Request>H-3552.1</Request>
+    <IntroducedDate>2026-02-11T00:00:00</IntroducedDate>
+    <CurrentStatus>
+      <BillId>HR 4689</BillId>
+      <HistoryLine>Adopted.</HistoryLine>
+      <ActionDate>2026-02-11T00:00:00</ActionDate>
+      <AmendedByOppositeBody>false</AmendedByOppositeBody>
+      <PartialVeto>false</PartialVeto>
+      <Veto>false</Veto>
+      <AmendmentsExist>false</AmendmentsExist>
+      <Status>H Adopted</Status>
+    </CurrentStatus>
+    <Sponsor>(Jinkins)</Sponsor>
+    <PrimeSponsorID>15817</PrimeSponsorID>
+    <LongDescription>Honoring the Seattle Seahawks for excellence in professional football during the 2025 National Football League season.</LongDescription>
+    <LegalTitle />
+    <Companions />
+  </Legislation>
+  <Legislation>
+    <Biennium>2025-26</Biennium>
+    <BillId>HR 4690</BillId>
+    <BillNumber>4690</BillNumber>
+    <SubstituteVersion>0</SubstituteVersion>
+    <EngrossedVersion>0</EngrossedVersion>
+    <ShortLegislationType>
+      <ShortLegislationType>R</ShortLegislationType>
+      <LongLegislationType>Resolution</LongLegislationType>
+    </ShortLegislationType>
+    <OriginalAgency>House</OriginalAgency>
+    <Active>true</Active>
+    <StateFiscalNote>false</StateFiscalNote>
+    <LocalFiscalNote>false</LocalFiscalNote>
+    <Appropriations>false</Appropriations>
+    <RequestedByGovernor>false</RequestedByGovernor>
+    <RequestedByBudgetCommittee>false</RequestedByBudgetCommittee>
+    <RequestedByDepartment>false</RequestedByDepartment>
+    <RequestedByOther>false</RequestedByOther>
+    <ShortDescription>Dairy industry</ShortDescription>
+    <Request>H-3549.1</Request>
+    <IntroducedDate>2026-02-18T00:00:00</IntroducedDate>
+    <CurrentStatus>
+      <BillId>HR 4690</BillId>
+      <HistoryLine>Adopted.</HistoryLine>
+      <ActionDate>2026-02-18T00:00:00</ActionDate>
+      <AmendedByOppositeBody>false</AmendedByOppositeBody>
+      <PartialVeto>false</PartialVeto>
+      <Veto>false</Veto>
+      <AmendmentsExist>false</AmendmentsExist>
+      <Status>H Adopted</Status>
+    </CurrentStatus>
+    <Sponsor>(Jinkins)</Sponsor>
+    <PrimeSponsorID>15817</PrimeSponsorID>
+    <LongDescription>Honoring the dairy industry.</LongDescription>
+    <LegalTitle />
+    <Companions />
+  </Legislation>
+  <Legislation>
+    <Biennium>2025-26</Biennium>
+    <BillId>HR 4691</BillId>
+    <BillNumber>4691</BillNumber>
+    <SubstituteVersion>0</SubstituteVersion>
+    <EngrossedVersion>0</EngrossedVersion>
+    <ShortLegislationType>
+      <ShortLegislationType>R</ShortLegislationType>
+      <LongLegislationType>Resolution</LongLegislationType>
+    </ShortLegislationType>
+    <OriginalAgency>House</OriginalAgency>
+    <Active>true</Active>
+    <StateFiscalNote>false</StateFiscalNote>
+    <LocalFiscalNote>false</LocalFiscalNote>
+    <Appropriations>false</Appropriations>
+    <RequestedByGovernor>false</RequestedByGovernor>
+    <RequestedByBudgetCommittee>false</RequestedByBudgetCommittee>
+    <RequestedByDepartment>false</RequestedByDepartment>
+    <RequestedByOther>false</RequestedByOther>
+    <ShortDescription>Presidents' day</ShortDescription>
+    <Request>H-3112.1</Request>
+    <IntroducedDate>2026-02-16T00:00:00</IntroducedDate>
+    <CurrentStatus>
+      <BillId>HR 4691</BillId>
+      <HistoryLine>Adopted.</HistoryLine>
+      <ActionDate>2026-02-16T00:00:00</ActionDate>
+      <AmendedByOppositeBody>false</AmendedByOppositeBody>
+      <PartialVeto>false</PartialVeto>
+      <Veto>false</Veto>
+      <AmendmentsExist>false</AmendmentsExist>
+      <Status>H Adopted</Status>
+    </CurrentStatus>
+    <Sponsor>(Jinkins)</Sponsor>
+    <PrimeSponsorID>15817</PrimeSponsorID>
+    <LongDescription>Honoring Presidents’ Day.</LongDescription>
+    <LegalTitle />
+    <Companions />
+  </Legislation>
+  <Legislation>
+    <Biennium>2025-26</Biennium>
+    <BillId>HR 4692</BillId>
+    <BillNumber>4692</BillNumber>
+    <SubstituteVersion>0</SubstituteVersion>
+    <EngrossedVersion>0</EngrossedVersion>
+    <ShortLegislationType>
+      <ShortLegislationType>R</ShortLegislationType>
+      <LongLegislationType>Resolution</LongLegislationType>
+    </ShortLegislationType>
+    <OriginalAgency>House</OriginalAgency>
+    <Active>true</Active>
+    <StateFiscalNote>false</StateFiscalNote>
+    <LocalFiscalNote>false</LocalFiscalNote>
+    <Appropriations>false</Appropriations>
+    <RequestedByGovernor>false</RequestedByGovernor>
+    <RequestedByBudgetCommittee>false</RequestedByBudgetCommittee>
+    <RequestedByDepartment>false</RequestedByDepartment>
+    <RequestedByOther>false</RequestedByOther>
+    <ShortDescription>Japanese-Americans/WWII</ShortDescription>
+    <Request>H-3595.2</Request>
+    <IntroducedDate>2026-02-19T00:00:00</IntroducedDate>
+    <CurrentStatus>
+      <BillId>HR 4692</BillId>
+      <HistoryLine>Adopted.</HistoryLine>
+      <ActionDate>2026-02-19T00:00:00</ActionDate>
+      <AmendedByOppositeBody>false</AmendedByOppositeBody>
+      <PartialVeto>false</PartialVeto>
+      <Veto>false</Veto>
+      <AmendmentsExist>false</AmendmentsExist>
+      <Status>H Adopted</Status>
+    </CurrentStatus>
+    <Sponsor>(Jinkins)</Sponsor>
+    <PrimeSponsorID>15817</PrimeSponsorID>
+    <LongDescription>Honoring Japanese-Americans who suffered relocation and internment during World War II.</LongDescription>
+    <LegalTitle />
+    <Companions />
+  </Legislation>
+  <Legislation>
+    <Biennium>2025-26</Biennium>
+    <BillId>HR 4693</BillId>
+    <BillNumber>4693</BillNumber>
+    <SubstituteVersion>0</SubstituteVersion>
+    <EngrossedVersion>0</EngrossedVersion>
+    <ShortLegislationType>
+      <ShortLegislationType>R</ShortLegislationType>
+      <LongLegislationType>Resolution</LongLegislationType>
+    </ShortLegislationType>
+    <OriginalAgency>House</OriginalAgency>
+    <Active>true</Active>
+    <StateFiscalNote>false</StateFiscalNote>
+    <LocalFiscalNote>false</LocalFiscalNote>
+    <Appropriations>false</Appropriations>
+    <RequestedByGovernor>false</RequestedByGovernor>
+    <RequestedByBudgetCommittee>false</RequestedByBudgetCommittee>
+    <RequestedByDepartment>false</RequestedByDepartment>
+    <RequestedByOther>false</RequestedByOther>
+    <ShortDescription>Natalie Naomi Phelps</ShortDescription>
+    <Request>H-3606.2</Request>
+    <IntroducedDate>2026-02-27T00:00:00</IntroducedDate>
+    <CurrentStatus>
+      <BillId>HR 4693</BillId>
+      <HistoryLine>Adopted.</HistoryLine>
+      <ActionDate>2026-02-27T00:00:00</ActionDate>
+      <AmendedByOppositeBody>false</AmendedByOppositeBody>
+      <PartialVeto>false</PartialVeto>
+      <Veto>false</Veto>
+      <AmendmentsExist>false</AmendmentsExist>
+      <Status>H Adopted</Status>
+    </CurrentStatus>
+    <Sponsor>(Simmons)</Sponsor>
+    <PrimeSponsorID>31527</PrimeSponsorID>
+    <LongDescription>Honoring Natalie Naomi Phelps.</LongDescription>
+    <LegalTitle />
+    <Companions />
+  </Legislation>
+  <Legislation>
+    <Biennium>2025-26</Biennium>
+    <BillId>HR 4694</BillId>
+    <BillNumber>4694</BillNumber>
+    <SubstituteVersion>0</SubstituteVersion>
+    <EngrossedVersion>0</EngrossedVersion>
+    <ShortLegislationType>
+      <ShortLegislationType>R</ShortLegislationType>
+      <LongLegislationType>Resolution</LongLegislationType>
+    </ShortLegislationType>
+    <OriginalAgency>House</OriginalAgency>
+    <Active>true</Active>
+    <StateFiscalNote>false</StateFiscalNote>
+    <LocalFiscalNote>false</LocalFiscalNote>
+    <Appropriations>false</Appropriations>
+    <RequestedByGovernor>false</RequestedByGovernor>
+    <RequestedByBudgetCommittee>false</RequestedByBudgetCommittee>
+    <RequestedByDepartment>false</RequestedByDepartment>
+    <RequestedByOther>false</RequestedByOther>
+    <ShortDescription>Navy personnel</ShortDescription>
+    <Request>H-3603.1</Request>
+    <IntroducedDate>2026-02-27T00:00:00</IntroducedDate>
+    <CurrentStatus>
+      <BillId>HR 4694</BillId>
+      <HistoryLine>Adopted.</HistoryLine>
+      <ActionDate>2026-02-27T00:00:00</ActionDate>
+      <AmendedByOppositeBody>false</AmendedByOppositeBody>
+      <PartialVeto>false</PartialVeto>
+      <Veto>false</Veto>
+      <AmendmentsExist>false</AmendmentsExist>
+      <Status>H Adopted</Status>
+    </CurrentStatus>
+    <Sponsor>(Abell)</Sponsor>
+    <PrimeSponsorID>35407</PrimeSponsorID>
+    <LongDescription>Honoring Navy personnel.</LongDescription>
+    <LegalTitle />
+    <Companions />
+  </Legislation>
+  <Legislation>
+    <Biennium>2025-26</Biennium>
+    <BillId>HR 4695</BillId>
+    <BillNumber>4695</BillNumber>
+    <SubstituteVersion>0</SubstituteVersion>
+    <EngrossedVersion>0</EngrossedVersion>
+    <ShortLegislationType>
+      <ShortLegislationType>R</ShortLegislationType>
+      <LongLegislationType>Resolution</LongLegislationType>
+    </ShortLegislationType>
+    <OriginalAgency>House</OriginalAgency>
+    <Active>true</Active>
+    <StateFiscalNote>false</StateFiscalNote>
+    <LocalFiscalNote>false</LocalFiscalNote>
+    <Appropriations>false</Appropriations>
+    <RequestedByGovernor>false</RequestedByGovernor>
+    <RequestedByBudgetCommittee>false</RequestedByBudgetCommittee>
+    <RequestedByDepartment>false</RequestedByDepartment>
+    <RequestedByOther>false</RequestedByOther>
+    <ShortDescription>Apple blossom festival</ShortDescription>
+    <Request>H-3605.1</Request>
+    <IntroducedDate>2026-02-20T00:00:00</IntroducedDate>
+    <CurrentStatus>
+      <BillId>HR 4695</BillId>
+      <HistoryLine>Adopted.</HistoryLine>
+      <ActionDate>2026-02-20T00:00:00</ActionDate>
+      <AmendedByOppositeBody>false</AmendedByOppositeBody>
+      <PartialVeto>false</PartialVeto>
+      <Veto>false</Veto>
+      <AmendmentsExist>false</AmendmentsExist>
+      <Status>H Adopted</Status>
+    </CurrentStatus>
+    <Sponsor>(Burnett)</Sponsor>
+    <PrimeSponsorID>35408</PrimeSponsorID>
+    <LongDescription>Recognizing the 2026 Apple Blossom Festival.</LongDescription>
+    <LegalTitle />
+    <Companions />
+  </Legislation>
+  <Legislation>
+    <Biennium>2025-26</Biennium>
+    <BillId>HR 4696</BillId>
+    <BillNumber>4696</BillNumber>
+    <SubstituteVersion>0</SubstituteVersion>
+    <EngrossedVersion>0</EngrossedVersion>
+    <ShortLegislationType>
+      <ShortLegislationType>R</ShortLegislationType>
+      <LongLegislationType>Resolution</LongLegislationType>
+    </ShortLegislationType>
+    <OriginalAgency>House</OriginalAgency>
+    <Active>true</Active>
+    <StateFiscalNote>false</StateFiscalNote>
+    <LocalFiscalNote>false</LocalFiscalNote>
+    <Appropriations>false</Appropriations>
+    <RequestedByGovernor>false</RequestedByGovernor>
+    <RequestedByBudgetCommittee>false</RequestedByBudgetCommittee>
+    <RequestedByDepartment>false</RequestedByDepartment>
+    <RequestedByOther>false</RequestedByOther>
+    <ShortDescription>Kimchi day</ShortDescription>
+    <Request>H-3624.1</Request>
+    <IntroducedDate>2026-02-24T00:00:00</IntroducedDate>
+    <CurrentStatus>
+      <BillId>HR 4696</BillId>
+      <HistoryLine>Adopted.</HistoryLine>
+      <ActionDate>2026-02-24T00:00:00</ActionDate>
+      <AmendedByOppositeBody>false</AmendedByOppositeBody>
+      <PartialVeto>false</PartialVeto>
+      <Veto>false</Veto>
+      <AmendmentsExist>false</AmendmentsExist>
+      <Status>H Adopted</Status>
+    </CurrentStatus>
+    <Sponsor>(Ryu)</Sponsor>
+    <PrimeSponsorID>15736</PrimeSponsorID>
+    <LongDescription>Celebrating Kimchi Day.</LongDescription>
+    <LegalTitle />
+    <Companions />
+  </Legislation>
+  <Legislation>
+    <Biennium>2025-26</Biennium>
+    <BillId>HR 4697</BillId>
+    <BillNumber>4697</BillNumber>
+    <SubstituteVersion>0</SubstituteVersion>
+    <EngrossedVersion>0</EngrossedVersion>
+    <ShortLegislationType>
+      <ShortLegislationType>R</ShortLegislationType>
+      <LongLegislationType>Resolution</LongLegislationType>
+    </ShortLegislationType>
+    <OriginalAgency>House</OriginalAgency>
+    <Active>true</Active>
+    <StateFiscalNote>false</StateFiscalNote>
+    <LocalFiscalNote>false</LocalFiscalNote>
+    <Appropriations>false</Appropriations>
+    <RequestedByGovernor>false</RequestedByGovernor>
+    <RequestedByBudgetCommittee>false</RequestedByBudgetCommittee>
+    <RequestedByDepartment>false</RequestedByDepartment>
+    <RequestedByOther>false</RequestedByOther>
+    <ShortDescription>Bernal Baca</ShortDescription>
+    <Request>H-3622.1</Request>
+    <IntroducedDate>2026-02-27T00:00:00</IntroducedDate>
+    <CurrentStatus>
+      <BillId>HR 4697</BillId>
+      <HistoryLine>Adopted.</HistoryLine>
+      <ActionDate>2026-02-27T00:00:00</ActionDate>
+      <AmendedByOppositeBody>false</AmendedByOppositeBody>
+      <PartialVeto>false</PartialVeto>
+      <Veto>false</Veto>
+      <AmendmentsExist>false</AmendmentsExist>
+      <Status>H Adopted</Status>
+    </CurrentStatus>
+    <Sponsor>(Mena)</Sponsor>
+    <PrimeSponsorID>27494</PrimeSponsorID>
+    <LongDescription>Honoring Dr. Bernal Baca.</LongDescription>
+    <LegalTitle />
+    <Companions />
+  </Legislation>
+  <Legislation>
+    <Biennium>2025-26</Biennium>
+    <BillId>HR 4698</BillId>
+    <BillNumber>4698</BillNumber>
+    <SubstituteVersion>0</SubstituteVersion>
+    <EngrossedVersion>0</EngrossedVersion>
+    <ShortLegislationType>
+      <ShortLegislationType>R</ShortLegislationType>
+      <LongLegislationType>Resolution</LongLegislationType>
+    </ShortLegislationType>
+    <OriginalAgency>House</OriginalAgency>
+    <Active>true</Active>
+    <StateFiscalNote>false</StateFiscalNote>
+    <LocalFiscalNote>false</LocalFiscalNote>
+    <Appropriations>false</Appropriations>
+    <RequestedByGovernor>false</RequestedByGovernor>
+    <RequestedByBudgetCommittee>false</RequestedByBudgetCommittee>
+    <RequestedByDepartment>false</RequestedByDepartment>
+    <RequestedByOther>false</RequestedByOther>
+    <ShortDescription>Iranian Americans</ShortDescription>
+    <Request>H-3623.1</Request>
+    <IntroducedDate>2026-02-27T00:00:00</IntroducedDate>
+    <CurrentStatus>
+      <BillId>HR 4698</BillId>
+      <HistoryLine>Adopted.</HistoryLine>
+      <ActionDate>2026-02-27T00:00:00</ActionDate>
+      <AmendedByOppositeBody>false</AmendedByOppositeBody>
+      <PartialVeto>false</PartialVeto>
+      <Veto>false</Veto>
+      <AmendmentsExist>false</AmendmentsExist>
+      <Status>H Adopted</Status>
+    </CurrentStatus>
+    <Sponsor>(Walsh)</Sponsor>
+    <PrimeSponsorID>27181</PrimeSponsorID>
+    <LongDescription>Honoring the Iranian American community in Washington.</LongDescription>
+    <LegalTitle />
+    <Companions />
+  </Legislation>
+  <Legislation>
+    <Biennium>2025-26</Biennium>
+    <BillId>HR 4699</BillId>
+    <BillNumber>4699</BillNumber>
+    <SubstituteVersion>0</SubstituteVersion>
+    <EngrossedVersion>0</EngrossedVersion>
+    <ShortLegislationType>
+      <ShortLegislationType>R</ShortLegislationType>
+      <LongLegislationType>Resolution</LongLegislationType>
+    </ShortLegislationType>
+    <OriginalAgency>House</OriginalAgency>
+    <Active>true</Active>
+    <StateFiscalNote>false</StateFiscalNote>
+    <LocalFiscalNote>false</LocalFiscalNote>
+    <Appropriations>false</Appropriations>
+    <RequestedByGovernor>false</RequestedByGovernor>
+    <RequestedByBudgetCommittee>false</RequestedByBudgetCommittee>
+    <RequestedByDepartment>false</RequestedByDepartment>
+    <RequestedByOther>false</RequestedByOther>
+    <ShortDescription>Dean Brazle</ShortDescription>
+    <Request>H-3652.1</Request>
+    <IntroducedDate>2026-03-02T00:00:00</IntroducedDate>
+    <CurrentStatus>
+      <BillId>HR 4699</BillId>
+      <HistoryLine>Adopted.</HistoryLine>
+      <ActionDate>2026-03-02T00:00:00</ActionDate>
+      <AmendedByOppositeBody>false</AmendedByOppositeBody>
+      <PartialVeto>false</PartialVeto>
+      <Veto>false</Veto>
+      <AmendmentsExist>false</AmendmentsExist>
+      <Status>H Adopted</Status>
+    </CurrentStatus>
+    <Sponsor>(Abell)</Sponsor>
+    <PrimeSponsorID>35407</PrimeSponsorID>
+    <LongDescription>Honoring Dean Brazle.</LongDescription>
+    <LegalTitle />
+    <Companions />
+  </Legislation>
+  <Legislation>
+    <Biennium>2025-26</Biennium>
+    <BillId>HR 4700</BillId>
+    <BillNumber>4700</BillNumber>
+    <SubstituteVersion>0</SubstituteVersion>
+    <EngrossedVersion>0</EngrossedVersion>
+    <ShortLegislationType>
+      <ShortLegislationType>R</ShortLegislationType>
+      <LongLegislationType>Resolution</LongLegislationType>
+    </ShortLegislationType>
+    <OriginalAgency>House</OriginalAgency>
+    <Active>true</Active>
+    <StateFiscalNote>false</StateFiscalNote>
+    <LocalFiscalNote>false</LocalFiscalNote>
+    <Appropriations>false</Appropriations>
+    <RequestedByGovernor>false</RequestedByGovernor>
+    <RequestedByBudgetCommittee>false</RequestedByBudgetCommittee>
+    <RequestedByDepartment>false</RequestedByDepartment>
+    <RequestedByOther>false</RequestedByOther>
+    <ShortDescription>Billy Frank Jr.</ShortDescription>
+    <Request>H-3644.1</Request>
+    <IntroducedDate>2026-02-27T00:00:00</IntroducedDate>
+    <CurrentStatus>
+      <BillId>HR 4700</BillId>
+      <HistoryLine>Adopted.</HistoryLine>
+      <ActionDate>2026-02-27T00:00:00</ActionDate>
+      <AmendedByOppositeBody>false</AmendedByOppositeBody>
+      <PartialVeto>false</PartialVeto>
+      <Veto>false</Veto>
+      <AmendmentsExist>false</AmendmentsExist>
+      <Status>H Adopted</Status>
+    </CurrentStatus>
+    <Sponsor>(Lekanoff)</Sponsor>
+    <PrimeSponsorID>29106</PrimeSponsorID>
+    <LongDescription>Honoring Billy Frank Jr.</LongDescription>
+    <LegalTitle />
+    <Companions />
+  </Legislation>
+  <Legislation>
+    <Biennium>2025-26</Biennium>
+    <BillId>HR 4701</BillId>
+    <BillNumber>4701</BillNumber>
+    <SubstituteVersion>0</SubstituteVersion>
+    <EngrossedVersion>0</EngrossedVersion>
+    <ShortLegislationType>
+      <ShortLegislationType>R</ShortLegislationType>
+      <LongLegislationType>Resolution</LongLegislationType>
+    </ShortLegislationType>
+    <OriginalAgency>House</OriginalAgency>
+    <Active>true</Active>
+    <StateFiscalNote>false</StateFiscalNote>
+    <LocalFiscalNote>false</LocalFiscalNote>
+    <Appropriations>false</Appropriations>
+    <RequestedByGovernor>false</RequestedByGovernor>
+    <RequestedByBudgetCommittee>false</RequestedByBudgetCommittee>
+    <RequestedByDepartment>false</RequestedByDepartment>
+    <RequestedByOther>false</RequestedByOther>
+    <ShortDescription>Black history month</ShortDescription>
+    <Request>H-3664.1</Request>
+    <IntroducedDate>2026-02-25T00:00:00</IntroducedDate>
+    <CurrentStatus>
+      <BillId>HR 4701</BillId>
+      <HistoryLine>Adopted.</HistoryLine>
+      <ActionDate>2026-02-25T00:00:00</ActionDate>
+      <AmendedByOppositeBody>false</AmendedByOppositeBody>
+      <PartialVeto>false</PartialVeto>
+      <Veto>false</Veto>
+      <AmendmentsExist>false</AmendmentsExist>
+      <Status>H Adopted</Status>
+    </CurrentStatus>
+    <Sponsor>(Donaghy)</Sponsor>
+    <PrimeSponsorID>33818</PrimeSponsorID>
+    <LongDescription>Honoring Black History Month.</LongDescription>
+    <LegalTitle />
+    <Companions />
+  </Legislation>
+  <Legislation>
+    <Biennium>2025-26</Biennium>
+    <BillId>HR 4702</BillId>
+    <BillNumber>4702</BillNumber>
+    <SubstituteVersion>0</SubstituteVersion>
+    <EngrossedVersion>0</EngrossedVersion>
+    <ShortLegislationType>
+      <ShortLegislationType>R</ShortLegislationType>
+      <LongLegislationType>Resolution</LongLegislationType>
+    </ShortLegislationType>
+    <OriginalAgency>House</OriginalAgency>
+    <Active>true</Active>
+    <StateFiscalNote>false</StateFiscalNote>
+    <LocalFiscalNote>false</LocalFiscalNote>
+    <Appropriations>false</Appropriations>
+    <RequestedByGovernor>false</RequestedByGovernor>
+    <RequestedByBudgetCommittee>false</RequestedByBudgetCommittee>
+    <RequestedByDepartment>false</RequestedByDepartment>
+    <RequestedByOther>false</RequestedByOther>
+    <ShortDescription>Founding of United States</ShortDescription>
+    <Request>H-3675.1</Request>
+    <IntroducedDate>2026-03-02T00:00:00</IntroducedDate>
+    <CurrentStatus>
+      <BillId>HR 4702</BillId>
+      <HistoryLine>Adopted.</HistoryLine>
+      <ActionDate>2026-03-02T00:00:00</ActionDate>
+      <AmendedByOppositeBody>false</AmendedByOppositeBody>
+      <PartialVeto>false</PartialVeto>
+      <Veto>false</Veto>
+      <AmendmentsExist>false</AmendmentsExist>
+      <Status>H Adopted</Status>
+    </CurrentStatus>
+    <Sponsor>(Eslick)</Sponsor>
+    <PrimeSponsorID>27988</PrimeSponsorID>
+    <LongDescription>Commemorating the 250th anniversary of the founding of the United States of America.</LongDescription>
+    <LegalTitle />
+    <Companions />
+  </Legislation>
+  <Legislation>
+    <Biennium>2025-26</Biennium>
+    <BillId>HR 4703</BillId>
+    <BillNumber>4703</BillNumber>
+    <SubstituteVersion>0</SubstituteVersion>
+    <EngrossedVersion>0</EngrossedVersion>
+    <ShortLegislationType>
+      <ShortLegislationType>R</ShortLegislationType>
+      <LongLegislationType>Resolution</LongLegislationType>
+    </ShortLegislationType>
+    <OriginalAgency>House</OriginalAgency>
+    <Active>true</Active>
+    <StateFiscalNote>false</StateFiscalNote>
+    <LocalFiscalNote>false</LocalFiscalNote>
+    <Appropriations>false</Appropriations>
+    <RequestedByGovernor>false</RequestedByGovernor>
+    <RequestedByBudgetCommittee>false</RequestedByBudgetCommittee>
+    <RequestedByDepartment>false</RequestedByDepartment>
+    <RequestedByOther>false</RequestedByOther>
+    <ShortDescription>Shadley Van Schalkwyk</ShortDescription>
+    <Request>H-3678.1</Request>
+    <IntroducedDate>2026-03-02T00:00:00</IntroducedDate>
+    <CurrentStatus>
+      <BillId>HR 4703</BillId>
+      <HistoryLine>Adopted.</HistoryLine>
+      <ActionDate>2026-03-02T00:00:00</ActionDate>
+      <AmendedByOppositeBody>false</AmendedByOppositeBody>
+      <PartialVeto>false</PartialVeto>
+      <Veto>false</Veto>
+      <AmendmentsExist>false</AmendmentsExist>
+      <Status>H Adopted</Status>
+    </CurrentStatus>
+    <Sponsor>(Salahuddin)</Sponsor>
+    <PrimeSponsorID>35655</PrimeSponsorID>
+    <LongDescription>Honoring Shadley Van Schalkwyk.</LongDescription>
+    <LegalTitle />
+    <Companions />
+  </Legislation>
+  <Legislation>
+    <Biennium>2025-26</Biennium>
+    <BillId>HR 4704</BillId>
+    <BillNumber>4704</BillNumber>
+    <SubstituteVersion>0</SubstituteVersion>
+    <EngrossedVersion>0</EngrossedVersion>
+    <ShortLegislationType>
+      <ShortLegislationType>R</ShortLegislationType>
+      <LongLegislationType>Resolution</LongLegislationType>
+    </ShortLegislationType>
+    <OriginalAgency>House</OriginalAgency>
+    <Active>true</Active>
+    <StateFiscalNote>false</StateFiscalNote>
+    <LocalFiscalNote>false</LocalFiscalNote>
+    <Appropriations>false</Appropriations>
+    <RequestedByGovernor>false</RequestedByGovernor>
+    <RequestedByBudgetCommittee>false</RequestedByBudgetCommittee>
+    <RequestedByDepartment>false</RequestedByDepartment>
+    <RequestedByOther>false</RequestedByOther>
+    <ShortDescription>Seattle Seahawks</ShortDescription>
+    <Request>H-3679.1</Request>
+    <IntroducedDate>2026-03-02T00:00:00</IntroducedDate>
+    <CurrentStatus>
+      <BillId>HR 4704</BillId>
+      <HistoryLine>Adopted.</HistoryLine>
+      <ActionDate>2026-03-02T00:00:00</ActionDate>
+      <AmendedByOppositeBody>false</AmendedByOppositeBody>
+      <PartialVeto>false</PartialVeto>
+      <Veto>false</Veto>
+      <AmendmentsExist>false</AmendmentsExist>
+      <Status>H Adopted</Status>
+    </CurrentStatus>
+    <Sponsor>(Dufault)</Sponsor>
+    <PrimeSponsorID>29098</PrimeSponsorID>
+    <LongDescription>Commending the Seattle Seahawks organization.</LongDescription>
+    <LegalTitle />
+    <Companions />
+  </Legislation>
+  <Legislation>
+    <Biennium>2025-26</Biennium>
+    <BillId>HR 4705</BillId>
+    <BillNumber>4705</BillNumber>
+    <SubstituteVersion>0</SubstituteVersion>
+    <EngrossedVersion>0</EngrossedVersion>
+    <ShortLegislationType>
+      <ShortLegislationType>R</ShortLegislationType>
+      <LongLegislationType>Resolution</LongLegislationType>
+    </ShortLegislationType>
+    <OriginalAgency>House</OriginalAgency>
+    <Active>true</Active>
+    <StateFiscalNote>false</StateFiscalNote>
+    <LocalFiscalNote>false</LocalFiscalNote>
+    <Appropriations>false</Appropriations>
+    <RequestedByGovernor>false</RequestedByGovernor>
+    <RequestedByBudgetCommittee>false</RequestedByBudgetCommittee>
+    <RequestedByDepartment>false</RequestedByDepartment>
+    <RequestedByOther>false</RequestedByOther>
+    <ShortDescription>Mexico &amp; Canada/economic tie</ShortDescription>
+    <Request>H-3677.1</Request>
+    <IntroducedDate>2026-03-02T00:00:00</IntroducedDate>
+    <CurrentStatus>
+      <BillId>HR 4705</BillId>
+      <HistoryLine>Adopted.</HistoryLine>
+      <ActionDate>2026-03-02T00:00:00</ActionDate>
+      <AmendedByOppositeBody>false</AmendedByOppositeBody>
+      <PartialVeto>false</PartialVeto>
+      <Veto>false</Veto>
+      <AmendmentsExist>false</AmendmentsExist>
+      <Status>H Adopted</Status>
+    </CurrentStatus>
+    <Sponsor>(Ryu)</Sponsor>
+    <PrimeSponsorID>15736</PrimeSponsorID>
+    <LongDescription>Celebrating the economic ties between Washington, Mexico, and Canada.</LongDescription>
+    <LegalTitle />
+    <Companions />
+  </Legislation>
+  <Legislation>
+    <Biennium>2025-26</Biennium>
+    <BillId>HR 4706</BillId>
+    <BillNumber>4706</BillNumber>
+    <SubstituteVersion>0</SubstituteVersion>
+    <EngrossedVersion>0</EngrossedVersion>
+    <ShortLegislationType>
+      <ShortLegislationType>R</ShortLegislationType>
+      <LongLegislationType>Resolution</LongLegislationType>
+    </ShortLegislationType>
+    <OriginalAgency>House</OriginalAgency>
+    <Active>true</Active>
+    <StateFiscalNote>false</StateFiscalNote>
+    <LocalFiscalNote>false</LocalFiscalNote>
+    <Appropriations>false</Appropriations>
+    <RequestedByGovernor>false</RequestedByGovernor>
+    <RequestedByBudgetCommittee>false</RequestedByBudgetCommittee>
+    <RequestedByDepartment>false</RequestedByDepartment>
+    <RequestedByOther>false</RequestedByOther>
+    <ShortDescription>Every child matters day</ShortDescription>
+    <Request>H-3696.1</Request>
+    <IntroducedDate>2026-03-02T00:00:00</IntroducedDate>
+    <CurrentStatus>
+      <BillId>HR 4706</BillId>
+      <HistoryLine>Adopted.</HistoryLine>
+      <ActionDate>2026-03-02T00:00:00</ActionDate>
+      <AmendedByOppositeBody>false</AmendedByOppositeBody>
+      <PartialVeto>false</PartialVeto>
+      <Veto>false</Veto>
+      <AmendmentsExist>false</AmendmentsExist>
+      <Status>H Adopted</Status>
+    </CurrentStatus>
+    <Sponsor>(Lekanoff)</Sponsor>
+    <PrimeSponsorID>29106</PrimeSponsorID>
+    <LongDescription>Recognizing Every Child Matters Day.</LongDescription>
+    <LegalTitle />
+    <Companions />
+  </Legislation>
+  <Legislation>
+    <Biennium>2025-26</Biennium>
+    <BillId>HR 4707</BillId>
+    <BillNumber>4707</BillNumber>
+    <SubstituteVersion>0</SubstituteVersion>
+    <EngrossedVersion>0</EngrossedVersion>
+    <ShortLegislationType>
+      <ShortLegislationType>R</ShortLegislationType>
+      <LongLegislationType>Resolution</LongLegislationType>
+    </ShortLegislationType>
+    <OriginalAgency>House</OriginalAgency>
+    <Active>true</Active>
+    <StateFiscalNote>false</StateFiscalNote>
+    <LocalFiscalNote>false</LocalFiscalNote>
+    <Appropriations>false</Appropriations>
+    <RequestedByGovernor>false</RequestedByGovernor>
+    <RequestedByBudgetCommittee>false</RequestedByBudgetCommittee>
+    <RequestedByDepartment>false</RequestedByDepartment>
+    <RequestedByOther>false</RequestedByOther>
+    <ShortDescription>Paul R. Yost</ShortDescription>
+    <Request>H-3727.1</Request>
+    <IntroducedDate>2026-03-02T00:00:00</IntroducedDate>
+    <CurrentStatus>
+      <BillId>HR 4707</BillId>
+      <HistoryLine>Adopted.</HistoryLine>
+      <ActionDate>2026-03-02T00:00:00</ActionDate>
+      <AmendedByOppositeBody>false</AmendedByOppositeBody>
+      <PartialVeto>false</PartialVeto>
+      <Veto>false</Veto>
+      <AmendmentsExist>false</AmendmentsExist>
+      <Status>H Adopted</Status>
+    </CurrentStatus>
+    <Sponsor>(Reeves)</Sponsor>
+    <PrimeSponsorID>27182</PrimeSponsorID>
+    <LongDescription>Honoring Dr. Paul R. Yost.</LongDescription>
+    <LegalTitle />
+    <Companions />
+  </Legislation>
+  <Legislation>
+    <Biennium>2025-26</Biennium>
+    <BillId>HR 4708</BillId>
+    <BillNumber>4708</BillNumber>
+    <SubstituteVersion>0</SubstituteVersion>
+    <EngrossedVersion>0</EngrossedVersion>
+    <ShortLegislationType>
+      <ShortLegislationType>R</ShortLegislationType>
+      <LongLegislationType>Resolution</LongLegislationType>
+    </ShortLegislationType>
+    <OriginalAgency>House</OriginalAgency>
+    <Active>true</Active>
+    <StateFiscalNote>false</StateFiscalNote>
+    <LocalFiscalNote>false</LocalFiscalNote>
+    <Appropriations>false</Appropriations>
+    <RequestedByGovernor>false</RequestedByGovernor>
+    <RequestedByBudgetCommittee>false</RequestedByBudgetCommittee>
+    <RequestedByDepartment>false</RequestedByDepartment>
+    <RequestedByOther>false</RequestedByOther>
+    <ShortDescription>Joey A. Collins</ShortDescription>
+    <Request>H-3729.1</Request>
+    <IntroducedDate>2026-03-02T00:00:00</IntroducedDate>
+    <CurrentStatus>
+      <BillId>HR 4708</BillId>
+      <HistoryLine>Adopted.</HistoryLine>
+      <ActionDate>2026-03-02T00:00:00</ActionDate>
+      <AmendedByOppositeBody>false</AmendedByOppositeBody>
+      <PartialVeto>false</PartialVeto>
+      <Veto>false</Veto>
+      <AmendmentsExist>false</AmendmentsExist>
+      <Status>H Adopted</Status>
+    </CurrentStatus>
+    <Sponsor>(Reeves)</Sponsor>
+    <PrimeSponsorID>27182</PrimeSponsorID>
+    <LongDescription>Honoring Dr. Joey A. Collins.</LongDescription>
+    <LegalTitle />
+    <Companions />
+  </Legislation>
+  <Legislation>
+    <Biennium>2025-26</Biennium>
+    <BillId>HR 4709</BillId>
+    <BillNumber>4709</BillNumber>
+    <SubstituteVersion>0</SubstituteVersion>
+    <EngrossedVersion>0</EngrossedVersion>
+    <ShortLegislationType>
+      <ShortLegislationType>R</ShortLegislationType>
+      <LongLegislationType>Resolution</LongLegislationType>
+    </ShortLegislationType>
+    <OriginalAgency>House</OriginalAgency>
+    <Active>true</Active>
+    <StateFiscalNote>false</StateFiscalNote>
+    <LocalFiscalNote>false</LocalFiscalNote>
+    <Appropriations>false</Appropriations>
+    <RequestedByGovernor>false</RequestedByGovernor>
+    <RequestedByBudgetCommittee>false</RequestedByBudgetCommittee>
+    <RequestedByDepartment>false</RequestedByDepartment>
+    <RequestedByOther>false</RequestedByOther>
+    <ShortDescription>Consul general of Israel</ShortDescription>
+    <Request>H-3728.1</Request>
+    <IntroducedDate>2026-03-02T00:00:00</IntroducedDate>
+    <CurrentStatus>
+      <BillId>HR 4709</BillId>
+      <HistoryLine>Adopted.</HistoryLine>
+      <ActionDate>2026-03-02T00:00:00</ActionDate>
+      <AmendedByOppositeBody>false</AmendedByOppositeBody>
+      <PartialVeto>false</PartialVeto>
+      <Veto>false</Veto>
+      <AmendmentsExist>false</AmendmentsExist>
+      <Status>H Adopted</Status>
+    </CurrentStatus>
+    <Sponsor>(Burnett)</Sponsor>
+    <PrimeSponsorID>35408</PrimeSponsorID>
+    <LongDescription>Recognizing the Consul General of Israel to the Pacific Northwest.</LongDescription>
+    <LegalTitle />
+    <Companions />
+  </Legislation>
+  <Legislation>
+    <Biennium>2025-26</Biennium>
+    <BillId>HR 4710</BillId>
+    <BillNumber>4710</BillNumber>
+    <SubstituteVersion>0</SubstituteVersion>
+    <EngrossedVersion>0</EngrossedVersion>
+    <ShortLegislationType>
+      <ShortLegislationType>R</ShortLegislationType>
+      <LongLegislationType>Resolution</LongLegislationType>
+    </ShortLegislationType>
+    <OriginalAgency>House</OriginalAgency>
+    <Active>true</Active>
+    <StateFiscalNote>false</StateFiscalNote>
+    <LocalFiscalNote>false</LocalFiscalNote>
+    <Appropriations>false</Appropriations>
+    <RequestedByGovernor>false</RequestedByGovernor>
+    <RequestedByBudgetCommittee>false</RequestedByBudgetCommittee>
+    <RequestedByDepartment>false</RequestedByDepartment>
+    <RequestedByOther>false</RequestedByOther>
+    <ShortDescription>Kristin Saboe</ShortDescription>
+    <Request>H-3726.1</Request>
+    <IntroducedDate>2026-03-02T00:00:00</IntroducedDate>
+    <CurrentStatus>
+      <BillId>HR 4710</BillId>
+      <HistoryLine>Adopted.</HistoryLine>
+      <ActionDate>2026-03-02T00:00:00</ActionDate>
+      <AmendedByOppositeBody>false</AmendedByOppositeBody>
+      <PartialVeto>false</PartialVeto>
+      <Veto>false</Veto>
+      <AmendmentsExist>false</AmendmentsExist>
+      <Status>H Adopted</Status>
+    </CurrentStatus>
+    <Sponsor>(Reeves)</Sponsor>
+    <PrimeSponsorID>27182</PrimeSponsorID>
+    <LongDescription>Honoring Dr. Kristin Saboe.</LongDescription>
+    <LegalTitle />
+    <Companions />
+  </Legislation>
+  <Legislation>
+    <Biennium>2025-26</Biennium>
+    <BillId>HR 4711</BillId>
+    <BillNumber>4711</BillNumber>
+    <SubstituteVersion>0</SubstituteVersion>
+    <EngrossedVersion>0</EngrossedVersion>
+    <ShortLegislationType>
+      <ShortLegislationType>R</ShortLegislationType>
+      <LongLegislationType>Resolution</LongLegislationType>
+    </ShortLegislationType>
+    <OriginalAgency>House</OriginalAgency>
+    <Active>true</Active>
+    <StateFiscalNote>false</StateFiscalNote>
+    <LocalFiscalNote>false</LocalFiscalNote>
+    <Appropriations>false</Appropriations>
+    <RequestedByGovernor>false</RequestedByGovernor>
+    <RequestedByBudgetCommittee>false</RequestedByBudgetCommittee>
+    <RequestedByDepartment>false</RequestedByDepartment>
+    <RequestedByOther>false</RequestedByOther>
+    <ShortDescription>IDEA 50th anniversary</ShortDescription>
+    <Request>H-3731.2</Request>
+    <IntroducedDate>2026-03-02T00:00:00</IntroducedDate>
+    <CurrentStatus>
+      <BillId>HR 4711</BillId>
+      <HistoryLine>Adopted.</HistoryLine>
+      <ActionDate>2026-03-02T00:00:00</ActionDate>
+      <AmendedByOppositeBody>false</AmendedByOppositeBody>
+      <PartialVeto>false</PartialVeto>
+      <Veto>false</Veto>
+      <AmendmentsExist>false</AmendmentsExist>
+      <Status>H Adopted</Status>
+    </CurrentStatus>
+    <Sponsor>(Santos)</Sponsor>
+    <PrimeSponsorID>3483</PrimeSponsorID>
+    <LongDescription>Celebrating the 50th anniversary of the Individuals with Disabilities Education Act.</LongDescription>
+    <LegalTitle />
+    <Companions />
+  </Legislation>
+  <Legislation>
+    <Biennium>2025-26</Biennium>
+    <BillId>HR 4712</BillId>
+    <BillNumber>4712</BillNumber>
+    <SubstituteVersion>0</SubstituteVersion>
+    <EngrossedVersion>0</EngrossedVersion>
+    <ShortLegislationType>
+      <ShortLegislationType>R</ShortLegislationType>
+      <LongLegislationType>Resolution</LongLegislationType>
+    </ShortLegislationType>
+    <OriginalAgency>House</OriginalAgency>
+    <Active>true</Active>
+    <StateFiscalNote>false</StateFiscalNote>
+    <LocalFiscalNote>false</LocalFiscalNote>
+    <Appropriations>false</Appropriations>
+    <RequestedByGovernor>false</RequestedByGovernor>
+    <RequestedByBudgetCommittee>false</RequestedByBudgetCommittee>
+    <RequestedByDepartment>false</RequestedByDepartment>
+    <RequestedByOther>false</RequestedByOther>
+    <ShortDescription>House/interim periods</ShortDescription>
+    <Request>H-3570.2</Request>
+    <IntroducedDate>2026-03-12T00:00:00</IntroducedDate>
+    <CurrentStatus>
+      <BillId>HR 4712</BillId>
+      <HistoryLine>Adopted.</HistoryLine>
+      <ActionDate>2026-03-12T00:00:00</ActionDate>
+      <AmendedByOppositeBody>false</AmendedByOppositeBody>
+      <PartialVeto>false</PartialVeto>
+      <Veto>false</Veto>
+      <AmendmentsExist>false</AmendmentsExist>
+      <Status>H Adopted</Status>
+    </CurrentStatus>
+    <Sponsor>(Fitzgibbon)</Sponsor>
+    <PrimeSponsorID>13198</PrimeSponsorID>
+    <LongDescription>Providing for House business during interim.</LongDescription>
+    <LegalTitle />
+    <Companions />
+  </Legislation>
+  <Legislation>
+    <Biennium>2025-26</Biennium>
+    <BillId>HR 4713</BillId>
+    <BillNumber>4713</BillNumber>
+    <SubstituteVersion>0</SubstituteVersion>
+    <EngrossedVersion>0</EngrossedVersion>
+    <ShortLegislationType>
+      <ShortLegislationType>R</ShortLegislationType>
+      <LongLegislationType>Resolution</LongLegislationType>
+    </ShortLegislationType>
+    <OriginalAgency>House</OriginalAgency>
+    <Active>true</Active>
+    <StateFiscalNote>false</StateFiscalNote>
+    <LocalFiscalNote>false</LocalFiscalNote>
+    <Appropriations>false</Appropriations>
+    <RequestedByGovernor>false</RequestedByGovernor>
+    <RequestedByBudgetCommittee>false</RequestedByBudgetCommittee>
+    <RequestedByDepartment>false</RequestedByDepartment>
+    <RequestedByOther>false</RequestedByOther>
+    <ShortDescription>John Michael Sattgast</ShortDescription>
+    <Request>H-3772.1</Request>
+    <IntroducedDate>2026-03-12T00:00:00</IntroducedDate>
+    <CurrentStatus>
+      <BillId>HR 4713</BillId>
+      <HistoryLine>Adopted.</HistoryLine>
+      <ActionDate>2026-03-12T00:00:00</ActionDate>
+      <AmendedByOppositeBody>false</AmendedByOppositeBody>
+      <PartialVeto>false</PartialVeto>
+      <Veto>false</Veto>
+      <AmendmentsExist>false</AmendmentsExist>
+      <Status>H Adopted</Status>
+    </CurrentStatus>
+    <Sponsor>(Jinkins)</Sponsor>
+    <PrimeSponsorID>15817</PrimeSponsorID>
+    <LongDescription>Honoring John Michael Sattgast.</LongDescription>
+    <LegalTitle />
+    <Companions />
+  </Legislation>
+  <Legislation>
+    <Biennium>2025-26</Biennium>
+    <BillId>HR 4714</BillId>
+    <BillNumber>4714</BillNumber>
+    <SubstituteVersion>0</SubstituteVersion>
+    <EngrossedVersion>0</EngrossedVersion>
+    <ShortLegislationType>
+      <ShortLegislationType>R</ShortLegislationType>
+      <LongLegislationType>Resolution</LongLegislationType>
+    </ShortLegislationType>
+    <OriginalAgency>House</OriginalAgency>
+    <Active>true</Active>
+    <StateFiscalNote>false</StateFiscalNote>
+    <LocalFiscalNote>false</LocalFiscalNote>
+    <Appropriations>false</Appropriations>
+    <RequestedByGovernor>false</RequestedByGovernor>
+    <RequestedByBudgetCommittee>false</RequestedByBudgetCommittee>
+    <RequestedByDepartment>false</RequestedByDepartment>
+    <RequestedByOther>false</RequestedByOther>
+    <ShortDescription>Rep. Graham</ShortDescription>
+    <Request>H-3837.2</Request>
+    <IntroducedDate>2026-03-12T00:00:00</IntroducedDate>
+    <CurrentStatus>
+      <BillId>HR 4714</BillId>
+      <HistoryLine>Adopted.</HistoryLine>
+      <ActionDate>2026-03-12T00:00:00</ActionDate>
+      <AmendedByOppositeBody>false</AmendedByOppositeBody>
+      <PartialVeto>false</PartialVeto>
+      <Veto>false</Veto>
+      <AmendmentsExist>false</AmendmentsExist>
+      <Status>H Adopted</Status>
+    </CurrentStatus>
+    <Sponsor>(Jinkins)</Sponsor>
+    <PrimeSponsorID>15817</PrimeSponsorID>
+    <LongDescription>Honoring Representative Graham.</LongDescription>
+    <LegalTitle />
+    <Companions />
+  </Legislation>
+  <Legislation>
+    <Biennium>2025-26</Biennium>
+    <BillId>HR 4715</BillId>
+    <BillNumber>4715</BillNumber>
+    <SubstituteVersion>0</SubstituteVersion>
+    <EngrossedVersion>0</EngrossedVersion>
+    <ShortLegislationType>
+      <ShortLegislationType>R</ShortLegislationType>
+      <LongLegislationType>Resolution</LongLegislationType>
+    </ShortLegislationType>
+    <OriginalAgency>House</OriginalAgency>
+    <Active>true</Active>
+    <StateFiscalNote>false</StateFiscalNote>
+    <LocalFiscalNote>false</LocalFiscalNote>
+    <Appropriations>false</Appropriations>
+    <RequestedByGovernor>false</RequestedByGovernor>
+    <RequestedByBudgetCommittee>false</RequestedByBudgetCommittee>
+    <RequestedByDepartment>false</RequestedByDepartment>
+    <RequestedByOther>false</RequestedByOther>
+    <ShortDescription>Rep. Tharinger</ShortDescription>
+    <Request>H-3838.1</Request>
+    <IntroducedDate>2026-03-12T00:00:00</IntroducedDate>
+    <CurrentStatus>
+      <BillId>HR 4715</BillId>
+      <HistoryLine>Adopted.</HistoryLine>
+      <ActionDate>2026-03-12T00:00:00</ActionDate>
+      <AmendedByOppositeBody>false</AmendedByOppositeBody>
+      <PartialVeto>false</PartialVeto>
+      <Veto>false</Veto>
+      <AmendmentsExist>false</AmendmentsExist>
+      <Status>H Adopted</Status>
+    </CurrentStatus>
+    <Sponsor>(Jinkins)</Sponsor>
+    <PrimeSponsorID>15817</PrimeSponsorID>
+    <LongDescription>Honoring Representative Tharinger.</LongDescription>
+    <LegalTitle />
+    <Companions />
+  </Legislation>
+  <Legislation>
+    <Biennium>2025-26</Biennium>
+    <BillId>SSB 5808</BillId>
+    <BillNumber>5808</BillNumber>
+    <SubstituteVersion>1</SubstituteVersion>
+    <EngrossedVersion>0</EngrossedVersion>
+    <ShortLegislationType>
+      <ShortLegislationType>B</ShortLegislationType>
+      <LongLegislationType>Bill</LongLegislationType>
+    </ShortLegislationType>
+    <OriginalAgency>Senate</OriginalAgency>
+    <Active>true</Active>
+    <StateFiscalNote>true</StateFiscalNote>
+    <LocalFiscalNote>false</LocalFiscalNote>
+    <Appropriations>false</Appropriations>
+    <RequestedByGovernor>false</RequestedByGovernor>
+    <RequestedByBudgetCommittee>false</RequestedByBudgetCommittee>
+    <RequestedByDepartment>false</RequestedByDepartment>
+    <RequestedByOther>false</RequestedByOther>
+    <ShortDescription>Health carrier surpluses</ShortDescription>
+    <Request>S-5676.1</Request>
+    <IntroducedDate>2026-03-02T00:00:00</IntroducedDate>
+    <CurrentStatus>
+      <BillId>SSB 5808</BillId>
+      <HistoryLine>Senate Rules "X" file.</HistoryLine>
+      <ActionDate>2026-03-10T00:00:00</ActionDate>
+      <AmendedByOppositeBody>false</AmendedByOppositeBody>
+      <PartialVeto>false</PartialVeto>
+      <Veto>false</Veto>
+      <AmendmentsExist>false</AmendmentsExist>
+      <Status>S Rules X</Status>
+    </CurrentStatus>
+    <Sponsor>WM(Robinson)</Sponsor>
+    <PrimeSponsorID>18265</PrimeSponsorID>
+    <LongDescription>Addressing funding for health insurance premium assistance.</LongDescription>
+    <LegalTitle>AN ACT Relating to funding for health insurance premium assistance;</LegalTitle>
+    <Companions />
+  </Legislation>
+  <Legislation>
+    <Biennium>2025-26</Biennium>
+    <BillId>SSB 5949</BillId>
+    <BillNumber>5949</BillNumber>
+    <SubstituteVersion>1</SubstituteVersion>
+    <EngrossedVersion>0</EngrossedVersion>
+    <ShortLegislationType>
+      <ShortLegislationType>B</ShortLegislationType>
+      <LongLegislationType>Bill</LongLegislationType>
+    </ShortLegislationType>
+    <OriginalAgency>Senate</OriginalAgency>
+    <Active>true</Active>
+    <StateFiscalNote>true</StateFiscalNote>
+    <LocalFiscalNote>true</LocalFiscalNote>
+    <Appropriations>false</Appropriations>
+    <RequestedByGovernor>false</RequestedByGovernor>
+    <RequestedByBudgetCommittee>false</RequestedByBudgetCommittee>
+    <RequestedByDepartment>true</RequestedByDepartment>
+    <RequestedByOther>false</RequestedByOther>
+    <ShortDescription>Insurer taxes</ShortDescription>
+    <Request>S-5348.1</Request>
+    <IntroducedDate>2026-02-19T00:00:00</IntroducedDate>
+    <CurrentStatus>
+      <BillId>SSB 5949</BillId>
+      <HistoryLine>Senate Rules "X" file.</HistoryLine>
+      <ActionDate>2026-03-10T00:00:00</ActionDate>
+      <AmendedByOppositeBody>false</AmendedByOppositeBody>
+      <PartialVeto>false</PartialVeto>
+      <Veto>false</Veto>
+      <AmendmentsExist>false</AmendmentsExist>
+      <Status>S Rules X</Status>
+    </CurrentStatus>
+    <Sponsor>WM(Robinson)</Sponsor>
+    <PrimeSponsorID>18265</PrimeSponsorID>
+    <LongDescription>Concerning taxes imposed on insurers operating within the state.</LongDescription>
+    <LegalTitle>AN ACT Relating to taxes imposed on insurers operating within the state;</LegalTitle>
+    <Companions />
+  </Legislation>
+  <Legislation>
+    <Biennium>2025-26</Biennium>
+    <BillId>2SSB 5965</BillId>
+    <BillNumber>5965</BillNumber>
+    <SubstituteVersion>2</SubstituteVersion>
+    <EngrossedVersion>0</EngrossedVersion>
+    <ShortLegislationType>
+      <ShortLegislationType>B</ShortLegislationType>
+      <LongLegislationType>Bill</LongLegislationType>
+    </ShortLegislationType>
+    <OriginalAgency>Senate</OriginalAgency>
+    <Active>true</Active>
+    <StateFiscalNote>true</StateFiscalNote>
+    <LocalFiscalNote>true</LocalFiscalNote>
+    <Appropriations>false</Appropriations>
+    <RequestedByGovernor>false</RequestedByGovernor>
+    <RequestedByBudgetCommittee>false</RequestedByBudgetCommittee>
+    <RequestedByDepartment>false</RequestedByDepartment>
+    <RequestedByOther>false</RequestedByOther>
+    <ShortDescription>Retail bags</ShortDescription>
+    <Request>S-5399.1</Request>
+    <IntroducedDate>2026-02-19T00:00:00</IntroducedDate>
+    <CurrentStatus>
+      <BillId>2SSB 5965</BillId>
+      <HistoryLine>Passed to Rules Committee for second reading.</HistoryLine>
+      <ActionDate>2026-02-23T00:00:00</ActionDate>
+      <AmendedByOppositeBody>false</AmendedByOppositeBody>
+      <PartialVeto>false</PartialVeto>
+      <Veto>false</Veto>
+      <AmendmentsExist>false</AmendmentsExist>
+      <Status>S Rules 2</Status>
+    </CurrentStatus>
+    <Sponsor>WM(Bateman)</Sponsor>
+    <PrimeSponsorID>17117</PrimeSponsorID>
+    <LongDescription>Reducing environmental impacts associated with bags provided to customers at retail establishments.</LongDescription>
+    <LegalTitle>AN ACT Relating to reducing environmental impacts associated with bags provided to customers at retail establishments;</LegalTitle>
+    <Companions />
+  </Legislation>
+  <Legislation>
+    <Biennium>2025-26</Biennium>
+    <BillId>ESSB 5998</BillId>
+    <BillNumber>5998</BillNumber>
+    <SubstituteVersion>1</SubstituteVersion>
+    <EngrossedVersion>1</EngrossedVersion>
+    <ShortLegislationType>
+      <ShortLegislationType>B</ShortLegislationType>
+      <LongLegislationType>Bill</LongLegislationType>
+    </ShortLegislationType>
+    <OriginalAgency>Senate</OriginalAgency>
+    <Active>true</Active>
+    <StateFiscalNote>false</StateFiscalNote>
+    <LocalFiscalNote>false</LocalFiscalNote>
+    <Appropriations>false</Appropriations>
+    <RequestedByGovernor>false</RequestedByGovernor>
+    <RequestedByBudgetCommittee>false</RequestedByBudgetCommittee>
+    <RequestedByDepartment>true</RequestedByDepartment>
+    <RequestedByOther>false</RequestedByOther>
+    <ShortDescription>Operating budget, supp.</ShortDescription>
+    <Request>S-5596.2</Request>
+    <IntroducedDate>2026-02-25T00:00:00</IntroducedDate>
+    <CurrentStatus>
+      <BillId>ESSB 5998</BillId>
+      <HistoryLine>Effective date 4/1/2026.</HistoryLine>
+      <ActionDate>2026-04-01T00:00:00</ActionDate>
+      <AmendedByOppositeBody>true</AmendedByOppositeBody>
+      <PartialVeto>true</PartialVeto>
+      <Veto>false</Veto>
+      <AmendmentsExist>true</AmendmentsExist>
+      <Status>C 268 L 26</Status>
+    </CurrentStatus>
+    <Sponsor>WM(Robinson)</Sponsor>
+    <PrimeSponsorID>18265</PrimeSponsorID>
+    <LongDescription>Making 2025-2027 fiscal biennium supplemental operating appropriations.</LongDescription>
+    <LegalTitle>AN ACT Relating to fiscal matters;</LegalTitle>
+    <Companions />
+  </Legislation>
+  <Legislation>
+    <Biennium>2025-26</Biennium>
+    <BillId>SSB 5998</BillId>
+    <BillNumber>5998</BillNumber>
+    <SubstituteVersion>1</SubstituteVersion>
+    <EngrossedVersion>0</EngrossedVersion>
+    <ShortLegislationType>
+      <ShortLegislationType>B</ShortLegislationType>
+      <LongLegislationType>Bill</LongLegislationType>
+    </ShortLegislationType>
+    <OriginalAgency>Senate</OriginalAgency>
+    <Active>false</Active>
+    <StateFiscalNote>false</StateFiscalNote>
+    <LocalFiscalNote>false</LocalFiscalNote>
+    <Appropriations>false</Appropriations>
+    <RequestedByGovernor>false</RequestedByGovernor>
+    <RequestedByBudgetCommittee>false</RequestedByBudgetCommittee>
+    <RequestedByDepartment>true</RequestedByDepartment>
+    <RequestedByOther>false</RequestedByOther>
+    <ShortDescription>Operating budget, supp.</ShortDescription>
+    <IntroducedDate>2026-02-25T00:00:00</IntroducedDate>
+    <CurrentStatus>
+      <BillId>SSB 5998</BillId>
+      <ActionDate>0001-01-01T00:00:00</ActionDate>
+      <AmendedByOppositeBody>false</AmendedByOppositeBody>
+      <PartialVeto>false</PartialVeto>
+      <Veto>false</Veto>
+      <AmendmentsExist>false</AmendmentsExist>
+      <Status>S subst for</Status>
+    </CurrentStatus>
+    <Sponsor>WM(Robinson)</Sponsor>
+    <PrimeSponsorID>18265</PrimeSponsorID>
+    <LongDescription>Making 2025-2027 fiscal biennium supplemental operating appropriations.</LongDescription>
+    <LegalTitle>AN ACT Relating to fiscal matters;</LegalTitle>
+    <Companions />
+  </Legislation>
+  <Legislation>
+    <Biennium>2025-26</Biennium>
+    <BillId>SSB 6003</BillId>
+    <BillNumber>6003</BillNumber>
+    <SubstituteVersion>1</SubstituteVersion>
+    <EngrossedVersion>0</EngrossedVersion>
+    <ShortLegislationType>
+      <ShortLegislationType>B</ShortLegislationType>
+      <LongLegislationType>Bill</LongLegislationType>
+    </ShortLegislationType>
+    <OriginalAgency>Senate</OriginalAgency>
+    <Active>true</Active>
+    <StateFiscalNote>false</StateFiscalNote>
+    <LocalFiscalNote>false</LocalFiscalNote>
+    <Appropriations>false</Appropriations>
+    <RequestedByGovernor>false</RequestedByGovernor>
+    <RequestedByBudgetCommittee>false</RequestedByBudgetCommittee>
+    <RequestedByDepartment>true</RequestedByDepartment>
+    <RequestedByOther>false</RequestedByOther>
+    <ShortDescription>Capital budget, supplemental</ShortDescription>
+    <Request>S-5409.3</Request>
+    <IntroducedDate>2026-02-26T00:00:00</IntroducedDate>
+    <CurrentStatus>
+      <BillId>SSB 6003</BillId>
+      <HistoryLine>Effective date 4/1/2026.</HistoryLine>
+      <ActionDate>2026-04-01T00:00:00</ActionDate>
+      <AmendedByOppositeBody>true</AmendedByOppositeBody>
+      <PartialVeto>true</PartialVeto>
+      <Veto>false</Veto>
+      <AmendmentsExist>true</AmendmentsExist>
+      <Status>C 259 L 26</Status>
+    </CurrentStatus>
+    <Sponsor>WM(Trudeau)</Sponsor>
+    <PrimeSponsorID>20732</PrimeSponsorID>
+    <LongDescription>Concerning the capital budget.</LongDescription>
+    <LegalTitle>AN ACT Relating to the capital budget;</LegalTitle>
+    <Companions />
+  </Legislation>
+  <Legislation>
+    <Biennium>2025-26</Biennium>
+    <BillId>ESSB 6005</BillId>
+    <BillNumber>6005</BillNumber>
+    <SubstituteVersion>1</SubstituteVersion>
+    <EngrossedVersion>1</EngrossedVersion>
+    <ShortLegislationType>
+      <ShortLegislationType>B</ShortLegislationType>
+      <LongLegislationType>Bill</LongLegislationType>
+    </ShortLegislationType>
+    <OriginalAgency>Senate</OriginalAgency>
+    <Active>true</Active>
+    <StateFiscalNote>false</StateFiscalNote>
+    <LocalFiscalNote>false</LocalFiscalNote>
+    <Appropriations>false</Appropriations>
+    <RequestedByGovernor>false</RequestedByGovernor>
+    <RequestedByBudgetCommittee>false</RequestedByBudgetCommittee>
+    <RequestedByDepartment>true</RequestedByDepartment>
+    <RequestedByOther>false</RequestedByOther>
+    <ShortDescription>Transportation budget, supp.</ShortDescription>
+    <Request>S-5430.2</Request>
+    <IntroducedDate>2026-02-26T00:00:00</IntroducedDate>
+    <CurrentStatus>
+      <BillId>ESSB 6005</BillId>
+      <HistoryLine>Effective date 3/31/2026.</HistoryLine>
+      <ActionDate>2026-03-31T00:00:00</ActionDate>
+      <AmendedByOppositeBody>true</AmendedByOppositeBody>
+      <PartialVeto>true</PartialVeto>
+      <Veto>false</Veto>
+      <AmendmentsExist>true</AmendmentsExist>
+      <Status>C 257 L 26</Status>
+    </CurrentStatus>
+    <Sponsor>TRAN(Liias)</Sponsor>
+    <PrimeSponsorID>13546</PrimeSponsorID>
+    <LongDescription>Making supplemental transportation appropriations for the 2025-2027 fiscal biennium.</LongDescription>
+    <LegalTitle>AN ACT Relating to transportation fiscal matters;</LegalTitle>
+    <Companions />
+  </Legislation>
+  <Legislation>
+    <Biennium>2025-26</Biennium>
+    <BillId>SSB 6005</BillId>
+    <BillNumber>6005</BillNumber>
+    <SubstituteVersion>1</SubstituteVersion>
+    <EngrossedVersion>0</EngrossedVersion>
+    <ShortLegislationType>
+      <ShortLegislationType>B</ShortLegislationType>
+      <LongLegislationType>Bill</LongLegislationType>
+    </ShortLegislationType>
+    <OriginalAgency>Senate</OriginalAgency>
+    <Active>false</Active>
+    <StateFiscalNote>false</StateFiscalNote>
+    <LocalFiscalNote>false</LocalFiscalNote>
+    <Appropriations>false</Appropriations>
+    <RequestedByGovernor>false</RequestedByGovernor>
+    <RequestedByBudgetCommittee>false</RequestedByBudgetCommittee>
+    <RequestedByDepartment>true</RequestedByDepartment>
+    <RequestedByOther>false</RequestedByOther>
+    <ShortDescription>Transportation budget, supp.</ShortDescription>
+    <IntroducedDate>2026-02-26T00:00:00</IntroducedDate>
+    <CurrentStatus>
+      <BillId>SSB 6005</BillId>
+      <ActionDate>0001-01-01T00:00:00</ActionDate>
+      <AmendedByOppositeBody>false</AmendedByOppositeBody>
+      <PartialVeto>false</PartialVeto>
+      <Veto>false</Veto>
+      <AmendmentsExist>false</AmendmentsExist>
+      <Status>S subst for</Status>
+    </CurrentStatus>
+    <Sponsor>TRAN(Liias)</Sponsor>
+    <PrimeSponsorID>13546</PrimeSponsorID>
+    <LongDescription>Making supplemental transportation appropriations for the 2025-2027 fiscal biennium.</LongDescription>
+    <LegalTitle>AN ACT Relating to transportation fiscal matters;</LegalTitle>
+    <Companions />
+  </Legislation>
+  <Legislation>
+    <Biennium>2025-26</Biennium>
+    <BillId>ESSB 6129</BillId>
+    <BillNumber>6129</BillNumber>
+    <SubstituteVersion>1</SubstituteVersion>
+    <EngrossedVersion>1</EngrossedVersion>
+    <ShortLegislationType>
+      <ShortLegislationType>B</ShortLegislationType>
+      <LongLegislationType>Bill</LongLegislationType>
+    </ShortLegislationType>
+    <OriginalAgency>Senate</OriginalAgency>
+    <Active>true</Active>
+    <StateFiscalNote>true</StateFiscalNote>
+    <LocalFiscalNote>false</LocalFiscalNote>
+    <Appropriations>false</Appropriations>
+    <RequestedByGovernor>false</RequestedByGovernor>
+    <RequestedByBudgetCommittee>false</RequestedByBudgetCommittee>
+    <RequestedByDepartment>false</RequestedByDepartment>
+    <RequestedByOther>false</RequestedByOther>
+    <ShortDescription>Cigarettes, nicotine/tax</ShortDescription>
+    <Request>S-5302.2</Request>
+    <IntroducedDate>2026-02-19T00:00:00</IntroducedDate>
+    <CurrentStatus>
+      <BillId>ESSB 6129</BillId>
+      <HistoryLine>By resolution, returned to Senate Rules Committee for third reading.</HistoryLine>
+      <ActionDate>2026-03-12T00:00:00</ActionDate>
+      <AmendedByOppositeBody>false</AmendedByOppositeBody>
+      <PartialVeto>false</PartialVeto>
+      <Veto>false</Veto>
+      <AmendmentsExist>true</AmendmentsExist>
+      <Status>S Rules 3</Status>
+    </CurrentStatus>
+    <Sponsor>WM(Robinson)</Sponsor>
+    <PrimeSponsorID>18265</PrimeSponsorID>
+    <LongDescription>Concerning the taxation of cigarettes and other nicotine products. (REVISED FOR ENGROSSED: Concerning the taxation of cigarettes, vapor products, and other products containing tobacco or nicotine.)</LongDescription>
+    <LegalTitle>AN ACT Relating to the taxation of cigarettes, vapor products, and other products containing tobacco or nicotine;</LegalTitle>
+    <Companions />
+  </Legislation>
+  <Legislation>
+    <Biennium>2025-26</Biennium>
+    <BillId>SSB 6129</BillId>
+    <BillNumber>6129</BillNumber>
+    <SubstituteVersion>1</SubstituteVersion>
+    <EngrossedVersion>0</EngrossedVersion>
+    <ShortLegislationType>
+      <ShortLegislationType>B</ShortLegislationType>
+      <LongLegislationType>Bill</LongLegislationType>
+    </ShortLegislationType>
+    <OriginalAgency>Senate</OriginalAgency>
+    <Active>false</Active>
+    <StateFiscalNote>true</StateFiscalNote>
+    <LocalFiscalNote>false</LocalFiscalNote>
+    <Appropriations>false</Appropriations>
+    <RequestedByGovernor>false</RequestedByGovernor>
+    <RequestedByBudgetCommittee>false</RequestedByBudgetCommittee>
+    <RequestedByDepartment>false</RequestedByDepartment>
+    <RequestedByOther>false</RequestedByOther>
+    <ShortDescription>Cigarettes, nicotine/tax</ShortDescription>
+    <IntroducedDate>2026-02-19T00:00:00</IntroducedDate>
+    <CurrentStatus>
+      <BillId>SSB 6129</BillId>
+      <ActionDate>0001-01-01T00:00:00</ActionDate>
+      <AmendedByOppositeBody>false</AmendedByOppositeBody>
+      <PartialVeto>false</PartialVeto>
+      <Veto>false</Veto>
+      <AmendmentsExist>false</AmendmentsExist>
+      <Status>S subst for</Status>
+    </CurrentStatus>
+    <Sponsor>WM(Robinson)</Sponsor>
+    <PrimeSponsorID>18265</PrimeSponsorID>
+    <LongDescription>Concerning the taxation of cigarettes and other nicotine products.</LongDescription>
+    <LegalTitle>AN ACT Relating to the taxation of cigarettes and other nicotine products;</LegalTitle>
+    <Companions />
+  </Legislation>
+  <Legislation>
+    <Biennium>2025-26</Biennium>
+    <BillId>SSB 6225</BillId>
+    <BillNumber>6225</BillNumber>
+    <SubstituteVersion>1</SubstituteVersion>
+    <EngrossedVersion>0</EngrossedVersion>
+    <ShortLegislationType>
+      <ShortLegislationType>B</ShortLegislationType>
+      <LongLegislationType>Bill</LongLegislationType>
+    </ShortLegislationType>
+    <OriginalAgency>Senate</OriginalAgency>
+    <Active>true</Active>
+    <StateFiscalNote>false</StateFiscalNote>
+    <LocalFiscalNote>false</LocalFiscalNote>
+    <Appropriations>false</Appropriations>
+    <RequestedByGovernor>false</RequestedByGovernor>
+    <RequestedByBudgetCommittee>false</RequestedByBudgetCommittee>
+    <RequestedByDepartment>true</RequestedByDepartment>
+    <RequestedByOther>false</RequestedByOther>
+    <ShortDescription>Transportation funding bonds</ShortDescription>
+    <Request>S-5294.1</Request>
+    <IntroducedDate>2026-02-26T00:00:00</IntroducedDate>
+    <CurrentStatus>
+      <BillId>SSB 6225</BillId>
+      <HistoryLine>Effective date 3/31/2026.</HistoryLine>
+      <ActionDate>2026-03-31T00:00:00</ActionDate>
+      <AmendedByOppositeBody>true</AmendedByOppositeBody>
+      <PartialVeto>false</PartialVeto>
+      <Veto>false</Veto>
+      <AmendmentsExist>true</AmendmentsExist>
+      <Status>C 256 L 26</Status>
+    </CurrentStatus>
+    <Sponsor>TRAN(Liias)</Sponsor>
+    <PrimeSponsorID>13546</PrimeSponsorID>
+    <LongDescription>Authorizing bonds for transportation funding.</LongDescription>
+    <LegalTitle>AN ACT Relating to authorizing bonds for transportation funding;</LegalTitle>
+    <Companions />
+  </Legislation>
+  <Legislation>
+    <Biennium>2025-26</Biennium>
+    <BillId>SSB 6231</BillId>
+    <BillNumber>6231</BillNumber>
+    <SubstituteVersion>1</SubstituteVersion>
+    <EngrossedVersion>0</EngrossedVersion>
+    <ShortLegislationType>
+      <ShortLegislationType>B</ShortLegislationType>
+      <LongLegislationType>Bill</LongLegislationType>
+    </ShortLegislationType>
+    <OriginalAgency>Senate</OriginalAgency>
+    <Active>false</Active>
+    <StateFiscalNote>true</StateFiscalNote>
+    <LocalFiscalNote>true</LocalFiscalNote>
+    <Appropriations>false</Appropriations>
+    <RequestedByGovernor>false</RequestedByGovernor>
+    <RequestedByBudgetCommittee>false</RequestedByBudgetCommittee>
+    <RequestedByDepartment>true</RequestedByDepartment>
+    <RequestedByOther>false</RequestedByOther>
+    <ShortDescription>Data center tax exemptions</ShortDescription>
+    <IntroducedDate>2026-02-19T00:00:00</IntroducedDate>
+    <CurrentStatus>
+      <BillId>SSB 6231</BillId>
+      <ActionDate>0001-01-01T00:00:00</ActionDate>
+      <AmendedByOppositeBody>false</AmendedByOppositeBody>
+      <PartialVeto>false</PartialVeto>
+      <Veto>false</Veto>
+      <AmendmentsExist>false</AmendmentsExist>
+      <Status>S subst for</Status>
+    </CurrentStatus>
+    <Sponsor>WM(Frame)</Sponsor>
+    <PrimeSponsorID>23902</PrimeSponsorID>
+    <LongDescription>Expiring tax exemptions for data centers. (REVISED FOR ENGROSSED: Removing a tax exemption for the replacement of equipment for data centers.)</LongDescription>
+    <LegalTitle>AN ACT Relating to expiring tax exemptions for data centers;</LegalTitle>
+    <Companions />
+  </Legislation>
+  <Legislation>
+    <Biennium>2025-26</Biennium>
+    <BillId>ESSB 6231</BillId>
+    <BillNumber>6231</BillNumber>
+    <SubstituteVersion>1</SubstituteVersion>
+    <EngrossedVersion>1</EngrossedVersion>
+    <ShortLegislationType>
+      <ShortLegislationType>B</ShortLegislationType>
+      <LongLegislationType>Bill</LongLegislationType>
+    </ShortLegislationType>
+    <OriginalAgency>Senate</OriginalAgency>
+    <Active>true</Active>
+    <StateFiscalNote>true</StateFiscalNote>
+    <LocalFiscalNote>true</LocalFiscalNote>
+    <Appropriations>false</Appropriations>
+    <RequestedByGovernor>false</RequestedByGovernor>
+    <RequestedByBudgetCommittee>false</RequestedByBudgetCommittee>
+    <RequestedByDepartment>true</RequestedByDepartment>
+    <RequestedByOther>false</RequestedByOther>
+    <ShortDescription>Data center tax exemptions</ShortDescription>
+    <Request>S-5306.1</Request>
+    <IntroducedDate>2026-02-19T00:00:00</IntroducedDate>
+    <CurrentStatus>
+      <BillId>ESSB 6231</BillId>
+      <HistoryLine>Effective date 6/11/2026*.</HistoryLine>
+      <ActionDate>2026-04-01T00:00:00</ActionDate>
+      <AmendedByOppositeBody>false</AmendedByOppositeBody>
+      <PartialVeto>false</PartialVeto>
+      <Veto>false</Veto>
+      <AmendmentsExist>true</AmendmentsExist>
+      <Status>C 266 L 26</Status>
+    </CurrentStatus>
+    <Sponsor>WM(Frame)</Sponsor>
+    <PrimeSponsorID>23902</PrimeSponsorID>
+    <LongDescription>Expiring tax exemptions for data centers. (REVISED FOR ENGROSSED: Removing a tax exemption for the replacement of equipment for data centers.)</LongDescription>
+    <LegalTitle>AN ACT Relating to removing a tax exemption for the replacement of equipment for data centers;</LegalTitle>
+    <Companions />
+  </Legislation>
+  <Legislation>
+    <Biennium>2025-26</Biennium>
+    <BillId>ESSB 6260</BillId>
+    <BillNumber>6260</BillNumber>
+    <SubstituteVersion>1</SubstituteVersion>
+    <EngrossedVersion>1</EngrossedVersion>
+    <ShortLegislationType>
+      <ShortLegislationType>B</ShortLegislationType>
+      <LongLegislationType>Bill</LongLegislationType>
+    </ShortLegislationType>
+    <OriginalAgency>Senate</OriginalAgency>
+    <Active>true</Active>
+    <StateFiscalNote>true</StateFiscalNote>
+    <LocalFiscalNote>false</LocalFiscalNote>
+    <Appropriations>false</Appropriations>
+    <RequestedByGovernor>false</RequestedByGovernor>
+    <RequestedByBudgetCommittee>false</RequestedByBudgetCommittee>
+    <RequestedByDepartment>true</RequestedByDepartment>
+    <RequestedByOther>false</RequestedByOther>
+    <ShortDescription>Public education funding</ShortDescription>
+    <Request>S-5806.1</Request>
+    <IntroducedDate>2026-03-02T00:00:00</IntroducedDate>
+    <CurrentStatus>
+      <BillId>ESSB 6260</BillId>
+      <HistoryLine>Effective date 6/11/2026*.</HistoryLine>
+      <ActionDate>2026-04-01T00:00:00</ActionDate>
+      <AmendedByOppositeBody>true</AmendedByOppositeBody>
+      <PartialVeto>false</PartialVeto>
+      <Veto>false</Veto>
+      <AmendmentsExist>true</AmendmentsExist>
+      <Status>C 267 L 26</Status>
+    </CurrentStatus>
+    <Sponsor>WM(Wellman)</Sponsor>
+    <PrimeSponsorID>27211</PrimeSponsorID>
+    <LongDescription>Implementing efficiencies and programming changes in public education.</LongDescription>
+    <LegalTitle>AN ACT Relating to efficiencies and programming changes in public education;</LegalTitle>
+    <Companions />
+  </Legislation>
+  <Legislation>
+    <Biennium>2025-26</Biennium>
+    <BillId>SSB 6260</BillId>
+    <BillNumber>6260</BillNumber>
+    <SubstituteVersion>1</SubstituteVersion>
+    <EngrossedVersion>0</EngrossedVersion>
+    <ShortLegislationType>
+      <ShortLegislationType>B</ShortLegislationType>
+      <LongLegislationType>Bill</LongLegislationType>
+    </ShortLegislationType>
+    <OriginalAgency>Senate</OriginalAgency>
+    <Active>false</Active>
+    <StateFiscalNote>true</StateFiscalNote>
+    <LocalFiscalNote>false</LocalFiscalNote>
+    <Appropriations>false</Appropriations>
+    <RequestedByGovernor>false</RequestedByGovernor>
+    <RequestedByBudgetCommittee>false</RequestedByBudgetCommittee>
+    <RequestedByDepartment>true</RequestedByDepartment>
+    <RequestedByOther>false</RequestedByOther>
+    <ShortDescription>Public education funding</ShortDescription>
+    <IntroducedDate>2026-03-02T00:00:00</IntroducedDate>
+    <CurrentStatus>
+      <BillId>SSB 6260</BillId>
+      <ActionDate>0001-01-01T00:00:00</ActionDate>
+      <AmendedByOppositeBody>false</AmendedByOppositeBody>
+      <PartialVeto>false</PartialVeto>
+      <Veto>false</Veto>
+      <AmendmentsExist>false</AmendmentsExist>
+      <Status>S subst for</Status>
+    </CurrentStatus>
+    <Sponsor>WM(Wellman)</Sponsor>
+    <PrimeSponsorID>27211</PrimeSponsorID>
+    <LongDescription>Implementing efficiencies and programming changes in public education.</LongDescription>
+    <LegalTitle>AN ACT Relating to efficiencies and programming changes in public education;</LegalTitle>
+    <Companions />
+  </Legislation>
+  <Legislation>
+    <Biennium>2025-26</Biennium>
+    <BillId>SSB 6351</BillId>
+    <BillNumber>6351</BillNumber>
+    <SubstituteVersion>1</SubstituteVersion>
+    <EngrossedVersion>0</EngrossedVersion>
+    <ShortLegislationType>
+      <ShortLegislationType>B</ShortLegislationType>
+      <LongLegislationType>Bill</LongLegislationType>
+    </ShortLegislationType>
+    <OriginalAgency>Senate</OriginalAgency>
+    <Active>true</Active>
+    <StateFiscalNote>true</StateFiscalNote>
+    <LocalFiscalNote>true</LocalFiscalNote>
+    <Appropriations>false</Appropriations>
+    <RequestedByGovernor>false</RequestedByGovernor>
+    <RequestedByBudgetCommittee>false</RequestedByBudgetCommittee>
+    <RequestedByDepartment>false</RequestedByDepartment>
+    <RequestedByOther>false</RequestedByOther>
+    <ShortDescription>School sales tax exemptions</ShortDescription>
+    <Request>S-5580.1</Request>
+    <IntroducedDate>2026-03-02T00:00:00</IntroducedDate>
+    <CurrentStatus>
+      <BillId>SSB 6351</BillId>
+      <HistoryLine>By resolution, returned to Senate Rules Committee for third reading.</HistoryLine>
+      <ActionDate>2026-03-12T00:00:00</ActionDate>
+      <AmendedByOppositeBody>false</AmendedByOppositeBody>
+      <PartialVeto>false</PartialVeto>
+      <Veto>false</Veto>
+      <AmendmentsExist>false</AmendmentsExist>
+      <Status>S Rules 3</Status>
+    </CurrentStatus>
+    <Sponsor>WM(Cortes)</Sponsor>
+    <PrimeSponsorID>35473</PrimeSponsorID>
+    <LongDescription>Increasing fiscal resources for students and children by providing targeted sales tax exemptions for schools and certain before-and-after school care programs and arts and cultural classes.</LongDescription>
+    <LegalTitle>AN ACT Relating to increasing fiscal resources for students and children by providing targeted sales tax exemptions for schools and certain before-and-after school care programs and arts and cultural classes;</LegalTitle>
+    <Companions />
+  </Legislation>
+  <Legislation>
+    <Biennium>2025-26</Biennium>
+    <BillId>SB 6352</BillId>
+    <BillNumber>6352</BillNumber>
+    <SubstituteVersion>0</SubstituteVersion>
+    <EngrossedVersion>0</EngrossedVersion>
+    <ShortLegislationType>
+      <ShortLegislationType>B</ShortLegislationType>
+      <LongLegislationType>Bill</LongLegislationType>
+    </ShortLegislationType>
+    <OriginalAgency>Senate</OriginalAgency>
+    <Active>true</Active>
+    <StateFiscalNote>true</StateFiscalNote>
+    <LocalFiscalNote>true</LocalFiscalNote>
+    <Appropriations>false</Appropriations>
+    <RequestedByGovernor>false</RequestedByGovernor>
+    <RequestedByBudgetCommittee>false</RequestedByBudgetCommittee>
+    <RequestedByDepartment>false</RequestedByDepartment>
+    <RequestedByOther>false</RequestedByOther>
+    <ShortDescription>Transportation resources</ShortDescription>
+    <Request>S-4029.4</Request>
+    <IntroducedDate>2026-02-16T00:00:00</IntroducedDate>
+    <CurrentStatus>
+      <BillId>SB 6352</BillId>
+      <HistoryLine>First reading, referred to Transportation.</HistoryLine>
+      <ActionDate>2026-02-16T00:00:00</ActionDate>
+      <AmendedByOppositeBody>false</AmendedByOppositeBody>
+      <PartialVeto>false</PartialVeto>
+      <Veto>false</Veto>
+      <AmendmentsExist>false</AmendmentsExist>
+      <Status>S Transportation</Status>
+    </CurrentStatus>
+    <Sponsor>(Liias)</Sponsor>
+    <PrimeSponsorID>13546</PrimeSponsorID>
+    <LongDescription>Concerning transportation resources.</LongDescription>
+    <LegalTitle>AN ACT Relating to transportation resources;</LegalTitle>
+    <Companions />
+  </Legislation>
+  <Legislation>
+    <Biennium>2025-26</Biennium>
+    <BillId>SB 6353</BillId>
+    <BillNumber>6353</BillNumber>
+    <SubstituteVersion>0</SubstituteVersion>
+    <EngrossedVersion>0</EngrossedVersion>
+    <ShortLegislationType>
+      <ShortLegislationType>B</ShortLegislationType>
+      <LongLegislationType>Bill</LongLegislationType>
+    </ShortLegislationType>
+    <OriginalAgency>Senate</OriginalAgency>
+    <Active>true</Active>
+    <StateFiscalNote>true</StateFiscalNote>
+    <LocalFiscalNote>false</LocalFiscalNote>
+    <Appropriations>false</Appropriations>
+    <RequestedByGovernor>false</RequestedByGovernor>
+    <RequestedByBudgetCommittee>false</RequestedByBudgetCommittee>
+    <RequestedByDepartment>false</RequestedByDepartment>
+    <RequestedByOther>false</RequestedByOther>
+    <ShortDescription>Working conn. child care</ShortDescription>
+    <Request>S-5278.3</Request>
+    <IntroducedDate>2026-02-18T00:00:00</IntroducedDate>
+    <CurrentStatus>
+      <BillId>SB 6353</BillId>
+      <HistoryLine>Passed to Rules Committee for second reading.</HistoryLine>
+      <ActionDate>2026-03-02T00:00:00</ActionDate>
+      <AmendedByOppositeBody>false</AmendedByOppositeBody>
+      <PartialVeto>false</PartialVeto>
+      <Veto>false</Veto>
+      <AmendmentsExist>false</AmendmentsExist>
+      <Status>S Rules 2</Status>
+    </CurrentStatus>
+    <Sponsor>(Robinson)</Sponsor>
+    <PrimeSponsorID>18265</PrimeSponsorID>
+    <LongDescription>Modifying the working connections child care program.</LongDescription>
+    <LegalTitle>AN ACT Relating to modifying the working connections child care program;</LegalTitle>
+    <Companions />
+  </Legislation>
+  <Legislation>
+    <Biennium>2025-26</Biennium>
+    <BillId>SSB 6353</BillId>
+    <BillNumber>6353</BillNumber>
+    <SubstituteVersion>1</SubstituteVersion>
+    <EngrossedVersion>0</EngrossedVersion>
+    <ShortLegislationType>
+      <ShortLegislationType>B</ShortLegislationType>
+      <LongLegislationType>Bill</LongLegislationType>
+    </ShortLegislationType>
+    <OriginalAgency>Senate</OriginalAgency>
+    <Active>true</Active>
+    <StateFiscalNote>true</StateFiscalNote>
+    <LocalFiscalNote>false</LocalFiscalNote>
+    <Appropriations>false</Appropriations>
+    <RequestedByGovernor>false</RequestedByGovernor>
+    <RequestedByBudgetCommittee>false</RequestedByBudgetCommittee>
+    <RequestedByDepartment>false</RequestedByDepartment>
+    <RequestedByOther>false</RequestedByOther>
+    <ShortDescription>Working conn. child care</ShortDescription>
+    <Request>S-5868.1</Request>
+    <IntroducedDate>2026-03-02T00:00:00</IntroducedDate>
+    <CurrentStatus>
+      <BillId>SSB 6353</BillId>
+      <HistoryLine>Passed to Rules Committee for second reading.</HistoryLine>
+      <ActionDate>2026-03-02T00:00:00</ActionDate>
+      <AmendedByOppositeBody>false</AmendedByOppositeBody>
+      <PartialVeto>false</PartialVeto>
+      <Veto>false</Veto>
+      <AmendmentsExist>false</AmendmentsExist>
+      <Status>S Rules 2</Status>
+    </CurrentStatus>
+    <Sponsor>WM(Robinson)</Sponsor>
+    <PrimeSponsorID>18265</PrimeSponsorID>
+    <LongDescription>Modifying the working connections child care program.</LongDescription>
+    <LegalTitle>AN ACT Relating to modifying the working connections child care program;</LegalTitle>
+    <Companions />
+  </Legislation>
+  <Legislation>
+    <Biennium>2025-26</Biennium>
+    <BillId>SB 6354</BillId>
+    <BillNumber>6354</BillNumber>
+    <SubstituteVersion>0</SubstituteVersion>
+    <EngrossedVersion>0</EngrossedVersion>
+    <ShortLegislationType>
+      <ShortLegislationType>B</ShortLegislationType>
+      <LongLegislationType>Bill</LongLegislationType>
+    </ShortLegislationType>
+    <OriginalAgency>Senate</OriginalAgency>
+    <Active>false</Active>
+    <StateFiscalNote>true</StateFiscalNote>
+    <LocalFiscalNote>false</LocalFiscalNote>
+    <Appropriations>false</Appropriations>
+    <RequestedByGovernor>false</RequestedByGovernor>
+    <RequestedByBudgetCommittee>false</RequestedByBudgetCommittee>
+    <RequestedByDepartment>false</RequestedByDepartment>
+    <RequestedByOther>false</RequestedByOther>
+    <ShortDescription>Electric vehicles</ShortDescription>
+    <Request>S-5350.2</Request>
+    <IntroducedDate>2026-02-19T00:00:00</IntroducedDate>
+    <CurrentStatus>
+      <BillId>SB 6354</BillId>
+      <HistoryLine>1st substitute bill substituted.</HistoryLine>
+      <ActionDate>2026-03-03T00:00:00</ActionDate>
+      <AmendedByOppositeBody>false</AmendedByOppositeBody>
+      <PartialVeto>false</PartialVeto>
+      <Veto>false</Veto>
+      <AmendmentsExist>false</AmendmentsExist>
+      <Status>S subst for</Status>
+    </CurrentStatus>
+    <Sponsor>(Liias)</Sponsor>
+    <PrimeSponsorID>13546</PrimeSponsorID>
+    <LongDescription>Advancing transportation electrification by expanding access to electric vehicles already being sold in Washington and increasing associated funding.</LongDescription>
+    <LegalTitle>AN ACT Relating to advancing transportation electrification by expanding access to electric vehicles already being sold in Washington and increasing associated funding;</LegalTitle>
+    <Companions />
+  </Legislation>
+  <Legislation>
+    <Biennium>2025-26</Biennium>
+    <BillId>ESSB 6354</BillId>
+    <BillNumber>6354</BillNumber>
+    <SubstituteVersion>1</SubstituteVersion>
+    <EngrossedVersion>1</EngrossedVersion>
+    <ShortLegislationType>
+      <ShortLegislationType>B</ShortLegislationType>
+      <LongLegislationType>Bill</LongLegislationType>
+    </ShortLegislationType>
+    <OriginalAgency>Senate</OriginalAgency>
+    <Active>true</Active>
+    <StateFiscalNote>true</StateFiscalNote>
+    <LocalFiscalNote>false</LocalFiscalNote>
+    <Appropriations>false</Appropriations>
+    <RequestedByGovernor>false</RequestedByGovernor>
+    <RequestedByBudgetCommittee>false</RequestedByBudgetCommittee>
+    <RequestedByDepartment>false</RequestedByDepartment>
+    <RequestedByOther>false</RequestedByOther>
+    <ShortDescription>Electric vehicles</ShortDescription>
+    <Request>S-5678.2</Request>
+    <IntroducedDate>2026-02-27T00:00:00</IntroducedDate>
+    <CurrentStatus>
+      <BillId>ESSB 6354</BillId>
+      <HistoryLine>Effective date 6/11/2026*.</HistoryLine>
+      <ActionDate>2026-03-24T00:00:00</ActionDate>
+      <AmendedByOppositeBody>true</AmendedByOppositeBody>
+      <PartialVeto>false</PartialVeto>
+      <Veto>false</Veto>
+      <AmendmentsExist>true</AmendmentsExist>
+      <Status>C 186 L 26</Status>
+    </CurrentStatus>
+    <Sponsor>TRAN(Liias)</Sponsor>
+    <PrimeSponsorID>13546</PrimeSponsorID>
+    <LongDescription>Advancing transportation electrification by expanding access to electric vehicles already being sold in Washington and increasing associated funding.</LongDescription>
+    <LegalTitle>AN ACT Relating to advancing transportation electrification by expanding access to electric vehicles already being sold in Washington and increasing associated funding;</LegalTitle>
+    <Companions />
+  </Legislation>
+  <Legislation>
+    <Biennium>2025-26</Biennium>
+    <BillId>SSB 6354</BillId>
+    <BillNumber>6354</BillNumber>
+    <SubstituteVersion>1</SubstituteVersion>
+    <EngrossedVersion>0</EngrossedVersion>
+    <ShortLegislationType>
+      <ShortLegislationType>B</ShortLegislationType>
+      <LongLegislationType>Bill</LongLegislationType>
+    </ShortLegislationType>
+    <OriginalAgency>Senate</OriginalAgency>
+    <Active>false</Active>
+    <StateFiscalNote>true</StateFiscalNote>
+    <LocalFiscalNote>false</LocalFiscalNote>
+    <Appropriations>false</Appropriations>
+    <RequestedByGovernor>false</RequestedByGovernor>
+    <RequestedByBudgetCommittee>false</RequestedByBudgetCommittee>
+    <RequestedByDepartment>false</RequestedByDepartment>
+    <RequestedByOther>false</RequestedByOther>
+    <ShortDescription>Electric vehicles</ShortDescription>
+    <IntroducedDate>2026-02-27T00:00:00</IntroducedDate>
+    <CurrentStatus>
+      <BillId>SSB 6354</BillId>
+      <ActionDate>0001-01-01T00:00:00</ActionDate>
+      <AmendedByOppositeBody>false</AmendedByOppositeBody>
+      <PartialVeto>false</PartialVeto>
+      <Veto>false</Veto>
+      <AmendmentsExist>false</AmendmentsExist>
+      <Status>S subst for</Status>
+    </CurrentStatus>
+    <Sponsor>TRAN(Liias)</Sponsor>
+    <PrimeSponsorID>13546</PrimeSponsorID>
+    <LongDescription>Advancing transportation electrification by expanding access to electric vehicles already being sold in Washington and increasing associated funding.</LongDescription>
+    <LegalTitle>AN ACT Relating to advancing transportation electrification by expanding access to electric vehicles already being sold in Washington and increasing associated funding;</LegalTitle>
+    <Companions />
+  </Legislation>
+  <Legislation>
+    <Biennium>2025-26</Biennium>
+    <BillId>SB 6355</BillId>
+    <BillNumber>6355</BillNumber>
+    <SubstituteVersion>0</SubstituteVersion>
+    <EngrossedVersion>0</EngrossedVersion>
+    <ShortLegislationType>
+      <ShortLegislationType>B</ShortLegislationType>
+      <LongLegislationType>Bill</LongLegislationType>
+    </ShortLegislationType>
+    <OriginalAgency>Senate</OriginalAgency>
+    <Active>false</Active>
+    <StateFiscalNote>true</StateFiscalNote>
+    <LocalFiscalNote>true</LocalFiscalNote>
+    <Appropriations>false</Appropriations>
+    <RequestedByGovernor>false</RequestedByGovernor>
+    <RequestedByBudgetCommittee>false</RequestedByBudgetCommittee>
+    <RequestedByDepartment>false</RequestedByDepartment>
+    <RequestedByOther>false</RequestedByOther>
+    <ShortDescription>Electric transmission system</ShortDescription>
+    <Request>S-5408.1</Request>
+    <IntroducedDate>2026-02-24T00:00:00</IntroducedDate>
+    <CurrentStatus>
+      <BillId>SB 6355</BillId>
+      <HistoryLine>1st substitute bill substituted.</HistoryLine>
+      <ActionDate>2026-03-03T00:00:00</ActionDate>
+      <AmendedByOppositeBody>false</AmendedByOppositeBody>
+      <PartialVeto>false</PartialVeto>
+      <Veto>false</Veto>
+      <AmendmentsExist>false</AmendmentsExist>
+      <Status>S subst for</Status>
+    </CurrentStatus>
+    <Sponsor>(Hunt)</Sponsor>
+    <PrimeSponsorID>35410</PrimeSponsorID>
+    <LongDescription>Concerning the electric transmission system.</LongDescription>
+    <LegalTitle>AN ACT Relating to creating partnerships to improve the reliability and capacity of the electric transmission system, including through a Washington electric transmission authority;</LegalTitle>
+    <Companions>
+      <Companion>
+        <Biennium>2025-26</Biennium>
+        <BillId>HB 2741</BillId>
+        <Status>HEnv &amp; Energy</Status>
+      </Companion>
+    </Companions>
+  </Legislation>
+  <Legislation>
+    <Biennium>2025-26</Biennium>
+    <BillId>SSB 6355</BillId>
+    <BillNumber>6355</BillNumber>
+    <SubstituteVersion>1</SubstituteVersion>
+    <EngrossedVersion>0</EngrossedVersion>
+    <ShortLegislationType>
+      <ShortLegislationType>B</ShortLegislationType>
+      <LongLegislationType>Bill</LongLegislationType>
+    </ShortLegislationType>
+    <OriginalAgency>Senate</OriginalAgency>
+    <Active>true</Active>
+    <StateFiscalNote>true</StateFiscalNote>
+    <LocalFiscalNote>true</LocalFiscalNote>
+    <Appropriations>false</Appropriations>
+    <RequestedByGovernor>false</RequestedByGovernor>
+    <RequestedByBudgetCommittee>false</RequestedByBudgetCommittee>
+    <RequestedByDepartment>false</RequestedByDepartment>
+    <RequestedByOther>false</RequestedByOther>
+    <ShortDescription>Electric transmission system</ShortDescription>
+    <Request>S-5882.1</Request>
+    <IntroducedDate>2026-03-02T00:00:00</IntroducedDate>
+    <CurrentStatus>
+      <BillId>SSB 6355</BillId>
+      <HistoryLine>Effective date 6/11/2026*.</HistoryLine>
+      <ActionDate>2026-03-30T00:00:00</ActionDate>
+      <AmendedByOppositeBody>true</AmendedByOppositeBody>
+      <PartialVeto>false</PartialVeto>
+      <Veto>false</Veto>
+      <AmendmentsExist>true</AmendmentsExist>
+      <Status>C 249 L 26</Status>
+    </CurrentStatus>
+    <Sponsor>WM(Hunt)</Sponsor>
+    <PrimeSponsorID>35410</PrimeSponsorID>
+    <LongDescription>Concerning the electric transmission system.</LongDescription>
+    <LegalTitle>AN ACT Relating to creating partnerships to improve the reliability and capacity of the electric transmission system, including through a Washington electric transmission authority;</LegalTitle>
+    <Companions />
+  </Legislation>
+  <Legislation>
+    <Biennium>2025-26</Biennium>
+    <BillId>SB 6356</BillId>
+    <BillNumber>6356</BillNumber>
+    <SubstituteVersion>0</SubstituteVersion>
+    <EngrossedVersion>0</EngrossedVersion>
+    <ShortLegislationType>
+      <ShortLegislationType>B</ShortLegislationType>
+      <LongLegislationType>Bill</LongLegislationType>
+    </ShortLegislationType>
+    <OriginalAgency>Senate</OriginalAgency>
+    <Active>true</Active>
+    <StateFiscalNote>false</StateFiscalNote>
+    <LocalFiscalNote>false</LocalFiscalNote>
+    <Appropriations>false</Appropriations>
+    <RequestedByGovernor>false</RequestedByGovernor>
+    <RequestedByBudgetCommittee>false</RequestedByBudgetCommittee>
+    <RequestedByDepartment>false</RequestedByDepartment>
+    <RequestedByOther>false</RequestedByOther>
+    <ShortDescription>Primary care preceptorships</ShortDescription>
+    <Request>S-5280.1</Request>
+    <IntroducedDate>2026-02-26T00:00:00</IntroducedDate>
+    <CurrentStatus>
+      <BillId>SB 6356</BillId>
+      <HistoryLine>First reading, referred to Health &amp; Long-Term Care.</HistoryLine>
+      <ActionDate>2026-02-26T00:00:00</ActionDate>
+      <AmendedByOppositeBody>false</AmendedByOppositeBody>
+      <PartialVeto>false</PartialVeto>
+      <Veto>false</Veto>
+      <AmendmentsExist>false</AmendmentsExist>
+      <Status>S Health &amp; Long-T</Status>
+    </CurrentStatus>
+    <Sponsor>(Hasegawa)</Sponsor>
+    <PrimeSponsorID>10030</PrimeSponsorID>
+    <LongDescription>Using preceptorships to train primary care physicians.</LongDescription>
+    <LegalTitle>AN ACT Relating to the use of preceptorships to train primary care physicians;</LegalTitle>
+    <Companions>
+      <Companion>
+        <Biennium>2025-26</Biennium>
+        <BillId>HB 2748</BillId>
+        <Status>HHC/Wellness</Status>
+      </Companion>
+    </Companions>
+  </Legislation>
+  <Legislation>
+    <Biennium>2025-26</Biennium>
+    <BillId>SB 6357</BillId>
+    <BillNumber>6357</BillNumber>
+    <SubstituteVersion>0</SubstituteVersion>
+    <EngrossedVersion>0</EngrossedVersion>
+    <ShortLegislationType>
+      <ShortLegislationType>B</ShortLegislationType>
+      <LongLegislationType>Bill</LongLegislationType>
+    </ShortLegislationType>
+    <OriginalAgency>Senate</OriginalAgency>
+    <Active>true</Active>
+    <StateFiscalNote>false</StateFiscalNote>
+    <LocalFiscalNote>false</LocalFiscalNote>
+    <Appropriations>false</Appropriations>
+    <RequestedByGovernor>false</RequestedByGovernor>
+    <RequestedByBudgetCommittee>false</RequestedByBudgetCommittee>
+    <RequestedByDepartment>false</RequestedByDepartment>
+    <RequestedByOther>false</RequestedByOther>
+    <ShortDescription>Budget sustainability</ShortDescription>
+    <Request>S-5856.1</Request>
+    <IntroducedDate>2026-03-03T00:00:00</IntroducedDate>
+    <CurrentStatus>
+      <BillId>SB 6357</BillId>
+      <HistoryLine>First reading, referred to Ways &amp; Means.</HistoryLine>
+      <ActionDate>2026-03-03T00:00:00</ActionDate>
+      <AmendedByOppositeBody>false</AmendedByOppositeBody>
+      <PartialVeto>false</PartialVeto>
+      <Veto>false</Veto>
+      <AmendmentsExist>false</AmendmentsExist>
+      <Status>S Ways &amp; Means</Status>
+    </CurrentStatus>
+    <Sponsor>(Robinson)</Sponsor>
+    <PrimeSponsorID>18265</PrimeSponsorID>
+    <LongDescription>Concerning budget sustainability.</LongDescription>
+    <LegalTitle>AN ACT Relating to budget sustainability;</LegalTitle>
+    <Companions>
+      <Companion>
+        <Biennium>2025-26</Biennium>
+        <BillId>HB 2747</BillId>
+        <Status>HRules R</Status>
+      </Companion>
+    </Companions>
+  </Legislation>
+  <Legislation>
+    <Biennium>2025-26</Biennium>
+    <BillId>SB 6358</BillId>
+    <BillNumber>6358</BillNumber>
+    <SubstituteVersion>0</SubstituteVersion>
+    <EngrossedVersion>0</EngrossedVersion>
+    <ShortLegislationType>
+      <ShortLegislationType>B</ShortLegislationType>
+      <LongLegislationType>Bill</LongLegislationType>
+    </ShortLegislationType>
+    <OriginalAgency>Senate</OriginalAgency>
+    <Active>true</Active>
+    <StateFiscalNote>false</StateFiscalNote>
+    <LocalFiscalNote>false</LocalFiscalNote>
+    <Appropriations>false</Appropriations>
+    <RequestedByGovernor>false</RequestedByGovernor>
+    <RequestedByBudgetCommittee>false</RequestedByBudgetCommittee>
+    <RequestedByDepartment>false</RequestedByDepartment>
+    <RequestedByOther>false</RequestedByOther>
+    <ShortDescription>Corporate powers</ShortDescription>
+    <Request>S-5612.1</Request>
+    <IntroducedDate>2026-03-09T00:00:00</IntroducedDate>
+    <CurrentStatus>
+      <BillId>SB 6358</BillId>
+      <HistoryLine>First reading, referred to Law &amp; Justice.</HistoryLine>
+      <ActionDate>2026-03-09T00:00:00</ActionDate>
+      <AmendedByOppositeBody>false</AmendedByOppositeBody>
+      <PartialVeto>false</PartialVeto>
+      <Veto>false</Veto>
+      <AmendmentsExist>false</AmendmentsExist>
+      <Status>S Law &amp; Justice</Status>
+    </CurrentStatus>
+    <Sponsor>(Hasegawa)</Sponsor>
+    <PrimeSponsorID>10030</PrimeSponsorID>
+    <LongDescription>Concerning corporate powers.</LongDescription>
+    <LegalTitle>AN ACT Relating to corporate powers;</LegalTitle>
+    <Companions />
+  </Legislation>
+  <Legislation>
+    <Biennium>2025-26</Biennium>
+    <BillId>SB 6359</BillId>
+    <BillNumber>6359</BillNumber>
+    <SubstituteVersion>0</SubstituteVersion>
+    <EngrossedVersion>0</EngrossedVersion>
+    <ShortLegislationType>
+      <ShortLegislationType>B</ShortLegislationType>
+      <LongLegislationType>Bill</LongLegislationType>
+    </ShortLegislationType>
+    <OriginalAgency>Senate</OriginalAgency>
+    <Active>true</Active>
+    <StateFiscalNote>false</StateFiscalNote>
+    <LocalFiscalNote>false</LocalFiscalNote>
+    <Appropriations>false</Appropriations>
+    <RequestedByGovernor>false</RequestedByGovernor>
+    <RequestedByBudgetCommittee>false</RequestedByBudgetCommittee>
+    <RequestedByDepartment>false</RequestedByDepartment>
+    <RequestedByOther>false</RequestedByOther>
+    <ShortDescription>3rd party auto. appraisals</ShortDescription>
+    <Request>S-6033.1</Request>
+    <IntroducedDate>2026-03-11T00:00:00</IntroducedDate>
+    <CurrentStatus>
+      <BillId>SB 6359</BillId>
+      <HistoryLine>First reading, referred to Business, Trade &amp; Economic Development.</HistoryLine>
+      <ActionDate>2026-03-11T00:00:00</ActionDate>
+      <AmendedByOppositeBody>false</AmendedByOppositeBody>
+      <PartialVeto>false</PartialVeto>
+      <Veto>false</Veto>
+      <AmendmentsExist>false</AmendmentsExist>
+      <Status>S Business, Trade</Status>
+    </CurrentStatus>
+    <Sponsor>(Stanford)</Sponsor>
+    <PrimeSponsorID>15809</PrimeSponsorID>
+    <LongDescription>Creating a third-party claimant's right to appraisal under automobile liability insurance policies.</LongDescription>
+    <LegalTitle>AN ACT Relating to creating a third-party claimant's right to appraisal under automobile liability insurance policies;</LegalTitle>
+    <Companions />
+  </Legislation>
+  <Legislation>
+    <Biennium>2025-26</Biennium>
+    <BillId>SB 6360</BillId>
+    <BillNumber>6360</BillNumber>
+    <SubstituteVersion>0</SubstituteVersion>
+    <EngrossedVersion>0</EngrossedVersion>
+    <ShortLegislationType>
+      <ShortLegislationType>B</ShortLegislationType>
+      <LongLegislationType>Bill</LongLegislationType>
+    </ShortLegislationType>
+    <OriginalAgency>Senate</OriginalAgency>
+    <Active>true</Active>
+    <StateFiscalNote>false</StateFiscalNote>
+    <LocalFiscalNote>false</LocalFiscalNote>
+    <Appropriations>false</Appropriations>
+    <RequestedByGovernor>false</RequestedByGovernor>
+    <RequestedByBudgetCommittee>false</RequestedByBudgetCommittee>
+    <RequestedByDepartment>false</RequestedByDepartment>
+    <RequestedByOther>false</RequestedByOther>
+    <ShortDescription>Family medicine residency</ShortDescription>
+    <Request>S-6040.1</Request>
+    <IntroducedDate>2026-03-11T00:00:00</IntroducedDate>
+    <CurrentStatus>
+      <BillId>SB 6360</BillId>
+      <HistoryLine>First reading, referred to Health &amp; Long-Term Care.</HistoryLine>
+      <ActionDate>2026-03-11T00:00:00</ActionDate>
+      <AmendedByOppositeBody>false</AmendedByOppositeBody>
+      <PartialVeto>false</PartialVeto>
+      <Veto>false</Veto>
+      <AmendmentsExist>false</AmendmentsExist>
+      <Status>S Health &amp; Long-T</Status>
+    </CurrentStatus>
+    <Sponsor>(Hasegawa)</Sponsor>
+    <PrimeSponsorID>10030</PrimeSponsorID>
+    <LongDescription>Establishing the family medicine residency training grant program.</LongDescription>
+    <LegalTitle>AN ACT Relating to establishing the family medicine residency training grant program;</LegalTitle>
+    <Companions />
+  </Legislation>
+  <Legislation>
+    <Biennium>2025-26</Biennium>
+    <BillId>SB 6361</BillId>
+    <BillNumber>6361</BillNumber>
+    <SubstituteVersion>0</SubstituteVersion>
+    <EngrossedVersion>0</EngrossedVersion>
+    <ShortLegislationType>
+      <ShortLegislationType>B</ShortLegislationType>
+      <LongLegislationType>Bill</LongLegislationType>
+    </ShortLegislationType>
+    <OriginalAgency>Senate</OriginalAgency>
+    <Active>true</Active>
+    <StateFiscalNote>false</StateFiscalNote>
+    <LocalFiscalNote>false</LocalFiscalNote>
+    <Appropriations>false</Appropriations>
+    <RequestedByGovernor>false</RequestedByGovernor>
+    <RequestedByBudgetCommittee>false</RequestedByBudgetCommittee>
+    <RequestedByDepartment>false</RequestedByDepartment>
+    <RequestedByOther>false</RequestedByOther>
+    <ShortDescription>Data access/immigration enf.</ShortDescription>
+    <Request>S-6046.1</Request>
+    <IntroducedDate>2026-03-11T00:00:00</IntroducedDate>
+    <CurrentStatus>
+      <BillId>SB 6361</BillId>
+      <HistoryLine>First reading, referred to Transportation.</HistoryLine>
+      <ActionDate>2026-03-11T00:00:00</ActionDate>
+      <AmendedByOppositeBody>false</AmendedByOppositeBody>
+      <PartialVeto>false</PartialVeto>
+      <Veto>false</Veto>
+      <AmendmentsExist>false</AmendmentsExist>
+      <Status>S Transportation</Status>
+    </CurrentStatus>
+    <Sponsor>(Hasegawa)</Sponsor>
+    <PrimeSponsorID>10030</PrimeSponsorID>
+    <LongDescription>Creating a firewall against federal authorities misusing driver, vehicle, and other personal information for civil immigration enforcement purposes.</LongDescription>
+    <LegalTitle>AN ACT Relating to creating a firewall against federal authorities misusing driver, vehicle, and other personal information for civil immigration enforcement purposes;</LegalTitle>
+    <Companions />
+  </Legislation>
+  <Legislation>
+    <Biennium>2025-26</Biennium>
+    <BillId>SB 6362</BillId>
+    <BillNumber>6362</BillNumber>
+    <SubstituteVersion>0</SubstituteVersion>
+    <EngrossedVersion>0</EngrossedVersion>
+    <ShortLegislationType>
+      <ShortLegislationType>B</ShortLegislationType>
+      <LongLegislationType>Bill</LongLegislationType>
+    </ShortLegislationType>
+    <OriginalAgency>Senate</OriginalAgency>
+    <Active>true</Active>
+    <StateFiscalNote>false</StateFiscalNote>
+    <LocalFiscalNote>false</LocalFiscalNote>
+    <Appropriations>false</Appropriations>
+    <RequestedByGovernor>false</RequestedByGovernor>
+    <RequestedByBudgetCommittee>false</RequestedByBudgetCommittee>
+    <RequestedByDepartment>false</RequestedByDepartment>
+    <RequestedByOther>false</RequestedByOther>
+    <ShortDescription>Judicial processes</ShortDescription>
+    <Request>S-6052.1</Request>
+    <IntroducedDate>2026-03-12T00:00:00</IntroducedDate>
+    <CurrentStatus>
+      <BillId>SB 6362</BillId>
+      <HistoryLine>First reading, referred to Law &amp; Justice.</HistoryLine>
+      <ActionDate>2026-03-12T00:00:00</ActionDate>
+      <AmendedByOppositeBody>false</AmendedByOppositeBody>
+      <PartialVeto>false</PartialVeto>
+      <Veto>false</Veto>
+      <AmendmentsExist>false</AmendmentsExist>
+      <Status>S Law &amp; Justice</Status>
+    </CurrentStatus>
+    <Sponsor>(Hasegawa)</Sponsor>
+    <PrimeSponsorID>10030</PrimeSponsorID>
+    <LongDescription>Concerning judicial processes.</LongDescription>
+    <LegalTitle>AN ACT Relating to judicial processes;</LegalTitle>
+    <Companions />
+  </Legislation>
+  <Legislation>
+    <Biennium>2025-26</Biennium>
+    <BillId>SJR 8212</BillId>
+    <BillNumber>8212</BillNumber>
+    <SubstituteVersion>0</SubstituteVersion>
+    <EngrossedVersion>0</EngrossedVersion>
+    <ShortLegislationType>
+      <ShortLegislationType>JR</ShortLegislationType>
+      <LongLegislationType>Joint Resolution</LongLegislationType>
+    </ShortLegislationType>
+    <OriginalAgency>Senate</OriginalAgency>
+    <Active>true</Active>
+    <StateFiscalNote>false</StateFiscalNote>
+    <LocalFiscalNote>false</LocalFiscalNote>
+    <Appropriations>false</Appropriations>
+    <RequestedByGovernor>false</RequestedByGovernor>
+    <RequestedByBudgetCommittee>false</RequestedByBudgetCommittee>
+    <RequestedByDepartment>false</RequestedByDepartment>
+    <RequestedByOther>false</RequestedByOther>
+    <ShortDescription>Legislator qualifications</ShortDescription>
+    <Request>S-4899.1</Request>
+    <IntroducedDate>2026-02-12T00:00:00</IntroducedDate>
+    <CurrentStatus>
+      <BillId>SJR 8212</BillId>
+      <HistoryLine>First reading, referred to State Government, Tribal Affairs &amp; Elections.</HistoryLine>
+      <ActionDate>2026-02-12T00:00:00</ActionDate>
+      <AmendedByOppositeBody>false</AmendedByOppositeBody>
+      <PartialVeto>false</PartialVeto>
+      <Veto>false</Veto>
+      <AmendmentsExist>false</AmendmentsExist>
+      <Status>S State Gov/Trib</Status>
+    </CurrentStatus>
+    <Sponsor>(Wagoner)</Sponsor>
+    <PrimeSponsorID>28317</PrimeSponsorID>
+    <LongDescription>Concerning qualifications of legislators.</LongDescription>
+    <LegalTitle />
+    <Companions />
+  </Legislation>
+  <Legislation>
+    <Biennium>2025-26</Biennium>
+    <BillId>SCR 8409</BillId>
+    <BillNumber>8409</BillNumber>
+    <SubstituteVersion>0</SubstituteVersion>
+    <EngrossedVersion>0</EngrossedVersion>
+    <ShortLegislationType>
+      <ShortLegislationType>CR</ShortLegislationType>
+      <LongLegislationType>Concurrent Resolution</LongLegislationType>
+    </ShortLegislationType>
+    <OriginalAgency>Senate</OriginalAgency>
+    <Active>true</Active>
+    <StateFiscalNote>false</StateFiscalNote>
+    <LocalFiscalNote>false</LocalFiscalNote>
+    <Appropriations>false</Appropriations>
+    <RequestedByGovernor>false</RequestedByGovernor>
+    <RequestedByBudgetCommittee>false</RequestedByBudgetCommittee>
+    <RequestedByDepartment>false</RequestedByDepartment>
+    <RequestedByOther>false</RequestedByOther>
+    <ShortDescription>Adjourning SINE DIE</ShortDescription>
+    <Request>S-4956.1</Request>
+    <IntroducedDate>2026-03-11T00:00:00</IntroducedDate>
+    <CurrentStatus>
+      <BillId>SCR 8409</BillId>
+      <HistoryLine>On motion, referred to Rules.</HistoryLine>
+      <ActionDate>2026-03-12T00:00:00</ActionDate>
+      <AmendedByOppositeBody>false</AmendedByOppositeBody>
+      <PartialVeto>false</PartialVeto>
+      <Veto>false</Veto>
+      <AmendmentsExist>false</AmendmentsExist>
+      <Status>S Rules 2</Status>
+    </CurrentStatus>
+    <Sponsor>(Riccelli)</Sponsor>
+    <PrimeSponsorID>15706</PrimeSponsorID>
+    <LongDescription>Adjourning SINE DIE.</LongDescription>
+    <LegalTitle />
+    <Companions />
+  </Legislation>
+  <Legislation>
+    <Biennium>2025-26</Biennium>
+    <BillId>SCR 8410</BillId>
+    <BillNumber>8410</BillNumber>
+    <SubstituteVersion>0</SubstituteVersion>
+    <EngrossedVersion>0</EngrossedVersion>
+    <ShortLegislationType>
+      <ShortLegislationType>CR</ShortLegislationType>
+      <LongLegislationType>Concurrent Resolution</LongLegislationType>
+    </ShortLegislationType>
+    <OriginalAgency>Senate</OriginalAgency>
+    <Active>true</Active>
+    <StateFiscalNote>false</StateFiscalNote>
+    <LocalFiscalNote>false</LocalFiscalNote>
+    <Appropriations>false</Appropriations>
+    <RequestedByGovernor>false</RequestedByGovernor>
+    <RequestedByBudgetCommittee>false</RequestedByBudgetCommittee>
+    <RequestedByDepartment>false</RequestedByDepartment>
+    <RequestedByOther>false</RequestedByOther>
+    <ShortDescription>Bills/to house of origin</ShortDescription>
+    <Request>S-4968.1</Request>
+    <IntroducedDate>2026-03-11T00:00:00</IntroducedDate>
+    <CurrentStatus>
+      <BillId>SCR 8410</BillId>
+      <HistoryLine>Filed with Secretary of State.</HistoryLine>
+      <ActionDate>2026-03-13T00:00:00</ActionDate>
+      <AmendedByOppositeBody>false</AmendedByOppositeBody>
+      <PartialVeto>false</PartialVeto>
+      <Veto>false</Veto>
+      <AmendmentsExist>false</AmendmentsExist>
+      <Status>S Filed Sec/St</Status>
+    </CurrentStatus>
+    <Sponsor>(Riccelli)</Sponsor>
+    <PrimeSponsorID>15706</PrimeSponsorID>
+    <LongDescription>Returning bills to their house of origin.</LongDescription>
+    <LegalTitle />
+    <Companions />
+  </Legislation>
+  <Legislation>
+    <Biennium>2025-26</Biennium>
+    <BillId>SGA 9257</BillId>
+    <BillNumber>9257</BillNumber>
+    <SubstituteVersion>0</SubstituteVersion>
+    <EngrossedVersion>0</EngrossedVersion>
+    <ShortLegislationType>
+      <ShortLegislationType>GA</ShortLegislationType>
+      <LongLegislationType>Gubernatorial Appointment</LongLegislationType>
+    </ShortLegislationType>
+    <OriginalAgency>Senate</OriginalAgency>
+    <Active>true</Active>
+    <StateFiscalNote>false</StateFiscalNote>
+    <LocalFiscalNote>false</LocalFiscalNote>
+    <Appropriations>false</Appropriations>
+    <RequestedByGovernor>false</RequestedByGovernor>
+    <RequestedByBudgetCommittee>false</RequestedByBudgetCommittee>
+    <RequestedByDepartment>false</RequestedByDepartment>
+    <RequestedByOther>false</RequestedByOther>
+    <ShortDescription>RAMA DEVAGUPTA</ShortDescription>
+    <IntroducedDate>2026-03-11T00:00:00</IntroducedDate>
+    <CurrentStatus>
+      <BillId>SGA 9257</BillId>
+      <HistoryLine>First reading, referred to Early Learning &amp; K-12 Education.</HistoryLine>
+      <ActionDate>2026-03-11T00:00:00</ActionDate>
+      <AmendedByOppositeBody>false</AmendedByOppositeBody>
+      <PartialVeto>false</PartialVeto>
+      <Veto>false</Veto>
+      <AmendmentsExist>false</AmendmentsExist>
+      <Status>S EL/K-12</Status>
+    </CurrentStatus>
+    <Sponsor>()</Sponsor>
+    <PrimeSponsorID>0</PrimeSponsorID>
+    <LongDescription />
+    <LegalTitle />
+    <Companions />
+  </Legislation>
+  <Legislation>
+    <Biennium>2025-26</Biennium>
+    <BillId>SGA 9258</BillId>
+    <BillNumber>9258</BillNumber>
+    <SubstituteVersion>0</SubstituteVersion>
+    <EngrossedVersion>0</EngrossedVersion>
+    <ShortLegislationType>
+      <ShortLegislationType>GA</ShortLegislationType>
+      <LongLegislationType>Gubernatorial Appointment</LongLegislationType>
+    </ShortLegislationType>
+    <OriginalAgency>Senate</OriginalAgency>
+    <Active>true</Active>
+    <StateFiscalNote>false</StateFiscalNote>
+    <LocalFiscalNote>false</LocalFiscalNote>
+    <Appropriations>false</Appropriations>
+    <RequestedByGovernor>false</RequestedByGovernor>
+    <RequestedByBudgetCommittee>false</RequestedByBudgetCommittee>
+    <RequestedByDepartment>false</RequestedByDepartment>
+    <RequestedByOther>false</RequestedByOther>
+    <ShortDescription>ISABEL A. COLE</ShortDescription>
+    <IntroducedDate>2026-03-11T00:00:00</IntroducedDate>
+    <CurrentStatus>
+      <BillId>SGA 9258</BillId>
+      <HistoryLine>First reading, referred to Labor &amp; Commerce.</HistoryLine>
+      <ActionDate>2026-03-11T00:00:00</ActionDate>
+      <AmendedByOppositeBody>false</AmendedByOppositeBody>
+      <PartialVeto>false</PartialVeto>
+      <Veto>false</Veto>
+      <AmendmentsExist>false</AmendmentsExist>
+      <Status>S Labor &amp; Comm</Status>
+    </CurrentStatus>
+    <Sponsor>()</Sponsor>
+    <PrimeSponsorID>0</PrimeSponsorID>
+    <LongDescription />
+    <LegalTitle />
+    <Companions />
+  </Legislation>
+  <Legislation>
+    <Biennium>2025-26</Biennium>
+    <BillId>SGA 9329</BillId>
+    <BillNumber>9329</BillNumber>
+    <SubstituteVersion>0</SubstituteVersion>
+    <EngrossedVersion>0</EngrossedVersion>
+    <ShortLegislationType>
+      <ShortLegislationType>GA</ShortLegislationType>
+      <LongLegislationType>Gubernatorial Appointment</LongLegislationType>
+    </ShortLegislationType>
+    <OriginalAgency>Senate</OriginalAgency>
+    <Active>true</Active>
+    <StateFiscalNote>false</StateFiscalNote>
+    <LocalFiscalNote>false</LocalFiscalNote>
+    <Appropriations>false</Appropriations>
+    <RequestedByGovernor>false</RequestedByGovernor>
+    <RequestedByBudgetCommittee>false</RequestedByBudgetCommittee>
+    <RequestedByDepartment>false</RequestedByDepartment>
+    <RequestedByOther>false</RequestedByOther>
+    <ShortDescription>PETER K. AIAU</ShortDescription>
+    <IntroducedDate>2026-02-20T00:00:00</IntroducedDate>
+    <CurrentStatus>
+      <BillId>SGA 9329</BillId>
+      <HistoryLine>Resigned.</HistoryLine>
+      <ActionDate>2026-03-09T00:00:00</ActionDate>
+      <AmendedByOppositeBody>false</AmendedByOppositeBody>
+      <PartialVeto>false</PartialVeto>
+      <Veto>false</Veto>
+      <AmendmentsExist>false</AmendmentsExist>
+      <Status>S Resigned</Status>
+    </CurrentStatus>
+    <Sponsor>()</Sponsor>
+    <PrimeSponsorID>0</PrimeSponsorID>
+    <LongDescription />
+    <LegalTitle />
+    <Companions />
+  </Legislation>
+  <Legislation>
+    <Biennium>2025-26</Biennium>
+    <BillId>SGA 9330</BillId>
+    <BillNumber>9330</BillNumber>
+    <SubstituteVersion>0</SubstituteVersion>
+    <EngrossedVersion>0</EngrossedVersion>
+    <ShortLegislationType>
+      <ShortLegislationType>GA</ShortLegislationType>
+      <LongLegislationType>Gubernatorial Appointment</LongLegislationType>
+    </ShortLegislationType>
+    <OriginalAgency>Senate</OriginalAgency>
+    <Active>true</Active>
+    <StateFiscalNote>false</StateFiscalNote>
+    <LocalFiscalNote>false</LocalFiscalNote>
+    <Appropriations>false</Appropriations>
+    <RequestedByGovernor>false</RequestedByGovernor>
+    <RequestedByBudgetCommittee>false</RequestedByBudgetCommittee>
+    <RequestedByDepartment>false</RequestedByDepartment>
+    <RequestedByOther>false</RequestedByOther>
+    <ShortDescription>SHANA L. PESCHEK</ShortDescription>
+    <IntroducedDate>2026-02-20T00:00:00</IntroducedDate>
+    <CurrentStatus>
+      <BillId>SGA 9330</BillId>
+      <HistoryLine>First reading, referred to Higher Education &amp; Workforce Development.</HistoryLine>
+      <ActionDate>2026-02-20T00:00:00</ActionDate>
+      <AmendedByOppositeBody>false</AmendedByOppositeBody>
+      <PartialVeto>false</PartialVeto>
+      <Veto>false</Veto>
+      <AmendmentsExist>false</AmendmentsExist>
+      <Status>S Higher Ed &amp; Wor</Status>
+    </CurrentStatus>
+    <Sponsor>()</Sponsor>
+    <PrimeSponsorID>0</PrimeSponsorID>
+    <LongDescription />
+    <LegalTitle />
+    <Companions />
+  </Legislation>
+  <Legislation>
+    <Biennium>2025-26</Biennium>
+    <BillId>SGA 9331</BillId>
+    <BillNumber>9331</BillNumber>
+    <SubstituteVersion>0</SubstituteVersion>
+    <EngrossedVersion>0</EngrossedVersion>
+    <ShortLegislationType>
+      <ShortLegislationType>GA</ShortLegislationType>
+      <LongLegislationType>Gubernatorial Appointment</LongLegislationType>
+    </ShortLegislationType>
+    <OriginalAgency>Senate</OriginalAgency>
+    <Active>true</Active>
+    <StateFiscalNote>false</StateFiscalNote>
+    <LocalFiscalNote>false</LocalFiscalNote>
+    <Appropriations>false</Appropriations>
+    <RequestedByGovernor>false</RequestedByGovernor>
+    <RequestedByBudgetCommittee>false</RequestedByBudgetCommittee>
+    <RequestedByDepartment>false</RequestedByDepartment>
+    <RequestedByOther>false</RequestedByOther>
+    <ShortDescription>PATRICIA A. BELLE</ShortDescription>
+    <IntroducedDate>2026-02-20T00:00:00</IntroducedDate>
+    <CurrentStatus>
+      <BillId>SGA 9331</BillId>
+      <HistoryLine>First reading, referred to Higher Education &amp; Workforce Development.</HistoryLine>
+      <ActionDate>2026-02-20T00:00:00</ActionDate>
+      <AmendedByOppositeBody>false</AmendedByOppositeBody>
+      <PartialVeto>false</PartialVeto>
+      <Veto>false</Veto>
+      <AmendmentsExist>false</AmendmentsExist>
+      <Status>S Higher Ed &amp; Wor</Status>
+    </CurrentStatus>
+    <Sponsor>()</Sponsor>
+    <PrimeSponsorID>0</PrimeSponsorID>
+    <LongDescription />
+    <LegalTitle />
+    <Companions />
+  </Legislation>
+  <Legislation>
+    <Biennium>2025-26</Biennium>
+    <BillId>SGA 9332</BillId>
+    <BillNumber>9332</BillNumber>
+    <SubstituteVersion>0</SubstituteVersion>
+    <EngrossedVersion>0</EngrossedVersion>
+    <ShortLegislationType>
+      <ShortLegislationType>GA</ShortLegislationType>
+      <LongLegislationType>Gubernatorial Appointment</LongLegislationType>
+    </ShortLegislationType>
+    <OriginalAgency>Senate</OriginalAgency>
+    <Active>true</Active>
+    <StateFiscalNote>false</StateFiscalNote>
+    <LocalFiscalNote>false</LocalFiscalNote>
+    <Appropriations>false</Appropriations>
+    <RequestedByGovernor>false</RequestedByGovernor>
+    <RequestedByBudgetCommittee>false</RequestedByBudgetCommittee>
+    <RequestedByDepartment>false</RequestedByDepartment>
+    <RequestedByOther>false</RequestedByOther>
+    <ShortDescription>COURTNEY L. WOOTEN</ShortDescription>
+    <IntroducedDate>2026-02-20T00:00:00</IntroducedDate>
+    <CurrentStatus>
+      <BillId>SGA 9332</BillId>
+      <HistoryLine>First reading, referred to Higher Education &amp; Workforce Development.</HistoryLine>
+      <ActionDate>2026-02-20T00:00:00</ActionDate>
+      <AmendedByOppositeBody>false</AmendedByOppositeBody>
+      <PartialVeto>false</PartialVeto>
+      <Veto>false</Veto>
+      <AmendmentsExist>false</AmendmentsExist>
+      <Status>S Higher Ed &amp; Wor</Status>
+    </CurrentStatus>
+    <Sponsor>()</Sponsor>
+    <PrimeSponsorID>0</PrimeSponsorID>
+    <LongDescription />
+    <LegalTitle />
+    <Companions />
+  </Legislation>
+  <Legislation>
+    <Biennium>2025-26</Biennium>
+    <BillId>SGA 9333</BillId>
+    <BillNumber>9333</BillNumber>
+    <SubstituteVersion>0</SubstituteVersion>
+    <EngrossedVersion>0</EngrossedVersion>
+    <ShortLegislationType>
+      <ShortLegislationType>GA</ShortLegislationType>
+      <LongLegislationType>Gubernatorial Appointment</LongLegislationType>
+    </ShortLegislationType>
+    <OriginalAgency>Senate</OriginalAgency>
+    <Active>true</Active>
+    <StateFiscalNote>false</StateFiscalNote>
+    <LocalFiscalNote>false</LocalFiscalNote>
+    <Appropriations>false</Appropriations>
+    <RequestedByGovernor>false</RequestedByGovernor>
+    <RequestedByBudgetCommittee>false</RequestedByBudgetCommittee>
+    <RequestedByDepartment>false</RequestedByDepartment>
+    <RequestedByOther>false</RequestedByOther>
+    <ShortDescription>JACOB A. SCHMIDT</ShortDescription>
+    <IntroducedDate>2026-03-05T00:00:00</IntroducedDate>
+    <CurrentStatus>
+      <BillId>SGA 9333</BillId>
+      <HistoryLine>First reading, referred to Higher Education &amp; Workforce Development.</HistoryLine>
+      <ActionDate>2026-03-05T00:00:00</ActionDate>
+      <AmendedByOppositeBody>false</AmendedByOppositeBody>
+      <PartialVeto>false</PartialVeto>
+      <Veto>false</Veto>
+      <AmendmentsExist>false</AmendmentsExist>
+      <Status>S Higher Ed &amp; Wor</Status>
+    </CurrentStatus>
+    <Sponsor>()</Sponsor>
+    <PrimeSponsorID>0</PrimeSponsorID>
+    <LongDescription />
+    <LegalTitle />
+    <Companions />
+  </Legislation>
+  <Legislation>
+    <Biennium>2025-26</Biennium>
+    <BillId>SGA 9334</BillId>
+    <BillNumber>9334</BillNumber>
+    <SubstituteVersion>0</SubstituteVersion>
+    <EngrossedVersion>0</EngrossedVersion>
+    <ShortLegislationType>
+      <ShortLegislationType>GA</ShortLegislationType>
+      <LongLegislationType>Gubernatorial Appointment</LongLegislationType>
+    </ShortLegislationType>
+    <OriginalAgency>Senate</OriginalAgency>
+    <Active>true</Active>
+    <StateFiscalNote>false</StateFiscalNote>
+    <LocalFiscalNote>false</LocalFiscalNote>
+    <Appropriations>false</Appropriations>
+    <RequestedByGovernor>false</RequestedByGovernor>
+    <RequestedByBudgetCommittee>false</RequestedByBudgetCommittee>
+    <RequestedByDepartment>false</RequestedByDepartment>
+    <RequestedByOther>false</RequestedByOther>
+    <ShortDescription>NARIA SANTA LUCIA</ShortDescription>
+    <IntroducedDate>2026-03-05T00:00:00</IntroducedDate>
+    <CurrentStatus>
+      <BillId>SGA 9334</BillId>
+      <HistoryLine>First reading, referred to Higher Education &amp; Workforce Development.</HistoryLine>
+      <ActionDate>2026-03-05T00:00:00</ActionDate>
+      <AmendedByOppositeBody>false</AmendedByOppositeBody>
+      <PartialVeto>false</PartialVeto>
+      <Veto>false</Veto>
+      <AmendmentsExist>false</AmendmentsExist>
+      <Status>S Higher Ed &amp; Wor</Status>
+    </CurrentStatus>
+    <Sponsor>()</Sponsor>
+    <PrimeSponsorID>0</PrimeSponsorID>
+    <LongDescription />
+    <LegalTitle />
+    <Companions />
+  </Legislation>
+  <Legislation>
+    <Biennium>2025-26</Biennium>
+    <BillId>SGA 9335</BillId>
+    <BillNumber>9335</BillNumber>
+    <SubstituteVersion>0</SubstituteVersion>
+    <EngrossedVersion>0</EngrossedVersion>
+    <ShortLegislationType>
+      <ShortLegislationType>GA</ShortLegislationType>
+      <LongLegislationType>Gubernatorial Appointment</LongLegislationType>
+    </ShortLegislationType>
+    <OriginalAgency>Senate</OriginalAgency>
+    <Active>true</Active>
+    <StateFiscalNote>false</StateFiscalNote>
+    <LocalFiscalNote>false</LocalFiscalNote>
+    <Appropriations>false</Appropriations>
+    <RequestedByGovernor>false</RequestedByGovernor>
+    <RequestedByBudgetCommittee>false</RequestedByBudgetCommittee>
+    <RequestedByDepartment>false</RequestedByDepartment>
+    <RequestedByOther>false</RequestedByOther>
+    <ShortDescription>KYLE WOOD</ShortDescription>
+    <IntroducedDate>2026-03-05T00:00:00</IntroducedDate>
+    <CurrentStatus>
+      <BillId>SGA 9335</BillId>
+      <HistoryLine>First reading, referred to Law &amp; Justice.</HistoryLine>
+      <ActionDate>2026-03-05T00:00:00</ActionDate>
+      <AmendedByOppositeBody>false</AmendedByOppositeBody>
+      <PartialVeto>false</PartialVeto>
+      <Veto>false</Veto>
+      <AmendmentsExist>false</AmendmentsExist>
+      <Status>S Law &amp; Justice</Status>
+    </CurrentStatus>
+    <Sponsor>()</Sponsor>
+    <PrimeSponsorID>0</PrimeSponsorID>
+    <LongDescription />
+    <LegalTitle />
+    <Companions />
+  </Legislation>
+  <Legislation>
+    <Biennium>2025-26</Biennium>
+    <BillId>SGA 9336</BillId>
+    <BillNumber>9336</BillNumber>
+    <SubstituteVersion>0</SubstituteVersion>
+    <EngrossedVersion>0</EngrossedVersion>
+    <ShortLegislationType>
+      <ShortLegislationType>GA</ShortLegislationType>
+      <LongLegislationType>Gubernatorial Appointment</LongLegislationType>
+    </ShortLegislationType>
+    <OriginalAgency>Senate</OriginalAgency>
+    <Active>true</Active>
+    <StateFiscalNote>false</StateFiscalNote>
+    <LocalFiscalNote>false</LocalFiscalNote>
+    <Appropriations>false</Appropriations>
+    <RequestedByGovernor>false</RequestedByGovernor>
+    <RequestedByBudgetCommittee>false</RequestedByBudgetCommittee>
+    <RequestedByDepartment>false</RequestedByDepartment>
+    <RequestedByOther>false</RequestedByOther>
+    <ShortDescription>GREG B. MARKLEY</ShortDescription>
+    <IntroducedDate>2026-03-12T00:00:00</IntroducedDate>
+    <CurrentStatus>
+      <BillId>SGA 9336</BillId>
+      <HistoryLine>First reading, referred to Ways &amp; Means.</HistoryLine>
+      <ActionDate>2026-03-12T00:00:00</ActionDate>
+      <AmendedByOppositeBody>false</AmendedByOppositeBody>
+      <PartialVeto>false</PartialVeto>
+      <Veto>false</Veto>
+      <AmendmentsExist>false</AmendmentsExist>
+      <Status>S Ways &amp; Means</Status>
+    </CurrentStatus>
+    <Sponsor>()</Sponsor>
+    <PrimeSponsorID>0</PrimeSponsorID>
+    <LongDescription />
+    <LegalTitle />
+    <Companions />
+  </Legislation>
+  <Legislation>
+    <Biennium>2025-26</Biennium>
+    <BillId>SGA 9337</BillId>
+    <BillNumber>9337</BillNumber>
+    <SubstituteVersion>0</SubstituteVersion>
+    <EngrossedVersion>0</EngrossedVersion>
+    <ShortLegislationType>
+      <ShortLegislationType>GA</ShortLegislationType>
+      <LongLegislationType>Gubernatorial Appointment</LongLegislationType>
+    </ShortLegislationType>
+    <OriginalAgency>Senate</OriginalAgency>
+    <Active>true</Active>
+    <StateFiscalNote>false</StateFiscalNote>
+    <LocalFiscalNote>false</LocalFiscalNote>
+    <Appropriations>false</Appropriations>
+    <RequestedByGovernor>false</RequestedByGovernor>
+    <RequestedByBudgetCommittee>false</RequestedByBudgetCommittee>
+    <RequestedByDepartment>false</RequestedByDepartment>
+    <RequestedByOther>false</RequestedByOther>
+    <ShortDescription>YONA MAKOWSKI</ShortDescription>
+    <IntroducedDate>2026-03-12T00:00:00</IntroducedDate>
+    <CurrentStatus>
+      <BillId>SGA 9337</BillId>
+      <HistoryLine>First reading, referred to Ways &amp; Means.</HistoryLine>
+      <ActionDate>2026-03-12T00:00:00</ActionDate>
+      <AmendedByOppositeBody>false</AmendedByOppositeBody>
+      <PartialVeto>false</PartialVeto>
+      <Veto>false</Veto>
+      <AmendmentsExist>false</AmendmentsExist>
+      <Status>S Ways &amp; Means</Status>
+    </CurrentStatus>
+    <Sponsor>()</Sponsor>
+    <PrimeSponsorID>0</PrimeSponsorID>
+    <LongDescription />
+    <LegalTitle />
+    <Companions />
+  </Legislation>
+  <Legislation>
+    <Biennium>2025-26</Biennium>
+    <BillId>SGA 9338</BillId>
+    <BillNumber>9338</BillNumber>
+    <SubstituteVersion>0</SubstituteVersion>
+    <EngrossedVersion>0</EngrossedVersion>
+    <ShortLegislationType>
+      <ShortLegislationType>GA</ShortLegislationType>
+      <LongLegislationType>Gubernatorial Appointment</LongLegislationType>
+    </ShortLegislationType>
+    <OriginalAgency>Senate</OriginalAgency>
+    <Active>true</Active>
+    <StateFiscalNote>false</StateFiscalNote>
+    <LocalFiscalNote>false</LocalFiscalNote>
+    <Appropriations>false</Appropriations>
+    <RequestedByGovernor>false</RequestedByGovernor>
+    <RequestedByBudgetCommittee>false</RequestedByBudgetCommittee>
+    <RequestedByDepartment>false</RequestedByDepartment>
+    <RequestedByOther>false</RequestedByOther>
+    <ShortDescription>JAMIE LEE</ShortDescription>
+    <IntroducedDate>2026-03-12T00:00:00</IntroducedDate>
+    <CurrentStatus>
+      <BillId>SGA 9338</BillId>
+      <HistoryLine>First reading, referred to Higher Education &amp; Workforce Development.</HistoryLine>
+      <ActionDate>2026-03-12T00:00:00</ActionDate>
+      <AmendedByOppositeBody>false</AmendedByOppositeBody>
+      <PartialVeto>false</PartialVeto>
+      <Veto>false</Veto>
+      <AmendmentsExist>false</AmendmentsExist>
+      <Status>S Higher Ed &amp; Wor</Status>
+    </CurrentStatus>
+    <Sponsor>()</Sponsor>
+    <PrimeSponsorID>0</PrimeSponsorID>
+    <LongDescription />
+    <LegalTitle />
+    <Companions />
+  </Legislation>
+  <Legislation>
+    <Biennium>2025-26</Biennium>
+    <BillId>SGA 9339</BillId>
+    <BillNumber>9339</BillNumber>
+    <SubstituteVersion>0</SubstituteVersion>
+    <EngrossedVersion>0</EngrossedVersion>
+    <ShortLegislationType>
+      <ShortLegislationType>GA</ShortLegislationType>
+      <LongLegislationType>Gubernatorial Appointment</LongLegislationType>
+    </ShortLegislationType>
+    <OriginalAgency>Senate</OriginalAgency>
+    <Active>true</Active>
+    <StateFiscalNote>false</StateFiscalNote>
+    <LocalFiscalNote>false</LocalFiscalNote>
+    <Appropriations>false</Appropriations>
+    <RequestedByGovernor>false</RequestedByGovernor>
+    <RequestedByBudgetCommittee>false</RequestedByBudgetCommittee>
+    <RequestedByDepartment>false</RequestedByDepartment>
+    <RequestedByOther>false</RequestedByOther>
+    <ShortDescription>MARIKO K. DOERNER</ShortDescription>
+    <IntroducedDate>2026-03-12T00:00:00</IntroducedDate>
+    <CurrentStatus>
+      <BillId>SGA 9339</BillId>
+      <HistoryLine>First reading, referred to Higher Education &amp; Workforce Development.</HistoryLine>
+      <ActionDate>2026-03-12T00:00:00</ActionDate>
+      <AmendedByOppositeBody>false</AmendedByOppositeBody>
+      <PartialVeto>false</PartialVeto>
+      <Veto>false</Veto>
+      <AmendmentsExist>false</AmendmentsExist>
+      <Status>S Higher Ed &amp; Wor</Status>
+    </CurrentStatus>
+    <Sponsor>()</Sponsor>
+    <PrimeSponsorID>0</PrimeSponsorID>
+    <LongDescription />
+    <LegalTitle />
+    <Companions />
+  </Legislation>
+  <Legislation>
+    <Biennium>2025-26</Biennium>
+    <BillId>SGA 9340</BillId>
+    <BillNumber>9340</BillNumber>
+    <SubstituteVersion>0</SubstituteVersion>
+    <EngrossedVersion>0</EngrossedVersion>
+    <ShortLegislationType>
+      <ShortLegislationType>GA</ShortLegislationType>
+      <LongLegislationType>Gubernatorial Appointment</LongLegislationType>
+    </ShortLegislationType>
+    <OriginalAgency>Senate</OriginalAgency>
+    <Active>true</Active>
+    <StateFiscalNote>false</StateFiscalNote>
+    <LocalFiscalNote>false</LocalFiscalNote>
+    <Appropriations>false</Appropriations>
+    <RequestedByGovernor>false</RequestedByGovernor>
+    <RequestedByBudgetCommittee>false</RequestedByBudgetCommittee>
+    <RequestedByDepartment>false</RequestedByDepartment>
+    <RequestedByOther>false</RequestedByOther>
+    <ShortDescription>YORDANOS GEBREAMLAK</ShortDescription>
+    <IntroducedDate>2026-03-12T00:00:00</IntroducedDate>
+    <CurrentStatus>
+      <BillId>SGA 9340</BillId>
+      <HistoryLine>First reading, referred to Human Services.</HistoryLine>
+      <ActionDate>2026-03-12T00:00:00</ActionDate>
+      <AmendedByOppositeBody>false</AmendedByOppositeBody>
+      <PartialVeto>false</PartialVeto>
+      <Veto>false</Veto>
+      <AmendmentsExist>false</AmendmentsExist>
+      <Status>S Human Services</Status>
+    </CurrentStatus>
+    <Sponsor>()</Sponsor>
+    <PrimeSponsorID>0</PrimeSponsorID>
+    <LongDescription />
+    <LegalTitle />
+    <Companions />
+  </Legislation>
+  <Legislation>
+    <Biennium>2025-26</Biennium>
+    <BillId>SGA 9341</BillId>
+    <BillNumber>9341</BillNumber>
+    <SubstituteVersion>0</SubstituteVersion>
+    <EngrossedVersion>0</EngrossedVersion>
+    <ShortLegislationType>
+      <ShortLegislationType>GA</ShortLegislationType>
+      <LongLegislationType>Gubernatorial Appointment</LongLegislationType>
+    </ShortLegislationType>
+    <OriginalAgency>Senate</OriginalAgency>
+    <Active>true</Active>
+    <StateFiscalNote>false</StateFiscalNote>
+    <LocalFiscalNote>false</LocalFiscalNote>
+    <Appropriations>false</Appropriations>
+    <RequestedByGovernor>false</RequestedByGovernor>
+    <RequestedByBudgetCommittee>false</RequestedByBudgetCommittee>
+    <RequestedByDepartment>false</RequestedByDepartment>
+    <RequestedByOther>false</RequestedByOther>
+    <ShortDescription>ALICIA J. MORALES</ShortDescription>
+    <IntroducedDate>2026-03-11T00:00:00</IntroducedDate>
+    <CurrentStatus>
+      <BillId>SGA 9341</BillId>
+      <HistoryLine>First reading, referred to Early Learning &amp; K-12 Education.</HistoryLine>
+      <ActionDate>2026-03-11T00:00:00</ActionDate>
+      <AmendedByOppositeBody>false</AmendedByOppositeBody>
+      <PartialVeto>false</PartialVeto>
+      <Veto>false</Veto>
+      <AmendmentsExist>false</AmendmentsExist>
+      <Status>S EL/K-12</Status>
+    </CurrentStatus>
+    <Sponsor>()</Sponsor>
+    <PrimeSponsorID>0</PrimeSponsorID>
+    <LongDescription />
+    <LegalTitle />
+    <Companions />
+  </Legislation>
+  <Legislation>
+    <Biennium>2025-26</Biennium>
+    <BillId>SGA 9342</BillId>
+    <BillNumber>9342</BillNumber>
+    <SubstituteVersion>0</SubstituteVersion>
+    <EngrossedVersion>0</EngrossedVersion>
+    <ShortLegislationType>
+      <ShortLegislationType>GA</ShortLegislationType>
+      <LongLegislationType>Gubernatorial Appointment</LongLegislationType>
+    </ShortLegislationType>
+    <OriginalAgency>Senate</OriginalAgency>
+    <Active>true</Active>
+    <StateFiscalNote>false</StateFiscalNote>
+    <LocalFiscalNote>false</LocalFiscalNote>
+    <Appropriations>false</Appropriations>
+    <RequestedByGovernor>false</RequestedByGovernor>
+    <RequestedByBudgetCommittee>false</RequestedByBudgetCommittee>
+    <RequestedByDepartment>false</RequestedByDepartment>
+    <RequestedByOther>false</RequestedByOther>
+    <ShortDescription>MELYSSA STONE</ShortDescription>
+    <IntroducedDate>2026-03-11T00:00:00</IntroducedDate>
+    <CurrentStatus>
+      <BillId>SGA 9342</BillId>
+      <HistoryLine>First reading, referred to Early Learning &amp; K-12 Education.</HistoryLine>
+      <ActionDate>2026-03-11T00:00:00</ActionDate>
+      <AmendedByOppositeBody>false</AmendedByOppositeBody>
+      <PartialVeto>false</PartialVeto>
+      <Veto>false</Veto>
+      <AmendmentsExist>false</AmendmentsExist>
+      <Status>S EL/K-12</Status>
+    </CurrentStatus>
+    <Sponsor>()</Sponsor>
+    <PrimeSponsorID>0</PrimeSponsorID>
+    <LongDescription />
+    <LegalTitle />
+    <Companions />
+  </Legislation>
+  <Legislation>
+    <Biennium>2025-26</Biennium>
+    <BillId>SGA 9343</BillId>
+    <BillNumber>9343</BillNumber>
+    <SubstituteVersion>0</SubstituteVersion>
+    <EngrossedVersion>0</EngrossedVersion>
+    <ShortLegislationType>
+      <ShortLegislationType>GA</ShortLegislationType>
+      <LongLegislationType>Gubernatorial Appointment</LongLegislationType>
+    </ShortLegislationType>
+    <OriginalAgency>Senate</OriginalAgency>
+    <Active>true</Active>
+    <StateFiscalNote>false</StateFiscalNote>
+    <LocalFiscalNote>false</LocalFiscalNote>
+    <Appropriations>false</Appropriations>
+    <RequestedByGovernor>false</RequestedByGovernor>
+    <RequestedByBudgetCommittee>false</RequestedByBudgetCommittee>
+    <RequestedByDepartment>false</RequestedByDepartment>
+    <RequestedByOther>false</RequestedByOther>
+    <ShortDescription>DANIEL S. GOTTLIEB</ShortDescription>
+    <IntroducedDate>2026-03-11T00:00:00</IntroducedDate>
+    <CurrentStatus>
+      <BillId>SGA 9343</BillId>
+      <HistoryLine>First reading, referred to Health &amp; Long-Term Care.</HistoryLine>
+      <ActionDate>2026-03-11T00:00:00</ActionDate>
+      <AmendedByOppositeBody>false</AmendedByOppositeBody>
+      <PartialVeto>false</PartialVeto>
+      <Veto>false</Veto>
+      <AmendmentsExist>false</AmendmentsExist>
+      <Status>S Health &amp; Long-T</Status>
+    </CurrentStatus>
+    <Sponsor>()</Sponsor>
+    <PrimeSponsorID>0</PrimeSponsorID>
+    <LongDescription />
+    <LegalTitle />
+    <Companions />
+  </Legislation>
+</ArrayOfLegislation>

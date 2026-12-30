@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfLegislativeDocument xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://WSLWebServices.leg.wa.gov/">
+  <LegislativeDocument>
+    <Name>4001</Name>
+    <ShortFriendlyName>Original Bill</ShortFriendlyName>
+    <Biennium>2025-26</Biennium>
+    <LongFriendlyName>House Joint Memorial 4001</LongFriendlyName>
+    <Description />
+    <Type>House Joint Memorials</Type>
+    <Class>Bills</Class>
+    <HtmUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bills/House Joint Memorials/4001-Russ Blount memorial bridge.htm</HtmUrl>
+    <HtmCreateDate>2025-01-15T12:44:00.77</HtmCreateDate>
+    <HtmLastModifiedDate>2025-01-15T12:44:00.77</HtmLastModifiedDate>
+    <PdfUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/House Joint Memorials/4001-Russ Blount memorial bridge.pdf</PdfUrl>
+    <PdfCreateDate>2025-01-15T12:44:00.977</PdfCreateDate>
+    <PdfLastModifiedDate>2025-01-15T12:44:00.977</PdfLastModifiedDate>
+    <BillId>HJM 4001</BillId>
+  </LegislativeDocument>
+  <LegislativeDocument>
+    <Name>4001-S</Name>
+    <ShortFriendlyName>Substitute Bill</ShortFriendlyName>
+    <Biennium>2025-26</Biennium>
+    <LongFriendlyName>Substitute House Joint Memorial 4001 as Recommended by Transportation</LongFriendlyName>
+    <Description />
+    <Type>House Joint Memorials</Type>
+    <Class>Bills</Class>
+    <HtmUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bills/House Joint Memorials/4001-S-Russ Blount memorial bridge.htm</HtmUrl>
+    <HtmCreateDate>2025-02-11T08:30:28.587</HtmCreateDate>
+    <HtmLastModifiedDate>2025-02-11T08:30:28.587</HtmLastModifiedDate>
+    <PdfUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/House Joint Memorials/4001-S-Russ Blount memorial bridge.pdf</PdfUrl>
+    <PdfCreateDate>2025-02-11T08:30:28.843</PdfCreateDate>
+    <PdfLastModifiedDate>2025-02-11T08:30:28.843</PdfLastModifiedDate>
+    <BillId>SHJM 4001</BillId>
+  </LegislativeDocument>
+  <LegislativeDocument>
+    <Name>4001-S.PL</Name>
+    <ShortFriendlyName>Bill as Passed Legislature</ShortFriendlyName>
+    <Biennium>2025-26</Biennium>
+    <LongFriendlyName>Substitute House Joint Memorial 4001 as Recommended by Transportation - as passed by the Legislature</LongFriendlyName>
+    <Description />
+    <Type>House Passed Legislature</Type>
+    <Class>Bills</Class>
+    <HtmUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bills/House Passed Legislature/4001-S.PL-Russ Blount memorial bridge.htm</HtmUrl>
+    <HtmCreateDate>2026-03-11T19:40:15.903</HtmCreateDate>
+    <HtmLastModifiedDate>2026-03-11T19:40:15.903</HtmLastModifiedDate>
+    <PdfUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/House Passed Legislature/4001-S.PL-Russ Blount memorial bridge.pdf</PdfUrl>
+    <PdfCreateDate>2026-03-11T19:40:16.043</PdfCreateDate>
+    <PdfLastModifiedDate>2026-03-11T19:40:16.043</PdfLastModifiedDate>
+    <BillId>SHJM 4001</BillId>
+  </LegislativeDocument>
+</ArrayOfLegislativeDocument>

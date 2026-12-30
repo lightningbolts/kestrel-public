@@ -1,0 +1,16 @@
+{
+  "items": [
+    {
+      "billName": "SB0002",
+      "displayName": "SB 2",
+      "link": "/2027/bills/sb0002",
+      "type": "BILL"
+    },
+    {
+      "billName": "HB1003",
+      "displayName": "HB 1003",
+      "link": "/2027/bills/hb1003",
+      "type": "BILL"
+    }
+  ]
+}

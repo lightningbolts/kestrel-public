@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfLegislation xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://WSLWebServices.leg.wa.gov/">
+  <Legislation>
+    <Biennium>2025-26</Biennium>
+    <BillId>EHB 2156</BillId>
+    <BillNumber>2156</BillNumber>
+    <SubstituteVersion>0</SubstituteVersion>
+    <EngrossedVersion>1</EngrossedVersion>
+    <ShortLegislationType>
+      <ShortLegislationType>B</ShortLegislationType>
+      <LongLegislationType>Bill</LongLegislationType>
+    </ShortLegislationType>
+    <OriginalAgency>House</OriginalAgency>
+    <Active>true</Active>
+    <StateFiscalNote>true</StateFiscalNote>
+    <LocalFiscalNote>false</LocalFiscalNote>
+    <Appropriations>false</Appropriations>
+    <RequestedByGovernor>false</RequestedByGovernor>
+    <RequestedByBudgetCommittee>false</RequestedByBudgetCommittee>
+    <RequestedByDepartment>true</RequestedByDepartment>
+    <RequestedByOther>false</RequestedByOther>
+    <ShortDescription>AGO investigator authority</ShortDescription>
+    <Request>Z-0486.1</Request>
+    <IntroducedDate>2026-01-12T00:00:00</IntroducedDate>
+    <CurrentStatus>
+      <BillId>EHB 2156</BillId>
+      <HistoryLine>Effective date 6/11/2026.</HistoryLine>
+      <ActionDate>2026-03-30T00:00:00</ActionDate>
+      <AmendedByOppositeBody>true</AmendedByOppositeBody>
+      <PartialVeto>false</PartialVeto>
+      <Veto>false</Veto>
+      <AmendmentsExist>true</AmendmentsExist>
+      <Status>C 242 L 26</Status>
+    </CurrentStatus>
+    <Sponsor>(Obras)</Sponsor>
+    <PrimeSponsorID>35464</PrimeSponsorID>
+    <LongDescription>Concerning the authority of investigators of the attorney general's office.</LongDescription>
+    <LegalTitle>AN ACT Relating to the authority of investigators of the attorney general's office;</LegalTitle>
+    <Companions />
+  </Legislation>
+  <Legislation>
+    <Biennium>2025-26</Biennium>
+    <BillId>HB 2156</BillId>
+    <BillNumber>2156</BillNumber>
+    <SubstituteVersion>0</SubstituteVersion>
+    <EngrossedVersion>0</EngrossedVersion>
+    <ShortLegislationType>
+      <ShortLegislationType>B</ShortLegislationType>
+      <LongLegislationType>Bill</LongLegislationType>
+    </ShortLegislationType>
+    <OriginalAgency>House</OriginalAgency>
+    <Active>false</Active>
+    <StateFiscalNote>true</StateFiscalNote>
+    <LocalFiscalNote>false</LocalFiscalNote>
+    <Appropriations>false</Appropriations>
+    <RequestedByGovernor>false</RequestedByGovernor>
+    <RequestedByBudgetCommittee>false</RequestedByBudgetCommittee>
+    <RequestedByDepartment>true</RequestedByDepartment>
+    <RequestedByOther>false</RequestedByOther>
+    <ShortDescription>AGO investigator authority</ShortDescription>
+    <IntroducedDate>2026-01-12T00:00:00</IntroducedDate>
+    <CurrentStatus>
+      <BillId>HB 2156</BillId>
+      <ActionDate>0001-01-01T00:00:00</ActionDate>
+      <AmendedByOppositeBody>false</AmendedByOppositeBody>
+      <PartialVeto>false</PartialVeto>
+      <Veto>false</Veto>
+      <AmendmentsExist>false</AmendmentsExist>
+      <Status>H 2nd Reading</Status>
+    </CurrentStatus>
+    <Sponsor>(Obras)</Sponsor>
+    <PrimeSponsorID>35464</PrimeSponsorID>
+    <LongDescription>Concerning the authority of investigators of the attorney general's office.</LongDescription>
+    <LegalTitle>AN ACT Relating to the authority of investigators of the attorney general's office;</LegalTitle>
+    <Companions />
+  </Legislation>
+</ArrayOfLegislation>

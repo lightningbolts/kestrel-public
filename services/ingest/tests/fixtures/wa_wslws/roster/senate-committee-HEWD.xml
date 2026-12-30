@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfMember xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://WSLWebServices.leg.wa.gov/">
+  <Member>
+    <Id>31536</Id>
+    <Name>T'wina Nobles</Name>
+    <LongName>Senator Nobles</LongName>
+    <Agency>Senate</Agency>
+    <Acronym>NOBL</Acronym>
+    <Party>Democrat</Party>
+    <District>28</District>
+    <Phone>(360) 786-7654</Phone>
+    <Email>T'wina.Nobles@leg.wa.gov</Email>
+    <FirstName>T'wina</FirstName>
+    <LastName>Nobles</LastName>
+  </Member>
+  <Member>
+    <Id>16499</Id>
+    <Name>Drew Hansen</Name>
+    <LongName>Senator Hansen</LongName>
+    <Agency>Senate</Agency>
+    <Acronym>HANS</Acronym>
+    <Party>Democrat</Party>
+    <District>23</District>
+    <Phone>(360) 786-7644</Phone>
+    <Email>drew.hansen@leg.wa.gov</Email>
+    <FirstName>Drew</FirstName>
+    <LastName>Hansen</LastName>
+  </Member>
+  <Member>
+    <Id>12084</Id>
+    <Name>Judy Warnick</Name>
+    <LongName>Senator Warnick</LongName>
+    <Agency>Senate</Agency>
+    <Acronym>WARN</Acronym>
+    <Party>Republican</Party>
+    <District>13</District>
+    <Phone>(360) 786-7624</Phone>
+    <Email>judith.warnick@leg.wa.gov</Email>
+    <FirstName>Judy</FirstName>
+    <LastName>Warnick</LastName>
+  </Member>
+  <Member>
+    <Id>29094</Id>
+    <Name>Matt Boehnke</Name>
+    <LongName>Senator Boehnke</LongName>
+    <Agency>Senate</Agency>
+    <Acronym>BOEH</Acronym>
+    <Party>Republican</Party>
+    <District>8</District>
+    <Phone>(360) 786-7614</Phone>
+    <Email>matt.boehnke@leg.wa.gov</Email>
+    <FirstName>Matt</FirstName>
+    <LastName>Boehnke</LastName>
+  </Member>
+  <Member>
+    <Id>27504</Id>
+    <Name>Vandana Slatter</Name>
+    <LongName>Senator Slatter</LongName>
+    <Agency>Senate</Agency>
+    <Acronym>SLAT</Acronym>
+    <Party>Democrat</Party>
+    <District>48</District>
+    <Phone>(360) 786-7694</Phone>
+    <Email>vandana.slatter@leg.wa.gov</Email>
+    <FirstName>Vandana</FirstName>
+    <LastName>Slatter</LastName>
+  </Member>
+</ArrayOfMember>

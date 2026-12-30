@@ -1,0 +1,7 @@
+{
+ "pdc-max-nuwx-ay5h.json": "https://data.wa.gov/resource/nuwx-ay5h.json?%24select=max%28%3Aupdated_at%29&%24where=origin+in%28%27L2%27%2C%27L2+AMENDED%27%29",
+ "pdc-max-xhn7-64im.json": "https://data.wa.gov/resource/xhn7-64im.json?%24select=max%28%3Aupdated_at%29",
+ "lda-posted-recent.json": "https://lda.gov/api/v1/filings/?filing_dt_posted_after=2026-12-23T18%3A00%3A00%2B00%3A00&page=1&ordering=dt_posted&page_size=25",
+ "lda-posted-none.json": "https://lda.gov/api/v1/filings/?filing_dt_posted_after=2026-12-31T00%3A00%3A00%2B00%3A00&page=1&ordering=dt_posted&page_size=25",
+ "lda-posted-held.json": "https://lda.gov/api/v1/filings/?filing_dt_posted_after=2026-12-24T14%3A53%3A21-05%3A00&page=1&ordering=dt_posted&page_size=25"
+}

@@ -1,0 +1,331 @@
+{
+  "legislation.html": {
+    "etag": null,
+    "fetched_at": "2026-11-27T08:31:34+00:00",
+    "last_modified": null,
+    "media_type": "text/html",
+    "status": 200,
+    "url": "https://www.ilga.gov/Legislation"
+  },
+  "report-Monday.pdf": {
+    "conditional_status": 304,
+    "etag": "\"8eaa9acd07bdd1:0\"",
+    "fetched_at": "2026-11-27T08:31:44+00:00",
+    "last_modified": "Tue, 24 Nov 2026 05:00:07 GMT",
+    "media_type": "application/pdf",
+    "status": 200,
+    "url": "https://www.ilga.gov/documents/reports/static/Status%20of%20Bills-Monday.pdf"
+  },
+  "report-Thursday.pdf": {
+    "etag": "\"82c7c02b2c7edd1:0\"",
+    "fetched_at": "2026-11-27T08:32:04+00:00",
+    "last_modified": "Fri, 27 Nov 2026 05:00:06 GMT",
+    "media_type": "application/pdf",
+    "status": 200,
+    "url": "https://www.ilga.gov/documents/reports/static/Status%20of%20Bills-Thursday.pdf"
+  },
+  "report-Tuesday.pdf": {
+    "etag": "\"5680bcd6997cdd1:0\"",
+    "fetched_at": "2026-11-27T08:31:54+00:00",
+    "last_modified": "Wed, 25 Nov 2026 05:00:06 GMT",
+    "media_type": "application/pdf",
+    "status": 200,
+    "url": "https://www.ilga.gov/documents/reports/static/Status%20of%20Bills-Tuesday.pdf"
+  },
+  "status-HB1016.html": {
+    "etag": null,
+    "fetched_at": "2026-11-27T08:34:05+00:00",
+    "last_modified": null,
+    "media_type": "text/html",
+    "status": 200,
+    "url": "https://www.ilga.gov/Legislation/BillStatus?GAID=18&DocNum=1016&DocTypeID=HB&SessionID=114"
+  },
+  "status-HB1026.html": {
+    "etag": null,
+    "fetched_at": "2026-11-27T08:34:15+00:00",
+    "last_modified": null,
+    "media_type": "text/html",
+    "status": 200,
+    "url": "https://www.ilga.gov/Legislation/BillStatus?GAID=18&DocNum=1026&DocTypeID=HB&SessionID=114"
+  },
+  "status-HB4950.html": {
+    "etag": null,
+    "fetched_at": "2026-11-27T08:34:25+00:00",
+    "last_modified": null,
+    "media_type": "text/html",
+    "status": 200,
+    "url": "https://www.ilga.gov/Legislation/BillStatus?GAID=18&DocNum=4950&DocTypeID=HB&SessionID=114"
+  },
+  "status-HR1103.html": {
+    "etag": null,
+    "fetched_at": "2026-11-27T08:32:55+00:00",
+    "last_modified": null,
+    "media_type": "text/html",
+    "status": 200,
+    "url": "https://www.ilga.gov/Legislation/BillStatus?GAID=18&DocNum=1103&DocTypeID=HR&SessionID=114"
+  },
+  "status-HR1104.html": {
+    "etag": null,
+    "fetched_at": "2026-11-27T08:33:05+00:00",
+    "last_modified": null,
+    "media_type": "text/html",
+    "status": 200,
+    "url": "https://www.ilga.gov/Legislation/BillStatus?GAID=18&DocNum=1104&DocTypeID=HR&SessionID=114"
+  },
+  "status-HR1105.html": {
+    "etag": null,
+    "fetched_at": "2026-11-27T08:33:15+00:00",
+    "last_modified": null,
+    "media_type": "text/html",
+    "status": 200,
+    "url": "https://www.ilga.gov/Legislation/BillStatus?GAID=18&DocNum=1105&DocTypeID=HR&SessionID=114"
+  },
+  "status-HR1106.html": {
+    "etag": null,
+    "fetched_at": "2026-11-27T08:33:25+00:00",
+    "last_modified": null,
+    "media_type": "text/html",
+    "status": 200,
+    "url": "https://www.ilga.gov/Legislation/BillStatus?GAID=18&DocNum=1106&DocTypeID=HR&SessionID=114"
+  },
+  "status-HR1107.html": {
+    "etag": null,
+    "fetched_at": "2026-11-27T08:33:45+00:00",
+    "last_modified": null,
+    "media_type": "text/html",
+    "status": 200,
+    "url": "https://www.ilga.gov/Legislation/BillStatus?GAID=18&DocNum=1107&DocTypeID=HR&SessionID=114"
+  },
+  "status-HR1108.html": {
+    "etag": null,
+    "fetched_at": "2026-11-27T08:33:55+00:00",
+    "last_modified": null,
+    "media_type": "text/html",
+    "status": 200,
+    "url": "https://www.ilga.gov/Legislation/BillStatus?GAID=18&DocNum=1108&DocTypeID=HR&SessionID=114"
+  },
+  "status-SB4242.html": {
+    "etag": null,
+    "fetched_at": "2026-11-27T08:32:14+00:00",
+    "last_modified": null,
+    "media_type": "text/html",
+    "status": 200,
+    "url": "https://www.ilga.gov/Legislation/BillStatus?GAID=18&DocNum=4242&DocTypeID=SB&SessionID=114"
+  },
+  "status-SB4243.html": {
+    "etag": null,
+    "fetched_at": "2026-11-27T08:32:25+00:00",
+    "last_modified": null,
+    "media_type": "text/html",
+    "status": 200,
+    "url": "https://www.ilga.gov/Legislation/BillStatus?GAID=18&DocNum=4243&DocTypeID=SB&SessionID=114"
+  },
+  "status-SB4244.html": {
+    "etag": null,
+    "fetched_at": "2026-11-27T08:32:35+00:00",
+    "last_modified": null,
+    "media_type": "text/html",
+    "status": 200,
+    "url": "https://www.ilga.gov/Legislation/BillStatus?GAID=18&DocNum=4244&DocTypeID=SB&SessionID=114"
+  },
+  "status-SB4245.html": {
+    "etag": null,
+    "fetched_at": "2026-11-27T08:32:45+00:00",
+    "last_modified": null,
+    "media_type": "text/html",
+    "status": 200,
+    "url": "https://www.ilga.gov/Legislation/BillStatus?GAID=18&DocNum=4245&DocTypeID=SB&SessionID=114"
+  },
+  "status-SR1000.html": {
+    "etag": null,
+    "fetched_at": "2026-11-27T08:33:35+00:00",
+    "last_modified": null,
+    "media_type": "text/html",
+    "status": 200,
+    "url": "https://www.ilga.gov/Legislation/BillStatus?GAID=18&DocNum=1000&DocTypeID=SR&SessionID=114"
+  },
+  "text-listing-HB.html": {
+    "etag": null,
+    "fetched_at": "2026-11-27T08:34:55+00:00",
+    "last_modified": null,
+    "media_type": "text/html",
+    "status": 200,
+    "url": "https://ftp.ilga.gov/Legislation/104/HB/"
+  },
+  "text-listing-HJR.html": {
+    "etag": null,
+    "fetched_at": "2026-11-27T08:35:58+00:00",
+    "last_modified": null,
+    "media_type": "text/html",
+    "status": 200,
+    "url": "https://ftp.ilga.gov/Legislation/104/HJR/"
+  },
+  "text-listing-HJRCA.html": {
+    "etag": null,
+    "fetched_at": "2026-11-27T08:36:18+00:00",
+    "last_modified": null,
+    "media_type": "text/html",
+    "status": 200,
+    "url": "https://ftp.ilga.gov/Legislation/104/HJRCA/"
+  },
+  "text-listing-HR.html": {
+    "etag": null,
+    "fetched_at": "2026-11-27T08:35:04+00:00",
+    "last_modified": null,
+    "media_type": "text/html",
+    "status": 200,
+    "url": "https://ftp.ilga.gov/Legislation/104/HR/"
+  },
+  "text-listing-SB.html": {
+    "etag": null,
+    "fetched_at": "2026-11-27T08:35:18+00:00",
+    "last_modified": null,
+    "media_type": "text/html",
+    "status": 200,
+    "url": "https://ftp.ilga.gov/Legislation/104/SB/"
+  },
+  "text-listing-SJR.html": {
+    "etag": null,
+    "fetched_at": "2026-11-27T08:36:08+00:00",
+    "last_modified": null,
+    "media_type": "text/html",
+    "status": 200,
+    "url": "https://ftp.ilga.gov/Legislation/104/SJR/"
+  },
+  "text-listing-SJRCA.html": {
+    "etag": null,
+    "fetched_at": "2026-11-27T08:36:28+00:00",
+    "last_modified": null,
+    "media_type": "text/html",
+    "status": 200,
+    "url": "https://ftp.ilga.gov/Legislation/104/SJRCA/"
+  },
+  "text-listing-SR.html": {
+    "etag": null,
+    "fetched_at": "2026-11-27T08:35:24+00:00",
+    "last_modified": null,
+    "media_type": "text/html",
+    "status": 200,
+    "url": "https://ftp.ilga.gov/Legislation/104/SR/"
+  },
+  "xml-HB1016.xml": {
+    "etag": "\"b966a3b96abedc1:0\"",
+    "fetched_at": "2026-11-27T08:34:14+00:00",
+    "last_modified": "Sat, 28 Mar 2026 04:24:10 GMT",
+    "media_type": "text/xml",
+    "status": 200,
+    "url": "https://ftp.ilga.gov/Legislation/104/BillStatus/XML/10400HB1016.xml"
+  },
+  "xml-HB1026.xml": {
+    "etag": "\"c9d90ee5678db1:0\"",
+    "fetched_at": "2026-11-27T08:34:24+00:00",
+    "last_modified": "Thu, 06 Feb 2025 05:21:09 GMT",
+    "media_type": "text/xml",
+    "status": 200,
+    "url": "https://ftp.ilga.gov/Legislation/104/BillStatus/XML/10400HB1026.xml"
+  },
+  "xml-HB4950.xml": {
+    "etag": "\"1a11cd88d37bdd1:0\"",
+    "fetched_at": "2026-11-27T08:34:34+00:00",
+    "last_modified": "Tue, 24 Nov 2026 05:20:35 GMT",
+    "media_type": "text/xml",
+    "status": 200,
+    "url": "https://ftp.ilga.gov/Legislation/104/BillStatus/XML/10400HB4950.xml"
+  },
+  "xml-HR1103.xml": {
+    "etag": "\"8fabc68ad37bdd1:0\"",
+    "fetched_at": "2026-11-27T08:33:04+00:00",
+    "last_modified": "Tue, 24 Nov 2026 05:20:38 GMT",
+    "media_type": "text/xml",
+    "status": 200,
+    "url": "https://ftp.ilga.gov/Legislation/104/BillStatus/XML/10400HR1103.xml"
+  },
+  "xml-HR1104.xml": {
+    "etag": "\"824628bd37bdd1:0\"",
+    "fetched_at": "2026-11-27T08:33:14+00:00",
+    "last_modified": "Tue, 24 Nov 2026 05:20:39 GMT",
+    "media_type": "text/xml",
+    "status": 200,
+    "url": "https://ftp.ilga.gov/Legislation/104/BillStatus/XML/10400HR1104.xml"
+  },
+  "xml-HR1105.xml": {
+    "etag": "\"50e13d8bd37bdd1:0\"",
+    "fetched_at": "2026-11-27T08:33:24+00:00",
+    "last_modified": "Tue, 24 Nov 2026 05:20:39 GMT",
+    "media_type": "text/xml",
+    "status": 200,
+    "url": "https://ftp.ilga.gov/Legislation/104/BillStatus/XML/10400HR1105.xml"
+  },
+  "xml-HR1106.xml": {
+    "etag": "\"44de7b8bd37bdd1:0\"",
+    "fetched_at": "2026-11-27T08:33:34+00:00",
+    "last_modified": "Tue, 24 Nov 2026 05:20:39 GMT",
+    "media_type": "text/xml",
+    "status": 200,
+    "url": "https://ftp.ilga.gov/Legislation/104/BillStatus/XML/10400HR1106.xml"
+  },
+  "xml-HR1107.xml": {
+    "etag": "\"a793cfb79c7cdd1:0\"",
+    "fetched_at": "2026-11-27T08:33:54+00:00",
+    "last_modified": "Wed, 25 Nov 2026 05:20:43 GMT",
+    "media_type": "text/xml",
+    "status": 200,
+    "url": "https://ftp.ilga.gov/Legislation/104/BillStatus/XML/10400HR1107.xml"
+  },
+  "xml-HR1108.xml": {
+    "etag": "\"15c69b89c7cdd1:0\"",
+    "fetched_at": "2026-11-27T08:34:04+00:00",
+    "last_modified": "Wed, 25 Nov 2026 05:20:43 GMT",
+    "media_type": "text/xml",
+    "status": 200,
+    "url": "https://ftp.ilga.gov/Legislation/104/BillStatus/XML/10400HR1108.xml"
+  },
+  "xml-SB4242.xml": {
+    "etag": "\"c12ccc89d37bdd1:0\"",
+    "fetched_at": "2026-11-27T08:32:24+00:00",
+    "last_modified": "Tue, 24 Nov 2026 05:20:37 GMT",
+    "media_type": "text/xml",
+    "status": 200,
+    "url": "https://ftp.ilga.gov/Legislation/104/BillStatus/XML/10400SB4242.xml"
+  },
+  "xml-SB4243.xml": {
+    "etag": "\"f529a8ad37bdd1:0\"",
+    "fetched_at": "2026-11-27T08:32:34+00:00",
+    "last_modified": "Tue, 24 Nov 2026 05:20:37 GMT",
+    "media_type": "text/xml",
+    "status": 200,
+    "url": "https://ftp.ilga.gov/Legislation/104/BillStatus/XML/10400SB4243.xml"
+  },
+  "xml-SB4244.xml": {
+    "etag": "\"76894a8ad37bdd1:0\"",
+    "fetched_at": "2026-11-27T08:32:44+00:00",
+    "last_modified": "Tue, 24 Nov 2026 05:20:37 GMT",
+    "media_type": "text/xml",
+    "status": 200,
+    "url": "https://ftp.ilga.gov/Legislation/104/BillStatus/XML/10400SB4244.xml"
+  },
+  "xml-SB4245.xml": {
+    "etag": "\"57ae888ad37bdd1:0\"",
+    "fetched_at": "2026-11-27T08:32:54+00:00",
+    "last_modified": "Tue, 24 Nov 2026 05:20:38 GMT",
+    "media_type": "text/xml",
+    "status": 200,
+    "url": "https://ftp.ilga.gov/Legislation/104/BillStatus/XML/10400SB4245.xml"
+  },
+  "xml-SR1000.xml": {
+    "etag": "\"c929089d37bdd1:0\"",
+    "fetched_at": "2026-11-27T08:33:44+00:00",
+    "last_modified": "Tue, 24 Nov 2026 05:20:36 GMT",
+    "media_type": "text/xml",
+    "status": 200,
+    "url": "https://ftp.ilga.gov/Legislation/104/BillStatus/XML/10400SR1000.xml"
+  },
+  "xml-listing.html": {
+    "etag": null,
+    "fetched_at": "2026-11-27T08:34:45+00:00",
+    "last_modified": null,
+    "media_type": "text/html",
+    "status": 200,
+    "url": "https://ftp.ilga.gov/Legislation/104/BillStatus/XML/"
+  }
+}

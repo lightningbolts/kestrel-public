@@ -1,0 +1,85 @@
+{
+  "recorded_at": "2026-11-27T07:49:06+00:00",
+  "user_agent": "Kestrel/0.0.0 (+https://github.com/lightningbolts/kestrel)",
+  "year": 2026,
+  "bills": [
+    "HB0002",
+    "HB0006",
+    "HB0015",
+    "HB0019",
+    "HB0075",
+    "HB0083",
+    "HB0137",
+    "HB0178",
+    "SF0001",
+    "SJ0001"
+  ],
+  "files": {
+    "list-2026": {
+      "url": "https://api.wyoleg.gov/v1/odata/BillInformations?select=billNum,lastActionDate,lastAction,billStatus&filter=Year%20eq%202026%20and%20SpecialSessionValue%20eq%20null&orderby=billNum",
+      "status": 200,
+      "bytes": 44689,
+      "sha256": "fcfc98ac80f5488c69bc17325c09285999a2656fb6b72dc61586bd27150592ab"
+    },
+    "bill-HB0002": {
+      "url": "https://api.wyoleg.gov/v1/odata/BillReferences?year=2026&billNumber=HB0002&select=bill,year,billType,catchTitle,billTitle,billStatus,lastAction,lastActionDate,specialSessionValue,signedDate,effectiveDate,chapter,enrolledNumber,introduced,substitute,engrossedVersion,enrolledAct,billActions,rollCalls,sponsors&expand=substituteBills,vetoes",
+      "status": 200,
+      "bytes": 7956,
+      "sha256": "ea3918e7fc3d07527351d9a23b69ee58b3ce9e1b91e25d9f63a88e9777fd4160"
+    },
+    "bill-HB0006": {
+      "url": "https://api.wyoleg.gov/v1/odata/BillReferences?year=2026&billNumber=HB0006&select=bill,year,billType,catchTitle,billTitle,billStatus,lastAction,lastActionDate,specialSessionValue,signedDate,effectiveDate,chapter,enrolledNumber,introduced,substitute,engrossedVersion,enrolledAct,billActions,rollCalls,sponsors&expand=substituteBills,vetoes",
+      "status": 200,
+      "bytes": 2563,
+      "sha256": "ead6260f14ddf6421e2bf383ef439d85e7f2354e8c77a5b6b3d9526dcb169013"
+    },
+    "bill-HB0015": {
+      "url": "https://api.wyoleg.gov/v1/odata/BillReferences?year=2026&billNumber=HB0015&select=bill,year,billType,catchTitle,billTitle,billStatus,lastAction,lastActionDate,specialSessionValue,signedDate,effectiveDate,chapter,enrolledNumber,introduced,substitute,engrossedVersion,enrolledAct,billActions,rollCalls,sponsors&expand=substituteBills,vetoes",
+      "status": 200,
+      "bytes": 3075,
+      "sha256": "dfb7b4732cfcd2162c9e9b841d55d1e952e42b50880968d939775599b8a86b43"
+    },
+    "bill-HB0019": {
+      "url": "https://api.wyoleg.gov/v1/odata/BillReferences?year=2026&billNumber=HB0019&select=bill,year,billType,catchTitle,billTitle,billStatus,lastAction,lastActionDate,specialSessionValue,signedDate,effectiveDate,chapter,enrolledNumber,introduced,substitute,engrossedVersion,enrolledAct,billActions,rollCalls,sponsors&expand=substituteBills,vetoes",
+      "status": 200,
+      "bytes": 6666,
+      "sha256": "89ccb70b1e72b44058cb69968742282d04bd8ceede79e4e4e71aebfc15d99825"
+    },
+    "bill-HB0075": {
+      "url": "https://api.wyoleg.gov/v1/odata/BillReferences?year=2026&billNumber=HB0075&select=bill,year,billType,catchTitle,billTitle,billStatus,lastAction,lastActionDate,specialSessionValue,signedDate,effectiveDate,chapter,enrolledNumber,introduced,substitute,engrossedVersion,enrolledAct,billActions,rollCalls,sponsors&expand=substituteBills,vetoes",
+      "status": 200,
+      "bytes": 9780,
+      "sha256": "41d7812688eb0a176e68725473818ce1165aa1d81e3bb832914fac3709611d32"
+    },
+    "bill-HB0083": {
+      "url": "https://api.wyoleg.gov/v1/odata/BillReferences?year=2026&billNumber=HB0083&select=bill,year,billType,catchTitle,billTitle,billStatus,lastAction,lastActionDate,specialSessionValue,signedDate,effectiveDate,chapter,enrolledNumber,introduced,substitute,engrossedVersion,enrolledAct,billActions,rollCalls,sponsors&expand=substituteBills,vetoes",
+      "status": 200,
+      "bytes": 7600,
+      "sha256": "e7c1e422f3e2d7aa4c1da4288f563ebce2e4538863f78ca64109fa1a000a515f"
+    },
+    "bill-HB0137": {
+      "url": "https://api.wyoleg.gov/v1/odata/BillReferences?year=2026&billNumber=HB0137&select=bill,year,billType,catchTitle,billTitle,billStatus,lastAction,lastActionDate,specialSessionValue,signedDate,effectiveDate,chapter,enrolledNumber,introduced,substitute,engrossedVersion,enrolledAct,billActions,rollCalls,sponsors&expand=substituteBills,vetoes",
+      "status": 200,
+      "bytes": 1575,
+      "sha256": "8d1b674bf1dc0f080805a3af09c63ee6f9ab2517dbadcf32c974eef14affcb83"
+    },
+    "bill-HB0178": {
+      "url": "https://api.wyoleg.gov/v1/odata/BillReferences?year=2026&billNumber=HB0178&select=bill,year,billType,catchTitle,billTitle,billStatus,lastAction,lastActionDate,specialSessionValue,signedDate,effectiveDate,chapter,enrolledNumber,introduced,substitute,engrossedVersion,enrolledAct,billActions,rollCalls,sponsors&expand=substituteBills,vetoes",
+      "status": 200,
+      "bytes": 13691,
+      "sha256": "5b8576cdc442761c878eee98a7cfef0565c7203e6d1ab2f30c05aec3508b9dd7"
+    },
+    "bill-SF0001": {
+      "url": "https://api.wyoleg.gov/v1/odata/BillReferences?year=2026&billNumber=SF0001&select=bill,year,billType,catchTitle,billTitle,billStatus,lastAction,lastActionDate,specialSessionValue,signedDate,effectiveDate,chapter,enrolledNumber,introduced,substitute,engrossedVersion,enrolledAct,billActions,rollCalls,sponsors&expand=substituteBills,vetoes",
+      "status": 200,
+      "bytes": 44952,
+      "sha256": "fe1dde69ce3a0c25946e7f1779867f498ca1e368dd116163c5582b8a1439a18a"
+    },
+    "bill-SJ0001": {
+      "url": "https://api.wyoleg.gov/v1/odata/BillReferences?year=2026&billNumber=SJ0001&select=bill,year,billType,catchTitle,billTitle,billStatus,lastAction,lastActionDate,specialSessionValue,signedDate,effectiveDate,chapter,enrolledNumber,introduced,substitute,engrossedVersion,enrolledAct,billActions,rollCalls,sponsors&expand=substituteBills,vetoes",
+      "status": 200,
+      "bytes": 8057,
+      "sha256": "eaf56f84251c4f35985a4fb6e82e9ebdd8322c8fe1e574320990558dbb27ae00"
+    }
+  }
+}

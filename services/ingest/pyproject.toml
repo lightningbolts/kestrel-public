@@ -1,0 +1,18 @@
+[project]
+name = "kestrel-ingest"
+version = "0.0.0"
+requires-python = ">=3.12,<3.13"
+license = "LicenseRef-Proprietary"
+dependencies = [
+    "pg8000==1.31.6",
+    "pillow==13.0.0",
+    "pydantic==2.14.4",
+    "pypdf==6.9.2",
+    "pypdfium2==5.15.2",
+    "pyshp==3.1.9",
+    "pyyaml==6.0.3",
+]
+
+[build-system]
+requires = ["uv_build>=0.9,<0.13"]
+build-backend = "uv_build"

@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfLegislativeDocument xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://WSLWebServices.leg.wa.gov/">
+  <LegislativeDocument>
+    <Name>5998</Name>
+    <ShortFriendlyName>Original Bill</ShortFriendlyName>
+    <Biennium>2025-26</Biennium>
+    <LongFriendlyName>Senate Bill 5998</LongFriendlyName>
+    <Description />
+    <Type>Senate Bills</Type>
+    <Class>Bills</Class>
+    <HtmUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bills/Senate Bills/5998.htm</HtmUrl>
+    <HtmCreateDate>2026-01-06T13:54:04.623</HtmCreateDate>
+    <HtmLastModifiedDate>2026-01-06T13:54:04.623</HtmLastModifiedDate>
+    <PdfUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/Senate Bills/5998.pdf</PdfUrl>
+    <PdfCreateDate>2026-01-06T13:54:05.14</PdfCreateDate>
+    <PdfLastModifiedDate>2026-01-06T13:54:05.14</PdfLastModifiedDate>
+    <BillId>SB 5998</BillId>
+  </LegislativeDocument>
+  <LegislativeDocument>
+    <Name>5998-S</Name>
+    <ShortFriendlyName>Substitute Bill</ShortFriendlyName>
+    <Biennium>2025-26</Biennium>
+    <LongFriendlyName>Substitute Senate Bill 5998 as Recommended by Ways &amp; Means</LongFriendlyName>
+    <Description />
+    <Type>Senate Bills</Type>
+    <Class>Bills</Class>
+    <HtmUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bills/Senate Bills/5998-S.htm</HtmUrl>
+    <HtmCreateDate>2026-02-26T08:11:44.96</HtmCreateDate>
+    <HtmLastModifiedDate>2026-02-26T08:11:44.96</HtmLastModifiedDate>
+    <PdfUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/Senate Bills/5998-S.pdf</PdfUrl>
+    <PdfCreateDate>2026-02-26T08:11:55.943</PdfCreateDate>
+    <PdfLastModifiedDate>2026-02-26T08:11:55.943</PdfLastModifiedDate>
+    <BillId>ESSB 5998</BillId>
+  </LegislativeDocument>
+  <LegislativeDocument>
+    <Name>5998-S.E</Name>
+    <ShortFriendlyName>Engrossed Substitute</ShortFriendlyName>
+    <Biennium>2025-26</Biennium>
+    <LongFriendlyName>Engrossed Substitute Senate Bill 5998 as Recommended by Ways &amp; Means</LongFriendlyName>
+    <Description />
+    <Type>Senate Bills</Type>
+    <Class>Bills</Class>
+    <HtmUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bills/Senate Bills/5998-S.E.htm</HtmUrl>
+    <HtmCreateDate>2026-02-27T16:14:41.88</HtmCreateDate>
+    <HtmLastModifiedDate>2026-02-27T16:14:41.88</HtmLastModifiedDate>
+    <PdfUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/Senate Bills/5998-S.E.pdf</PdfUrl>
+    <PdfCreateDate>2026-02-27T16:14:52.353</PdfCreateDate>
+    <PdfLastModifiedDate>2026-02-27T16:14:52.353</PdfLastModifiedDate>
+    <BillId>ESSB 5998</BillId>
+  </LegislativeDocument>
+  <LegislativeDocument>
+    <Name>5998-S.PL</Name>
+    <ShortFriendlyName>Bill as Passed Legislature</ShortFriendlyName>
+    <Biennium>2025-26</Biennium>
+    <LongFriendlyName>Engrossed Substitute Senate Bill 5998 as Recommended by Ways &amp; Means - as passed by the Legislature</LongFriendlyName>
+    <Description />
+    <Type>Senate Passed Legislature</Type>
+    <Class>Bills</Class>
+    <HtmUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bills/Senate Passed Legislature/5998-S.PL.htm</HtmUrl>
+    <HtmCreateDate>2026-03-12T19:21:09.837</HtmCreateDate>
+    <HtmLastModifiedDate>2026-03-12T19:21:09.837</HtmLastModifiedDate>
+    <PdfUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/Senate Passed Legislature/5998-S.PL.pdf</PdfUrl>
+    <PdfCreateDate>2026-03-12T19:21:20.46</PdfCreateDate>
+    <PdfLastModifiedDate>2026-03-12T19:21:20.46</PdfLastModifiedDate>
+    <BillId>ESSB 5998</BillId>
+  </LegislativeDocument>
+  <LegislativeDocument>
+    <Name>5998-S.SL</Name>
+    <ShortFriendlyName>Session Law</ShortFriendlyName>
+    <Biennium>2025-26</Biennium>
+    <LongFriendlyName>Engrossed Substitute Senate Bill 5998 - Session Law Chapter 268 Year 2026 as Recommended by Ways &amp; Means</LongFriendlyName>
+    <Description>C 268 L 26</Description>
+    <Type>Session Laws</Type>
+    <Class>Bills</Class>
+    <HtmUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bills/Session Laws/Senate/5998-S.SL.htm</HtmUrl>
+    <HtmCreateDate>2026-04-02T16:08:30.217</HtmCreateDate>
+    <HtmLastModifiedDate>2026-04-02T16:08:30.217</HtmLastModifiedDate>
+    <PdfUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/Session Laws/Senate/5998-S.SL.pdf</PdfUrl>
+    <PdfCreateDate>2026-04-02T16:08:40.747</PdfCreateDate>
+    <PdfLastModifiedDate>2026-04-02T16:08:40.747</PdfLastModifiedDate>
+    <BillId>ESSB 5998</BillId>
+  </LegislativeDocument>
+</ArrayOfLegislativeDocument>

@@ -1,0 +1,23 @@
+{
+  "HB4022-Enrolled.pdf": {
+    "fetched_at": "2026-11-23T23:10:00+00:00",
+    "media_type": "application/pdf",
+    "sha256": "c35661c0087b94b161ad558505740b48e46f9fdc172b79b60359fc3c91ed077e",
+    "url": "https://olis.oregonlegislature.gov/liz/2026R1/Downloads/MeasureDocument/HB4022/Enrolled",
+    "user_agent": "Kestrel/0.1 (+https://github.com/lightningbolts/kestrel)"
+  },
+  "SCR209-Enrolled.pdf": {
+    "fetched_at": "2026-11-23T23:10:00+00:00",
+    "media_type": "application/pdf",
+    "sha256": "7cfe12814ccb2fe50e92b159a304773421105f40c9e887b387a1e9d29524f51d",
+    "url": "https://olis.oregonlegislature.gov/liz/2026R1/Downloads/MeasureDocument/SCR209/Enrolled",
+    "user_agent": "Kestrel/0.1 (+https://github.com/lightningbolts/kestrel)"
+  },
+  "amendment-30588.pdf": {
+    "fetched_at": "2026-11-23T23:10:00+00:00",
+    "media_type": "application/pdf",
+    "sha256": "e2a5b78604890c5fef55d457985c6a563f29817094d3b600cbaf17b0d8c414c6",
+    "url": "https://olis.oregonlegislature.gov/liz/2026R1/Downloads/ProposedAmendment/30588",
+    "user_agent": "Kestrel/0.1 (+https://github.com/lightningbolts/kestrel)"
+  }
+}

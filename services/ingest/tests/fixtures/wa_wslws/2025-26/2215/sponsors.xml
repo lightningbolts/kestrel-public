@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfSponsor xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://WSLWebServices.leg.wa.gov/">
+  <Sponsor>
+    <Id>13198</Id>
+    <Name>Fitzgibbon</Name>
+    <LongName>Representative Fitzgibbon</LongName>
+    <Agency>House</Agency>
+    <Acronym>FITZ</Acronym>
+    <Type>Primary</Type>
+    <Order>0</Order>
+    <Phone>(360) 786-7952</Phone>
+    <Email>joe.fitzgibbon@leg.wa.gov</Email>
+    <FirstName>Joe</FirstName>
+    <LastName>Fitzgibbon</LastName>
+  </Sponsor>
+  <Sponsor>
+    <Id>26175</Id>
+    <Name>Doglio</Name>
+    <LongName>Representative Doglio</LongName>
+    <Agency>House</Agency>
+    <Acronym>DOGL</Acronym>
+    <Type>Secondary</Type>
+    <Order>1</Order>
+    <Phone>(360) 786-7940</Phone>
+    <Email>beth.doglio@leg.wa.gov</Email>
+    <FirstName>Beth</FirstName>
+    <LastName>Doglio</LastName>
+  </Sponsor>
+  <Sponsor>
+    <Id>15736</Id>
+    <Name>Ryu</Name>
+    <LongName>Representative Ryu</LongName>
+    <Agency>House</Agency>
+    <Acronym>RYUC</Acronym>
+    <Type>Secondary</Type>
+    <Order>2</Order>
+    <Phone>(360) 786-7880</Phone>
+    <Email>cindy.ryu@leg.wa.gov</Email>
+    <FirstName>Cindy</FirstName>
+    <LastName>Ryu</LastName>
+  </Sponsor>
+  <Sponsor>
+    <Id>35415</Id>
+    <Name>Parshley</Name>
+    <LongName>Representative Parshley</LongName>
+    <Agency>House</Agency>
+    <Acronym>PARS</Acronym>
+    <Type>Secondary</Type>
+    <Order>3</Order>
+    <Phone>(360) 786-7992</Phone>
+    <Email>Lisa.Parshley@leg.wa.gov</Email>
+    <FirstName>Lisa</FirstName>
+    <LastName>Parshley</LastName>
+  </Sponsor>
+  <Sponsor>
+    <Id>20755</Id>
+    <Name>Peterson</Name>
+    <LongName>Representative Peterson</LongName>
+    <Agency>House</Agency>
+    <Acronym>PETE</Acronym>
+    <Type>Secondary</Type>
+    <Order>4</Order>
+    <Phone>(360) 786-7950</Phone>
+    <Email>strom.peterson@leg.wa.gov</Email>
+    <FirstName>Strom</FirstName>
+    <LastName>Peterson</LastName>
+  </Sponsor>
+  <Sponsor>
+    <Id>31531</Id>
+    <Name>Berry</Name>
+    <LongName>Representative Berry</LongName>
+    <Agency>House</Agency>
+    <Acronym>BERR</Acronym>
+    <Type>Secondary</Type>
+    <Order>5</Order>
+    <Phone>(360) 786-7860</Phone>
+    <Email>Liz.Berry@leg.wa.gov</Email>
+    <FirstName>Liz</FirstName>
+    <LastName>Berry</LastName>
+  </Sponsor>
+  <Sponsor>
+    <Id>34033</Id>
+    <Name>Reed</Name>
+    <LongName>Representative Reed</LongName>
+    <Agency>House</Agency>
+    <Acronym>REED</Acronym>
+    <Type>Secondary</Type>
+    <Order>6</Order>
+    <Phone>(360) 786-7814</Phone>
+    <Email>Julia.Reed@leg.wa.gov</Email>
+    <FirstName>Julia</FirstName>
+    <LastName>Reed</LastName>
+  </Sponsor>
+  <Sponsor>
+    <Id>34036</Id>
+    <Name>Street</Name>
+    <LongName>Representative Street</LongName>
+    <Agency>House</Agency>
+    <Acronym>STRE</Acronym>
+    <Type>Secondary</Type>
+    <Order>7</Order>
+    <Phone>(360) 786-7838</Phone>
+    <Email>Chipalo.Street@leg.wa.gov</Email>
+    <FirstName>Chipalo</FirstName>
+    <LastName>Street</LastName>
+  </Sponsor>
+  <Sponsor>
+    <Id>29877</Id>
+    <Name>Duerr</Name>
+    <LongName>Representative Duerr</LongName>
+    <Agency>House</Agency>
+    <Acronym>DUER</Acronym>
+    <Type>Secondary</Type>
+    <Order>8</Order>
+    <Phone>(360) 786-7928</Phone>
+    <Email>davina.duerr@leg.wa.gov</Email>
+    <FirstName>Davina</FirstName>
+    <LastName>Duerr</LastName>
+  </Sponsor>
+  <Sponsor>
+    <Id>15410</Id>
+    <Name>Thomas</Name>
+    <LongName>Representative Thomas</LongName>
+    <Agency>House</Agency>
+    <Acronym>THOM</Acronym>
+    <Type>Secondary</Type>
+    <Order>9</Order>
+    <Phone>(360) 786-7978</Phone>
+    <Email>THOMAS_BR@leg.wa.gov</Email>
+    <FirstName>Brianna</FirstName>
+    <LastName>Thomas</LastName>
+  </Sponsor>
+  <Sponsor>
+    <Id>9207</Id>
+    <Name>Ormsby</Name>
+    <LongName>Representative Ormsby</LongName>
+    <Agency>House</Agency>
+    <Acronym>ORMS</Acronym>
+    <Type>Secondary</Type>
+    <Order>10</Order>
+    <Phone>(360) 786-7946</Phone>
+    <Email>timm.ormsby@leg.wa.gov</Email>
+    <FirstName>Timm</FirstName>
+    <LastName>Ormsby</LastName>
+  </Sponsor>
+  <Sponsor>
+    <Id>11999</Id>
+    <Name>Goodman</Name>
+    <LongName>Representative Goodman</LongName>
+    <Agency>House</Agency>
+    <Acronym>GOOD</Acronym>
+    <Type>Secondary</Type>
+    <Order>11</Order>
+    <Phone>(360) 786-7878</Phone>
+    <Email>roger.goodman@leg.wa.gov</Email>
+    <FirstName>Roger</FirstName>
+    <LastName>Goodman</LastName>
+  </Sponsor>
+  <Sponsor>
+    <Id>35429</Id>
+    <Name>Hill</Name>
+    <LongName>Representative Hill</LongName>
+    <Agency>House</Agency>
+    <Acronym>HILL</Acronym>
+    <Type>Secondary</Type>
+    <Order>12</Order>
+    <Phone>(360) 786-7888</Phone>
+    <Email>Natasha.Hill@leg.wa.gov</Email>
+    <FirstName>Natasha</FirstName>
+    <LastName>Hill</LastName>
+  </Sponsor>
+  <Sponsor>
+    <Id>16596</Id>
+    <Name>Pollet</Name>
+    <LongName>Representative Pollet</LongName>
+    <Agency>House</Agency>
+    <Acronym>POLL</Acronym>
+    <Type>Secondary</Type>
+    <Order>13</Order>
+    <Phone>(360) 786-7886</Phone>
+    <Email>gerry.pollet@leg.wa.gov</Email>
+    <FirstName>Gerry</FirstName>
+    <LastName>Pollet</LastName>
+  </Sponsor>
+</ArrayOfSponsor>

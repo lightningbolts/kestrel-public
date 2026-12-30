@@ -1,0 +1,71 @@
+Kestrel patch to the pinned openstates-scrapers (GPL-3.0), applied in the scraper image only
+(infra/openstates/Dockerfile, decision 0045). It changes nothing outside scrapers/mi/.
+Decision 0376 (K-301) gives the evidence.
+
+The pinned scraper already splits a journal's row of names ("Albert Bellino Bumstead Daley")
+on the members the same journal lists at the start of the day (upstream #5830, 2026-10-13;
+the scraper before it stored each row as one voter). Two faults were left:
+
+1. It read only the first "Name—present" of a line, and some journals print two on one line
+   ("Damoose—present Geiss—present"), so those members were missing from the list and every
+   row naming one of them stayed run together (Senate, 2026-06-23, roll calls 151 and 152).
+2. A vote's counts were the number of names it parsed, so a list read wrongly always matched
+   its own counts. The counts are now the totals the bill's history line prints ("YEAS 20
+   NAYS 15 EXCUSED 3 NOT VOTING 0"), and the parsed names only when the line prints none. A
+   roll call the journal prints out of order (a Nays header in the middle of a table row) now
+   fails Kestrel's vote sums check instead of passing it with wrong counts.
+
+diff --git a/scrapers/mi/bills.py b/scrapers/mi/bills.py
+index 7e6204332..1a289d121 100644
+--- a/scrapers/mi/bills.py
++++ b/scrapers/mi/bills.py
+@@ -272,16 +272,26 @@ class MIBillScraper(Scraper):
+                             % (bill.identifier, action, count, len(results["no"]))
+                         )
+ 
+-                    vote.set_count("yes", len(results["yes"]))
+-                    vote.set_count("no", len(results["no"]))
+-                    vote.set_count("other", len(results["other"]))
++                    # The counts are the chamber's printed totals when the action
++                    # text has them, not the number of names parsed, so a name
++                    # list read wrongly no longer matches its own counts
++                    printed = {
++                        option: int(count.group(1))
++                        for option in ("yeas", "nays", "excused", "not voting")
++                        if (count := re.search(rf"{option} (\d+)", action, re.I))
++                    }
++                    vote.set_count("yes", printed.get("yeas", len(results["yes"])))
++                    vote.set_count("no", printed.get("nays", len(results["no"])))
++                    other = len(results["other"])
++                    if other and ("excused" in printed or "not voting" in printed):
++                        other = printed.get("excused", 0) + printed.get("not voting", 0)
++                    vote.set_count("other", other)
+                     # House journals don't name excused or non-voting members,
+                     # so take those counts from the action text
+                     if not results["other"]:
+                         for option in ("excused", "not voting"):
+-                            count = re.search(rf"{option} (\d+)", action, re.I)
+-                            if count:
+-                                vote.set_count(option, int(count.group(1)))
++                            if option in printed:
++                                vote.set_count(option, printed[option])
+                     possible_vote_results = ["yes", "no", "other"]
+                     for pvr in possible_vote_results:
+                         for name in results[pvr]:
+@@ -359,10 +369,13 @@ class MIBillScraper(Scraper):
+         # including the multi-word ones, and is the only way to tell where one
+         # name ends and the next begins in a collapsed line of names
+         roster = set()
++        # A line can name more than one member ("Damoose—present Geiss—present"),
++        # and a name can have more than one word ("McDonald Rivet")
+         for p in pieces:
+-            member = re.match(r"(.+?)—(?:present|excused|absent)", p.strip(), re.I)
+-            if member:
+-                roster.add(member.group(1))
++            for member in re.finditer(
++                r"(.+?)—(?:present|excused|absent)", p.strip(), re.I
++            ):
++                roster.add(member.group(1).strip())
+ 
+         # Once we find the roll call, go through voters
+         for j, p in enumerate(pieces[i:]):

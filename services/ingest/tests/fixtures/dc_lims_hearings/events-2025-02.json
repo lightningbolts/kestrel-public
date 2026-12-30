@@ -1,0 +1,301 @@
+{
+ "events": [
+  {
+   "id": 53312,
+   "global_id": "dccouncil.gov?id=53312",
+   "global_id_lineage": [
+    "dccouncil.gov?id=53312"
+   ],
+   "author": "3",
+   "status": "publish",
+   "date": "2025-01-29 11:11:03",
+   "date_utc": "2025-01-29 16:11:03",
+   "modified": "2025-02-11 19:39:03",
+   "modified_utc": "2025-02-12 00:39:03",
+   "url": "https://dccouncil.gov/event/performance-oversight-hearing-committee-on-the-judiciary-public-safety-49/",
+   "rest_url": "https://dccouncil.gov/wp-json/tribe/events/v1/events/53312",
+   "title": "Performance Oversight Hearing: Committee on the Judiciary &#038; Public Safety (CANCELLED)",
+   "description": "<p>The Committee on the Judiciary &amp; Public Safety has cancelled this Performance Oversight Hearing.</p>",
+   "excerpt": "",
+   "slug": "performance-oversight-hearing-committee-on-the-judiciary-public-safety-49",
+   "image": false,
+   "all_day": false,
+   "start_date": "2025-02-12 10:30:00",
+   "start_date_details": {
+    "year": "2025",
+    "month": "02",
+    "day": "12",
+    "hour": "10",
+    "minutes": "30",
+    "seconds": "00"
+   },
+   "end_date": "2025-02-12 18:00:00",
+   "end_date_details": {
+    "year": "2025",
+    "month": "02",
+    "day": "12",
+    "hour": "18",
+    "minutes": "00",
+    "seconds": "00"
+   },
+   "utc_start_date": "2025-02-12 15:30:00",
+   "utc_start_date_details": {
+    "year": "2025",
+    "month": "02",
+    "day": "12",
+    "hour": "15",
+    "minutes": "30",
+    "seconds": "00"
+   },
+   "utc_end_date": "2025-02-12 23:00:00",
+   "utc_end_date_details": {
+    "year": "2025",
+    "month": "02",
+    "day": "12",
+    "hour": "23",
+    "minutes": "00",
+    "seconds": "00"
+   },
+   "timezone": "America/New_York",
+   "timezone_abbr": "EST",
+   "cost": "",
+   "cost_details": {
+    "currency_symbol": "",
+    "currency_code": "",
+    "currency_position": "",
+    "values": []
+   },
+   "website": "",
+   "show_map": false,
+   "show_map_link": true,
+   "hide_from_listings": false,
+   "sticky": false,
+   "featured": false,
+   "categories": [
+    {
+     "name": "Performance Oversight Hearing",
+     "slug": "performance-oversight-hearing",
+     "term_group": 0,
+     "term_taxonomy_id": 39,
+     "taxonomy": "tribe_events_cat",
+     "description": "",
+     "parent": 0,
+     "count": 448,
+     "filter": "raw",
+     "id": 39,
+     "urls": {
+      "self": "https://dccouncil.gov/wp-json/tribe/events/v1/categories/39",
+      "collection": "https://dccouncil.gov/wp-json/tribe/events/v1/categories"
+     }
+    }
+   ],
+   "tags": [],
+   "venue": {
+    "id": 51910,
+    "author": "3",
+    "status": "publish",
+    "date": "2024-09-26 10:42:58",
+    "date_utc": "2024-09-26 14:42:58",
+    "modified": "2024-09-26 10:42:58",
+    "modified_utc": "2024-09-26 14:42:58",
+    "url": "https://dccouncil.gov/venue/virtual-meeting-room-500/",
+    "venue": "Virtual Meeting/Room 500",
+    "slug": "virtual-meeting-room-500",
+    "address": "1350 Pennsylvania Avenue, NW",
+    "city": "Washington",
+    "country": "United States",
+    "state": "DC",
+    "zip": "20004",
+    "phone": "(202) 724-8000",
+    "stateprovince": "DC",
+    "show_map": false,
+    "show_map_link": true,
+    "global_id": "dccouncil.gov?id=51910",
+    "global_id_lineage": [
+     "dccouncil.gov?id=51910"
+    ]
+   },
+   "organizer": [
+    {
+     "id": 490,
+     "author": "1",
+     "status": "publish",
+     "date": "2017-03-23 16:01:00",
+     "date_utc": "2017-03-23 20:01:00",
+     "modified": "2019-02-28 09:33:10",
+     "modified_utc": "2019-02-28 14:33:10",
+     "url": "https://dccouncil.gov/organizer/judiciary-public-safety/",
+     "organizer": "Judiciary and Public Safety",
+     "slug": "judiciary-public-safety",
+     "global_id": "dccouncil.gov?id=490",
+     "global_id_lineage": [
+      "dccouncil.gov?id=490"
+     ]
+    }
+   ],
+   "custom_fields": [],
+   "is_virtual": false,
+   "virtual_url": null,
+   "virtual_video_source": ""
+  },
+  {
+   "id": 53335,
+   "global_id": "dccouncil.gov?id=53335",
+   "global_id_lineage": [
+    "dccouncil.gov?id=53335"
+   ],
+   "author": "3",
+   "status": "publish",
+   "date": "2025-01-30 10:26:21",
+   "date_utc": "2025-01-30 15:26:21",
+   "modified": "2025-01-30 10:26:21",
+   "modified_utc": "2025-01-30 15:26:21",
+   "url": "https://dccouncil.gov/event/committee-of-the-whole-business-economic-development-joint-public-roundtable/",
+   "rest_url": "https://dccouncil.gov/wp-json/tribe/events/v1/events/53335",
+   "title": "Committee of the Whole &#038; Business &#038; Economic Development Joint Public Roundtable",
+   "description": "<p style=\"text-align: center;\"><strong>* limited to invited witnesses and agency representatives*</strong></p>\n<p>The Committee of the Whole &amp; the Committee on Business &amp; Economic Development will hold a Joint Public Roundtable on the following Matter:</p>\n<ul>\n<li>The State of the Medical Cannabis Industry and Enforcement Against Illegal Cannabis Shops</li>\n</ul>\n<p>This hearing is limited to invited witnesses and agency representatives; however, anyone may submit written testimony. Those who wish to submit testimony for the record may do so by using the Council’s Hearing Management System at <a href=\"https://lims.dccouncil.gov/hearings\">https://lims.dccouncil.gov/hearings</a> or by leaving a voicemail at (202) 430-6948 (up to 3 minutes which will be transcribed). Testimony will be publicly accessible upon Committee review. The record will close at 5:00 pm on Tuesday, February 18, 2025.</p>\n<p>Watch Live:<br />\n– On the Council site, at <a href=\"https://dc.granicus.com/MediaPlayer.php?publish_id=93\">https://bit.ly/2ooL0l1</a></p>\n<p>Witness list &amp; testimony (if applicable/available):<br />\n– In the Hearing Management System, at <a href=\"https://bit.ly/3ZIRIQD\">https://bit.ly/3ZIRIQD</a></p>\n<p>&nbsp;</p>\n<p>[pdf-embedder url=&#8221;https://dccouncil.gov/wp-content/uploads/2025/01/2.11-COW.CBED-JNT-RNDTBLE-Joint-Cannabis-Roundtable.pdf&#8221; title=&#8221;2.11 COW.CBED JNT RNDTBLE Joint Cannabis Roundtable&#8221;]</p>",
+   "excerpt": "",
+   "slug": "committee-of-the-whole-business-economic-development-joint-public-roundtable",
+   "image": false,
+   "all_day": false,
+   "start_date": "2025-02-11 11:00:00",
+   "start_date_details": {
+    "year": "2025",
+    "month": "02",
+    "day": "11",
+    "hour": "11",
+    "minutes": "00",
+    "seconds": "00"
+   },
+   "end_date": "2025-02-11 18:00:00",
+   "end_date_details": {
+    "year": "2025",
+    "month": "02",
+    "day": "11",
+    "hour": "18",
+    "minutes": "00",
+    "seconds": "00"
+   },
+   "utc_start_date": "2025-02-11 16:00:00",
+   "utc_start_date_details": {
+    "year": "2025",
+    "month": "02",
+    "day": "11",
+    "hour": "16",
+    "minutes": "00",
+    "seconds": "00"
+   },
+   "utc_end_date": "2025-02-11 23:00:00",
+   "utc_end_date_details": {
+    "year": "2025",
+    "month": "02",
+    "day": "11",
+    "hour": "23",
+    "minutes": "00",
+    "seconds": "00"
+   },
+   "timezone": "America/New_York",
+   "timezone_abbr": "EST",
+   "cost": "",
+   "cost_details": {
+    "currency_symbol": "",
+    "currency_code": "",
+    "currency_position": "",
+    "values": []
+   },
+   "website": "",
+   "show_map": false,
+   "show_map_link": true,
+   "hide_from_listings": false,
+   "sticky": false,
+   "featured": false,
+   "categories": [
+    {
+     "name": "Public Roundtable",
+     "slug": "roundtable",
+     "term_group": 0,
+     "term_taxonomy_id": 37,
+     "taxonomy": "tribe_events_cat",
+     "description": "",
+     "parent": 0,
+     "count": 517,
+     "filter": "raw",
+     "id": 37,
+     "urls": {
+      "self": "https://dccouncil.gov/wp-json/tribe/events/v1/categories/37",
+      "collection": "https://dccouncil.gov/wp-json/tribe/events/v1/categories"
+     }
+    }
+   ],
+   "tags": [],
+   "venue": {
+    "id": 51914,
+    "author": "3",
+    "status": "publish",
+    "date": "2024-09-26 10:43:32",
+    "date_utc": "2024-09-26 14:43:32",
+    "modified": "2024-09-26 10:43:32",
+    "modified_utc": "2024-09-26 14:43:32",
+    "url": "https://dccouncil.gov/venue/virtual-meeting-room-120/",
+    "venue": "Virtual Meeting/Room 120",
+    "slug": "virtual-meeting-room-120",
+    "address": "1350 Pennsylvania Avenue, NW",
+    "city": "Washington",
+    "country": "United States",
+    "state": "DC",
+    "zip": "20004",
+    "phone": "(202) 724-8000",
+    "stateprovince": "DC",
+    "show_map": false,
+    "show_map_link": true,
+    "global_id": "dccouncil.gov?id=51914",
+    "global_id_lineage": [
+     "dccouncil.gov?id=51914"
+    ]
+   },
+   "organizer": [
+    {
+     "id": 476,
+     "author": "1",
+     "status": "publish",
+     "date": "2017-03-23 13:50:21",
+     "date_utc": "2017-03-23 17:50:21",
+     "modified": "2017-03-23 13:50:21",
+     "modified_utc": "2017-03-23 17:50:21",
+     "url": "https://dccouncil.gov/organizer/committee-of-the-whole/",
+     "organizer": "Committee of the Whole",
+     "slug": "committee-of-the-whole",
+     "global_id": "dccouncil.gov?id=476",
+     "global_id_lineage": [
+      "dccouncil.gov?id=476"
+     ]
+    },
+    {
+     "id": 625,
+     "author": "1",
+     "status": "publish",
+     "date": "2017-04-10 23:16:10",
+     "date_utc": "2017-04-11 03:16:10",
+     "modified": "2021-12-22 09:53:13",
+     "modified_utc": "2021-12-22 14:53:13",
+     "url": "https://dccouncil.gov/organizer/business-economic-development/",
+     "organizer": "Business and Economic Development",
+     "slug": "business-economic-development",
+     "global_id": "dccouncil.gov?id=625",
+     "global_id_lineage": [
+      "dccouncil.gov?id=625"
+     ]
+    }
+   ],
+   "custom_fields": [],
+   "is_virtual": false,
+   "virtual_url": null,
+   "virtual_video_source": ""
+  }
+ ],
+ "rest_url": "https://dccouncil.gov/wp-json/tribe/events/v1/events/",
+ "total": 2,
+ "total_pages": 1,
+ "next_rest_url": null,
+ "previous_rest_url": null
+}

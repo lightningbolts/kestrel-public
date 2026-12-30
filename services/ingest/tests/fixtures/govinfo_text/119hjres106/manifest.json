@@ -1,0 +1,30 @@
+{
+  "BILLS-119hjres106eh.pdf": {
+    "fetched_at": "2026-11-22T04:34:51+00:00",
+    "media_type": "application/pdf",
+    "sha256": "83171cd6683b93c1a1945c25e4f2098b2f0b337a06372fbfac07fad07c850ed3",
+    "url": "https://www.govinfo.gov/content/pkg/BILLS-119hjres106eh/pdf/BILLS-119hjres106eh.pdf",
+    "user_agent": "Kestrel/0 (+https://kestrel.joinclick.co/bot; contact omitted)"
+  },
+  "BILLS-119hjres106enr.pdf": {
+    "fetched_at": "2026-11-22T04:39:53+00:00",
+    "media_type": "application/pdf",
+    "sha256": "de68fe432e4706d66ace7ae925fa1685a0b2578ed77039fcfc649fbbbc074aec",
+    "url": "https://www.govinfo.gov/content/pkg/BILLS-119hjres106enr/pdf/BILLS-119hjres106enr.pdf",
+    "user_agent": "Kestrel/0 (+https://kestrel.joinclick.co/bot; contact omitted)"
+  },
+  "BILLS-119hjres106ih.pdf": {
+    "fetched_at": "2026-11-22T04:34:49+00:00",
+    "media_type": "application/pdf",
+    "sha256": "543e95e28973d17ef1bb400916c7359efad72c1c2ece5ac43b4f7df7d4e19e1d",
+    "url": "https://www.govinfo.gov/content/pkg/BILLS-119hjres106ih/pdf/BILLS-119hjres106ih.pdf",
+    "user_agent": "Kestrel/0 (+https://kestrel.joinclick.co/bot; contact omitted)"
+  },
+  "BILLS-119hjres106rds.pdf": {
+    "fetched_at": "2026-11-22T04:34:58+00:00",
+    "media_type": "application/pdf",
+    "sha256": "3737b5e6a0607b59280f8377b8bc5be3921a12021179508224430c6801faecfa",
+    "url": "https://www.govinfo.gov/content/pkg/BILLS-119hjres106rds/pdf/BILLS-119hjres106rds.pdf",
+    "user_agent": "Kestrel/0 (+https://kestrel.joinclick.co/bot; contact omitted)"
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "law-base": {
+    "number": 1,
+    "shape": "null | { citedBy: { rows: ({ cite: string; heading: null | string; level: \"article\" | \"chapter\" | \"division\" | \"part\" | \"section\" | \"subchapter\" | \"subdivision\" | \"subpart\" | \"subtitle\" | \"title\" })[]; total: number }; cites: ({ cite: string; heading: null | string; level: \"article\" | \"chapter\" | \"division\" | \"part\" | \"section\" | \"subchapter\" | \"subdivision\" | \"subpart\" | \"subtitle\" | \"title\" })[]; path: ({ cite: string; depth: number; heading: null | string; leaf?: false | null | true | undefined; level: \"article\" | \"chapter\" | \"division\" | \"part\" | \"section\" | \"subchapter\" | \"subdivision\" | \"subpart\" | \"subtitle\" | \"title\"; officialUrl: string; parentCite: null | string; removed: false | true; sectionCount: number })[]; text: null | { current: null | { asOf: string; body: string; firstSeenAt: Date; history: null | string; notes: null | string; title: null | string; url: string }; earlier: (string)[] } }"
+  },
+  "law-tree": {
+    "number": 1,
+    "shape": "{ children: ({ activityAt: Date | null; bills: number; children: number; cite: string; depth: number; heading: null | string; leaf?: false | null | true | undefined; level: \"article\" | \"chapter\" | \"division\" | \"part\" | \"section\" | \"subchapter\" | \"subdivision\" | \"subpart\" | \"subtitle\" | \"title\"; officialUrl: string; parentCite: null | string; removed: false | true; sectionCount: number })[]; subtree: { capped: false | true; rows: ({ activityAt: Date | null; bills: number; cite: string; depth: number; distance: number; heading: null | string; leaf?: false | null | true | undefined; level: \"article\" | \"chapter\" | \"division\" | \"part\" | \"section\" | \"subchapter\" | \"subdivision\" | \"subpart\" | \"subtitle\" | \"title\"; officialUrl: string; parentCite: null | string; removed: false | true; sectionCount: number })[] } }"
+  },
+  "law-edges": {
+    "number": 1,
+    "shape": "{ edges: ({ count: number; from: string; to: string })[]; failed: false | true }"
+  },
+  "law-linked": {
+    "number": 1,
+    "shape": "{ allBills: { rows: ({ billId: string; cites: (string)[]; heading: string; identifier: string; kinds: (string)[]; lastActionOn: null | string; path: string; sectionOrdinal: number; session: string; stage: string; title: string; versionId: string; versionLabel: string })[]; total: number }; currentBills: { rows: ({ billId: string; cites: (string)[]; heading: string; identifier: string; kinds: (string)[]; lastActionOn: null | string; path: string; sectionOrdinal: number; session: string; stage: string; title: string; versionId: string; versionLabel: string })[]; total: number }; rules: { filings: ({ action: null | string; agencyId: null | string; agencyName: null | string; commentsCloseOn: null | string; documentNumber: string; filedOn: null | string; id: string; jurisdictionAbbr: string; kind: \"emergency\" | \"expedited\" | \"final\" | \"notice\" | \"other\" | \"preproposal\" | \"proposed\" | \"supplemental\" | \"withdrawal\"; kinds: (string)[]; publishedOn: null | string; title: null | string })[]; filingsTotal: number; reads: { code: { adapter: null | string; asOf: Date | null; loadingOlder?: false | true | undefined }; filings: { adapter: null | string; asOf: Date | null; loadingOlder?: false | true | undefined } }; sections: ({ cite: string; code: string; codeName: null | string; heading: null | string; kind: \"authority\" | \"cites\"; level: null | string; short: null | string; status: null | string })[]; sectionsTotal: number }; stamp: string }"
+  },
+  "law-root-bills": {
+    "number": 1,
+    "shape": "{ bills: { rows: ({ billId: string; cites: (string)[]; heading: string; identifier: string; kinds: (string)[]; lastActionOn: null | string; path: string; sectionOrdinal: number; session: string; stage: string; title: string; versionId: string; versionLabel: string })[]; total: number }; stamp: string; webBills: null | { rows: ({ billId: string; cites: (string)[]; heading: string; identifier: string; kinds: (string)[]; lastActionOn: null | string; path: string; sectionOrdinal: number; session: string; stage: string; title: string; versionId: string; versionLabel: string })[]; total: number } }"
+  },
+  "vote-core": {
+    "number": 1,
+    "shape": "{ changed: { members: ({ district: null | string; name: string; party: null | string; personId: string; positions: { [string]: string } })[]; rollCalls: ({ id: string; motion: string; votedOn: string })[] }; others: ({ aye: number; chamberName: string; committeeName: null | string; id: string; motion: string; nay: number; recordKind: string; votedOn: string })[]; seats: ({ breaksThisSession: number; brokeWithParty: false | true; chair: false | true; committeeKind: \"fiscal\" | \"none\" | \"policy\" | \"rules\" | null; district: null | string; fullName: string; key: string; name: string; onCommittee: false | null | true; party: null | string; partyMajority: null | string; personId: null | string; position: null | string; state?: null | string | undefined; tenureYears: null | number; termYears: null | number; title: string; unity: null | number })[]; split: ({ aye: number; district: string; nay: number })[] }"
+  },
+  "chamber-roster": {
+    "number": 1,
+    "shape": "{ committees: ({ id: string; name: string })[]; seats: ({ chair: false | true; committeeId: string; personId: string })[] }"
+  },
+  "chamber-tiles": {
+    "number": 1,
+    "shape": "({ spans: ({ from: string; to: null | string })[]; tiles: ({ col: number; district: string; row: number; seats: number })[]; year: number })[]"
+  },
+  "panels": {
+    "number": 1,
+    "shape": "{ figures: ({ chamberId: null | string; grp: string; id: string; kind: \"bills\" | \"members\"; label: string; measure: \"acted_7d\" | \"actions_per_week\" | \"bills\" | \"bipartisan_share\" | \"cosponsor_bipartisan\" | \"delegates\" | \"enacted\" | \"enactment_rate\" | \"introduced\" | \"median_days\" | \"missed_rate\" | \"multi_sponsor\" | \"passed\" | \"passed_share\" | \"polsby_popper\" | \"referred\" | \"reported\" | \"reported_share\" | \"residents_per_seat\" | \"seats\" | \"share_change\" | \"sponsored\" | \"top_topic\" | \"unity\" | \"unity_votes\" | \"waiting\"; ord: number; panel: string; value: number })[]; panels: ({ computedAt: Date; facts: { [string]: unknown }; jurisdictionId: string; panel: \"bipartisan\" | \"bottlenecks\" | \"committees\" | \"district_map\" | \"makeup\" | \"pace\" | \"passage_time\" | \"sponsor_success\" | \"sponsors\" | \"summary\" | \"topics\" | \"unity\"; scope: string; sessionId: null | string; sessionIdentifier: null | string; sessionName: null | string; sources: ({ adapter: null | string; asOf: null | string })[]; timeZone: string })[] }"
+  },
+  "district-rows": {
+    "number": 1,
+    "shape": "({ code: string; figures: { acted_7d?: undefined | { bills: number; id: string; value: number }; actions_per_week?: undefined | { bills: number; id: string; value: number }; cosponsor_bipartisan?: undefined | { bills: number; id: string; value: number }; enacted?: undefined | { bills: number; id: string; value: number }; enactment_rate?: undefined | { bills: number; id: string; value: number }; median_days?: undefined | { bills: number; id: string; value: number }; missed_rate?: undefined | { bills: number; id: string; value: number }; polsby_popper?: undefined | { bills: number; id: string; value: number }; sponsored?: undefined | { bills: number; id: string; value: number }; unity?: undefined | { bills: number; id: string; value: number } }; id: string; map: string; members: ({ id: string; name: string; party: null | string })[]; name: string })[]"
+  },
+  "text-windows": {
+    "number": 1,
+    "shape": "(null | string)[]"
+  },
+  "topic-cube": {
+    "number": 1,
+    "shape": "{ cells: ({ abbr: string; bills: number; chamber: \"lower\" | \"other\" | \"upper\"; group: \"enacted\" | \"ended\" | \"open\"; latest: null | string; window: null | string })[]; loaded: ({ abbr: string; kind: string; name: string; timeZone: string })[]; readAt?: string | undefined; windows: (string)[] }"
+  },
+  "topic-people-parties": {
+    "number": 1,
+    "shape": "{ parties: ({ abbr: string; dem: number; demLaw: number; law: number; name: string; other: number; rep: number; repLaw: number; unknown: number })[]; readAt?: string | undefined; sponsors: ({ abbr: string; bills: number; id: string; name: string; party: null | string })[] }"
+  },
+  "topic-people-orgs": {
+    "number": 1,
+    "shape": "({ bills: number; id: string; name: string; places: (string)[] })[]"
+  },
+  "topic-people-testimony": {
+    "number": 1,
+    "shape": "({ abbr: string; billId: string; con: number; identifier: string; other: number; path: string; pro: number; title: string })[]"
+  },
+  "sitemap-files": {
+    "number": 1,
+    "shape": "(string)[]"
+  },
+  "sitemap-file": {
+    "number": 1,
+    "shape": "([string, null | string])[] | null"
+  }
+}

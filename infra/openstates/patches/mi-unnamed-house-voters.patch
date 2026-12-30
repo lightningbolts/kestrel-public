@@ -1,0 +1,91 @@
+Kestrel patch to the pinned openstates-scrapers (GPL-3.0), applied in the scraper image only
+(infra/openstates/Dockerfile, decision 0045), after mi-senate-vote-names.patch (the image
+applies patches in name order). It changes nothing outside scrapers/mi/. Decision 0431 (K-360)
+gives the evidence.
+
+A House journal prints a roll call's Yeas and Nays by name and no list of the members who were
+excused or did not vote; the bill's history line prints only how many ("Roll Call #372 Yeas 101
+Nays 2 Excused 0 Not Voting 7"). The scraper stored those totals as counts and no casts for
+them, so 736 of 749 House roll calls of 2025-2026 failed Kestrel's vote sums check.
+
+The same journal opens with the day's roll, every member by name ("Scott—excused",
+"Cavitt—present"). The members on that roll who are on neither list are the ones the totals
+count. They are stored as casts only when they are exactly as many as the printed excused and
+not-voting totals and every yea and nay is a member on that roll; when both totals are above
+zero, a member the opening roll marks excused or absent is excused and the rest did not vote,
+and only if that gives the printed number. Anything else stores no such casts, as before.
+
+diff --git a/scrapers/mi/bills.py b/scrapers/mi/bills.py
+--- a/scrapers/mi/bills.py
++++ b/scrapers/mi/bills.py
+@@ -292,6 +292,10 @@
+                         for option in ("excused", "not voting"):
+                             if option in printed:
+                                 vote.set_count(option, printed[option])
++                        # but their opening roll names every member, so the
++                        # members on neither list are the ones who did not vote
++                        for option, name in self.unnamed_voters(results, printed):
++                            vote.vote(option, name)
+                     possible_vote_results = ["yes", "no", "other"]
+                     for pvr in possible_vote_results:
+                         for name in results[pvr]:
+@@ -369,13 +373,19 @@
+         # including the multi-word ones, and is the only way to tell where one
+         # name ends and the next begins in a collapsed line of names
+         roster = set()
++        # Each member's place on that roll ("present", "excused" or "absent"),
++        # for the members a House journal does not name on a roll call
++        self.journal_roll = {}
+         # A line can name more than one member ("Damoose—present Geiss—present"),
+         # and a name can have more than one word ("McDonald Rivet")
+         for p in pieces:
+             for member in re.finditer(
+-                r"(.+?)—(?:present|excused|absent)", p.strip(), re.I
++                r"(.+?)—(present|excused|absent)", p.strip(), re.I
+             ):
+                 roster.add(member.group(1).strip())
++                self.journal_roll.setdefault(
++                    " ".join(member.group(1).split()), member.group(2).lower()
++                )
+ 
+         # Once we find the roll call, go through voters
+         for j, p in enumerate(pieces[i:]):
+@@ -410,6 +420,38 @@
+ 
+         return results
+ 
++    def unnamed_voters(self, results, printed):
++        """The members a roll call does not name, as (option, name): every
++        member on the journal's opening roll who is on neither the yeas nor
++        the nays. A House journal prints only those two lists, and the bill's
++        history line prints how many were excused and how many did not vote.
++        Kept only when the names fit the journal's roll exactly and there are
++        as many as those totals; split between excused and not voting by the
++        opening roll when both totals are above zero. Anything else gives
++        nothing, and the vote's counts still say how many are missing."""
++        roll = getattr(self, "journal_roll", None) or {}
++        excused = printed.get("excused", 0)
++        not_voting = printed.get("not voting", 0)
++        named = [" ".join(name.split()) for name in results["yes"] + results["no"]]
++        if not roll or not excused + not_voting:
++            return []
++        if len(set(named)) != len(named) or not set(named) <= set(roll):
++            return []
++        rest = [name for name in roll if name not in set(named)]
++        if len(rest) != excused + not_voting:
++            return []
++        if not excused:
++            return [("not voting", name) for name in rest]
++        if not not_voting:
++            return [("excused", name) for name in rest]
++        away = [name for name in rest if roll[name] != "present"]
++        if len(away) != excused:
++            return []
++        return [
++            ("excused" if roll[name] != "present" else "not voting", name)
++            for name in rest
++        ]
++
+     @staticmethod
+     def split_names(line, roster):
+         """Senate journals collapse a row of names into one space-separated

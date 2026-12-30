@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfLegislativeDocument xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://WSLWebServices.leg.wa.gov/">
+  <LegislativeDocument>
+    <Name>2317</Name>
+    <ShortFriendlyName>Original Bill</ShortFriendlyName>
+    <Biennium>2025-26</Biennium>
+    <LongFriendlyName>House Bill 2317</LongFriendlyName>
+    <Description />
+    <Type>House Bills</Type>
+    <Class>Bills</Class>
+    <HtmUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bills/House Bills/2317.htm</HtmUrl>
+    <HtmCreateDate>2026-01-07T10:13:47.963</HtmCreateDate>
+    <HtmLastModifiedDate>2026-01-07T10:13:47.963</HtmLastModifiedDate>
+    <PdfUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/House Bills/2317.pdf</PdfUrl>
+    <PdfCreateDate>2026-01-07T10:13:48.103</PdfCreateDate>
+    <PdfLastModifiedDate>2026-01-07T10:13:48.103</PdfLastModifiedDate>
+    <BillId>EHB 2317</BillId>
+  </LegislativeDocument>
+  <LegislativeDocument>
+    <Name>2317.E</Name>
+    <ShortFriendlyName>Engrossed Bill</ShortFriendlyName>
+    <Biennium>2025-26</Biennium>
+    <LongFriendlyName>Engrossed House Bill 2317</LongFriendlyName>
+    <Description />
+    <Type>House Bills</Type>
+    <Class>Bills</Class>
+    <HtmUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bills/House Bills/2317.E.htm</HtmUrl>
+    <HtmCreateDate>2026-02-11T16:33:20.87</HtmCreateDate>
+    <HtmLastModifiedDate>2026-02-11T16:33:20.87</HtmLastModifiedDate>
+    <PdfUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/House Bills/2317.E.pdf</PdfUrl>
+    <PdfCreateDate>2026-02-11T16:33:21.083</PdfCreateDate>
+    <PdfLastModifiedDate>2026-02-11T16:33:21.083</PdfLastModifiedDate>
+    <BillId>EHB 2317</BillId>
+  </LegislativeDocument>
+  <LegislativeDocument>
+    <Name>2317.PL</Name>
+    <ShortFriendlyName>Bill as Passed Legislature</ShortFriendlyName>
+    <Biennium>2025-26</Biennium>
+    <LongFriendlyName>Engrossed House Bill 2317 - as passed by the Legislature</LongFriendlyName>
+    <Description />
+    <Type>House Passed Legislature</Type>
+    <Class>Bills</Class>
+    <HtmUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bills/House Passed Legislature/2317.PL.htm</HtmUrl>
+    <HtmCreateDate>2026-03-06T15:16:24.85</HtmCreateDate>
+    <HtmLastModifiedDate>2026-03-06T15:16:24.85</HtmLastModifiedDate>
+    <PdfUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/House Passed Legislature/2317.PL.pdf</PdfUrl>
+    <PdfCreateDate>2026-03-06T15:16:25.007</PdfCreateDate>
+    <PdfLastModifiedDate>2026-03-06T15:16:25.007</PdfLastModifiedDate>
+    <BillId>EHB 2317</BillId>
+  </LegislativeDocument>
+  <LegislativeDocument>
+    <Name>2317.SL</Name>
+    <ShortFriendlyName>Session Law</ShortFriendlyName>
+    <Biennium>2025-26</Biennium>
+    <LongFriendlyName>Engrossed House Bill 2317 - Session Law Chapter 054 Year 2026</LongFriendlyName>
+    <Description>C 054 L 26</Description>
+    <Type>Session Laws</Type>
+    <Class>Bills</Class>
+    <HtmUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bills/Session Laws/House/2317.SL.htm</HtmUrl>
+    <HtmCreateDate>2026-03-17T12:46:20.573</HtmCreateDate>
+    <HtmLastModifiedDate>2026-03-17T12:46:20.573</HtmLastModifiedDate>
+    <PdfUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/Session Laws/House/2317.SL.pdf</PdfUrl>
+    <PdfCreateDate>2026-03-17T12:46:20.773</PdfCreateDate>
+    <PdfLastModifiedDate>2026-03-17T12:46:20.773</PdfLastModifiedDate>
+    <BillId>EHB 2317</BillId>
+  </LegislativeDocument>
+</ArrayOfLegislativeDocument>

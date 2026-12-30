@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfLegislativeStatus xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://WSLWebServices.leg.wa.gov/">
+  <LegislativeStatus>
+    <BillId>HR 4665</BillId>
+    <HistoryLine>Introduced.</HistoryLine>
+    <ActionDate>2026-01-12T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>HAdopted       </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>HR 4665</BillId>
+    <HistoryLine>Adopted.</HistoryLine>
+    <ActionDate>2026-01-12T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>HAdopted       </Status>
+  </LegislativeStatus>
+</ArrayOfLegislativeStatus>

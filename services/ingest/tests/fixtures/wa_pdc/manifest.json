@@ -1,0 +1,53 @@
+{
+  "biux-xiwe-0.json.gz": {
+    "url": "https://data.wa.gov/resource/biux-xiwe.json?%24select=%2A%2C%3Aid%2C%3Aupdated_at&%24order=%3Aid&%24limit=50&%24where=%3Aupdated_at+%3E%3D+%272026-11-21T00%3A00%3A00%27&%24offset=0"
+  },
+  "biux-xiwe-100.json.gz": {
+    "url": "https://data.wa.gov/resource/biux-xiwe.json?%24select=%2A%2C%3Aid%2C%3Aupdated_at&%24order=%3Aid&%24limit=50&%24where=%3Aupdated_at+%3E%3D+%272026-11-21T00%3A00%3A00%27&%24offset=100"
+  },
+  "biux-xiwe-150.json.gz": {
+    "url": "https://data.wa.gov/resource/biux-xiwe.json?%24select=%2A%2C%3Aid%2C%3Aupdated_at&%24order=%3Aid&%24limit=50&%24where=%3Aupdated_at+%3E%3D+%272026-11-21T00%3A00%3A00%27&%24offset=150"
+  },
+  "biux-xiwe-200.json.gz": {
+    "url": "https://data.wa.gov/resource/biux-xiwe.json?%24select=%2A%2C%3Aid%2C%3Aupdated_at&%24order=%3Aid&%24limit=50&%24where=%3Aupdated_at+%3E%3D+%272026-11-21T00%3A00%3A00%27&%24offset=200"
+  },
+  "biux-xiwe-250.json.gz": {
+    "url": "https://data.wa.gov/resource/biux-xiwe.json?%24select=%2A%2C%3Aid%2C%3Aupdated_at&%24order=%3Aid&%24limit=50&%24where=%3Aupdated_at+%3E%3D+%272026-11-21T00%3A00%3A00%27&%24offset=250"
+  },
+  "biux-xiwe-300.json.gz": {
+    "url": "https://data.wa.gov/resource/biux-xiwe.json?%24select=%2A%2C%3Aid%2C%3Aupdated_at&%24order=%3Aid&%24limit=50&%24where=%3Aupdated_at+%3E%3D+%272026-11-21T00%3A00%3A00%27&%24offset=300"
+  },
+  "biux-xiwe-350.json.gz": {
+    "url": "https://data.wa.gov/resource/biux-xiwe.json?%24select=%2A%2C%3Aid%2C%3Aupdated_at&%24order=%3Aid&%24limit=50&%24where=%3Aupdated_at+%3E%3D+%272026-11-21T00%3A00%3A00%27&%24offset=350"
+  },
+  "biux-xiwe-50.json.gz": {
+    "url": "https://data.wa.gov/resource/biux-xiwe.json?%24select=%2A%2C%3Aid%2C%3Aupdated_at&%24order=%3Aid&%24limit=50&%24where=%3Aupdated_at+%3E%3D+%272026-11-21T00%3A00%3A00%27&%24offset=50"
+  },
+  "format-0.9-sample.json.gz": {
+    "url": "https://data.wa.gov/resource/nuwx-ay5h.json?%24select=%2A%2C%3Aid%2C%3Aupdated_at&%24where=origin+%3D+%27L2%27+and+version+%3D+%270.9%27+and+report_from+%3D+%272019-02-01T00%3A00%3A00%27&%24order=%3Aid&%24limit=20"
+  },
+  "format-1.0-sample.json.gz": {
+    "url": "https://data.wa.gov/resource/nuwx-ay5h.json?%24select=%2A%2C%3Aid%2C%3Aupdated_at&%24where=origin+%3D+%27L2%27+and+version+%3D+%271.0%27+and+report_from+%3D+%272024-02-01T00%3A00%3A00%27&%24order=%3Aid&%24limit=40"
+  },
+  "named-registrations.json.gz": {
+    "url": "https://data.wa.gov/resource/xhn7-64im.json?%24select=%2A%2C%3Aid%2C%3Aupdated_at&%24where=report_number+in+%28%2718172%27%2C+%2718173%27%2C+%2718174%27%2C+%2718176%27%2C+%2718180%27%2C+%2718181%27%2C+%2718285%27%2C+%2718288%27%2C+%2718291%27%2C+%2718293%27%2C+%2718294%27%2C+%2718893%27%2C+%2718894%27%2C+%2718897%27%2C+%2718899%27%2C+%2718901%27%2C+%2719315%27%2C+%2719548%27%2C+%2719636%27%2C+%2719764%27%2C+%2726030%27%2C+%2727361%27%2C+%2727760%27%2C+%2727763%27%2C+%2728159%27%2C+%2728160%27%2C+%2729050%27%2C+%2729099%27%2C+%2730933%27%2C+%2732170%27%2C+%2737088%27%2C+%2739186%27%2C+%2740845%27%2C+%2746715%27%2C+%2748959%27%2C+%2748967%27%2C+%2749107%27%2C+%2749109%27%2C+%2749202%27%2C+%2749942%27%2C+%2750056%27%2C+%2754346%27%2C+%2762168%27%2C+%2763047%27%2C+%2764809%27%2C+%2767947%27%2C+%2768010%27%2C+%2770201%27%2C+%2770206%27%2C+%2771254%27%2C+%2771581%27%2C+%2773458%27%2C+%2782451%27%2C+%2783326%27%2C+%2783396%27%2C+%2786123%27%2C+%2787121%27%2C+%2789982%27%2C+%2790961%27%2C+%2794872%27%2C+%2795201%27%2C+%2795915%27%2C+%2795916%27%2C+%2797627%27%2C+%2797737%27%2C+%2798358%27%2C+%2798422%27%2C+%2799982%27%2C+%27101028%27%2C+%27101253%27%2C+%27102472%27%2C+%27102514%27%2C+%27105413%27%2C+%27106836%27%2C+%27107278%27%2C+%27107963%27%2C+%27108173%27%2C+%27110920%27%2C+%27111168%27%2C+%27111397%27%2C+%27111691%27%2C+%27111696%27%2C+%27112415%27%2C+%27114080%27%2C+%27114092%27%2C+%27118188%27%2C+%27118789%27%2C+%27119872%27%2C+%27120351%27%2C+%27120616%27%2C+%27120617%27%2C+%27121203%27%2C+%27121211%27%2C+%27121225%27%2C+%27121292%27%2C+%27122167%27%2C+%27122198%27%2C+%27122220%27%2C+%27122221%27%2C+%27122222%27%2C+%27122284%27%2C+%27122343%27%2C+%27122363%27%2C+%27122456%27%2C+%27122500%27%2C+%27122570%27%2C+%27122765%27%2C+%27122889%27%2C+%27122928%27%2C+%27122939%27%2C+%27122953%27%2C+%27122989%27%2C+%27123072%27%2C+%27123087%27%2C+%27123134%27%2C+%27123179%27%2C+%271033698%27%2C+%271034843%27%2C+%271034905%27%2C+%271034906%27%2C+%271034907%27%2C+%271047888%27%2C+%271048031%27%2C+%271048867%27%2C+%271048868%27%2C+%271048870%27%2C+%271048871%27%2C+%271048872%27%2C+%271048873%27%2C+%271048874%27%2C+%271048875%27%2C+%271048876%27%2C+%271048877%27%2C+%271048878%27%2C+%271048879%27%2C+%271048883%27%2C+%271049774%27%2C+%271050282%27%2C+%271050989%27%2C+%271062028%27%2C+%271063212%27%2C+%271066032%27%2C+%271066326%27%2C+%271066523%27%2C+%271070677%27%2C+%271070768%27%2C+%271070889%27%2C+%271070995%27%2C+%271071445%27%2C+%271071686%27%2C+%271071818%27%2C+%271071833%27%2C+%271072043%27%2C+%271072748%27%2C+%271072949%27%2C+%271073002%27%2C+%271073659%27%2C+%271073914%27%29&%24order=%3Aid&%24limit=5000"
+  },
+  "nuwx-ay5h-0.json.gz": {
+    "url": "https://data.wa.gov/resource/nuwx-ay5h.json?%24select=%2A%2C%3Aid%2C%3Aupdated_at&%24order=%3Aid&%24limit=50&%24where=origin+in%28%27L2%27%2C%27L2+AMENDED%27%29+and+%3Aupdated_at+%3E%3D+%272026-11-21T00%3A00%3A00%27&%24offset=0"
+  },
+  "nuwx-ay5h-50.json.gz": {
+    "url": "https://data.wa.gov/resource/nuwx-ay5h.json?%24select=%2A%2C%3Aid%2C%3Aupdated_at&%24order=%3Aid&%24limit=50&%24where=origin+in%28%27L2%27%2C%27L2+AMENDED%27%29+and+%3Aupdated_at+%3E%3D+%272026-11-21T00%3A00%3A00%27&%24offset=50"
+  },
+  "session-sample.json.gz": {
+    "url": "https://data.wa.gov/resource/nuwx-ay5h.json?%24select=%2A%2C%3Aid%2C%3Aupdated_at&%24where=origin+%3D+%27L2%27+and+report_from+%3D+%272025-02-01T00%3A00%3A00%27&%24order=%3Aid&%24limit=40"
+  },
+  "xhn7-64im-0.json.gz": {
+    "url": "https://data.wa.gov/resource/xhn7-64im.json?%24select=%2A%2C%3Aid%2C%3Aupdated_at&%24order=%3Aid&%24limit=50&%24where=%3Aupdated_at+%3E%3D+%272026-11-21T00%3A00%3A00%27&%24offset=0"
+  },
+  "xhn7-64im-100.json.gz": {
+    "url": "https://data.wa.gov/resource/xhn7-64im.json?%24select=%2A%2C%3Aid%2C%3Aupdated_at&%24order=%3Aid&%24limit=50&%24where=%3Aupdated_at+%3E%3D+%272026-11-21T00%3A00%3A00%27&%24offset=100"
+  },
+  "xhn7-64im-50.json.gz": {
+    "url": "https://data.wa.gov/resource/xhn7-64im.json?%24select=%2A%2C%3Aid%2C%3Aupdated_at&%24order=%3Aid&%24limit=50&%24where=%3Aupdated_at+%3E%3D+%272026-11-21T00%3A00%3A00%27&%24offset=50"
+  }
+}

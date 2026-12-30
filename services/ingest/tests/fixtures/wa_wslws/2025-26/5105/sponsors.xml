@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfSponsor xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://WSLWebServices.leg.wa.gov/">
+  <Sponsor>
+    <Id>14205</Id>
+    <Name>Orwall</Name>
+    <LongName>Senator Orwall</LongName>
+    <Agency>Senate</Agency>
+    <Acronym>ORWA</Acronym>
+    <Type>Primary</Type>
+    <Order>0</Order>
+    <Phone>(360) 786-7664</Phone>
+    <Email>tina.orwall@leg.wa.gov</Email>
+    <FirstName>Tina</FirstName>
+    <LastName>Orwall</LastName>
+  </Sponsor>
+  <Sponsor>
+    <Id>18458</Id>
+    <Name>Christian</Name>
+    <LongName>Senator Christian</LongName>
+    <Agency>Senate</Agency>
+    <Acronym>CHRI</Acronym>
+    <Type>Secondary</Type>
+    <Order>1</Order>
+    <Phone>(360) 786-7606</Phone>
+    <Email>leonard.christian@leg.wa.gov</Email>
+    <FirstName>Leonard</FirstName>
+    <LastName>Christian</LastName>
+  </Sponsor>
+  <Sponsor>
+    <Id>28022</Id>
+    <Name>Dhingra</Name>
+    <LongName>Senator Dhingra</LongName>
+    <Agency>Senate</Agency>
+    <Acronym>DHIN</Acronym>
+    <Type>Secondary</Type>
+    <Order>2</Order>
+    <Phone>(360) 786-7672</Phone>
+    <Email>manka.dhingra@leg.wa.gov</Email>
+    <FirstName>Manka</FirstName>
+    <LastName>Dhingra</LastName>
+  </Sponsor>
+  <Sponsor>
+    <Id>31536</Id>
+    <Name>Nobles</Name>
+    <LongName>Senator Nobles</LongName>
+    <Agency>Senate</Agency>
+    <Acronym>NOBL</Acronym>
+    <Type>Secondary</Type>
+    <Order>3</Order>
+    <Phone>(360) 786-7654</Phone>
+    <Email>T'wina.Nobles@leg.wa.gov</Email>
+    <FirstName>T'wina</FirstName>
+    <LastName>Nobles</LastName>
+  </Sponsor>
+  <Sponsor>
+    <Id>29089</Id>
+    <Name>Salomon</Name>
+    <LongName>Senator Salomon</LongName>
+    <Agency>Senate</Agency>
+    <Acronym>SALO</Acronym>
+    <Type>Secondary</Type>
+    <Order>4</Order>
+    <Phone>(360) 786-7662</Phone>
+    <Email>jesse.salomon@leg.wa.gov</Email>
+    <FirstName>Jesse</FirstName>
+    <LastName>Salomon</LastName>
+  </Sponsor>
+  <Sponsor>
+    <Id>27211</Id>
+    <Name>Wellman</Name>
+    <LongName>Senator Wellman</LongName>
+    <Agency>Senate</Agency>
+    <Acronym>WELL</Acronym>
+    <Type>Secondary</Type>
+    <Order>5</Order>
+    <Phone>(360) 786-7641</Phone>
+    <Email>lisa.wellman@leg.wa.gov</Email>
+    <FirstName>Lisa</FirstName>
+    <LastName>Wellman</LastName>
+  </Sponsor>
+  <Sponsor>
+    <Id>29090</Id>
+    <Name>C. Wilson</Name>
+    <LongName>Senator C. Wilson</LongName>
+    <Agency>Senate</Agency>
+    <Acronym>WICL</Acronym>
+    <Type>Secondary</Type>
+    <Order>6</Order>
+    <Phone>(360) 786-7658</Phone>
+    <Email>claire.wilson@leg.wa.gov</Email>
+    <FirstName>Claire</FirstName>
+    <LastName>Wilson</LastName>
+  </Sponsor>
+</ArrayOfSponsor>

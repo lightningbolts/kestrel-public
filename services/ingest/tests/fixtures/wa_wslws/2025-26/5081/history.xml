@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfLegislativeStatus xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://WSLWebServices.leg.wa.gov/">
+  <LegislativeStatus>
+    <BillId>ESB 5081</BillId>
+    <HistoryLine>First reading, referred to Transportation.</HistoryLine>
+    <ActionDate>2025-01-13T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>SRules 3       </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>ESB 5081</BillId>
+    <HistoryLine>TRAN - Majority; do pass.</HistoryLine>
+    <ActionDate>2025-01-30T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>SRules 3       </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>ESB 5081</BillId>
+    <HistoryLine>Passed to Rules Committee for second reading.</HistoryLine>
+    <ActionDate>2025-02-03T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>SRules 3       </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>ESB 5081</BillId>
+    <HistoryLine>Placed on second reading by Rules Committee.</HistoryLine>
+    <ActionDate>2025-02-05T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>SRules 3       </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>ESB 5081</BillId>
+    <HistoryLine>Floor amendment(s) adopted.</HistoryLine>
+    <ActionDate>2025-02-12T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>SRules 3       </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>ESB 5081</BillId>
+    <HistoryLine>Rules suspended.  Placed on Third Reading.</HistoryLine>
+    <ActionDate>2025-02-12T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>SRules 3       </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>ESB 5081</BillId>
+    <HistoryLine>Third reading, passed; yeas, 49; nays, 0; absent, 0; excused, 0.</HistoryLine>
+    <ActionDate>2025-02-12T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>SRules 3       </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>ESB 5081</BillId>
+    <HistoryLine>First reading, referred to Transportation.</HistoryLine>
+    <ActionDate>2025-02-17T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>SRules 3       </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>ESB 5081</BillId>
+    <HistoryLine>By resolution, returned to Senate Rules Committee for third reading.</HistoryLine>
+    <ActionDate>2025-04-27T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>SRules 3       </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>ESB 5081</BillId>
+    <HistoryLine>By resolution, reintroduced and retained in present status.</HistoryLine>
+    <ActionDate>2026-01-12T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>SRules 3       </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>ESB 5081</BillId>
+    <HistoryLine>Placed on third reading by Rules Committee.</HistoryLine>
+    <ActionDate>2026-01-21T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>SRules 3       </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>ESB 5081</BillId>
+    <HistoryLine>Third reading, passed; yeas, 49; nays, 0; absent, 0; excused, 0.</HistoryLine>
+    <ActionDate>2026-01-28T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>SRules 3       </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>ESB 5081</BillId>
+    <HistoryLine>First reading, referred to Transportation.</HistoryLine>
+    <ActionDate>2026-01-30T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>SRules 3       </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>ESB 5081</BillId>
+    <HistoryLine>By resolution, returned to Senate Rules Committee for third reading.</HistoryLine>
+    <ActionDate>2026-03-12T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>SRules 3       </Status>
+  </LegislativeStatus>
+</ArrayOfLegislativeStatus>

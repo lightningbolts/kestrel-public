@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfLegislation xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://WSLWebServices.leg.wa.gov/">
+  <Legislation>
+    <Biennium>2025-26</Biennium>
+    <BillId>SB 5998</BillId>
+    <BillNumber>5998</BillNumber>
+    <SubstituteVersion>0</SubstituteVersion>
+    <EngrossedVersion>0</EngrossedVersion>
+    <ShortLegislationType>
+      <ShortLegislationType>B</ShortLegislationType>
+      <LongLegislationType>Bill</LongLegislationType>
+    </ShortLegislationType>
+    <OriginalAgency>Senate</OriginalAgency>
+    <Active>false</Active>
+    <StateFiscalNote>false</StateFiscalNote>
+    <LocalFiscalNote>false</LocalFiscalNote>
+    <Appropriations>false</Appropriations>
+    <RequestedByGovernor>false</RequestedByGovernor>
+    <RequestedByBudgetCommittee>false</RequestedByBudgetCommittee>
+    <RequestedByDepartment>true</RequestedByDepartment>
+    <RequestedByOther>false</RequestedByOther>
+    <ShortDescription>Operating budget, supp.</ShortDescription>
+    <Request>Z-0560.1</Request>
+    <IntroducedDate>2026-01-12T00:00:00</IntroducedDate>
+    <CurrentStatus>
+      <BillId>SB 5998</BillId>
+      <HistoryLine>1st substitute bill substituted.</HistoryLine>
+      <ActionDate>2026-02-27T00:00:00</ActionDate>
+      <AmendedByOppositeBody>false</AmendedByOppositeBody>
+      <PartialVeto>false</PartialVeto>
+      <Veto>false</Veto>
+      <AmendmentsExist>false</AmendmentsExist>
+      <Status>S subst for</Status>
+    </CurrentStatus>
+    <Sponsor>(Robinson)</Sponsor>
+    <PrimeSponsorID>18265</PrimeSponsorID>
+    <LongDescription>Making 2025-2027 fiscal biennium supplemental operating appropriations.</LongDescription>
+    <LegalTitle>AN ACT Relating to fiscal matters;</LegalTitle>
+    <Companions>
+      <Companion>
+        <Biennium>2025-26</Biennium>
+        <BillId>HB 2289</BillId>
+        <Status>HRules R</Status>
+      </Companion>
+    </Companions>
+  </Legislation>
+  <Legislation>
+    <Biennium>2025-26</Biennium>
+    <BillId>ESSB 5998</BillId>
+    <BillNumber>5998</BillNumber>
+    <SubstituteVersion>1</SubstituteVersion>
+    <EngrossedVersion>1</EngrossedVersion>
+    <ShortLegislationType>
+      <ShortLegislationType>B</ShortLegislationType>
+      <LongLegislationType>Bill</LongLegislationType>
+    </ShortLegislationType>
+    <OriginalAgency>Senate</OriginalAgency>
+    <Active>true</Active>
+    <StateFiscalNote>false</StateFiscalNote>
+    <LocalFiscalNote>false</LocalFiscalNote>
+    <Appropriations>false</Appropriations>
+    <RequestedByGovernor>false</RequestedByGovernor>
+    <RequestedByBudgetCommittee>false</RequestedByBudgetCommittee>
+    <RequestedByDepartment>true</RequestedByDepartment>
+    <RequestedByOther>false</RequestedByOther>
+    <ShortDescription>Operating budget, supp.</ShortDescription>
+    <Request>S-5596.2</Request>
+    <IntroducedDate>2026-02-25T00:00:00</IntroducedDate>
+    <CurrentStatus>
+      <BillId>ESSB 5998</BillId>
+      <HistoryLine>Effective date 4/1/2026.</HistoryLine>
+      <ActionDate>2026-04-01T00:00:00</ActionDate>
+      <AmendedByOppositeBody>true</AmendedByOppositeBody>
+      <PartialVeto>true</PartialVeto>
+      <Veto>false</Veto>
+      <AmendmentsExist>true</AmendmentsExist>
+      <Status>C 268 L 26</Status>
+    </CurrentStatus>
+    <Sponsor>WM(Robinson)</Sponsor>
+    <PrimeSponsorID>18265</PrimeSponsorID>
+    <LongDescription>Making 2025-2027 fiscal biennium supplemental operating appropriations.</LongDescription>
+    <LegalTitle>AN ACT Relating to fiscal matters;</LegalTitle>
+    <Companions />
+  </Legislation>
+  <Legislation>
+    <Biennium>2025-26</Biennium>
+    <BillId>SSB 5998</BillId>
+    <BillNumber>5998</BillNumber>
+    <SubstituteVersion>1</SubstituteVersion>
+    <EngrossedVersion>0</EngrossedVersion>
+    <ShortLegislationType>
+      <ShortLegislationType>B</ShortLegislationType>
+      <LongLegislationType>Bill</LongLegislationType>
+    </ShortLegislationType>
+    <OriginalAgency>Senate</OriginalAgency>
+    <Active>false</Active>
+    <StateFiscalNote>false</StateFiscalNote>
+    <LocalFiscalNote>false</LocalFiscalNote>
+    <Appropriations>false</Appropriations>
+    <RequestedByGovernor>false</RequestedByGovernor>
+    <RequestedByBudgetCommittee>false</RequestedByBudgetCommittee>
+    <RequestedByDepartment>true</RequestedByDepartment>
+    <RequestedByOther>false</RequestedByOther>
+    <ShortDescription>Operating budget, supp.</ShortDescription>
+    <IntroducedDate>2026-02-25T00:00:00</IntroducedDate>
+    <CurrentStatus>
+      <BillId>SSB 5998</BillId>
+      <ActionDate>0001-01-01T00:00:00</ActionDate>
+      <AmendedByOppositeBody>false</AmendedByOppositeBody>
+      <PartialVeto>false</PartialVeto>
+      <Veto>false</Veto>
+      <AmendmentsExist>false</AmendmentsExist>
+      <Status>S subst for</Status>
+    </CurrentStatus>
+    <Sponsor>WM(Robinson)</Sponsor>
+    <PrimeSponsorID>18265</PrimeSponsorID>
+    <LongDescription>Making 2025-2027 fiscal biennium supplemental operating appropriations.</LongDescription>
+    <LegalTitle>AN ACT Relating to fiscal matters;</LegalTitle>
+    <Companions />
+  </Legislation>
+</ArrayOfLegislation>

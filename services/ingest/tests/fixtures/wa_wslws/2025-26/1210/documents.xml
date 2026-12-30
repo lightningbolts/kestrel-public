@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfLegislativeDocument xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://WSLWebServices.leg.wa.gov/">
+  <LegislativeDocument>
+    <Name>1210</Name>
+    <ShortFriendlyName>Original Bill</ShortFriendlyName>
+    <Biennium>2025-26</Biennium>
+    <LongFriendlyName>House Bill 1210</LongFriendlyName>
+    <Description />
+    <Type>House Bills</Type>
+    <Class>Bills</Class>
+    <HtmUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bills/House Bills/1210.htm</HtmUrl>
+    <HtmCreateDate>2025-01-09T12:05:06.957</HtmCreateDate>
+    <HtmLastModifiedDate>2025-01-09T12:05:06.957</HtmLastModifiedDate>
+    <PdfUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/House Bills/1210.pdf</PdfUrl>
+    <PdfCreateDate>2025-01-09T12:05:07.177</PdfCreateDate>
+    <PdfLastModifiedDate>2025-01-09T12:05:07.177</PdfLastModifiedDate>
+    <BillId>HB 1210</BillId>
+  </LegislativeDocument>
+  <LegislativeDocument>
+    <Name>1210-S</Name>
+    <ShortFriendlyName>Substitute Bill</ShortFriendlyName>
+    <Biennium>2025-26</Biennium>
+    <LongFriendlyName>Substitute House Bill 1210 as Recommended by Finance</LongFriendlyName>
+    <Description />
+    <Type>House Bills</Type>
+    <Class>Bills</Class>
+    <HtmUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bills/House Bills/1210-S.htm</HtmUrl>
+    <HtmCreateDate>2025-02-10T08:06:31.57</HtmCreateDate>
+    <HtmLastModifiedDate>2025-02-10T08:06:31.57</HtmLastModifiedDate>
+    <PdfUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/House Bills/1210-S.pdf</PdfUrl>
+    <PdfCreateDate>2025-02-10T08:06:31.747</PdfCreateDate>
+    <PdfLastModifiedDate>2025-02-10T08:06:31.747</PdfLastModifiedDate>
+    <BillId>2ESHB 1210</BillId>
+  </LegislativeDocument>
+  <LegislativeDocument>
+    <Name>1210-S.E</Name>
+    <ShortFriendlyName>Engrossed Substitute</ShortFriendlyName>
+    <Biennium>2025-26</Biennium>
+    <LongFriendlyName>Engrossed Substitute House Bill 1210 as Recommended by Finance</LongFriendlyName>
+    <Description />
+    <Type>House Bills</Type>
+    <Class>Bills</Class>
+    <HtmUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bills/House Bills/1210-S.E.htm</HtmUrl>
+    <HtmCreateDate>2025-03-11T15:23:12.867</HtmCreateDate>
+    <HtmLastModifiedDate>2025-03-11T15:23:12.867</HtmLastModifiedDate>
+    <PdfUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/House Bills/1210-S.E.pdf</PdfUrl>
+    <PdfCreateDate>2025-03-11T15:23:13.067</PdfCreateDate>
+    <PdfLastModifiedDate>2025-03-11T15:23:13.067</PdfLastModifiedDate>
+    <BillId>2ESHB 1210</BillId>
+  </LegislativeDocument>
+  <LegislativeDocument>
+    <Name>1210-S.E2</Name>
+    <ShortFriendlyName>Second Engrossed Substitute</ShortFriendlyName>
+    <Biennium>2025-26</Biennium>
+    <LongFriendlyName>Second Engrossed Substitute House Bill 1210 as Recommended by Finance</LongFriendlyName>
+    <Description />
+    <Type>House Bills</Type>
+    <Class>Bills</Class>
+    <HtmUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bills/House Bills/1210-S.E2.htm</HtmUrl>
+    <HtmCreateDate>2026-02-14T00:42:57.827</HtmCreateDate>
+    <HtmLastModifiedDate>2026-02-14T00:42:57.827</HtmLastModifiedDate>
+    <PdfUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/House Bills/1210-S.E2.pdf</PdfUrl>
+    <PdfCreateDate>2026-02-14T00:42:58.05</PdfCreateDate>
+    <PdfLastModifiedDate>2026-02-14T00:42:58.05</PdfLastModifiedDate>
+    <BillId>2ESHB 1210</BillId>
+  </LegislativeDocument>
+  <LegislativeDocument>
+    <Name>1210-S.PL</Name>
+    <ShortFriendlyName>Bill as Passed Legislature</ShortFriendlyName>
+    <Biennium>2025-26</Biennium>
+    <LongFriendlyName>Second Engrossed Substitute House Bill 1210 as Recommended by Finance - as passed by the Legislature</LongFriendlyName>
+    <Description />
+    <Type>House Passed Legislature</Type>
+    <Class>Bills</Class>
+    <HtmUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bills/House Passed Legislature/1210-S.PL.htm</HtmUrl>
+    <HtmCreateDate>2026-03-11T19:38:58.407</HtmCreateDate>
+    <HtmLastModifiedDate>2026-03-11T19:38:58.407</HtmLastModifiedDate>
+    <PdfUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/House Passed Legislature/1210-S.PL.pdf</PdfUrl>
+    <PdfCreateDate>2026-03-11T19:38:58.55</PdfCreateDate>
+    <PdfLastModifiedDate>2026-03-11T19:38:58.55</PdfLastModifiedDate>
+    <BillId>2ESHB 1210</BillId>
+  </LegislativeDocument>
+  <LegislativeDocument>
+    <Name>1210-S.SL</Name>
+    <ShortFriendlyName>Session Law</ShortFriendlyName>
+    <Biennium>2025-26</Biennium>
+    <LongFriendlyName>Second Engrossed Substitute House Bill 1210 - Session Law Chapter 120 Year 2026 as Recommended by Finance</LongFriendlyName>
+    <Description>C 120 L 26</Description>
+    <Type>Session Laws</Type>
+    <Class>Bills</Class>
+    <HtmUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bills/Session Laws/House/1210-S.SL.htm</HtmUrl>
+    <HtmCreateDate>2026-03-23T11:43:50.187</HtmCreateDate>
+    <HtmLastModifiedDate>2026-03-23T11:43:50.187</HtmLastModifiedDate>
+    <PdfUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/Session Laws/House/1210-S.SL.pdf</PdfUrl>
+    <PdfCreateDate>2026-03-23T11:43:50.357</PdfCreateDate>
+    <PdfLastModifiedDate>2026-03-23T11:43:50.357</PdfLastModifiedDate>
+    <BillId>2ESHB 1210</BillId>
+  </LegislativeDocument>
+</ArrayOfLegislativeDocument>

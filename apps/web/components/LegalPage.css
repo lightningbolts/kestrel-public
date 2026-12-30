@@ -1,0 +1,15 @@
+/* The Privacy policy and Terms of service (K-733, decision 0707): reading width, a contents list in
+   two columns from tablet width up, and plain prose sections told apart by space, with no box. */
+.legal-toc { margin-top: 24px; padding: 16px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.legal-toc h2 { font: 600 var(--text-small)/1.4 var(--sans); color: var(--muted); margin: 0 0 8px; }
+.legal-toc ol { margin: 0; padding-left: 24px; columns: 2; column-gap: 32px; font-size: var(--text-row); line-height: 1.5; }
+.legal-toc li { break-inside: avoid; padding: 2px 0; }
+.legal-toc a { color: var(--ink-2); }
+.legal-toc a:hover { color: var(--navy); }
+.ac-page.legal > .section { margin-top: 40px; }
+.ac-page.legal > .legal-toc + .section { margin-top: 32px; }
+.legal .section p, .legal .section li { font-size: var(--text-body); line-height: 1.6; overflow-wrap: anywhere; }
+.legal .section p { margin: 0 0 12px; }
+.legal .section ul { margin: 0 0 12px; padding-left: 20px; display: grid; gap: 8px; }
+.legal .section > :last-child { margin-bottom: 0; }
+@media (max-width: 640px) { .legal-toc ol { columns: 1; } }

@@ -1,0 +1,53 @@
+{
+  "3c86db43cfd9": {
+    "bytes": 4456,
+    "fetched_at": "2026-12-01T19:19:01+00:00",
+    "file": "alRollCall-3c86db43cfd9.json.gz",
+    "operation": "alRollCall",
+    "sha256": "31c057eb75cf0df568e824fbcd94ed1a1ffee82fca55e15cb22c959cde06713a",
+    "variables": {
+      "body": "House",
+      "rollCall": 100,
+      "session": "2026RS"
+    }
+  },
+  "8e34240b2fdc": {
+    "bytes": 4499,
+    "fetched_at": "2026-12-01T19:19:03+00:00",
+    "file": "alRollCall-8e34240b2fdc.json.gz",
+    "operation": "alRollCall",
+    "sha256": "db135237ba62b7c8d00cc0e95af8ef5a22becf733656a439e8b991cac7d45415",
+    "variables": {
+      "body": "House",
+      "rollCall": 600,
+      "session": "2026RS"
+    }
+  },
+  "e062e7d13b63": {
+    "bytes": 4455,
+    "fetched_at": "2026-12-01T19:19:02+00:00",
+    "file": "alRollCall-e062e7d13b63.json.gz",
+    "operation": "alRollCall",
+    "sha256": "0c468d551df4545e620bde43e63f0c3bc575fdf7004c1a8984de97b971187882",
+    "variables": {
+      "body": "House",
+      "rollCall": 300,
+      "session": "2026RS"
+    }
+  },
+  "e10abd41da53": {
+    "bytes": 69686,
+    "fetched_at": "2026-12-03T07:10:59+00:00",
+    "file": "alBills-e10abd41da53.json.gz",
+    "operation": "alBills",
+    "sha256": "b6667e5f4f8948ec76b1e02362963b7062c47ffac537bc5b344343df893c7f6b",
+    "variables": {
+      "bills": [
+        "HB130",
+        "HB210",
+        "HB491"
+      ],
+      "session": "2026RS"
+    }
+  }
+}

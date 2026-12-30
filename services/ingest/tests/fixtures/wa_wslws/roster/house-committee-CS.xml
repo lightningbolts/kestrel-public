@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfMember xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://WSLWebServices.leg.wa.gov/">
+  <Member>
+    <Id>11999</Id>
+    <Name>Roger Goodman</Name>
+    <LongName>Representative Goodman</LongName>
+    <Agency>House</Agency>
+    <Acronym>GOOD</Acronym>
+    <Party>Democrat</Party>
+    <District>45</District>
+    <Phone>(360) 786-7878</Phone>
+    <Email>roger.goodman@leg.wa.gov</Email>
+    <FirstName>Roger</FirstName>
+    <LastName>Goodman</LastName>
+  </Member>
+  <Member>
+    <Id>31527</Id>
+    <Name>Tarra Simmons</Name>
+    <LongName>Representative Simmons</LongName>
+    <Agency>House</Agency>
+    <Acronym>SIMM</Acronym>
+    <Party>Democrat</Party>
+    <District>23</District>
+    <Phone>(360) 786-7934</Phone>
+    <Email>Tarra.Simmons@leg.wa.gov</Email>
+    <FirstName>Tarra</FirstName>
+    <LastName>Simmons</LastName>
+  </Member>
+  <Member>
+    <Id>29093</Id>
+    <Name>Jenny Graham</Name>
+    <LongName>Representative Graham</LongName>
+    <Agency>House</Agency>
+    <Acronym>GRAH</Acronym>
+    <Party>Republican</Party>
+    <District>6</District>
+    <Phone>(360) 786-7962</Phone>
+    <Email>jenny.graham@leg.wa.gov</Email>
+    <FirstName>Jenny</FirstName>
+    <LastName>Graham</LastName>
+  </Member>
+  <Member>
+    <Id>20752</Id>
+    <Name>Dan Griffey</Name>
+    <LongName>Representative Griffey</LongName>
+    <Agency>House</Agency>
+    <Acronym>GRIF</Acronym>
+    <Party>Republican</Party>
+    <District>35</District>
+    <Phone>(360) 786-7966</Phone>
+    <Email>dan.griffey@leg.wa.gov</Email>
+    <FirstName>Dan</FirstName>
+    <LastName>Griffey</LastName>
+  </Member>
+  <Member>
+    <Id>35408</Id>
+    <Name>Brian Burnett</Name>
+    <LongName>Representative Burnett</LongName>
+    <Agency>House</Agency>
+    <Acronym>BURN</Acronym>
+    <Party>Republican</Party>
+    <District>12</District>
+    <Phone>(360) 786-7954</Phone>
+    <Email>Brian.Burnett@leg.wa.gov</Email>
+    <FirstName>Brian</FirstName>
+    <LastName>Burnett</LastName>
+  </Member>
+  <Member>
+    <Id>29104</Id>
+    <Name>Lauren Davis</Name>
+    <LongName>Representative Davis</LongName>
+    <Agency>House</Agency>
+    <Acronym>DAVI</Acronym>
+    <Party>Democrat</Party>
+    <District>32</District>
+    <Phone>(360) 786-7910</Phone>
+    <Email>Lauren.Davis@leg.wa.gov</Email>
+    <FirstName>Lauren</FirstName>
+    <LastName>Davis</LastName>
+  </Member>
+  <Member>
+    <Id>34030</Id>
+    <Name>Darya Farivar</Name>
+    <LongName>Representative Farivar</LongName>
+    <Agency>House</Agency>
+    <Acronym>FARI</Acronym>
+    <Party>Democrat</Party>
+    <District>46</District>
+    <Phone>(360) 786-7818</Phone>
+    <Email>Darya.Farivar@leg.wa.gov</Email>
+    <FirstName>Darya</FirstName>
+    <LastName>Farivar</LastName>
+  </Member>
+  <Member>
+    <Id>31542</Id>
+    <Name>Mary Fosse</Name>
+    <LongName>Representative Fosse</LongName>
+    <Agency>House</Agency>
+    <Acronym>FOSS</Acronym>
+    <Party>Democrat</Party>
+    <District>38</District>
+    <Phone>(360) 786-7864</Phone>
+    <Email>Mary.Fosse@leg.wa.gov</Email>
+    <FirstName>Mary</FirstName>
+    <LastName>Fosse</LastName>
+  </Member>
+  <Member>
+    <Id>35464</Id>
+    <Name>Edwin Obras</Name>
+    <LongName>Representative Obras</LongName>
+    <Agency>House</Agency>
+    <Acronym>OBRA</Acronym>
+    <Party>Democrat</Party>
+    <District>33</District>
+    <Phone>(360) 786-7834</Phone>
+    <Email>Edwin.Obras@leg.wa.gov</Email>
+    <FirstName>Edwin</FirstName>
+    <LastName>Obras</LastName>
+  </Member>
+</ArrayOfMember>

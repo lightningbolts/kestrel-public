@@ -1,0 +1,114 @@
+{
+ "actions": [
+  {
+   "acted_on": "2026-01-07",
+   "actor": "chamber",
+   "chamber_id": "wa-upper",
+   "classification": [
+    "filing"
+   ],
+   "committee_source_key": null,
+   "description": "Prefiled for introduction."
+  },
+  {
+   "acted_on": "2026-01-12",
+   "actor": "chamber",
+   "chamber_id": "wa-upper",
+   "classification": [
+    "introduction",
+    "reading-1"
+   ],
+   "committee_source_key": null,
+   "description": "First Reading."
+  },
+  {
+   "acted_on": "2026-01-12",
+   "actor": "chamber",
+   "chamber_id": "wa-upper",
+   "classification": [],
+   "committee_source_key": null,
+   "description": "Held at the Desk."
+  },
+  {
+   "acted_on": "2026-03-12",
+   "actor": "chamber",
+   "chamber_id": "wa-upper",
+   "classification": [
+    "referral-committee"
+   ],
+   "committee_ref": "Rules",
+   "committee_source_key": null,
+   "description": "On motion, referred to Rules."
+  }
+ ],
+ "base_number": 8408,
+ "bill_type": "SCR",
+ "classification": [
+  "concurrent resolution"
+ ],
+ "committees": [],
+ "description": null,
+ "effective_on": null,
+ "hearings": [],
+ "identifier": "SCR 8408",
+ "introduced_on": "2026-01-12",
+ "jurisdiction_id": "ocd-jurisdiction/country:us/state:wa/government",
+ "origin_chamber_id": "wa-upper",
+ "other_source_keys": [],
+ "session_ended": false,
+ "session_identifier": "2025-2026",
+ "session_law_cite": null,
+ "short_title": "Bill status for 2026 session",
+ "simple_resolution": false,
+ "source": "wa-wslws",
+ "source_key": "2025-26/SCR 8408",
+ "sponsors": [
+  {
+   "added_on": null,
+   "chamber_id": "wa-upper",
+   "kind": "primary",
+   "name_raw": "Riccelli",
+   "ocd_person_id": null,
+   "ordinal": 0,
+   "person_id": null,
+   "removed_on": null,
+   "source_member_id": "15706"
+  },
+  {
+   "added_on": null,
+   "chamber_id": "wa-upper",
+   "kind": "cosponsor",
+   "name_raw": "Nobles",
+   "ocd_person_id": null,
+   "ordinal": 1,
+   "person_id": null,
+   "removed_on": null,
+   "source_member_id": "31536"
+  },
+  {
+   "added_on": null,
+   "chamber_id": "wa-upper",
+   "kind": "cosponsor",
+   "name_raw": "C. Wilson",
+   "ocd_person_id": null,
+   "ordinal": 2,
+   "person_id": null,
+   "removed_on": null,
+   "source_member_id": "29090"
+  }
+ ],
+ "subjects": [],
+ "title": "Specifying the status of bills, resolutions, and memorials.",
+ "unicameral": false,
+ "versions": [
+  {
+   "media_type": "application/pdf",
+   "note": "Senate Concurrent Resolution 8408",
+   "source_version_key": "8408",
+   "url": "http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/Senate Concurrent Resolutions/8408.pdf",
+   "version_date": "2026-01-07",
+   "version_label": "Original Bill"
+  }
+ ],
+ "votes": []
+}

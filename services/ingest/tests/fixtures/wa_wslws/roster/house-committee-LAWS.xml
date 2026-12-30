@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfMember xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://WSLWebServices.leg.wa.gov/">
+  <Member>
+    <Id>31531</Id>
+    <Name>Liz Berry</Name>
+    <LongName>Representative Berry</LongName>
+    <Agency>House</Agency>
+    <Acronym>BERR</Acronym>
+    <Party>Democrat</Party>
+    <District>36</District>
+    <Phone>(360) 786-7860</Phone>
+    <Email>Liz.Berry@leg.wa.gov</Email>
+    <FirstName>Liz</FirstName>
+    <LastName>Berry</LastName>
+  </Member>
+  <Member>
+    <Id>31542</Id>
+    <Name>Mary Fosse</Name>
+    <LongName>Representative Fosse</LongName>
+    <Agency>House</Agency>
+    <Acronym>FOSS</Acronym>
+    <Party>Democrat</Party>
+    <District>38</District>
+    <Phone>(360) 786-7864</Phone>
+    <Email>Mary.Fosse@leg.wa.gov</Email>
+    <FirstName>Mary</FirstName>
+    <LastName>Fosse</LastName>
+  </Member>
+  <Member>
+    <Id>35430</Id>
+    <Name>Shaun Scott</Name>
+    <LongName>Representative Scott</LongName>
+    <Agency>House</Agency>
+    <Acronym>SCOT</Acronym>
+    <Party>Democrat</Party>
+    <District>43</District>
+    <Phone>(360) 786-7920</Phone>
+    <Email>Shaun.Scott@leg.wa.gov</Email>
+    <FirstName>Shaun</FirstName>
+    <LastName>Scott</LastName>
+  </Member>
+  <Member>
+    <Id>34035</Id>
+    <Name>Suzanne Schmidt</Name>
+    <LongName>Representative Schmidt</LongName>
+    <Agency>House</Agency>
+    <Acronym>SCHM</Acronym>
+    <Party>Republican</Party>
+    <District>4</District>
+    <Phone>(360) 786-7820</Phone>
+    <Email>Suzanne.Schmidt@leg.wa.gov</Email>
+    <FirstName>Suzanne</FirstName>
+    <LastName>Schmidt</LastName>
+  </Member>
+  <Member>
+    <Id>29318</Id>
+    <Name>Alex Ybarra</Name>
+    <LongName>Representative Ybarra</LongName>
+    <Agency>House</Agency>
+    <Acronym>YBAR</Acronym>
+    <Party>Republican</Party>
+    <District>13</District>
+    <Phone>(360) 786-7808</Phone>
+    <Email>alex.ybarra@leg.wa.gov</Email>
+    <FirstName>Alex</FirstName>
+    <LastName>Ybarra</LastName>
+  </Member>
+  <Member>
+    <Id>31529</Id>
+    <Name>Dan Bronoske</Name>
+    <LongName>Representative Bronoske</LongName>
+    <Agency>House</Agency>
+    <Acronym>BRON</Acronym>
+    <Party>Democrat</Party>
+    <District>28</District>
+    <Phone>(360) 786-7958</Phone>
+    <Email>Dan.Bronoske@leg.wa.gov</Email>
+    <FirstName>Dan</FirstName>
+    <LastName>Bronoske</LastName>
+  </Member>
+  <Member>
+    <Id>31525</Id>
+    <Name>Joel McEntire</Name>
+    <LongName>Representative McEntire</LongName>
+    <Agency>House</Agency>
+    <Acronym>MCEN</Acronym>
+    <Party>Republican</Party>
+    <District>19</District>
+    <Phone>(360) 786-7870</Phone>
+    <Email>Joel.McEntire@leg.wa.gov</Email>
+    <FirstName>Joel</FirstName>
+    <LastName>McEntire</LastName>
+  </Member>
+  <Member>
+    <Id>35464</Id>
+    <Name>Edwin Obras</Name>
+    <LongName>Representative Obras</LongName>
+    <Agency>House</Agency>
+    <Acronym>OBRA</Acronym>
+    <Party>Democrat</Party>
+    <District>33</District>
+    <Phone>(360) 786-7834</Phone>
+    <Email>Edwin.Obras@leg.wa.gov</Email>
+    <FirstName>Edwin</FirstName>
+    <LastName>Obras</LastName>
+  </Member>
+  <Member>
+    <Id>18546</Id>
+    <Name>Lillian Ortiz-Self</Name>
+    <LongName>Representative Ortiz-Self</LongName>
+    <Agency>House</Agency>
+    <Acronym>ORTI</Acronym>
+    <Party>Democrat</Party>
+    <District>21</District>
+    <Phone>(360) 786-7972</Phone>
+    <Email>lillian.ortiz-self@leg.wa.gov</Email>
+    <FirstName>Lillian</FirstName>
+    <LastName>Ortiz-Self</LastName>
+  </Member>
+</ArrayOfMember>

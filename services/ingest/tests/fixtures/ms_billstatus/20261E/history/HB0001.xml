@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<?xml-stylesheet type="text/xsl" href="../../dtds_xslts/history.xslt"?>
+ 
+<!DOCTYPE HISTORY SYSTEM "../../dtds_xslts/history.dtd">
+ 
+<HISTORY>
+	<YEAR>2026</YEAR>
+	<SESSION>First Extraordinary Session</SESSION>
+	<SHORTTITLE>Appropriation; Department of Human Services to establish and implement youth diversion program.</SHORTTITLE>
+	<LONGTITLE>AN ACT TO AMEND SECTION 22 OF CHAPTER 60, LAWS OF 2026, TO REVISE THE PURPOSE OF CERTAIN FUNDS APPROPRIATED TO THE DEPARTMENT OF HUMAN SERVICES FOR A YOUTH DIVERSION PROGRAM FOR FISCAL YEAR 2027; AND FOR RELATED PURPOSES.</LONGTITLE>
+	<DATETIMELASTCHG>07/17/2026 at 15:54</DATETIMELASTCHG>
+ 
+	<MEASURE>
+		<MSR_HS>H</MSR_HS>
+		<MSR_TYPE>B</MSR_TYPE>
+		<MSR_NUM>   1</MSR_NUM>
+		<FORMAT_MSRID>House Bill    1</FORMAT_MSRID>
+		<SHORT_MSRID>HB 1</SHORT_MSRID>
+		<OWNER>H</OWNER>
+	</MEASURE>
+ 
+	<BACKGROUND>
+		<DISPOSITION>Law</DISPOSITION>
+		<DEADLINE>Appropriation</DEADLINE>
+		<REVENUE>No</REVENUE>
+		<VOTETYPE>Majority</VOTETYPE>
+		<EFFECTIVEDATE>Passage</EFFECTIVEDATE>
+	</BACKGROUND>
+	<COMMITTEES>
+		<HOUSE>
+			<H_NAME>Appropriations A</H_NAME>
+			<H_INCMTE>F</H_INCMTE>
+			<H_LINK>../../House_cmtes/AP.xml</H_LINK>
+		</HOUSE>
+		<SENATE>
+			<S_NAME>Appropriations</S_NAME>
+			<S_INCMTE>F</S_INCMTE>
+			<S_LINK>../../Senate_cmtes/AP.xml</S_LINK>
+		</SENATE>
+	</COMMITTEES>
+	<AUTHORS>
+		<PRINCIPAL>
+			<P_NAME>Horan</P_NAME>
+			<P_LINK>../../House_authors/Horan.xml</P_LINK>
+		</PRINCIPAL>
+	</AUTHORS>
+	<ACTION>
+		<ACT_NUMBER> 1</ACT_NUMBER>
+		<ACT_DESC>07/16 (H) Referred To Appropriations A</ACT_DESC>
+	</ACTION>
+	<ACTION>
+		<ACT_NUMBER> 2</ACT_NUMBER>
+		<ACT_DESC>07/16 (H) Title Suff Do Pass</ACT_DESC>
+	</ACTION>
+	<ACTION>
+		<ACT_NUMBER> 3</ACT_NUMBER>
+		<ACT_DESC>07/16 (H) Passed</ACT_DESC>
+	</ACTION>
+	<ACTION>
+		<ACT_NUMBER> 4</ACT_NUMBER>
+		<ACT_DESC>07/16 (H) Motion to Reconsider Entered (Massengill, Read, Cockerham)</ACT_DESC>
+	</ACTION>
+	<ACTION>
+		<ACT_NUMBER> 5</ACT_NUMBER>
+		<ACT_DESC>07/16 (H) Motion to Reconsider W/Drawn</ACT_DESC>
+	</ACTION>
+	<ACTION>
+		<ACT_NUMBER> 6</ACT_NUMBER>
+		<ACT_DESC>07/16 (H) Immediate Release</ACT_DESC>
+	</ACTION>
+	<ACTION>
+		<ACT_NUMBER> 7</ACT_NUMBER>
+		<ACT_DESC>07/16 (H) Transmitted To Senate</ACT_DESC>
+	</ACTION>
+	<ACTION>
+		<ACT_NUMBER> 8</ACT_NUMBER>
+		<ACT_DESC>07/16 (S) Referred To Appropriations</ACT_DESC>
+	</ACTION>
+	<ACTION>
+		<ACT_NUMBER> 9</ACT_NUMBER>
+		<ACT_DESC>07/16 (S) Title Suff Do Pass</ACT_DESC>
+	</ACTION>
+	<ACTION>
+		<ACT_NUMBER>10</ACT_NUMBER>
+		<ACT_DESC>07/16 (S) Passed</ACT_DESC>
+		<ACT_VOTE>../../../../20261E/pdf/votes/senate/0020002.pdf</ACT_VOTE>
+	</ACTION>
+	<ACTION>
+		<ACT_NUMBER>11</ACT_NUMBER>
+		<ACT_DESC>07/16 (S) Immediate Release</ACT_DESC>
+	</ACTION>
+	<ACTION>
+		<ACT_NUMBER>12</ACT_NUMBER>
+		<ACT_DESC>07/16 (S) Returned For Enrolling</ACT_DESC>
+	</ACTION>
+	<ACTION>
+		<ACT_NUMBER>13</ACT_NUMBER>
+		<ACT_DESC>07/17 (H) Enrolled Bill Signed</ACT_DESC>
+	</ACTION>
+	<ACTION>
+		<ACT_NUMBER>14</ACT_NUMBER>
+		<ACT_DESC>07/17 (S) Enrolled Bill Signed</ACT_DESC>
+	</ACTION>
+	<ACTION>
+		<ACT_NUMBER>15</ACT_NUMBER>
+		<ACT_DESC>07/17 Approved by Governor</ACT_DESC>
+	</ACTION>
+	<DOCUMENTS>
+		<CURRENT>
+			<CURRENT_PDF>../../../../documents/20261E/pdf/HB/0001-0099/HB0001SG.pdf</CURRENT_PDF>
+			<CURRENT_PDF_DT>../../../../documents/20261E/dt/HB/0001-0099/HB0001SG.pdf</CURRENT_PDF_DT>
+			<CURRENT_OTHER>../../../../documents/20261E/html/HB/0001-0099/HB0001SG.htm</CURRENT_OTHER>
+		</CURRENT>
+		<INTRO>
+			<INTRO_PDF>../../../../documents/20261E/pdf/HB/0001-0099/HB0001IN.pdf</INTRO_PDF>
+			<INTRO_PDF_DT>../../../../documents/20261E/dt/HB/0001-0099/HB0001IN.pdf</INTRO_PDF_DT>
+			<INTRO_OTHER>../../../../documents/20261E/html/HB/0001-0099/HB0001IN.htm</INTRO_OTHER>
+		</INTRO>
+		<PASSED>
+			<PASSED_PDF>../../../../documents/20261E/pdf/HB/0001-0099/HB0001PS.pdf</PASSED_PDF>
+			<PASSED_PDF_DT>../../../../documents/20261E/dt/HB/0001-0099/HB0001PS.pdf</PASSED_PDF_DT>
+			<PASSED_OTHER>../../../../documents/20261E/html/HB/0001-0099/HB0001PS.htm</PASSED_OTHER>
+		</PASSED>
+		<ASG>
+			<ASG_PDF>../../../../documents/20261E/pdf/HB/0001-0099/HB0001SG.pdf</ASG_PDF>
+			<ASG_PDF_DT>../../../../documents/20261E/dt/HB/0001-0099/HB0001SG.pdf</ASG_PDF_DT>
+			<ASG_OTHER>../../../../documents/20261E/html/HB/0001-0099/HB0001SG.htm</ASG_OTHER>
+		</ASG>
+		<FISCALNOTE>
+			<FISCALNOTEFLAG>N</FISCALNOTEFLAG>
+			<FISCALNOTEPATH>../../../../documents/20261E/pdf/fiscalnotes/HB0001.pdf</FISCALNOTEPATH>
+		</FISCALNOTE>
+	</DOCUMENTS>
+</HISTORY>

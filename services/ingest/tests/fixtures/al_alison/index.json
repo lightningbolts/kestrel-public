@@ -1,0 +1,342 @@
+{
+  "08111e4002ea": {
+    "bytes": 2,
+    "fetched_at": "2026-12-03T22:19:35+00:00",
+    "file": "GET-08111e4002ea.json.gz",
+    "operation": "GET",
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "variables": {
+      "path": "agendas"
+    }
+  },
+  "0d17aa4364cc": {
+    "bytes": 1331,
+    "fetched_at": "2026-12-03T07:10:56+00:00",
+    "file": "alHistories-0d17aa4364cc.json.gz",
+    "operation": "alHistories",
+    "sha256": "190ecd0eb2c097c54b299d5b4280c1df9f1d9fba0279e8c8ed5bb33c0587fcde",
+    "variables": {
+      "limit": 3,
+      "offset": 6,
+      "session": "2026SS1",
+      "since": "1900-01-01"
+    }
+  },
+  "11a41d37a0b6": {
+    "bytes": 58952,
+    "fetched_at": "2026-12-03T07:11:10+00:00",
+    "file": "alBills-11a41d37a0b6.json.gz",
+    "operation": "alBills",
+    "sha256": "24089b1e51299d17a48bf883f630cfc3fb09989cb7e84bea53893de00949ac23",
+    "variables": {
+      "bills": [
+        "HB1",
+        "HJR1",
+        "HR2",
+        "HR3",
+        "SB1",
+        "SB2",
+        "SB3",
+        "SJR2",
+        "SR1"
+      ],
+      "session": "2026SS1"
+    }
+  },
+  "1b5d037a240c": {
+    "bytes": 575,
+    "fetched_at": "2026-12-03T22:19:34+00:00",
+    "file": "GET-1b5d037a240c.json.gz",
+    "operation": "GET",
+    "sha256": "96d6c0a2cda3fc07261e1e562a10c56c64245ca45a8a20f3f2809330ac02ca28",
+    "variables": {
+      "path": "meetings"
+    }
+  },
+  "22f2927fa91e": {
+    "bytes": 7472,
+    "fetched_at": "2026-12-03T22:19:40+00:00",
+    "file": "alChanges-22f2927fa91e.json.gz",
+    "operation": "alChanges",
+    "sha256": "4cd40b1f0b3bdf643ada077fe4ca5a2dcbade870fb9a32224bc7ec47cc44675b",
+    "variables": {
+      "afterId": "0",
+      "limit": 3,
+      "session": "2026SS1",
+      "since": "1900-01-01"
+    }
+  },
+  "2a9321773c94": {
+    "bytes": 4629,
+    "fetched_at": "2026-12-03T07:10:28+00:00",
+    "file": "alHistories-2a9321773c94.json.gz",
+    "operation": "alHistories",
+    "sha256": "7b04fe5484f38204e1542e4a2c02885333ac3db61e0f610a944b03fde079297f",
+    "variables": {
+      "limit": 3,
+      "offset": 3,
+      "session": "2026SS1",
+      "since": "1900-01-01"
+    }
+  },
+  "41135bd4f714": {
+    "bytes": 3633,
+    "fetched_at": "2026-12-03T22:19:31+00:00",
+    "file": "GET-41135bd4f714.json.gz",
+    "operation": "GET",
+    "sha256": "c6102194f49f4f050c5f47b96f5d40d044f79c0f022cec7e9ec49f3feb039337",
+    "variables": {
+      "path": "instruments/2026RS/SB361"
+    }
+  },
+  "41bec9a9eed3": {
+    "bytes": 0,
+    "fetched_at": "2026-12-03T22:19:33+00:00",
+    "file": "GET-41bec9a9eed3.json.gz",
+    "operation": "GET",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "status": 204,
+    "variables": {
+      "path": "instruments/2026RS/HJR1"
+    }
+  },
+  "497b6008e426": {
+    "bytes": 3488,
+    "fetched_at": "2026-12-03T22:19:38+00:00",
+    "file": "alBillParts-497b6008e426.json.gz",
+    "operation": "alBillParts",
+    "sha256": "2862867c3cf850f587cb776d53cabb4d09de893f739007deccec161847b6f3b3",
+    "variables": {
+      "bills": [
+        "SCF13"
+      ],
+      "session": "2026RS"
+    }
+  },
+  "4f65f549d5e0": {
+    "bytes": 3841,
+    "fetched_at": "2026-12-03T07:10:55+00:00",
+    "file": "alBills-4f65f549d5e0.json.gz",
+    "operation": "alBills",
+    "sha256": "7b68b55db297f75cd720a452fe8f86163b8aab1718959a6af0968aa7f9a2369d",
+    "variables": {
+      "bills": [
+        "SCF13"
+      ],
+      "session": "2026RS"
+    }
+  },
+  "5231b2df933c": {
+    "bytes": 1252,
+    "fetched_at": "2026-12-03T07:10:29+00:00",
+    "file": "alUpcoming-5231b2df933c.json.gz",
+    "operation": "alUpcoming",
+    "sha256": "1b1f24b031b5e7aa0e667383d0c35002fa3f024c571560bf76c3e81c0e29b140",
+    "variables": {
+      "from": "2026-05-04",
+      "limit": 1000,
+      "offset": 0
+    }
+  },
+  "571542999b9e": {
+    "bytes": 5827,
+    "fetched_at": "2026-12-03T22:19:39+00:00",
+    "file": "alChanges-571542999b9e.json.gz",
+    "operation": "alChanges",
+    "sha256": "8d697a804d4afa965a82a4bcef3903f7856a666e99581c81ec88b8d394baded7",
+    "variables": {
+      "afterId": "34395402",
+      "limit": 1000,
+      "session": "2026SS1",
+      "since": "2026-05-11"
+    }
+  },
+  "6672214830ad": {
+    "bytes": 14015,
+    "fetched_at": "2026-12-03T22:19:28+00:00",
+    "file": "GET-6672214830ad.json.gz",
+    "operation": "GET",
+    "sha256": "6d6f880e8f432d5d0729d0275a5fd74321120b33d159f8f7db932e0766e10959",
+    "variables": {
+      "path": "instruments/2026SS1"
+    }
+  },
+  "856f5898e304": {
+    "bytes": 22032,
+    "cut": {
+      "kept": [
+        "HB1",
+        "HB100",
+        "HB101",
+        "HB104",
+        "HB110",
+        "HB112",
+        "HJR100",
+        "HJR102",
+        "HR1",
+        "SB361",
+        "SCF13"
+      ],
+      "of_bytes": 2956958,
+      "of_rows": 1638,
+      "of_sha256": "138bf2ce6106f523ccccc651bb8590516d4cb3c9e859ea787ff961a9e0814518"
+    },
+    "fetched_at": "2026-12-03T22:19:43+00:00",
+    "file": "GET-856f5898e304.json.gz",
+    "operation": "GET",
+    "sha256": "64b8476eeede5e0664886fe640f3dd6bb9bc6e416e42a39ad13090c66d32cc46",
+    "variables": {
+      "path": "instruments/2026RS"
+    }
+  },
+  "9b8fbe132cd0": {
+    "bytes": 162,
+    "fetched_at": "2026-12-03T07:10:57+00:00",
+    "file": "alNewBills-9b8fbe132cd0.json.gz",
+    "operation": "alNewBills",
+    "sha256": "84302071fddb3b48216647b6389d0ae4144320398390a973e7f25bbd84b14d9d",
+    "variables": {
+      "afterId": "0",
+      "limit": 3,
+      "offset": 3,
+      "session": "2026SS1"
+    }
+  },
+  "aed11f432ea7": {
+    "bytes": 1998,
+    "fetched_at": "2026-12-03T22:19:29+00:00",
+    "file": "GET-aed11f432ea7.json.gz",
+    "operation": "GET",
+    "sha256": "7cfa749a3bd53d4a2ccae00030043428bcf473a9f10eca6eb1697d82587164f1",
+    "variables": {
+      "path": "instruments/2026RS/HB1"
+    }
+  },
+  "b9649829880e": {
+    "bytes": 55039,
+    "fetched_at": "2026-12-03T22:19:36+00:00",
+    "file": "alBillParts-b9649829880e.json.gz",
+    "operation": "alBillParts",
+    "sha256": "68cb5e8823c943ad96678cfd581e2d1f43dd789a062d30dac8a731b1e7fc5fcc",
+    "variables": {
+      "bills": [
+        "HB1",
+        "HJR1",
+        "HR2",
+        "HR3",
+        "SB1",
+        "SB2",
+        "SB3",
+        "SJR2",
+        "SR1"
+      ],
+      "session": "2026SS1"
+    }
+  },
+  "b9b06a361d88": {
+    "bytes": 21736,
+    "fetched_at": "2026-12-03T22:19:27+00:00",
+    "file": "GET-b9b06a361d88.json.gz",
+    "operation": "GET",
+    "sha256": "975e13111bfc50a764f6f9a75db52897d44f7531a9fc1c4cf9967d8f6dab889b",
+    "variables": {
+      "path": "sessions"
+    }
+  },
+  "bb7fc59a39fb": {
+    "bytes": 1451,
+    "fetched_at": "2026-12-03T22:19:30+00:00",
+    "file": "GET-bb7fc59a39fb.json.gz",
+    "operation": "GET",
+    "sha256": "16a46bc2e613903be0dfa014f2d00930c2c0a7f488d59b0f1aa1ac521f11729d",
+    "variables": {
+      "path": "instruments/2026RS/HR1"
+    }
+  },
+  "c21f4a2a0029": {
+    "bytes": 1047309,
+    "fetched_at": "2026-12-03T07:10:44+00:00",
+    "file": "alHistories-c21f4a2a0029.json.gz",
+    "operation": "alHistories",
+    "sha256": "cf18dbb63dbcb65e879cd834b8d289cd1dab06e277896d54f5632ac2c0878e6e",
+    "variables": {
+      "limit": 1000,
+      "offset": 1000,
+      "session": "2026RS",
+      "since": "1900-01-01"
+    }
+  },
+  "d9c97e55ac97": {
+    "bytes": 11050,
+    "fetched_at": "2026-12-03T07:11:08+00:00",
+    "file": "alSessions-d9c97e55ac97.json.gz",
+    "operation": "alSessions",
+    "sha256": "ddc7cdf4cdc8ced98c703da477d0b5644c545f9b9eaf3840cd1d1005b027a0d0",
+    "variables": {}
+  },
+  "d9e9a77ef7d1": {
+    "bytes": 1517,
+    "fetched_at": "2026-12-03T22:19:32+00:00",
+    "file": "GET-d9e9a77ef7d1.json.gz",
+    "operation": "GET",
+    "sha256": "066aa063ca699b7bc9b09792feab583923f231a7f923057ddf139e10977fccb9",
+    "variables": {
+      "path": "instruments/2026RS/SCF13"
+    }
+  },
+  "da2053355dc8": {
+    "bytes": 148525,
+    "fetched_at": "2026-12-03T22:19:37+00:00",
+    "file": "alBillParts-da2053355dc8.json.gz",
+    "operation": "alBillParts",
+    "sha256": "6b9c90cea08122205aa039e2ce5d253bc88bebec6cfa9000d2f2e4bb43a44fbc",
+    "variables": {
+      "bills": [
+        "HB1",
+        "HJR1",
+        "HR1",
+        "SB361"
+      ],
+      "session": "2026RS"
+    }
+  },
+  "e4d92d81d2c4": {
+    "bytes": 905,
+    "fetched_at": "2026-12-03T07:10:30+00:00",
+    "file": "alAgenda-e4d92d81d2c4.json.gz",
+    "operation": "alAgenda",
+    "sha256": "f7fdb36cab584965457f6f61d1eefccf57b8449ffe72a999ea5c9d83eb99569c",
+    "variables": {
+      "limit": 1000,
+      "meetings": [
+        "2416",
+        "2417",
+        "2418",
+        "2419",
+        "2420",
+        "2868",
+        "2869",
+        "2870",
+        "2873",
+        "2874"
+      ],
+      "offset": 0
+    }
+  },
+  "f8f2d69ab67f": {
+    "bytes": 150089,
+    "fetched_at": "2026-12-03T07:10:54+00:00",
+    "file": "alBills-f8f2d69ab67f.json.gz",
+    "operation": "alBills",
+    "sha256": "78d092e864fdcefca57ac5c37856dcf75917f03d2011ff478ca4fae4f2dc7438",
+    "variables": {
+      "bills": [
+        "HB1",
+        "HJR1",
+        "HR1",
+        "SB361"
+      ],
+      "session": "2026RS"
+    }
+  }
+}

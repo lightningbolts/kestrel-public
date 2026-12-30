@@ -1,0 +1,25 @@
+{
+  "name": "@kestrel/schema",
+  "private": true,
+  "license": "UNLICENSED",
+  "type": "module",
+  "scripts": {
+    "migrate": "drizzle-kit migrate",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "24.19.2",
+    "drizzle-kit": "0.31.11",
+    "pg": "8.23.1",
+    "typescript": "5.9.3"
+  },
+  "exports": {
+    "./ai": "./src/ai.ts",
+    "./app": "./src/app.ts",
+    "./core": "./src/core.ts",
+    "./positions": "./src/positions.ts"
+  },
+  "dependencies": {
+    "drizzle-orm": "0.45.4"
+  }
+}

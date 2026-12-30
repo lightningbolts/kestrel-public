@@ -1,0 +1,293 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfLegislativeStatus xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://WSLWebServices.leg.wa.gov/">
+  <LegislativeStatus>
+    <BillId>EHB 2156</BillId>
+    <HistoryLine>Prefiled for introduction.</HistoryLine>
+    <ActionDate>2025-12-16T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 242 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>EHB 2156</BillId>
+    <HistoryLine>First reading, referred to Community Safety (Not Officially read and referred until adoption of Introduction report).</HistoryLine>
+    <ActionDate>2026-01-12T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 242 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>EHB 2156</BillId>
+    <HistoryLine>First reading, referred to Community Safety.</HistoryLine>
+    <ActionDate>2026-01-12T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 242 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>EHB 2156</BillId>
+    <HistoryLine>CS - Executive action taken by committee.</HistoryLine>
+    <ActionDate>2026-01-22T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 242 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>EHB 2156</BillId>
+    <HistoryLine>CS - Majority; do pass.</HistoryLine>
+    <ActionDate>2026-01-22T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 242 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>EHB 2156</BillId>
+    <HistoryLine>Minority; do not pass.</HistoryLine>
+    <ActionDate>2026-01-22T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 242 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>EHB 2156</BillId>
+    <HistoryLine>Referred to Rules 2 Review.</HistoryLine>
+    <ActionDate>2026-01-23T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 242 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>EHB 2156</BillId>
+    <HistoryLine>Rules Committee relieved of further consideration.  Placed on second reading.</HistoryLine>
+    <ActionDate>2026-02-10T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 242 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>EHB 2156</BillId>
+    <HistoryLine>Floor amendment(s) adopted.</HistoryLine>
+    <ActionDate>2026-02-16T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 242 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>EHB 2156</BillId>
+    <HistoryLine>Rules suspended.  Placed on Third Reading.</HistoryLine>
+    <ActionDate>2026-02-16T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 242 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>EHB 2156</BillId>
+    <HistoryLine>Third reading, passed; yeas, 54; nays, 43; absent, 0; excused, 1.</HistoryLine>
+    <ActionDate>2026-02-16T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 242 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>EHB 2156</BillId>
+    <HistoryLine>First reading, referred to Law &amp; Justice.</HistoryLine>
+    <ActionDate>2026-02-18T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 242 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>EHB 2156</BillId>
+    <HistoryLine>LAW - Majority; do pass with amendment(s).</HistoryLine>
+    <ActionDate>2026-02-24T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 242 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>EHB 2156</BillId>
+    <HistoryLine>Minority; do not pass.</HistoryLine>
+    <ActionDate>2026-02-24T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 242 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>EHB 2156</BillId>
+    <HistoryLine>Passed to Rules Committee for second reading.</HistoryLine>
+    <ActionDate>2026-02-25T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 242 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>EHB 2156</BillId>
+    <HistoryLine>Placed on second reading by Rules Committee.</HistoryLine>
+    <ActionDate>2026-03-03T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 242 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>EHB 2156</BillId>
+    <HistoryLine>Committee amendment(s) adopted with no other amendments.</HistoryLine>
+    <ActionDate>2026-03-05T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 242 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>EHB 2156</BillId>
+    <HistoryLine>Rules suspended.  Placed on Third Reading.</HistoryLine>
+    <ActionDate>2026-03-05T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 242 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>EHB 2156</BillId>
+    <HistoryLine>Third reading, passed; yeas, 29; nays, 19; absent, 0; excused, 1.</HistoryLine>
+    <ActionDate>2026-03-05T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 242 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>EHB 2156</BillId>
+    <HistoryLine>House concurred in Senate amendments.</HistoryLine>
+    <ActionDate>2026-03-11T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 242 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>EHB 2156</BillId>
+    <HistoryLine>Passed final passage; yeas, 54; nays, 33; absent, 8; excused, 3.</HistoryLine>
+    <ActionDate>2026-03-11T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 242 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>EHB 2156</BillId>
+    <HistoryLine>Vote on final passage will be reconsidered.</HistoryLine>
+    <ActionDate>2026-03-11T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 242 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>EHB 2156</BillId>
+    <HistoryLine>Passed final passage; yeas, 54; nays, 41; absent, 0; excused, 3.</HistoryLine>
+    <ActionDate>2026-03-11T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 242 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>EHB 2156</BillId>
+    <HistoryLine>Speaker signed.</HistoryLine>
+    <ActionDate>2026-03-11T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 242 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>EHB 2156</BillId>
+    <HistoryLine>President signed.</HistoryLine>
+    <ActionDate>2026-03-11T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 242 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>EHB 2156</BillId>
+    <HistoryLine>Delivered to Governor.</HistoryLine>
+    <ActionDate>2026-03-12T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 242 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>EHB 2156</BillId>
+    <HistoryLine>Governor signed.</HistoryLine>
+    <ActionDate>2026-03-30T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 242 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>EHB 2156</BillId>
+    <HistoryLine>Chapter 242, 2026 Laws.</HistoryLine>
+    <ActionDate>2026-03-30T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 242 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>EHB 2156</BillId>
+    <HistoryLine>Effective date 6/11/2026.</HistoryLine>
+    <ActionDate>2026-03-30T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 242 L 26     </Status>
+  </LegislativeStatus>
+</ArrayOfLegislativeStatus>

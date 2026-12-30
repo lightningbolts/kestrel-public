@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfMember xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://WSLWebServices.leg.wa.gov/">
+  <Member>
+    <Id>27975</Id>
+    <Name>Javier Valdez</Name>
+    <LongName>Senator Valdez</LongName>
+    <Agency>Senate</Agency>
+    <Acronym>VALD</Acronym>
+    <Party>Democrat</Party>
+    <District>46</District>
+    <Phone>(360) 786-7690</Phone>
+    <Email>javier.valdez@leg.wa.gov</Email>
+    <FirstName>Javier</FirstName>
+    <LastName>Valdez</LastName>
+  </Member>
+  <Member>
+    <Id>12073</Id>
+    <Name>Claudia Kauffman</Name>
+    <LongName>Senator Kauffman</LongName>
+    <Agency>Senate</Agency>
+    <Acronym>KAUF</Acronym>
+    <Party>Democrat</Party>
+    <District>47</District>
+    <Phone>(360) 786-7692</Phone>
+    <Email>claudia.kauffman@leg.wa.gov</Email>
+    <FirstName>Claudia</FirstName>
+    <LastName>Kauffman</LastName>
+  </Member>
+  <Member>
+    <Id>31537</Id>
+    <Name>Jeff Wilson</Name>
+    <LongName>Senator Wilson</LongName>
+    <Agency>Senate</Agency>
+    <Acronym>WILJ</Acronym>
+    <Party>Republican</Party>
+    <District>19</District>
+    <Phone>(360) 786-7636</Phone>
+    <Email>Jeff.Wilson@leg.wa.gov</Email>
+    <FirstName>Jeff</FirstName>
+    <LastName>Wilson</LastName>
+  </Member>
+  <Member>
+    <Id>3474</Id>
+    <Name>Phil Fortunato</Name>
+    <LongName>Senator Fortunato</LongName>
+    <Agency>Senate</Agency>
+    <Acronym>FORT</Acronym>
+    <Party>Republican</Party>
+    <District>31</District>
+    <Phone>(360) 786-7660</Phone>
+    <Email>phil.fortunato@leg.wa.gov</Email>
+    <FirstName>Phil</FirstName>
+    <LastName>Fortunato</LastName>
+  </Member>
+  <Member>
+    <Id>10030</Id>
+    <Name>Bob Hasegawa</Name>
+    <LongName>Senator Hasegawa</LongName>
+    <Agency>Senate</Agency>
+    <Acronym>HASE</Acronym>
+    <Party>Democrat</Party>
+    <District>11</District>
+    <Phone>(360) 786-7616</Phone>
+    <Email>bob.hasegawa@leg.wa.gov</Email>
+    <FirstName>Bob</FirstName>
+    <LastName>Hasegawa</LastName>
+  </Member>
+  <Member>
+    <Id>2584</Id>
+    <Name>Jim McCune</Name>
+    <LongName>Senator McCune</LongName>
+    <Agency>Senate</Agency>
+    <Acronym>MCCU</Acronym>
+    <Party>Republican</Party>
+    <District>2</District>
+    <Phone>(360) 786-7602</Phone>
+    <Email>jim.mccune@leg.wa.gov</Email>
+    <FirstName>Jim</FirstName>
+    <LastName>McCune</LastName>
+  </Member>
+  <Member>
+    <Id>15706</Id>
+    <Name>Marcus Riccelli</Name>
+    <LongName>Senator Riccelli</LongName>
+    <Agency>Senate</Agency>
+    <Acronym>RICC</Acronym>
+    <Party>Democrat</Party>
+    <District>3</District>
+    <Phone>(360) 786-7604</Phone>
+    <Email>marcus.riccelli@leg.wa.gov</Email>
+    <FirstName>Marcus</FirstName>
+    <LastName>Riccelli</LastName>
+  </Member>
+</ArrayOfMember>

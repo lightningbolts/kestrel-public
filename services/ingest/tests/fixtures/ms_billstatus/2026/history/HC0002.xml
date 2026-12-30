@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<?xml-stylesheet type="text/xsl" href="../../dtds_xslts/history.xslt"?>
+ 
+<!DOCTYPE HISTORY SYSTEM "../../dtds_xslts/history.dtd">
+ 
+<HISTORY>
+	<YEAR>2026</YEAR>
+	<SESSION>Regular Session</SESSION>
+	<SHORTTITLE>Warren Central High School Vikings Swim Teams; commend upon capturing 2025 Class II State Championship.</SHORTTITLE>
+	<LONGTITLE>A CONCURRENT RESOLUTION COMMENDING AND CONGRATULATING THE WARREN CENTRAL HIGH SCHOOL BOYS AND GIRLS SWIMMING TEAMS AND COACH TERRY WONG UPON WINNING THE 2025 MISSISSIPPI HIGH SCHOOL ACTIVITIES ASSOCIATION CLASS II STATE CHAMPIONSHIPS.</LONGTITLE>
+	<DATETIMELASTCHG>06/05/26 at 09:27</DATETIMELASTCHG>
+ 
+	<MEASURE>
+		<MSR_HS>H</MSR_HS>
+		<MSR_TYPE>C</MSR_TYPE>
+		<MSR_NUM>   2</MSR_NUM>
+		<FORMAT_MSRID>House Concurrent Resolution    2</FORMAT_MSRID>
+		<SHORT_MSRID>HC 2</SHORT_MSRID>
+		<OWNER>H</OWNER>
+	</MEASURE>
+ 
+	<BACKGROUND>
+		<DISPOSITION>Adopted</DISPOSITION>
+		<DEADLINE>None</DEADLINE>
+		<REVENUE>No</REVENUE>
+		<VOTETYPE>Majority</VOTETYPE>
+		<EFFECTIVEDATE>No Effective Date</EFFECTIVEDATE>
+		<CHAPNUM>2001</CHAPNUM>
+	</BACKGROUND>
+	<COMMITTEES>
+		<HOUSE>
+			<H_NAME>Rules</H_NAME>
+			<H_INCMTE>F</H_INCMTE>
+			<H_LINK>../../House_cmtes/RU.xml</H_LINK>
+		</HOUSE>
+		<SENATE>
+			<S_NAME>Rules</S_NAME>
+			<S_INCMTE>F</S_INCMTE>
+			<S_LINK>../../Senate_cmtes/RU.xml</S_LINK>
+		</SENATE>
+	</COMMITTEES>
+	<AUTHORS>
+		<PRINCIPAL>
+			<P_NAME>Ford (54th)</P_NAME>
+			<P_LINK>../../House_authors/Ford_(54th).xml</P_LINK>
+		</PRINCIPAL>
+		<ADDITIONAL>
+			<CO_NAME>Denton</CO_NAME>
+			<CO_LINK>../../House_authors/Denton.xml</CO_LINK>
+	</ADDITIONAL>
+	</AUTHORS>
+	<ACTION>
+		<ACT_NUMBER> 1</ACT_NUMBER>
+		<ACT_DESC>01/07 (H) Referred To Rules</ACT_DESC>
+	</ACTION>
+	<ACTION>
+		<ACT_NUMBER> 2</ACT_NUMBER>
+		<ACT_DESC>01/07 (H) Title Suff Do Be Adopted</ACT_DESC>
+	</ACTION>
+	<ACTION>
+		<ACT_NUMBER> 3</ACT_NUMBER>
+		<ACT_DESC>01/08 (H) Adopted</ACT_DESC>
+		<ACT_VOTE>../../../../2026/pdf/votes/house/0030002.pdf</ACT_VOTE>
+	</ACTION>
+	<ACTION>
+		<ACT_NUMBER> 4</ACT_NUMBER>
+		<ACT_DESC>01/09 (H) Transmitted To Senate</ACT_DESC>
+	</ACTION>
+	<ACTION>
+		<ACT_NUMBER> 5</ACT_NUMBER>
+		<ACT_DESC>01/12 (S) Referred To Rules</ACT_DESC>
+	</ACTION>
+	<ACTION>
+		<ACT_NUMBER> 6</ACT_NUMBER>
+		<ACT_DESC>01/19 (S) Title Suff Do Be Adopted</ACT_DESC>
+	</ACTION>
+	<ACTION>
+		<ACT_NUMBER> 7</ACT_NUMBER>
+		<ACT_DESC>01/20 (S) Adopted</ACT_DESC>
+		<ACT_VOTE>../../../../2026/pdf/votes/senate/0150003.pdf</ACT_VOTE>
+	</ACTION>
+	<ACTION>
+		<ACT_NUMBER> 8</ACT_NUMBER>
+		<ACT_DESC>01/21 (S) Returned For Enrolling</ACT_DESC>
+	</ACTION>
+	<ACTION>
+		<ACT_NUMBER> 9</ACT_NUMBER>
+		<ACT_DESC>01/22 (H) Enrolled Bill Signed</ACT_DESC>
+	</ACTION>
+	<ACTION>
+		<ACT_NUMBER>10</ACT_NUMBER>
+		<ACT_DESC>01/27 (S) Enrolled Bill Signed</ACT_DESC>
+	</ACTION>
+	<DOCUMENTS>
+		<CURRENT>
+			<CURRENT_PDF>../../../../documents/2026/pdf/HC/HC0002SG.pdf</CURRENT_PDF>
+			<CURRENT_OTHER>../../../../documents/2026/html/HC/HC0002SG.htm</CURRENT_OTHER>
+		</CURRENT>
+		<INTRO>
+			<INTRO_PDF>../../../../documents/2026/pdf/HC/HC0002IN.pdf</INTRO_PDF>
+			<INTRO_OTHER>../../../../documents/2026/html/HC/HC0002IN.htm</INTRO_OTHER>
+		</INTRO>
+		<PASSED>
+			<PASSED_PDF>../../../../documents/2026/pdf/HC/HC0002PS.pdf</PASSED_PDF>
+			<PASSED_OTHER>../../../../documents/2026/html/HC/HC0002PS.htm</PASSED_OTHER>
+		</PASSED>
+		<ASG>
+			<ASG_PDF>../../../../documents/2026/pdf/HC/HC0002SG.pdf</ASG_PDF>
+			<ASG_OTHER>../../../../documents/2026/html/HC/HC0002SG.htm</ASG_OTHER>
+		</ASG>
+		<FISCALNOTE>
+			<FISCALNOTEFLAG>N</FISCALNOTEFLAG>
+			<FISCALNOTEPATH>../../../../documents/2026/pdf/fiscalnotes/HC0002.pdf</FISCALNOTEPATH>
+		</FISCALNOTE>
+	</DOCUMENTS>
+</HISTORY>

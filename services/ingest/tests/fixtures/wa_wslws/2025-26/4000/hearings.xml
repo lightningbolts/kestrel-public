@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfHearing xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://WSLWebServices.leg.wa.gov/">
+  <Hearing>
+    <BillId>HJM 4000</BillId>
+    <Biennium>2025-26</Biennium>
+    <CommitteeMeeting>
+      <AgendaId>32474</AgendaId>
+      <Agency>House</Agency>
+      <Committees>
+        <Committee>
+          <Id>31651</Id>
+          <Name>Transportation</Name>
+          <LongName>House Transportation</LongName>
+          <Agency>House</Agency>
+          <Acronym>TR</Acronym>
+          <Phone />
+        </Committee>
+      </Committees>
+      <Room>House Hearing Rm B and Virtual</Room>
+      <Building>John L. O'Brien Building</Building>
+      <Address>Olympia, WA</Address>
+      <City>Olympia</City>
+      <State>WA</State>
+      <ZipCode>0</ZipCode>
+      <Date>2025-01-23T16:00:00</Date>
+      <Cancelled>false</Cancelled>
+      <RevisedDate>2025-01-17T12:20:35.723</RevisedDate>
+      <ContactInformation />
+      <CommitteeType>Full Committee</CommitteeType>
+      <Notes>See https://app.leg.wa.gov/csi/house for information about viewing and providing public testimony at committee meetings.
+
+To view committee meetings or access the committee meeting documents, visit the Legislature's committee schedules, agendas, and documents website:  https://app.leg.wa.gov/committeeschedules</Notes>
+    </CommitteeMeeting>
+    <HearingType>Public</HearingType>
+    <HearingTypeDescription>Extending the naming of Martin Luther King, Jr. Way. (Remote Testimony Available).</HearingTypeDescription>
+  </Hearing>
+  <Hearing>
+    <BillId>HJM 4000</BillId>
+    <Biennium>2025-26</Biennium>
+    <CommitteeMeeting>
+      <AgendaId>32536</AgendaId>
+      <Agency>House</Agency>
+      <Committees>
+        <Committee>
+          <Id>31651</Id>
+          <Name>Transportation</Name>
+          <LongName>House Transportation</LongName>
+          <Agency>House</Agency>
+          <Acronym>TR</Acronym>
+          <Phone />
+        </Committee>
+      </Committees>
+      <Room>House Hearing Rm B and Virtual</Room>
+      <Building>John L. O'Brien Building</Building>
+      <Address>Olympia, WA</Address>
+      <City>Olympia</City>
+      <State>WA</State>
+      <ZipCode>0</ZipCode>
+      <Date>2025-01-29T16:00:00</Date>
+      <Cancelled>false</Cancelled>
+      <RevisedDate>2025-01-24T14:44:52.003</RevisedDate>
+      <ContactInformation />
+      <CommitteeType>Full Committee</CommitteeType>
+      <Notes>See https://app.leg.wa.gov/csi/house for information about viewing and providing public testimony at committee meetings.
+
+To view committee meetings or access the committee meeting documents, visit the Legislature's committee schedules, agendas, and documents website:  https://app.leg.wa.gov/committeeschedules</Notes>
+    </CommitteeMeeting>
+    <HearingType>Executive</HearingType>
+    <HearingTypeDescription>Extending the naming of Martin Luther King, Jr. Way.</HearingTypeDescription>
+  </Hearing>
+</ArrayOfHearing>

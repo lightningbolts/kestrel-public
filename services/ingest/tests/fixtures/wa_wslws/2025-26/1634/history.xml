@@ -1,0 +1,703 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfLegislativeStatus xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://WSLWebServices.leg.wa.gov/">
+  <LegislativeStatus>
+    <BillId>HB 1634</BillId>
+    <HistoryLine>First reading, referred to Education.</HistoryLine>
+    <ActionDate>2025-01-28T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>Hsubst for     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>HB 1634</BillId>
+    <HistoryLine>ED - Executive action taken by committee.</HistoryLine>
+    <ActionDate>2025-02-20T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>Hsubst for     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>HB 1634</BillId>
+    <HistoryLine>ED - Majority; 1st substitute bill be substituted, do pass.</HistoryLine>
+    <ActionDate>2025-02-20T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>Hsubst for     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>HB 1634</BillId>
+    <HistoryLine>Minority; do not pass.</HistoryLine>
+    <ActionDate>2025-02-20T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>Hsubst for     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>HB 1634</BillId>
+    <HistoryLine>Minority; without recommendation.</HistoryLine>
+    <ActionDate>2025-02-20T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>Hsubst for     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>HB 1634</BillId>
+    <HistoryLine>Referred to Appropriations.</HistoryLine>
+    <ActionDate>2025-02-21T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>Hsubst for     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>HB 1634</BillId>
+    <HistoryLine>By resolution, reintroduced and retained in present status.</HistoryLine>
+    <ActionDate>2026-01-12T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>Hsubst for     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>HB 1634</BillId>
+    <HistoryLine>Committee relieved of further consideration.</HistoryLine>
+    <ActionDate>2026-01-12T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>Hsubst for     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>HB 1634</BillId>
+    <HistoryLine>Referred to Education.</HistoryLine>
+    <ActionDate>2026-01-12T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>Hsubst for     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>HB 1634</BillId>
+    <HistoryLine>ED - Executive action taken by committee.</HistoryLine>
+    <ActionDate>2026-01-22T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>Hsubst for     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>HB 1634</BillId>
+    <HistoryLine>ED - Majority; 2nd substitute bill be substituted, do pass.</HistoryLine>
+    <ActionDate>2026-01-22T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>Hsubst for     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>HB 1634</BillId>
+    <HistoryLine>Minority; do not pass.</HistoryLine>
+    <ActionDate>2026-01-22T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>Hsubst for     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>HB 1634</BillId>
+    <HistoryLine>Minority; without recommendation.</HistoryLine>
+    <ActionDate>2026-01-22T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>Hsubst for     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>HB 1634</BillId>
+    <HistoryLine>Referred to Appropriations.</HistoryLine>
+    <ActionDate>2026-01-26T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>Hsubst for     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>HB 1634</BillId>
+    <HistoryLine>APP - Executive action taken by committee.</HistoryLine>
+    <ActionDate>2026-02-09T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>Hsubst for     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>HB 1634</BillId>
+    <HistoryLine>APP - Majority; 3rd substitute bill be substituted, do pass.</HistoryLine>
+    <ActionDate>2026-02-09T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>Hsubst for     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>HB 1634</BillId>
+    <HistoryLine>Minority; do not pass.</HistoryLine>
+    <ActionDate>2026-02-09T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>Hsubst for     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>HB 1634</BillId>
+    <HistoryLine>Referred to Rules 2 Review.</HistoryLine>
+    <ActionDate>2026-02-09T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>Hsubst for     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>HB 1634</BillId>
+    <HistoryLine>Rules Committee relieved of further consideration.  Placed on second reading.</HistoryLine>
+    <ActionDate>2026-02-14T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>Hsubst for     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>HB 1634</BillId>
+    <HistoryLine>3rd substitute bill substituted.</HistoryLine>
+    <ActionDate>2026-02-17T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>Hsubst for     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>SHB 1634</BillId>
+    <HistoryLine>ED - Majority; 1st substitute bill be substituted, do pass.</HistoryLine>
+    <ActionDate>2025-02-20T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>Hsubst for     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>SHB 1634</BillId>
+    <HistoryLine>Minority; do not pass.</HistoryLine>
+    <ActionDate>2025-02-20T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>Hsubst for     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>SHB 1634</BillId>
+    <HistoryLine>Minority; without recommendation.</HistoryLine>
+    <ActionDate>2025-02-20T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>Hsubst for     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>SHB 1634</BillId>
+    <HistoryLine>Referred to Appropriations.</HistoryLine>
+    <ActionDate>2025-02-21T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>Hsubst for     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>SHB 1634</BillId>
+    <HistoryLine>By resolution, reintroduced and retained in present status.</HistoryLine>
+    <ActionDate>2026-01-12T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>Hsubst for     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>SHB 1634</BillId>
+    <HistoryLine>Committee relieved of further consideration.</HistoryLine>
+    <ActionDate>2026-01-12T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>Hsubst for     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>SHB 1634</BillId>
+    <HistoryLine>Referred to Education.</HistoryLine>
+    <ActionDate>2026-01-12T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>Hsubst for     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>SHB 1634</BillId>
+    <HistoryLine>ED - Executive action taken by committee.</HistoryLine>
+    <ActionDate>2026-01-22T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>Hsubst for     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>SHB 1634</BillId>
+    <HistoryLine>ED - Majority; 2nd substitute bill be substituted, do pass.</HistoryLine>
+    <ActionDate>2026-01-22T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>Hsubst for     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>SHB 1634</BillId>
+    <HistoryLine>Minority; do not pass.</HistoryLine>
+    <ActionDate>2026-01-22T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>Hsubst for     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>SHB 1634</BillId>
+    <HistoryLine>Minority; without recommendation.</HistoryLine>
+    <ActionDate>2026-01-22T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>Hsubst for     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>SHB 1634</BillId>
+    <HistoryLine>Referred to Appropriations.</HistoryLine>
+    <ActionDate>2026-01-26T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>Hsubst for     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>SHB 1634</BillId>
+    <HistoryLine>APP - Executive action taken by committee.</HistoryLine>
+    <ActionDate>2026-02-09T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>Hsubst for     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>SHB 1634</BillId>
+    <HistoryLine>APP - Majority; 3rd substitute bill be substituted, do pass.</HistoryLine>
+    <ActionDate>2026-02-09T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>Hsubst for     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>SHB 1634</BillId>
+    <HistoryLine>Minority; do not pass.</HistoryLine>
+    <ActionDate>2026-02-09T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>Hsubst for     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>SHB 1634</BillId>
+    <HistoryLine>Referred to Rules 2 Review.</HistoryLine>
+    <ActionDate>2026-02-09T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>Hsubst for     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>SHB 1634</BillId>
+    <HistoryLine>Rules Committee relieved of further consideration.  Placed on second reading.</HistoryLine>
+    <ActionDate>2026-02-14T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>Hsubst for     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>SHB 1634</BillId>
+    <HistoryLine>3rd substitute bill substituted.</HistoryLine>
+    <ActionDate>2026-02-17T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>Hsubst for     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>2SHB 1634</BillId>
+    <HistoryLine>ED - Majority; 2nd substitute bill be substituted, do pass.</HistoryLine>
+    <ActionDate>2026-01-22T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>Hsubst for     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>2SHB 1634</BillId>
+    <HistoryLine>Minority; do not pass.</HistoryLine>
+    <ActionDate>2026-01-22T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>Hsubst for     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>2SHB 1634</BillId>
+    <HistoryLine>Minority; without recommendation.</HistoryLine>
+    <ActionDate>2026-01-22T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>Hsubst for     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>2SHB 1634</BillId>
+    <HistoryLine>Referred to Appropriations.</HistoryLine>
+    <ActionDate>2026-01-26T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>Hsubst for     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>2SHB 1634</BillId>
+    <HistoryLine>APP - Executive action taken by committee.</HistoryLine>
+    <ActionDate>2026-02-09T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>Hsubst for     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>2SHB 1634</BillId>
+    <HistoryLine>APP - Majority; 3rd substitute bill be substituted, do pass.</HistoryLine>
+    <ActionDate>2026-02-09T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>Hsubst for     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>2SHB 1634</BillId>
+    <HistoryLine>Minority; do not pass.</HistoryLine>
+    <ActionDate>2026-02-09T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>Hsubst for     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>2SHB 1634</BillId>
+    <HistoryLine>Referred to Rules 2 Review.</HistoryLine>
+    <ActionDate>2026-02-09T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>Hsubst for     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>2SHB 1634</BillId>
+    <HistoryLine>Rules Committee relieved of further consideration.  Placed on second reading.</HistoryLine>
+    <ActionDate>2026-02-14T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>Hsubst for     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>2SHB 1634</BillId>
+    <HistoryLine>3rd substitute bill substituted.</HistoryLine>
+    <ActionDate>2026-02-17T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>Hsubst for     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>E3SHB 1634</BillId>
+    <HistoryLine>APP - Majority; 3rd substitute bill be substituted, do pass.</HistoryLine>
+    <ActionDate>2026-02-09T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 129 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>E3SHB 1634</BillId>
+    <HistoryLine>Minority; do not pass.</HistoryLine>
+    <ActionDate>2026-02-09T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 129 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>E3SHB 1634</BillId>
+    <HistoryLine>Referred to Rules 2 Review.</HistoryLine>
+    <ActionDate>2026-02-09T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 129 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>E3SHB 1634</BillId>
+    <HistoryLine>Rules Committee relieved of further consideration.  Placed on second reading.</HistoryLine>
+    <ActionDate>2026-02-14T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 129 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>E3SHB 1634</BillId>
+    <HistoryLine>3rd substitute bill substituted.</HistoryLine>
+    <ActionDate>2026-02-17T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 129 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>E3SHB 1634</BillId>
+    <HistoryLine>Floor amendment(s) adopted.</HistoryLine>
+    <ActionDate>2026-02-17T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 129 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>E3SHB 1634</BillId>
+    <HistoryLine>Rules suspended.  Placed on Third Reading.</HistoryLine>
+    <ActionDate>2026-02-17T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 129 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>E3SHB 1634</BillId>
+    <HistoryLine>Third reading, passed; yeas, 95; nays, 2; absent, 0; excused, 1.</HistoryLine>
+    <ActionDate>2026-02-17T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 129 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>E3SHB 1634</BillId>
+    <HistoryLine>First reading, referred to Early Learning &amp; K-12 Education.</HistoryLine>
+    <ActionDate>2026-02-19T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 129 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>E3SHB 1634</BillId>
+    <HistoryLine>EDU - Majority; do pass.</HistoryLine>
+    <ActionDate>2026-02-25T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 129 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>E3SHB 1634</BillId>
+    <HistoryLine>Minority; do not pass.</HistoryLine>
+    <ActionDate>2026-02-25T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 129 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>E3SHB 1634</BillId>
+    <HistoryLine>Minority; without recommendation.</HistoryLine>
+    <ActionDate>2026-02-25T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 129 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>E3SHB 1634</BillId>
+    <HistoryLine>Passed to Rules Committee for second reading.</HistoryLine>
+    <ActionDate>2026-02-25T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 129 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>E3SHB 1634</BillId>
+    <HistoryLine>Placed on second reading by Rules Committee.</HistoryLine>
+    <ActionDate>2026-02-27T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 129 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>E3SHB 1634</BillId>
+    <HistoryLine>Rules suspended.  Placed on Third Reading.</HistoryLine>
+    <ActionDate>2026-03-06T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 129 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>E3SHB 1634</BillId>
+    <HistoryLine>Third reading, passed; yeas, 47; nays, 0; absent, 0; excused, 2.</HistoryLine>
+    <ActionDate>2026-03-06T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 129 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>E3SHB 1634</BillId>
+    <HistoryLine>Speaker signed.</HistoryLine>
+    <ActionDate>2026-03-11T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 129 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>E3SHB 1634</BillId>
+    <HistoryLine>President signed.</HistoryLine>
+    <ActionDate>2026-03-11T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 129 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>E3SHB 1634</BillId>
+    <HistoryLine>Delivered to Governor.</HistoryLine>
+    <ActionDate>2026-03-12T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 129 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>E3SHB 1634</BillId>
+    <HistoryLine>Governor signed.</HistoryLine>
+    <ActionDate>2026-03-23T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 129 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>E3SHB 1634</BillId>
+    <HistoryLine>Chapter 129, 2026 Laws.</HistoryLine>
+    <ActionDate>2026-03-23T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 129 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>E3SHB 1634</BillId>
+    <HistoryLine>Effective date 6/11/2026.</HistoryLine>
+    <ActionDate>2026-03-23T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 129 L 26     </Status>
+  </LegislativeStatus>
+</ArrayOfLegislativeStatus>

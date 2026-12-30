@@ -1,0 +1,319 @@
+/* Votes, roll calls, seat charts, and hearings (K-377). */
+/* Vote marks: filled square Aye, empty Nay, dotted Excused or Absent, always with a word. */
+.mark { display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; }
+.sq { width: 10px; height: 10px; border: 1.5px solid var(--ink); display: inline-block; }
+.sq.aye { background: var(--yea); border-color: var(--yea); }
+.sq.nay { background: transparent; }
+.sq.out { border-style: dotted; }
+.sq.sig { border-radius: 50%; }
+.vbar { position: relative; display: flex; height: 14px; background: var(--nv); border-radius: 7px; }
+.vbar.small { height: 8px; border-radius: 4px; }
+/* The bar's ends are round (K-381); the aye end rounds with it, and the tick still runs past the bar. */
+.vbar .a { border-radius: 7px 0 0 7px; }
+.vbar.small .a { border-radius: 4px 0 0 4px; }
+.vbar .a { background: var(--yea); }
+.vbar .n { background: var(--nay); }
+.vbar .tick { position: absolute; top: -3px; bottom: -3px; width: 2px; background: var(--ink); }
+.key { display: flex; flex-wrap: wrap; gap: 6px 16px; font-size: var(--text-small); color: var(--muted); margin-top: 8px; }
+.key i { display: inline-block; width: 10px; height: 10px; margin-right: 6px; vertical-align: -1px; }
+.tally { font: 600 var(--text-display)/1 var(--serif); }
+.vote-links { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 20px; margin-top: 14px; font-size: var(--text-row); }
+.vote-links .roll-link { margin: 0; }
+.vote-inline-chart { margin-top: 20px; padding-top: 16px; border-top: 1px solid var(--line); }
+.vote-inline-chart .seat-svg { max-width: 520px; }
+.result-ok { color: var(--ok); font-weight: 600; }
+.result-bad { color: var(--bad); font-weight: 600; }
+.grid-scroll { overflow-x: auto; }
+/* Seat chart and district map (design spec sections 5 and 6). */
+.seat-controls { display: flex; flex-wrap: wrap; gap: 12px 20px; align-items: center; margin-bottom: 12px; }
+.inline-form { font-size: var(--text-small); }
+.seat-chart { display: grid; grid-template-columns: 1fr 240px; gap: 24px; align-items: end; }
+/* The summary line and the delegates list run under the chart and its legend, not in the legend column (K-321). */
+.seat-chart > :is(.seat-summary, .seat-delegates) { grid-column: 1 / -1; }
+.seat-svg { width: 100%; max-width: 720px; display: block; }
+/* K-921: committee isolation dims non-members smoothly (opacity is set on each seat circle). */
+.seat-svg circle { transition: opacity 180ms ease; }
+.map-svg { width: 100%; max-width: 640px; display: block; }
+.seats [data-seat] { cursor: default; transition: opacity 120ms; }
+.seats [data-seat]:focus { outline: none; }
+.seats [data-seat]:focus-visible { outline: 2px solid var(--navy); outline-offset: 1px; stroke: var(--navy); }
+.seat-total { font: 600 20px var(--serif); fill: var(--ink); font-variant-numeric: tabular-nums; }
+.tile-code { font: 600 20px var(--sans); fill: var(--muted); font-variant-numeric: tabular-nums; }
+/* The committee highlight's count over a seat chart: its line stays when empty (K-198), matching
+   the body line height so toggling or switching committees never shifts the filters below. */
+.seat-note { min-height: 1.5em; min-height: 1lh; line-height: 1.5; margin: 0 0 8px; }
+.seat-caption { font-size: var(--text-small); color: var(--muted); min-height: 1.5em; min-height: 1lh; line-height: 1.5; margin-top: 8px; }
+@media (min-width: 901px) {
+  .seat-note { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+}
+.legend { list-style: none; padding: 0; margin: 0; font-size: var(--text-small); }
+.legend li { padding: 3px 0; display: flex; gap: 8px; align-items: center; }
+.legend li .num { margin-left: auto; font-variant-numeric: tabular-nums; }
+.legend i { display: inline-block; width: 12px; height: 12px; border-radius: 50%; border: 1.5px solid; }
+.legend i.legend-vacant { background: var(--surface); border: 1.5px dashed var(--line-strong); }
+/* Delegates without a floor vote, listed under the seat chart and outside its total (decision 0263). */
+.seat-delegates { margin-top: 12px; padding-top: 10px; border-top: 1px solid var(--line); font-size: var(--text-small); }
+.seat-delegates-h { font-size: var(--text-small); font-weight: 600; margin: 0 0 6px; }
+.seat-delegates ul { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 2px 16px; }
+.seat-delegates li { display: flex; align-items: center; gap: 8px; padding: 2px 0; }
+.party-row { margin-bottom: 12px; }
+.party-row > div { display: flex; flex-wrap: wrap; gap: 3px; }
+tr.broke td:first-child { box-shadow: inset 3px 0 0 var(--warn); }
+.key a { color: inherit; text-decoration: none; }
+.key a:hover { text-decoration: underline; }
+@media (max-width: 900px) { .seat-chart { grid-template-columns: 1fr; } }
+@media (prefers-reduced-motion: reduce) { .seats [data-seat] { transition: none; } }
+@media (prefers-reduced-motion: reduce) { .seat-svg circle { transition: none; } }
+/* The seat bubble (K-40, decision 0048): over the chart, never in the flow, so it moves nothing.
+   SeatKeys places it inside the chart's box and sets data-side once it is placed. */
+.seats { position: relative; }
+.seats [data-href] { cursor: pointer; }
+.seat-bubble {
+  position: absolute; left: 0; top: 0; z-index: 5; visibility: hidden; pointer-events: none;
+  width: max-content; max-width: min(280px, 100%); padding: 8px 12px;
+  background: var(--raised); color: var(--ink); border: 1px solid var(--line-strong);
+  box-shadow: 0 6px 24px rgb(0 0 0 / 0.12); font-size: var(--text-small); line-height: 1.35;
+}
+.seat-bubble[data-side] { visibility: inherit; }
+.seat-bubble-who { font-weight: 600; }
+.seat-bubble-detail { display: block; color: var(--muted); }
+.seat-bubble::after {
+  content: ""; position: absolute; left: var(--pointer, 50%); width: 8px; height: 8px;
+  background: var(--raised); border: 0 solid var(--line-strong); transform: translateX(-50%) rotate(45deg);
+}
+.seat-bubble[data-side="above"]::after { bottom: -5px; border-right-width: 1px; border-bottom-width: 1px; }
+.seat-bubble[data-side="below"]::after { top: -5px; border-left-width: 1px; border-top-width: 1px; }
+.legend .num-inline { font-variant-numeric: tabular-nums; font-weight: 600; }
+@media (max-width: 640px) {
+  .t.stack tr.broke { box-shadow: inset 3px 0 0 var(--warn); }
+  /* These pages draw their boxes unboxed, so a stacked row lines up with the gutter, and a row that
+     broke with its party keeps room for its marker (K-433). */
+  :is(.vote-page, .floor-votes-page, .hearings-page) .t.stack tr { padding-left: 0; padding-right: 0; }
+  :is(.vote-page, .floor-votes-page, .hearings-page) .t.stack tr.broke { padding-left: 12px; }
+  .t.stack tr.broke td:first-child { box-shadow: none; }
+}
+
+/* Formatting pass (K-39, decision 0047). */
+/* Vote key swatches, so the key needs no inline style. */
+.key i.yea { background: var(--yea); }
+.key i.nay { background: var(--nay); }
+/* The dark "Not voting" swatch is nearly the page's own color, so it keeps a rim (K-602). */
+.key i.nv { background: var(--nv); border: 1px solid var(--line-strong); }
+
+/* K-326 (decision 0399): the vote pages keep still when a view or filter changes. */
+/* A seat control that does not apply to the view keeps its place, unseen, so the seats never move up. */
+.seat-controls[data-off], .seat-controls [data-off] { visibility: hidden; }
+/* A menu sets its own label visible (.sel-sizer > .sel-current), so hide every part of a control
+   that is off; the element is inert too, so no click falls through to it (K-330, as map.css). */
+.seat-controls[data-off] *, .seat-controls [data-off] * { visibility: hidden !important; }
+/* The seat views share one box, as tall as the district map's frame and its notes, so a switch
+   between Chamber, District map, and Grouped by party never moves what is below. */
+.seat-stage { min-height: calc(clamp(360px, 62vh, 640px) + 5rem); }
+/* The roll call's columns take their widths from the header row, so a filter never re-lays them out. */
+table.t.roll-call { table-layout: fixed; }
+.t.roll-call .col-district { width: 7rem; }
+.t.roll-call .col-vote { width: 14rem; }
+.t.roll-call td { overflow-wrap: anywhere; }
+/* A long roll call draws its first 50 members under a button that reveals the rest (K-602). Every
+   row stays in the server HTML, so a reader without scripts sees every member. */
+.roll-more { margin-top: 12px; }
+.roll-more > summary { list-style: none; }
+/* Once opened, the rows show and the button has done its work. */
+.roll-more[open] { display: none; }
+.roll-more > summary::-webkit-details-marker { display: none; }
+@media (scripting: enabled) {
+  .roll-call tr.roll-extra { display: none; }
+  .roll-rows:has(.roll-more[open]) .roll-call tr.roll-extra { display: table-row; }
+}
+@media (scripting: enabled) and (max-width: 640px) {
+  .roll-rows:has(.roll-more[open]) .roll-call tr.roll-extra { display: block; }
+}
+@media (scripting: none) {
+  .roll-more { display: none; }
+}
+/* The floor vote list sets its narrow columns; the motion takes the rest. */
+.t.floor-votes .col-date { width: 8.5rem; }
+.t.floor-votes .col-chamber { width: 8rem; width: max(8rem, calc(var(--chamber-ch, 6) * 1ch + 12px)); overflow-wrap: normal; word-break: normal; }
+.t.floor-votes .col-bill { width: 9rem; white-space: normal; overflow-wrap: anywhere; }
+.t.floor-votes .col-result { width: 8rem; white-space: normal; }
+.t.floor-votes .col-bar { width: 15rem; }
+/* A long label ("Appointment SGA 9171", "Nomination PN1078-12") wraps at its spaces inside the bill
+   column instead of running under the motion; a result word never breaks inside itself, so
+   "Confirmed" stays one word (decision 0768). */
+.t.floor-votes .col-bill .bill-no { white-space: normal; }
+.t.floor-votes .col-result > span { white-space: nowrap; }
+/* From 901 px the narrow columns take less, so the motion keeps its room: beside the filter column
+   at 1,121 px and up (K-858, decision 0766), and under it from 901 to 1,120 px, where a 54rem
+   table used to scroll sideways (decision 0767). The chamber is its short name ("House"), and the
+   bill column fits a long number such as H.Con.Res. 126. */
+@media (min-width: 901px) {
+  .vote-browse .t.floor-votes .col-date { width: 7rem; }
+  /* K-1044: as wide as the legislature's longest chamber name (--chamber-ch, set from data), so
+     "Assembly" and "House of Delegates" stay whole; a word never breaks inside itself. */
+  .vote-browse .t.floor-votes .col-chamber { width: max(5.5rem, calc(var(--chamber-ch, 6) * 1ch + 12px)); }
+  .vote-browse .t.floor-votes .col-bill { width: 8.5rem; }
+  /* "Not adopted" keeps clear of the vote bar beside it (K-946). */
+  .vote-browse .t.floor-votes .col-result { width: 8rem; }
+  .vote-browse .t.floor-votes .col-bar { width: 9.5rem; }
+}
+/* Up to 900 px the list is the bill list's ruled stack, with the bill label always on its own
+   line, as the bill list stacks below its own table width (decision 0767). */
+@media (max-width: 900px) {
+  .t.floor-votes, .t.floor-votes tbody { display: block; width: 100%; }
+  .t.floor-votes thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+  .t.floor-votes tr {
+    display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px;
+    padding: 12px 0; border-bottom: 1px solid var(--line);
+  }
+  .t.floor-votes tr:last-child { border-bottom: 0; }
+  .t.floor-votes td { display: block; width: auto; min-width: 0; padding: 0; border: 0; white-space: normal; }
+  /* The desktop column widths and the board's 14 px cell padding (below) outrank the line above,
+     which pushed Result onto a line of its own and spread each row over 290 px (K-858). */
+  .floor-votes-page .t.floor-votes td { width: auto; padding: 0; }
+  /* The table's last-row rule from 641 px (below) would rule each stacked cell. */
+  .floor-votes-page .t.floor-votes tr:last-child td { border-bottom: 0; }
+  .t.floor-votes .col-date { order: 1; font-size: var(--text-small); color: var(--muted); }
+  .t.floor-votes .col-chamber { order: 2; font-size: var(--text-small); color: var(--muted); }
+  .t.floor-votes .col-result { order: 3; margin-left: auto; }
+  .t.floor-votes .col-bill { order: 4; flex: 1 0 100%; }
+  .t.floor-votes .log-main { order: 5; flex: 1 0 100%; }
+  .t.floor-votes .col-bar { order: 6; flex: 1 0 100%; max-width: 24rem; }
+}
+/* K-381: the vote and hearing pages on the redesign's Vote and Hearings boards (decision 0452). */
+/* The key's "213 needed" mark, the vote bar's 2 px tick. */
+.key i.tick { width: 2px; height: 14px; margin-right: 6px; vertical-align: -3px; background: var(--ink); }
+/* The vote page is one band stack (decision 0636): every section is a band child and spaces
+   itself, so no section keeps a margin of its own. */
+.vote-page .section-head { margin-bottom: 24px; }
+/* No boxes: the sections are told apart by space and bands, and the tables are ruled. */
+:is(.vote-page, .floor-votes-page, .hearings-page) .box { background: transparent; border: 0; }
+.vote-page .box.pad { padding: 0; }
+:is(.vote-page, .floor-votes-page, .hearings-page) .empty.box { padding: 0; }
+:is(.vote-page, .floor-votes-page) .t :is(th, td):first-child { padding-left: 0; }
+:is(.vote-page, .floor-votes-page) .t :is(th, td):last-child { padding-right: 0; }
+:is(.vote-page, .floor-votes-page) .t th { padding-top: 0; padding-bottom: 10px; }
+:is(.vote-page, .floor-votes-page) .t td { padding-top: 14px; padding-bottom: 14px; }
+/* A rule closes the last row, except where a phone stacks the rows' cells (the row draws its own rule). */
+@media (min-width: 641px) { :is(.vote-page, .floor-votes-page) .t tr:last-child td { border-bottom: 1px solid var(--line); } }
+/* A member who broke with their party: the row tinted, with the 3 px --warn bar at its left edge. */
+.vote-page tr.broke td { background-color: var(--broke-bg); }
+.vote-page tr.broke td:first-child { padding-left: 12px; }
+/* The result: the tally and its threshold line beside the party table. */
+.vote-result .aside-layout { grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 64px; }
+.vote-result .tally { letter-spacing: -0.02em; white-space: nowrap; }
+.vote-result .tally + p { margin: 16px 0 24px; font-size: var(--text-lede); color: var(--ink-2); max-width: 36em; }
+.vote-result .key { margin-top: 14px; }
+.vote-result .source { margin-top: 40px; }
+.party-votes-h { font-size: var(--text-sub); line-height: 1.25; margin: 0 0 16px; }
+.vote-result .party-votes .t { max-width: 460px; }
+/* Every seat: the three controls in one row, each with its label above it. */
+.seat-bar { display: flex; flex-wrap: wrap; gap: 16px 28px; align-items: flex-end; margin-bottom: 16px; }
+.seat-bar .view-switch { align-items: flex-start; margin-bottom: 0; }
+.seat-bar > .seat-controls { margin-bottom: 0; gap: 16px 28px; align-items: flex-end; }
+.seat-control { display: flex; flex-direction: column; min-width: 0; max-width: 100%; }
+.seat-control .k-label { margin-bottom: 6px; }
+.seat-bar .menu-form .label-inline { flex-basis: 100%; font-weight: 500; color: var(--ink-2); }
+/* On the vote page the chart's key runs in one centered row under the chart, as the board draws it. */
+.vote-page .seat-chart { grid-template-columns: minmax(0, 1fr); justify-items: center; gap: 16px; }
+.vote-page .seat-svg { max-width: 880px; }
+.vote-page .seats { width: 100%; display: flex; flex-direction: column; align-items: center; }
+.vote-page .seat-caption { text-align: center; }
+.vote-page .seat-chart > .legend { display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 20px; }
+.vote-page .seat-chart > .legend li .num { margin-left: 0; }
+/* The roll call's filter beside its search, the field filling what the filter leaves. */
+.vote-page .seat-controls:has(#rc-q) { margin-bottom: 24px; }
+.seat-controls form:has(#rc-q) { flex: 1 1 280px; max-width: 420px; flex-wrap: nowrap; }
+.seat-controls form:has(#rc-q) input[type="search"] { flex: 1; min-width: 0; width: auto; }
+@media (max-width: 900px) {
+  .vote-result .aside-layout { grid-template-columns: minmax(0, 1fr); gap: 40px; }
+  .seat-bar, .seat-bar > .seat-controls, .seat-control { width: 100%; }
+  .seat-control .seg { width: 100%; }
+  .seat-controls form:has(#rc-q) { max-width: none; }
+}
+/* The legislature switch on the hearings page: its label above the menu, as the board. */
+main:has(> .hearings-page) [data-legislature-switch] { flex-direction: column; align-items: stretch; gap: 6px; }
+main:has(> .hearings-page) [data-legislature-switch] .label-inline { font-weight: 500; color: var(--ink-2); }
+/* Hearings (K-381, K-407; decision 0465): each day a 26 px serif date over a ruled list with no box.
+   The table and its body are blocks and every row is one grid on the same tracks, so the time column
+   has one width on every day, the committee, its agenda, and the testimony button start on the time's
+   baseline, and a long committee name or agenda wraps inside its own column. The header row is read
+   aloud, not drawn. */
+.hearings-page { --hearing-cols: 8rem minmax(0, 2fr) minmax(0, 3fr) 11rem; }
+.hearings-page.no-testify { --hearing-cols: 8rem minmax(0, 2fr) minmax(0, 3fr); }
+.hearings-page > .note { margin: 0 0 24px; }
+/* K-619 (decision 0644): one table, one drawn header row, and each day a divider row in it. */
+.hearings-page table.t.hearings, .hearings-page .t.hearings :is(thead, tbody) { display: block; width: 100%; }
+.hearings-page .t.hearings thead tr { padding: 0 0 8px; border-top: 0; }
+.hearings-page .t.hearings thead th {
+  font-size: var(--text-small); font-weight: 500; color: var(--muted); text-align: left;
+}
+.hearings-page .t.hearings tr.hearing-day-row { display: block; padding: 32px 0 12px; border-top: 0; }
+.hearings-page .t.hearings tbody:first-of-type tr.hearing-day-row { padding-top: 16px; }
+.hearings-page .t.hearings tr.hearing-day-row th { display: block; text-align: left; }
+.hearings-page .t.hearings .day { font: 600 20px/1.3 var(--serif); margin: 0; }
+.hearings-page .hearing-name { display: inline; }
+/* K-927: Agenda and Add to calendar share their own line under the committee's name. */
+.hearings-page .hearing-links { display: flex; flex-wrap: wrap; gap: 0 12px; margin-top: 4px; }
+.hearings-page .hearing-agenda { font-size: var(--text-small); color: var(--muted); white-space: nowrap; }
+/* The reader's All, My state, and committees control keeps clear of the list under it. */
+.hearing-browse .list-panel > .seg { margin-bottom: var(--space-6); }
+/* K-927: a filter's label stays on one line in its pill; tighter sides make the 270 px column hold them. */
+.hearing-fold .filter-fields .seg > a { white-space: nowrap; padding-left: 6px; padding-right: 6px; font-size: var(--text-small); }
+@media (min-width: 1121px) { .bill-browse.hearing-browse { grid-template-columns: 300px minmax(0, 1fr); } }
+.hearings-page .hearing-agenda:hover { color: var(--navy); }
+.hearings-page .t.hearings tr {
+  display: grid; grid-template-columns: var(--hearing-cols); column-gap: 24px; align-items: baseline;
+  padding: 24px 0; border-top: 1px solid var(--line); border-bottom: 0;
+}
+.hearings-page .t.hearings tr:last-child { border-bottom: 1px solid var(--line); }
+.hearings-page .t.hearings :is(th, td) { display: block; order: 0; width: auto; min-width: 0; padding: 0; border: 0; line-height: 1.45; }
+.hearings-page .t.hearings td { font-size: var(--text-row); color: var(--ink); overflow-wrap: break-word; }
+/* The phone .log rules would set the time small and muted; it stays the row's bold first word. */
+.hearings-page .t.hearings td.col-time { font-size: var(--text-row); font-weight: 600; color: var(--ink); white-space: nowrap; }
+.hearings-page .t.hearings td.col-time > div { margin-top: 4px; font-size: var(--text-small); }
+.hearings-page .t.hearings td.col-committee .note { margin-top: 4px; }
+.hearings-page .t.hearings td.col-testify { text-align: right; }
+.hearings-page .t.hearings td > p { margin: 0; }
+/* The agenda: the bill numbers in a column of their own, as wide as the longest, so every title
+   starts on one edge under the others; an agenda with no numbers is one column. */
+.t.hearings .agenda { display: grid; grid-template-columns: minmax(0, 1fr); row-gap: 8px; margin: 0; }
+.t.hearings .agenda.numbered { grid-template-columns: max-content minmax(0, 1fr); column-gap: 12px; }
+.t.hearings .agenda > li { display: grid; grid-column: 1 / -1; grid-template-columns: subgrid; align-items: baseline; }
+.t.hearings .agenda-what .note { white-space: nowrap; }
+/* A long agenda folds to five bills under one line that names the full count (K-596, decision 0624). */
+.t.hearings .agenda-more { margin-top: 8px; font-size: var(--text-small); }
+.t.hearings .agenda-more > summary { color: var(--navy); font-weight: 500; }
+.t.hearings .agenda-more > .agenda { margin-top: 8px; }
+/* The one note over the page's first floor session. */
+.hearings-page .t.hearings tr.hearing-floor-note { display: block; padding: 0 0 8px; border-top: 0; }
+.hearings-page .t.hearings tr.hearing-floor-note td {
+  display: block; padding: 0; border: 0; font-size: var(--text-small); color: var(--muted);
+}
+.hearings-foot { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 24px; margin-top: 40px; }
+.hearings-foot .source { margin: 0; }
+/* K-927: a flex box, not the pager's two-column grid, whose empty summary column indented the
+   buttons by its gap once they wrapped under the source line. */
+.hearings-foot .pager { display: flex; margin: 0; }
+@media (max-width: 640px) { .hearings-foot :is(.pager, .pager-links) { width: 100%; } }
+/* From 641 to 900 px the time keeps its own narrow column and wraps before its zone; the committee,
+   the agenda, and the button stack in the second column, left-aligned under the committee's name. */
+@media (max-width: 900px) {
+  .hearings-page, .hearings-page.no-testify { --hearing-cols: 5.5rem minmax(0, 1fr); }
+  .hearings-page .t.hearings tr { column-gap: 16px; row-gap: 0; padding: 16px 0; }
+  .hearings-page .t.hearings td.col-time { grid-column: 1; grid-row: 1 / span 3; white-space: normal; }
+  .hearings-page .t.hearings td:not(.col-time) { grid-column: 2; }
+  .hearings-page .t.hearings td:not(.col-time) + td { margin-top: 12px; }
+  .hearings-page .t.hearings td.col-testify { text-align: left; }
+  .hearings-page .t.hearings td:empty { display: none; }
+  .hearings-page .t.hearings thead { display: none; }
+}
+/* On a phone the time is the row's first line, and the committee, the agenda (its bill numbers still
+   in their own column), and the button run the full width under it, all on the time's left edge. */
+@media (max-width: 640px) {
+  .hearings-page, .hearings-page.no-testify { --hearing-cols: minmax(0, 1fr); }
+  .hearings-page .t.hearings td.col-time { grid-row: auto; }
+  .hearings-page .t.hearings td:not(.col-time) { grid-column: 1; }
+  .hearings-page .t.hearings td.col-time + td { margin-top: 4px; }
+  /* K-946: each hearing row is a plain ruled line on a phone, not a rounded corner with no sides. */
+  .hearings-page .t.hearings tbody tr { border-radius: 0; background-color: transparent; }
+}

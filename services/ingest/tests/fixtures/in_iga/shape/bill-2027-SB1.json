@@ -1,0 +1,66 @@
+{
+  "billName": "SB0001",
+  "displayName": "SB0001",
+  "originChamber": "senate",
+  "year": 2027,
+  "description": "Education matters.",
+  "authors": [
+    {
+      "firstName": "Cal",
+      "lastName": "Tester",
+      "link": "/2027/legislators/cal_tester_3"
+    }
+  ],
+  "coauthors": [],
+  "sponsors": [
+    {
+      "firstName": "Dee",
+      "lastName": "Builder",
+      "link": "/2027/legislators/dee_builder_4"
+    }
+  ],
+  "cosponsors": [],
+  "actions": {
+    "link": "/2027/bills/sb0001/actions"
+  },
+  "versions": [
+    {
+      "billName": "SB0001",
+      "printVersionName": "SB0001.01.INTR",
+      "stageVerbose": "Introduced Senate Bill (S)",
+      "filed": "2027-01-06",
+      "link": "/2027/bills/sb0001/versions/sb0001.01.intr"
+    },
+    {
+      "billName": "SB0001",
+      "printVersionName": "SB0001.02.COMS",
+      "stageVerbose": "Senate Bill (S) Printed with Committee Amendments",
+      "filed": "2027-01-20",
+      "link": "/2027/bills/sb0001/versions/sb0001.02.coms"
+    },
+    {
+      "billName": "SB0001",
+      "printVersionName": "SB0001.03.ENGS",
+      "stageVerbose": "Engrossed Senate Bill (S)",
+      "filed": "2027-01-27",
+      "link": "/2027/bills/sb0001/versions/sb0001.03.engs"
+    },
+    {
+      "billName": "SB0001",
+      "printVersionName": "SB0001.04.ENRS",
+      "stageVerbose": "Enrolled Act (S)",
+      "filed": "2027-03-10",
+      "link": "/2027/bills/sb0001/versions/sb0001.04.enrs"
+    }
+  ],
+  "latestVersion": {
+    "shortDescription": "Education matters",
+    "digest": "Education matters. Changes school calendar requirements.",
+    "subjects": [
+      {
+        "entry": "EDUCATION"
+      }
+    ]
+  },
+  "all_rollcalls": []
+}

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<legislative_activity>
+<legislative_day date="20260601"/>
+<legislative_congress congress="119" session="2"/>
+<floor_actions>
+<floor_action unique-id="a" act-id="H1">
+<action_time for-search="20260601T10:15:00"/>
+<action_item>H.R. 1</action_item>
+<action_description>On passage Passed by the Yeas and Nays: 401 - 0 (Roll no. 1).</action_description>
+</floor_action>
+<floor_action unique-id="b" act-id="H2">
+<action_time for-search="20260601T14:30:00"/>
+<action_item>H.R. 2</action_item>
+<action_description>On passage Passed by the Yeas and Nays: 300 - 100 (Roll no. 2).</action_description>
+</floor_action>
+</floor_actions>
+</legislative_activity>

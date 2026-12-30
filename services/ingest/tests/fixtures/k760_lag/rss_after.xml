@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0"><channel><title>Test feed</title>
+<item><guid>item-2</guid><link>https://example.gov/2</link>
+<pubDate>Mon, 01 Jun 2026 11:00:00 GMT</pubDate><description>second</description></item>
+<item><guid>item-1</guid><link>https://example.gov/1</link>
+<pubDate>Mon, 01 Jun 2026 10:00:00 GMT</pubDate><description>first</description></item>
+</channel></rss>

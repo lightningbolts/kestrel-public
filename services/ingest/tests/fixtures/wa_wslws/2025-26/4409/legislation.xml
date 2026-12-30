@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfLegislation xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://WSLWebServices.leg.wa.gov/">
+  <Legislation>
+    <Biennium>2025-26</Biennium>
+    <BillId>HCR 4409</BillId>
+    <BillNumber>4409</BillNumber>
+    <SubstituteVersion>0</SubstituteVersion>
+    <EngrossedVersion>0</EngrossedVersion>
+    <ShortLegislationType>
+      <ShortLegislationType>CR</ShortLegislationType>
+      <LongLegislationType>Concurrent Resolution</LongLegislationType>
+    </ShortLegislationType>
+    <OriginalAgency>House</OriginalAgency>
+    <Active>true</Active>
+    <StateFiscalNote>false</StateFiscalNote>
+    <LocalFiscalNote>false</LocalFiscalNote>
+    <Appropriations>false</Appropriations>
+    <RequestedByGovernor>false</RequestedByGovernor>
+    <RequestedByBudgetCommittee>false</RequestedByBudgetCommittee>
+    <RequestedByDepartment>false</RequestedByDepartment>
+    <RequestedByOther>false</RequestedByOther>
+    <ShortDescription>Adjourning SINE DIE</ShortDescription>
+    <Request>H-3545.1</Request>
+    <IntroducedDate>2026-03-12T00:00:00</IntroducedDate>
+    <CurrentStatus>
+      <BillId>HCR 4409</BillId>
+      <HistoryLine>Filed with Secretary of State.</HistoryLine>
+      <ActionDate>2026-03-12T00:00:00</ActionDate>
+      <AmendedByOppositeBody>false</AmendedByOppositeBody>
+      <PartialVeto>false</PartialVeto>
+      <Veto>false</Veto>
+      <AmendmentsExist>false</AmendmentsExist>
+      <Status>H Filed Sec/St</Status>
+    </CurrentStatus>
+    <Sponsor>(Fitzgibbon)</Sponsor>
+    <PrimeSponsorID>13198</PrimeSponsorID>
+    <LongDescription>Adjourning SINE DIE.</LongDescription>
+    <LegalTitle />
+    <Companions />
+  </Legislation>
+</ArrayOfLegislation>

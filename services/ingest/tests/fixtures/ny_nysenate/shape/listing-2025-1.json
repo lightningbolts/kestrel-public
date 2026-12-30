@@ -1,0 +1,22 @@
+{
+  "success": true,
+  "message": "",
+  "responseType": "bill-id list",
+  "total": 3,
+  "offsetStart": 1,
+  "offsetEnd": 2,
+  "limit": 2,
+  "result": {
+    "items": [
+      {
+        "basePrintNo": "A500",
+        "session": 2025
+      },
+      {
+        "basePrintNo": "A3005",
+        "session": 2025
+      }
+    ],
+    "size": 2
+  }
+}

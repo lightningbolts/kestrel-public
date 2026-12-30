@@ -1,0 +1,211 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<?xml-stylesheet type="text/xsl" href="../../dtds_xslts/history.xslt"?>
+ 
+<!DOCTYPE HISTORY SYSTEM "../../dtds_xslts/history.dtd">
+ 
+<HISTORY>
+	<YEAR>2026</YEAR>
+	<SESSION>Regular Session</SESSION>
+	<SHORTTITLE>Local Improvements Project Fund and IHL Capital Improvements Fund; revise certain projects funded with monies from.</SHORTTITLE>
+	<LONGTITLE>AN ACT TO AMEND SECTION 10 OF CHAPTER 534, LAWS OF 2024, AS AMENDED BY SECTION 3 OF CHAPTER 510, LAWS OF 2025, TO REVISE A THE PURPOSES OF CERTAIN PROJECTS FUNDED WITH MONIES DISBURSED FROM THE 2024 LOCAL IMPROVEMENTS PROJECTS FUND; TO AMEND SECTION 4 OF CHAPTER 549, LAWS OF 2023, AS AMENDED BY SECTION 2 OF CHAPTER 510, LAWS OF 2024, TO REVISE THE PURPOSE OF A CERTAIN PROJECT FUNDED WITH MONIES DISBURSED FROM THE 2022 IHL CAPITAL IMPROVEMENTS FUND; TO AMEND SECTION 5 OF CHAPTER 534, LAWS OF 2024, AS AMENDED BY SECTION 1 OF CHAPTER 510, LAWS OF 2025, TO REVISE THE PURPOSE OF A PROJECT FUNDED WITH MONIES DISBURSED FROM THE 2022 IHL CAPITAL IMPROVEMENTS FUND; TO AMEND SECTION 28 OF CHAPTER 549, LAWS OF 2023, AS AMENDED BY SECTION 1 OF CHAPTER 510, LAWS OF 2024, TO REVISE THE PURPOSES OF CERTAIN PROJECTS FUNDED WITH MONIES DISBURSED FROM THE 2023 LOCAL IMPROVEMENTS PROJECTS FUND; TO AMEND SECTION 27-104-371, MISSISSIPPI CODE OF 1972, TO REVISE THE PURPOSES OF CERTAIN PROJECTS FUNDED WITH MONIES DISBURSED FROM THE 2022 LOCAL IMPROVEMENTS PROJECTS FUND; AND FOR RELATED PURPOSES.</LONGTITLE>
+	<DATETIMELASTCHG>06/05/26 at 09:27</DATETIMELASTCHG>
+ 
+	<MEASURE>
+		<MSR_HS>H</MSR_HS>
+		<MSR_TYPE>B</MSR_TYPE>
+		<MSR_NUM>1653</MSR_NUM>
+		<FORMAT_MSRID>House Bill 1653</FORMAT_MSRID>
+		<SHORT_MSRID>HB 1653</SHORT_MSRID>
+		<OWNER>H</OWNER>
+	</MEASURE>
+ 
+	<BACKGROUND>
+		<DISPOSITION>Law</DISPOSITION>
+		<DEADLINE>General Bill/Constitutional Amendment</DEADLINE>
+		<REVENUE>No</REVENUE>
+		<VOTETYPE>Majority</VOTETYPE>
+		<EFFECTIVEDATE>Passage</EFFECTIVEDATE>
+		<CHAPNUM> 507</CHAPNUM>
+	</BACKGROUND>
+	<COMMITTEES>
+		<HOUSE>
+			<H_NAME>Appropriations A</H_NAME>
+			<H_INCMTE>F</H_INCMTE>
+			<H_LINK>../../House_cmtes/AP.xml</H_LINK>
+		</HOUSE>
+		<SENATE>
+			<S_NAME>Appropriations</S_NAME>
+			<S_INCMTE>F</S_INCMTE>
+			<S_LINK>../../Senate_cmtes/AP.xml</S_LINK>
+		</SENATE>
+	</COMMITTEES>
+	<AUTHORS>
+		<PRINCIPAL>
+			<P_NAME>Read</P_NAME>
+			<P_LINK>../../House_authors/Read.xml</P_LINK>
+		</PRINCIPAL>
+		<ADDITIONAL>
+			<CO_NAME>Cockerham</CO_NAME>
+			<CO_LINK>../../House_authors/Cockerham.xml</CO_LINK>
+	</ADDITIONAL>
+	</AUTHORS>
+	<CODESECTIONS>
+		<AFFECT>A</AFFECT>
+		<SECTION>027-0104-0371</SECTION>
+		<SECTIONLINK>../../code_sections/027/01040371.xml</SECTIONLINK>
+	</CODESECTIONS>
+	<ACTION>
+		<ACT_NUMBER> 1</ACT_NUMBER>
+		<ACT_DESC>01/19 (H) Referred To Appropriations A</ACT_DESC>
+	</ACTION>
+	<ACTION>
+		<ACT_NUMBER> 2</ACT_NUMBER>
+		<ACT_DESC>01/29 (H) Title Suff Do Pass Comm Sub</ACT_DESC>
+	</ACTION>
+	<ACTION>
+		<ACT_NUMBER> 3</ACT_NUMBER>
+		<ACT_DESC>02/05 (H) Committee Substitute Adopted</ACT_DESC>
+	</ACTION>
+	<ACTION>
+		<ACT_NUMBER> 4</ACT_NUMBER>
+		<ACT_DESC>02/05 (H) Passed</ACT_DESC>
+		<ACT_VOTE>../../../../2026/pdf/votes/house/0310007.pdf</ACT_VOTE>
+	</ACTION>
+	<ACTION>
+		<ACT_NUMBER> 5</ACT_NUMBER>
+		<ACT_DESC>02/06 (H) Transmitted To Senate</ACT_DESC>
+	</ACTION>
+	<ACTION>
+		<ACT_NUMBER> 6</ACT_NUMBER>
+		<ACT_DESC>02/20 (S) Referred To Appropriations</ACT_DESC>
+	</ACTION>
+	<ACTION>
+		<ACT_NUMBER> 7</ACT_NUMBER>
+		<ACT_DESC>03/03 (S) Title Suff Do Pass As Amended</ACT_DESC>
+	</ACTION>
+	<ACTION>
+		<ACT_NUMBER> 8</ACT_NUMBER>
+		<ACT_DESC>03/10 (S) Amended</ACT_DESC>
+	</ACTION>
+	<ACTION>
+		<ACT_NUMBER> 9</ACT_NUMBER>
+		<ACT_DESC>03/10 (S) Passed As Amended</ACT_DESC>
+		<ACT_VOTE>../../../../2026/pdf/votes/senate/0640004.pdf</ACT_VOTE>
+	</ACTION>
+	<ACTION>
+		<ACT_NUMBER>10</ACT_NUMBER>
+		<ACT_DESC>03/11 (S) Returned For Concurrence</ACT_DESC>
+	</ACTION>
+	<ACTION>
+		<ACT_NUMBER>11</ACT_NUMBER>
+		<ACT_DESC>03/18 (H) Decline to Concur/Invite Conf</ACT_DESC>
+	</ACTION>
+	<ACTION>
+		<ACT_NUMBER>12</ACT_NUMBER>
+		<ACT_DESC>03/19 (H) Conferees Named Read,Cockerham,Bell (21st)</ACT_DESC>
+	</ACTION>
+	<ACTION>
+		<ACT_NUMBER>13</ACT_NUMBER>
+		<ACT_DESC>03/19 (S) Conferees Named Hopson,DeBar,Harkins</ACT_DESC>
+	</ACTION>
+	<ACTION>
+		<ACT_NUMBER>14</ACT_NUMBER>
+		<ACT_DESC>03/25 (H) Conferees Named Read,Cockerham,Deweese</ACT_DESC>
+	</ACTION>
+	<ACTION>
+		<ACT_NUMBER>15</ACT_NUMBER>
+		<ACT_DESC>03/29 (H) Conference Report Filed</ACT_DESC>
+	</ACTION>
+	<ACTION>
+		<ACT_NUMBER>16</ACT_NUMBER>
+		<ACT_DESC>03/29 (S) Conference Report Filed</ACT_DESC>
+	</ACTION>
+	<ACTION>
+		<ACT_NUMBER>17</ACT_NUMBER>
+		<ACT_DESC>03/30 (H) Conference Report Adopted</ACT_DESC>
+		<ACT_VOTE>../../../../2026/pdf/votes/house/0840004.pdf</ACT_VOTE>
+	</ACTION>
+	<ACTION>
+		<ACT_NUMBER>18</ACT_NUMBER>
+		<ACT_DESC>03/31 (S) Conference Report Adopted</ACT_DESC>
+		<ACT_VOTE>../../../../2026/pdf/votes/senate/0850009.pdf</ACT_VOTE>
+	</ACTION>
+	<ACTION>
+		<ACT_NUMBER>19</ACT_NUMBER>
+		<ACT_DESC>04/06 (H) Enrolled Bill Signed</ACT_DESC>
+	</ACTION>
+	<ACTION>
+		<ACT_NUMBER>20</ACT_NUMBER>
+		<ACT_DESC>04/06 (S) Enrolled Bill Signed</ACT_DESC>
+	</ACTION>
+	<ACTION>
+		<ACT_NUMBER>21</ACT_NUMBER>
+		<ACT_DESC>04/09 Partially Vetoed By Governor</ACT_DESC>
+	</ACTION>
+	<ACTION>
+		<ACT_NUMBER>22</ACT_NUMBER>
+		<ACT_DESC>04/15 (H) Veto Referred To Appropriations A</ACT_DESC>
+		<ACT_VOTE>../../../../2026/pdf/votes/house/1000002.pdf</ACT_VOTE>
+	</ACTION>
+	<ACTION>
+		<ACT_NUMBER>23</ACT_NUMBER>
+		<ACT_DESC>04/28 (H) Veto Sustained</ACT_DESC>
+	</ACTION>
+	<DOCUMENTS>
+		<CURRENT>
+			<CURRENT_PDF>../../../../documents/2026/pdf/HB/1600-1699/HB1653SG.pdf</CURRENT_PDF>
+			<CURRENT_PDF_DT>../../../../documents/2026/dt/HB/1600-1699/HB1653SG.pdf</CURRENT_PDF_DT>
+			<CURRENT_OTHER>../../../../documents/2026/html/HB/1600-1699/HB1653SG.htm</CURRENT_OTHER>
+		</CURRENT>
+		<INTRO>
+			<INTRO_PDF>../../../../documents/2026/pdf/HB/1600-1699/HB1653IN.pdf</INTRO_PDF>
+			<INTRO_PDF_DT>../../../../documents/2026/dt/HB/1600-1699/HB1653IN.pdf</INTRO_PDF_DT>
+			<INTRO_OTHER>../../../../documents/2026/html/HB/1600-1699/HB1653IN.htm</INTRO_OTHER>
+		</INTRO>
+		<CMTESUB>
+			<CMTESUB_PDF>../../../../documents/2026/pdf/HB/1600-1699/HB1653CS.pdf</CMTESUB_PDF>
+			<CMTESUB_PDF_DT>../../../../documents/2026/dt/HB/1600-1699/HB1653CS.pdf</CMTESUB_PDF_DT>
+			<CMTESUB_OTHER>../../../../documents/2026/html/HB/1600-1699/HB1653CS.htm</CMTESUB_OTHER>
+		</CMTESUB>
+		<PASSED>
+			<PASSED_PDF>../../../../documents/2026/pdf/HB/1600-1699/HB1653PS.pdf</PASSED_PDF>
+			<PASSED_PDF_DT>../../../../documents/2026/dt/HB/1600-1699/HB1653PS.pdf</PASSED_PDF_DT>
+			<PASSED_OTHER>../../../../documents/2026/html/HB/1600-1699/HB1653PS.htm</PASSED_OTHER>
+		</PASSED>
+		<ASG>
+			<ASG_PDF>../../../../documents/2026/pdf/HB/1600-1699/HB1653SG.pdf</ASG_PDF>
+			<ASG_PDF_DT>../../../../documents/2026/dt/HB/1600-1699/HB1653SG.pdf</ASG_PDF_DT>
+			<ASG_OTHER>../../../../documents/2026/html/HB/1600-1699/HB1653SG.htm</ASG_OTHER>
+		</ASG>
+		<CONFRPTS>
+			<CR_PDF>../../../../documents/2026/pdf/cr/HB1653CR.pdf</CR_PDF>
+			<CR_PDF_DT>../../../../documents/2026/dt/cr/HB1653CR.pdf</CR_PDF_DT>
+			<CR_OTHER>../../../../documents/2026/html/cr/HB1653CR.htm</CR_OTHER>
+			<CR_DESC>Conference Report</CR_DESC>
+		</CONFRPTS>
+		<AMENDMENTS>
+			<AMRPT>
+				<AMRPT_DESC>Amendment Report for House Bill No. 1653</AMRPT_DESC>
+				<AMRPT_PDF>../../../../documents/2026/pdf/sam/Amendment_Report_for_HB1653.pdf</AMRPT_PDF>
+				<AMRPT_PDF_DT>../../../../documents/2026/dt/sam/Amendment_Report_for_HB1653.pdf</AMRPT_PDF_DT>
+				<AMRPT_OTHER>../../../../../documents/2026/html/sam/Amendment_Report_for_HB1653.htm</AMRPT_OTHER>
+			</AMRPT>
+			<SAM>
+				<SAM_DESC>Committee Amendment No 1</SAM_DESC>
+				<SAM_DISP>Adopted</SAM_DISP>
+				<SAM_PDF>../../../../documents/2026/pdf/sam/HB1653_S_Cmte_Amend_01.pdf</SAM_PDF>
+				<SAM_PDF_DT>../../../../documents/2026/dt/sam/HB1653_S_Cmte_Amend_01.pdf</SAM_PDF_DT>
+				<SAM_OTHER>../../../../../documents/2026/html/sam/HB1653_S_Cmte_Amend_01.htm</SAM_OTHER>
+				<SAM_VDESC>Voice Vote</SAM_VDESC>
+			</SAM>
+		</AMENDMENTS>
+		<VETOMSG>
+			<VETO_PDF>../../../../documents/2026/pdf/veto/HB1653.pdf</VETO_PDF>
+			<VETO_OTHER>../../../../documents/2026/html/veto/HB1653.htm</VETO_OTHER>
+		</VETOMSG>
+		<FISCALNOTE>
+			<FISCALNOTEFLAG>N</FISCALNOTEFLAG>
+			<FISCALNOTEPATH>../../../../documents/2026/pdf/fiscalnotes/HB1653.pdf</FISCALNOTEPATH>
+		</FISCALNOTE>
+	</DOCUMENTS>
+</HISTORY>

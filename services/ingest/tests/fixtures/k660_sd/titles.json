@@ -1,0 +1,41 @@
+[
+ {
+  "StatuteId": 2030342,
+  "Statute": "1",
+  "Type": "Title",
+  "CatchLine": "STATE AFFAIRS AND GOVERNMENT",
+  "Title": 1,
+  "TitleLetter": null,
+  "Chapter": null,
+  "ChapterLetter": null,
+  "Section": null,
+  "SubSec": null,
+  "SubSection": null
+ },
+ {
+  "StatuteId": 2045201,
+  "Statute": "19",
+  "Type": "Title",
+  "CatchLine": "EVIDENCE ",
+  "Title": 19,
+  "TitleLetter": null,
+  "Chapter": 0,
+  "ChapterLetter": null,
+  "Section": 0,
+  "SubSec": 0,
+  "SubSection": null
+ },
+ {
+  "StatuteId": 2045506,
+  "Statute": "20",
+  "Type": "Title",
+  "CatchLine": "PERSONAL RIGHTS AND OBLIGATIONS ",
+  "Title": 20,
+  "TitleLetter": null,
+  "Chapter": null,
+  "ChapterLetter": null,
+  "Section": null,
+  "SubSec": null,
+  "SubSection": null
+ }
+]

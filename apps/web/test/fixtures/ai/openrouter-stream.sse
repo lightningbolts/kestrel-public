@@ -1,0 +1,14 @@
+: OPENROUTER PROCESSING
+
+: OPENROUTER PROCESSING
+
+data: {"id":"gen-K691","provider":"Chutes","model":"meta-llama/llama-3.3-70b-instruct:free","object":"chat.completion.chunk","created":1796789000,"choices":[{"index":0,"delta":{"role":"assistant","content":"The bill"},"finish_reason":null,"native_finish_reason":null,"logprobs":null}]}
+
+data: {"id":"gen-K691","provider":"Chutes","model":"meta-llama/llama-3.3-70b-instruct:free","object":"chat.completion.chunk","created":1796789000,"choices":[{"index":0,"delta":{"role":"assistant","content":" sets a $2,500 fee."},"finish_reason":null,"native_finish_reason":null,"logprobs":null}]}
+
+data: {"id":"gen-K691","provider":"Chutes","model":"meta-llama/llama-3.3-70b-instruct:free","object":"chat.completion.chunk","created":1796789000,"choices":[{"index":0,"delta":{"role":"assistant","content":""},"finish_reason":"stop","native_finish_reason":"stop","logprobs":null}]}
+
+data: {"id":"gen-K691","provider":"Chutes","model":"meta-llama/llama-3.3-70b-instruct:free","object":"chat.completion.chunk","created":1796789000,"choices":[{"index":0,"delta":{"role":"assistant","content":""},"finish_reason":null,"native_finish_reason":null,"logprobs":null}],"usage":{"prompt_tokens":1300,"completion_tokens":11,"total_tokens":1311,"cost":0,"is_byok":false}}
+
+data: [DONE]
+

@@ -1,0 +1,227 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfLegislativeDocument xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://WSLWebServices.leg.wa.gov/">
+  <LegislativeDocument>
+    <Name>1903 HBA ENVI 25</Name>
+    <ShortFriendlyName>House Bill Analysis 2025</ShortFriendlyName>
+    <Biennium>2025-26</Biennium>
+    <LongFriendlyName>Initial House Analysis of House Bill 1903</LongFriendlyName>
+    <Description>Initial House Analysis 02-13-25</Description>
+    <Type>House Bill Reports</Type>
+    <Class>Bill Reports</Class>
+    <HtmUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill Reports/House/1903 HBA ENVI 25.htm</HtmUrl>
+    <HtmCreateDate>2025-02-13T00:00:00</HtmCreateDate>
+    <HtmLastModifiedDate>2025-02-13T00:00:00</HtmLastModifiedDate>
+    <PdfUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bill Reports/House/1903 HBA ENVI 25.pdf</PdfUrl>
+    <PdfCreateDate>2025-02-13T00:00:00</PdfCreateDate>
+    <PdfLastModifiedDate>2025-02-13T00:00:00</PdfLastModifiedDate>
+    <BillId>HB 1903</BillId>
+  </LegislativeDocument>
+  <LegislativeDocument>
+    <Name>1903 HBR APP 26</Name>
+    <ShortFriendlyName>House Bill Report</ShortFriendlyName>
+    <Biennium>2025-26</Biennium>
+    <LongFriendlyName>House Bill Report on House Bill 1903 as Reported by Appropriations on 02-07-2026</LongFriendlyName>
+    <Description>Reported by APP 02-07-26</Description>
+    <Type>House Bill Reports</Type>
+    <Class>Bill Reports</Class>
+    <HtmUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill Reports/House/1903 HBR APP 26.htm</HtmUrl>
+    <HtmCreateDate>2026-02-07T00:00:00</HtmCreateDate>
+    <HtmLastModifiedDate>2026-02-07T00:00:00</HtmLastModifiedDate>
+    <PdfUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bill Reports/House/1903 HBR APP 26.pdf</PdfUrl>
+    <PdfCreateDate>2026-02-07T00:00:00</PdfCreateDate>
+    <PdfLastModifiedDate>2026-02-07T00:00:00</PdfLastModifiedDate>
+    <BillId>HB 1903</BillId>
+  </LegislativeDocument>
+  <LegislativeDocument>
+    <Name>1903 HBR ENVI 25</Name>
+    <ShortFriendlyName>House Bill Report</ShortFriendlyName>
+    <Biennium>2025-26</Biennium>
+    <LongFriendlyName>House Bill Report on House Bill 1903 as Reported by Environment &amp; Energy on 02-20-2025</LongFriendlyName>
+    <Description>Reported by ENVI 02-20-25</Description>
+    <Type>House Bill Reports</Type>
+    <Class>Bill Reports</Class>
+    <HtmUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill Reports/House/1903 HBR ENVI 25.htm</HtmUrl>
+    <HtmCreateDate>2025-02-20T00:00:00</HtmCreateDate>
+    <HtmLastModifiedDate>2025-02-20T00:00:00</HtmLastModifiedDate>
+    <PdfUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bill Reports/House/1903 HBR ENVI 25.pdf</PdfUrl>
+    <PdfCreateDate>2025-02-20T00:00:00</PdfCreateDate>
+    <PdfLastModifiedDate>2025-02-20T00:00:00</PdfLastModifiedDate>
+    <BillId>HB 1903</BillId>
+  </LegislativeDocument>
+  <LegislativeDocument>
+    <Name>1903-S2.E HBR APH 26</Name>
+    <ShortFriendlyName>Engrossed Second Substitute House Bill Report</ShortFriendlyName>
+    <Biennium>2025-26</Biennium>
+    <LongFriendlyName>House Bill Report on Engrossed Second Substitute House Bill 1903-S2 as Passed House on 02-14-2026</LongFriendlyName>
+    <Description>Passed House 02-14-26</Description>
+    <Type>House Bill Reports</Type>
+    <Class>Bill Reports</Class>
+    <HtmUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill Reports/House/1903-S2.E HBR APH 26.htm</HtmUrl>
+    <HtmCreateDate>2026-02-14T00:00:00</HtmCreateDate>
+    <HtmLastModifiedDate>2026-02-14T00:00:00</HtmLastModifiedDate>
+    <PdfUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bill Reports/House/1903-S2.E HBR APH 26.pdf</PdfUrl>
+    <PdfCreateDate>2026-02-14T00:00:00</PdfCreateDate>
+    <PdfLastModifiedDate>2026-02-14T00:00:00</PdfLastModifiedDate>
+    <BillId>E2SHB 1903</BillId>
+  </LegislativeDocument>
+  <LegislativeDocument>
+    <Name>1903-S2.E HBR FBR 26</Name>
+    <ShortFriendlyName>Final Bill Report</ShortFriendlyName>
+    <Biennium>2025-26</Biennium>
+    <LongFriendlyName>Final Bill Report on Engrossed Second Substitute House Bill 1903-S2</LongFriendlyName>
+    <Description>Final Bill Report 2026</Description>
+    <Type>House Bill Reports</Type>
+    <Class>Bill Reports</Class>
+    <HtmUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill Reports/House/1903-S2.E HBR FBR 26.htm</HtmUrl>
+    <HtmCreateDate>2026-03-12T00:00:00</HtmCreateDate>
+    <HtmLastModifiedDate>2026-03-12T00:00:00</HtmLastModifiedDate>
+    <PdfUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bill Reports/House/1903-S2.E HBR FBR 26.pdf</PdfUrl>
+    <PdfCreateDate>2026-03-12T00:00:00</PdfCreateDate>
+    <PdfLastModifiedDate>2026-03-12T00:00:00</PdfLastModifiedDate>
+    <BillId>E2SHB 1903</BillId>
+  </LegislativeDocument>
+  <LegislativeDocument>
+    <Name>1903-S2.E HBR PL 26</Name>
+    <ShortFriendlyName>Engrossed Second Substitute House Bill Report</ShortFriendlyName>
+    <Biennium>2025-26</Biennium>
+    <LongFriendlyName>House Bill Report on Engrossed Second Substitute House Bill 1903-S2 as Passed Legislature on 03-12-2026</LongFriendlyName>
+    <Description>Passed Legislature</Description>
+    <Type>House Bill Reports</Type>
+    <Class>Bill Reports</Class>
+    <HtmUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill Reports/House/1903-S2.E HBR PL 26.htm</HtmUrl>
+    <HtmCreateDate>2026-03-12T00:00:00</HtmCreateDate>
+    <HtmLastModifiedDate>2026-03-12T00:00:00</HtmLastModifiedDate>
+    <PdfUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bill Reports/House/1903-S2.E HBR PL 26.pdf</PdfUrl>
+    <PdfCreateDate>2026-03-12T00:00:00</PdfCreateDate>
+    <PdfLastModifiedDate>2026-03-12T00:00:00</PdfLastModifiedDate>
+    <BillId>E2SHB 1903</BillId>
+  </LegislativeDocument>
+  <LegislativeDocument>
+    <Name>1903-S2.E HBR SA 26</Name>
+    <ShortFriendlyName>Engrossed Second Substitute House Bill Report</ShortFriendlyName>
+    <Biennium>2025-26</Biennium>
+    <LongFriendlyName>House Bill Report on Engrossed Second Substitute House Bill 1903-S2 as Amended by the Senate on 03-06-2026</LongFriendlyName>
+    <Description>Amended by Senate 03-06-26</Description>
+    <Type>House Bill Reports</Type>
+    <Class>Bill Reports</Class>
+    <HtmUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill Reports/House/1903-S2.E HBR SA 26.htm</HtmUrl>
+    <HtmCreateDate>2026-03-06T00:00:00</HtmCreateDate>
+    <HtmLastModifiedDate>2026-03-06T00:00:00</HtmLastModifiedDate>
+    <PdfUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bill Reports/House/1903-S2.E HBR SA 26.pdf</PdfUrl>
+    <PdfCreateDate>2026-03-06T00:00:00</PdfCreateDate>
+    <PdfLastModifiedDate>2026-03-06T00:00:00</PdfLastModifiedDate>
+    <BillId>E2SHB 1903</BillId>
+  </LegislativeDocument>
+  <LegislativeDocument>
+    <Name>1903-S2.E SBA ENET 26</Name>
+    <ShortFriendlyName>Engrossed Second Substitute Senate Bill Report (Orig.)</ShortFriendlyName>
+    <Biennium>2025-26</Biennium>
+    <LongFriendlyName>Senate Bill Report on Engrossed Second Substitute House Bill 1903-S2</LongFriendlyName>
+    <Description>Initial Bill Report 02-18-26</Description>
+    <Type>Senate Bill Reports</Type>
+    <Class>Bill Reports</Class>
+    <HtmUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill Reports/Senate/1903-S2.E SBA ENET 26.htm</HtmUrl>
+    <HtmCreateDate>2026-02-18T00:00:00</HtmCreateDate>
+    <HtmLastModifiedDate>2026-02-18T00:00:00</HtmLastModifiedDate>
+    <PdfUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bill Reports/Senate/1903-S2.E SBA ENET 26.pdf</PdfUrl>
+    <PdfCreateDate>2026-02-18T00:00:00</PdfCreateDate>
+    <PdfLastModifiedDate>2026-02-18T00:00:00</PdfLastModifiedDate>
+    <BillId>E2SHB 1903</BillId>
+  </LegislativeDocument>
+  <LegislativeDocument>
+    <Name>1903-S2.E SBA WM 26</Name>
+    <ShortFriendlyName>Engrossed Second Substitute Senate Bill Report</ShortFriendlyName>
+    <Biennium>2025-26</Biennium>
+    <LongFriendlyName>Senate Bill Report on Engrossed Second Substitute House Bill 1903-S2</LongFriendlyName>
+    <Description>Initial Bill Report 02-27-26</Description>
+    <Type>Senate Bill Reports</Type>
+    <Class>Bill Reports</Class>
+    <HtmUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill Reports/Senate/1903-S2.E SBA WM 26.htm</HtmUrl>
+    <HtmCreateDate>2026-02-27T00:00:00</HtmCreateDate>
+    <HtmLastModifiedDate>2026-02-27T00:00:00</HtmLastModifiedDate>
+    <PdfUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bill Reports/Senate/1903-S2.E SBA WM 26.pdf</PdfUrl>
+    <PdfCreateDate>2026-02-27T00:00:00</PdfCreateDate>
+    <PdfLastModifiedDate>2026-02-27T00:00:00</PdfLastModifiedDate>
+    <BillId>E2SHB 1903</BillId>
+  </LegislativeDocument>
+  <LegislativeDocument>
+    <Name>1903-S2.E SBR APS 26</Name>
+    <ShortFriendlyName>Engrossed Second Substitute Senate Bill Report</ShortFriendlyName>
+    <Biennium>2025-26</Biennium>
+    <LongFriendlyName>Senate Bill Report on Engrossed Second Substitute House Bill 1903-S2 as Passed Senate on 03-06-2026</LongFriendlyName>
+    <Description>Passed Senate 03-06-26</Description>
+    <Type>Senate Bill Reports</Type>
+    <Class>Bill Reports</Class>
+    <HtmUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill Reports/Senate/1903-S2.E SBR APS 26.htm</HtmUrl>
+    <HtmCreateDate>2026-03-06T00:00:00</HtmCreateDate>
+    <HtmLastModifiedDate>2026-03-06T00:00:00</HtmLastModifiedDate>
+    <PdfUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bill Reports/Senate/1903-S2.E SBR APS 26.pdf</PdfUrl>
+    <PdfCreateDate>2026-03-06T00:00:00</PdfCreateDate>
+    <PdfLastModifiedDate>2026-03-06T00:00:00</PdfLastModifiedDate>
+    <BillId>E2SHB 1903</BillId>
+  </LegislativeDocument>
+  <LegislativeDocument>
+    <Name>1903-S2.E SBR ENET OC 26</Name>
+    <ShortFriendlyName>Engrossed Second Substitute Senate Bill Report</ShortFriendlyName>
+    <Biennium>2025-26</Biennium>
+    <LongFriendlyName>Senate Bill Report on Engrossed Second Substitute House Bill 1903-S2 as Reported by Environment, Energy &amp; Technology on 02-24-2026</LongFriendlyName>
+    <Description>Reported by ENET 02-24-26</Description>
+    <Type>Senate Bill Reports</Type>
+    <Class>Bill Reports</Class>
+    <HtmUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill Reports/Senate/1903-S2.E SBR ENET OC 26.htm</HtmUrl>
+    <HtmCreateDate>2026-02-24T00:00:00</HtmCreateDate>
+    <HtmLastModifiedDate>2026-02-24T00:00:00</HtmLastModifiedDate>
+    <PdfUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bill Reports/Senate/1903-S2.E SBR ENET OC 26.pdf</PdfUrl>
+    <PdfCreateDate>2026-02-24T00:00:00</PdfCreateDate>
+    <PdfLastModifiedDate>2026-02-24T00:00:00</PdfLastModifiedDate>
+    <BillId>E2SHB 1903</BillId>
+  </LegislativeDocument>
+  <LegislativeDocument>
+    <Name>1903-S2.E SBR ENET TA 26</Name>
+    <ShortFriendlyName>Engrossed Second Substitute Senate Bill Report</ShortFriendlyName>
+    <Biennium>2025-26</Biennium>
+    <LongFriendlyName>Senate Bill Report on Engrossed Second Substitute House Bill 1903-S2 with Testimony Added on 02-18-2026</LongFriendlyName>
+    <Description>Testimony Added 02-18-26</Description>
+    <Type>Senate Bill Reports</Type>
+    <Class>Bill Reports</Class>
+    <HtmUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill Reports/Senate/1903-S2.E SBR ENET TA 26.htm</HtmUrl>
+    <HtmCreateDate>2026-02-18T00:00:00</HtmCreateDate>
+    <HtmLastModifiedDate>2026-02-18T00:00:00</HtmLastModifiedDate>
+    <PdfUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bill Reports/Senate/1903-S2.E SBR ENET TA 26.pdf</PdfUrl>
+    <PdfCreateDate>2026-02-18T00:00:00</PdfCreateDate>
+    <PdfLastModifiedDate>2026-02-18T00:00:00</PdfLastModifiedDate>
+    <BillId>E2SHB 1903</BillId>
+  </LegislativeDocument>
+  <LegislativeDocument>
+    <Name>1903-S2.E SBR WM OC 26</Name>
+    <ShortFriendlyName>Engrossed Second Substitute Senate Bill Report</ShortFriendlyName>
+    <Biennium>2025-26</Biennium>
+    <LongFriendlyName>Senate Bill Report on Engrossed Second Substitute House Bill 1903-S2 as Reported by Ways &amp; Means on 03-02-2026</LongFriendlyName>
+    <Description>Reported by WM 03-02-26</Description>
+    <Type>Senate Bill Reports</Type>
+    <Class>Bill Reports</Class>
+    <HtmUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill Reports/Senate/1903-S2.E SBR WM OC 26.htm</HtmUrl>
+    <HtmCreateDate>2026-03-02T00:00:00</HtmCreateDate>
+    <HtmLastModifiedDate>2026-03-02T00:00:00</HtmLastModifiedDate>
+    <PdfUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bill Reports/Senate/1903-S2.E SBR WM OC 26.pdf</PdfUrl>
+    <PdfCreateDate>2026-03-02T00:00:00</PdfCreateDate>
+    <PdfLastModifiedDate>2026-03-02T00:00:00</PdfLastModifiedDate>
+    <BillId>E2SHB 1903</BillId>
+  </LegislativeDocument>
+  <LegislativeDocument>
+    <Name>1903-S2.E SBR WM TA 26</Name>
+    <ShortFriendlyName>Engrossed Second Substitute Senate Bill Report</ShortFriendlyName>
+    <Biennium>2025-26</Biennium>
+    <LongFriendlyName>Senate Bill Report on Engrossed Second Substitute House Bill 1903-S2 with Testimony Added on 02-27-2026</LongFriendlyName>
+    <Description>Testimony Added 02-27-26</Description>
+    <Type>Senate Bill Reports</Type>
+    <Class>Bill Reports</Class>
+    <HtmUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill Reports/Senate/1903-S2.E SBR WM TA 26.htm</HtmUrl>
+    <HtmCreateDate>2026-02-27T00:00:00</HtmCreateDate>
+    <HtmLastModifiedDate>2026-02-27T00:00:00</HtmLastModifiedDate>
+    <PdfUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bill Reports/Senate/1903-S2.E SBR WM TA 26.pdf</PdfUrl>
+    <PdfCreateDate>2026-02-27T00:00:00</PdfCreateDate>
+    <PdfLastModifiedDate>2026-02-27T00:00:00</PdfLastModifiedDate>
+    <BillId>E2SHB 1903</BillId>
+  </LegislativeDocument>
+</ArrayOfLegislativeDocument>

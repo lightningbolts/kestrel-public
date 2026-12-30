@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfLegislation xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://WSLWebServices.leg.wa.gov/">
+  <Legislation>
+    <Biennium>2025-26</Biennium>
+    <BillId>HJM 4000</BillId>
+    <BillNumber>4000</BillNumber>
+    <SubstituteVersion>0</SubstituteVersion>
+    <EngrossedVersion>0</EngrossedVersion>
+    <ShortLegislationType>
+      <ShortLegislationType>JM</ShortLegislationType>
+      <LongLegislationType>Joint Memorial</LongLegislationType>
+    </ShortLegislationType>
+    <OriginalAgency>House</OriginalAgency>
+    <Active>true</Active>
+    <StateFiscalNote>false</StateFiscalNote>
+    <LocalFiscalNote>false</LocalFiscalNote>
+    <Appropriations>false</Appropriations>
+    <RequestedByGovernor>false</RequestedByGovernor>
+    <RequestedByBudgetCommittee>false</RequestedByBudgetCommittee>
+    <RequestedByDepartment>false</RequestedByDepartment>
+    <RequestedByOther>false</RequestedByOther>
+    <ShortDescription>Martin Luther King, Jr. Way</ShortDescription>
+    <Request>H-0268.1</Request>
+    <IntroducedDate>2025-01-13T00:00:00</IntroducedDate>
+    <CurrentStatus>
+      <BillId>HJM 4000</BillId>
+      <HistoryLine>By resolution, reintroduced and retained in present status.</HistoryLine>
+      <ActionDate>2026-01-12T00:00:00</ActionDate>
+      <AmendedByOppositeBody>false</AmendedByOppositeBody>
+      <PartialVeto>false</PartialVeto>
+      <Veto>false</Veto>
+      <AmendmentsExist>false</AmendmentsExist>
+      <Status>H Rules R</Status>
+    </CurrentStatus>
+    <Sponsor>(Gregerson)</Sponsor>
+    <PrimeSponsorID>18264</PrimeSponsorID>
+    <LongDescription>Extending the naming of Martin Luther King, Jr. Way.</LongDescription>
+    <LegalTitle />
+    <Companions>
+      <Companion>
+        <Biennium>2025-26</Biennium>
+        <BillId>SJM 8000</BillId>
+        <Status>Ssubst for</Status>
+      </Companion>
+    </Companions>
+  </Legislation>
+  <Legislation>
+    <Biennium>2025-26</Biennium>
+    <BillId>SHJM 4000</BillId>
+    <BillNumber>4000</BillNumber>
+    <SubstituteVersion>1</SubstituteVersion>
+    <EngrossedVersion>0</EngrossedVersion>
+    <ShortLegislationType>
+      <ShortLegislationType>JM</ShortLegislationType>
+      <LongLegislationType>Joint Memorial</LongLegislationType>
+    </ShortLegislationType>
+    <OriginalAgency>House</OriginalAgency>
+    <Active>true</Active>
+    <StateFiscalNote>false</StateFiscalNote>
+    <LocalFiscalNote>false</LocalFiscalNote>
+    <Appropriations>false</Appropriations>
+    <RequestedByGovernor>false</RequestedByGovernor>
+    <RequestedByBudgetCommittee>false</RequestedByBudgetCommittee>
+    <RequestedByDepartment>false</RequestedByDepartment>
+    <RequestedByOther>false</RequestedByOther>
+    <ShortDescription>Martin Luther King, Jr. Way</ShortDescription>
+    <Request>H-1006.1</Request>
+    <IntroducedDate>2025-01-29T00:00:00</IntroducedDate>
+    <CurrentStatus>
+      <BillId>SHJM 4000</BillId>
+      <HistoryLine>By resolution, reintroduced and retained in present status.</HistoryLine>
+      <ActionDate>2026-01-12T00:00:00</ActionDate>
+      <AmendedByOppositeBody>false</AmendedByOppositeBody>
+      <PartialVeto>false</PartialVeto>
+      <Veto>false</Veto>
+      <AmendmentsExist>false</AmendmentsExist>
+      <Status>H Rules R</Status>
+    </CurrentStatus>
+    <Sponsor>TR(Gregerson)</Sponsor>
+    <PrimeSponsorID>18264</PrimeSponsorID>
+    <LongDescription>Extending the naming of Martin Luther King, Jr. Way.</LongDescription>
+    <LegalTitle />
+    <Companions />
+  </Legislation>
+</ArrayOfLegislation>

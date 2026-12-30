@@ -1,0 +1,423 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfLegislativeStatus xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://WSLWebServices.leg.wa.gov/">
+  <LegislativeStatus>
+    <BillId>HB 1210</BillId>
+    <HistoryLine>Prefiled for introduction.</HistoryLine>
+    <ActionDate>2025-01-09T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>Hsubst for     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>HB 1210</BillId>
+    <HistoryLine>First reading, referred to Finance.</HistoryLine>
+    <ActionDate>2025-01-13T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>Hsubst for     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>HB 1210</BillId>
+    <HistoryLine>FIN - Executive action taken by committee.</HistoryLine>
+    <ActionDate>2025-02-06T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>Hsubst for     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>HB 1210</BillId>
+    <HistoryLine>FIN - Majority; 1st substitute bill be substituted, do pass.</HistoryLine>
+    <ActionDate>2025-02-06T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>Hsubst for     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>HB 1210</BillId>
+    <HistoryLine>Minority; without recommendation.</HistoryLine>
+    <ActionDate>2025-02-06T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>Hsubst for     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>HB 1210</BillId>
+    <HistoryLine>Referred to Rules 2 Review.</HistoryLine>
+    <ActionDate>2025-02-11T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>Hsubst for     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>HB 1210</BillId>
+    <HistoryLine>Rules Committee relieved of further consideration.  Placed on second reading.</HistoryLine>
+    <ActionDate>2025-03-09T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>Hsubst for     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>HB 1210</BillId>
+    <HistoryLine>1st substitute bill substituted.</HistoryLine>
+    <ActionDate>2025-03-11T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>Hsubst for     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>2ESHB 1210</BillId>
+    <HistoryLine>FIN - Majority; 1st substitute bill be substituted, do pass.</HistoryLine>
+    <ActionDate>2025-02-06T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 120 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>2ESHB 1210</BillId>
+    <HistoryLine>Minority; without recommendation.</HistoryLine>
+    <ActionDate>2025-02-06T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 120 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>2ESHB 1210</BillId>
+    <HistoryLine>Referred to Rules 2 Review.</HistoryLine>
+    <ActionDate>2025-02-11T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 120 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>2ESHB 1210</BillId>
+    <HistoryLine>Rules Committee relieved of further consideration.  Placed on second reading.</HistoryLine>
+    <ActionDate>2025-03-09T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 120 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>2ESHB 1210</BillId>
+    <HistoryLine>1st substitute bill substituted.</HistoryLine>
+    <ActionDate>2025-03-11T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 120 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>2ESHB 1210</BillId>
+    <HistoryLine>Floor amendment(s) adopted.</HistoryLine>
+    <ActionDate>2025-03-11T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 120 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>2ESHB 1210</BillId>
+    <HistoryLine>Rules suspended.  Placed on Third Reading.</HistoryLine>
+    <ActionDate>2025-03-11T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 120 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>2ESHB 1210</BillId>
+    <HistoryLine>Third reading, passed; yeas, 81; nays, 15; absent, 0; excused, 2.</HistoryLine>
+    <ActionDate>2025-03-11T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 120 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>2ESHB 1210</BillId>
+    <HistoryLine>First reading, referred to Ways &amp; Means.</HistoryLine>
+    <ActionDate>2025-03-13T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 120 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>2ESHB 1210</BillId>
+    <HistoryLine>WM - Majority; do pass.</HistoryLine>
+    <ActionDate>2025-04-03T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 120 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>2ESHB 1210</BillId>
+    <HistoryLine>Minority; do not pass.</HistoryLine>
+    <ActionDate>2025-04-03T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 120 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>2ESHB 1210</BillId>
+    <HistoryLine>Minority; without recommendation.</HistoryLine>
+    <ActionDate>2025-04-03T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 120 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>2ESHB 1210</BillId>
+    <HistoryLine>Passed to Rules Committee for second reading.</HistoryLine>
+    <ActionDate>2025-04-04T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 120 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>2ESHB 1210</BillId>
+    <HistoryLine>Placed on second reading by Rules Committee.</HistoryLine>
+    <ActionDate>2025-04-07T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 120 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>2ESHB 1210</BillId>
+    <HistoryLine>By resolution, returned to House Rules Committee for third reading.</HistoryLine>
+    <ActionDate>2025-04-27T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 120 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>2ESHB 1210</BillId>
+    <HistoryLine>By resolution, reintroduced and retained in present status.</HistoryLine>
+    <ActionDate>2026-01-12T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 120 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>2ESHB 1210</BillId>
+    <HistoryLine>Rules Committee relieved of further consideration.  Placed on third reading.</HistoryLine>
+    <ActionDate>2026-02-11T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 120 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>2ESHB 1210</BillId>
+    <HistoryLine>Floor amendment(s) adopted.</HistoryLine>
+    <ActionDate>2026-02-13T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 120 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>2ESHB 1210</BillId>
+    <HistoryLine>Rules suspended.  Placed on Third Reading.</HistoryLine>
+    <ActionDate>2026-02-13T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 120 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>2ESHB 1210</BillId>
+    <HistoryLine>Third reading, passed; yeas, 80; nays, 14; absent, 0; excused, 4.</HistoryLine>
+    <ActionDate>2026-02-13T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 120 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>2ESHB 1210</BillId>
+    <HistoryLine>First reading, referred to Ways &amp; Means.</HistoryLine>
+    <ActionDate>2026-02-17T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 120 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>2ESHB 1210</BillId>
+    <HistoryLine>WM - Majority; do pass.</HistoryLine>
+    <ActionDate>2026-03-02T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 120 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>2ESHB 1210</BillId>
+    <HistoryLine>Minority; do not pass.</HistoryLine>
+    <ActionDate>2026-03-02T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 120 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>2ESHB 1210</BillId>
+    <HistoryLine>Minority; without recommendation.</HistoryLine>
+    <ActionDate>2026-03-02T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 120 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>2ESHB 1210</BillId>
+    <HistoryLine>Passed to Rules Committee for second reading.</HistoryLine>
+    <ActionDate>2026-03-02T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 120 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>2ESHB 1210</BillId>
+    <HistoryLine>Placed on second reading by Rules Committee.</HistoryLine>
+    <ActionDate>2026-03-03T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 120 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>2ESHB 1210</BillId>
+    <HistoryLine>Rules suspended.  Placed on Third Reading.</HistoryLine>
+    <ActionDate>2026-03-06T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 120 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>2ESHB 1210</BillId>
+    <HistoryLine>Third reading, passed; yeas, 28; nays, 20; absent, 0; excused, 1.</HistoryLine>
+    <ActionDate>2026-03-06T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 120 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>2ESHB 1210</BillId>
+    <HistoryLine>Speaker signed.</HistoryLine>
+    <ActionDate>2026-03-11T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 120 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>2ESHB 1210</BillId>
+    <HistoryLine>President signed.</HistoryLine>
+    <ActionDate>2026-03-11T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 120 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>2ESHB 1210</BillId>
+    <HistoryLine>Delivered to Governor.</HistoryLine>
+    <ActionDate>2026-03-12T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 120 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>2ESHB 1210</BillId>
+    <HistoryLine>Governor signed.</HistoryLine>
+    <ActionDate>2026-03-20T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 120 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>2ESHB 1210</BillId>
+    <HistoryLine>Chapter 120, 2026 Laws.</HistoryLine>
+    <ActionDate>2026-03-20T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 120 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>2ESHB 1210</BillId>
+    <HistoryLine>Effective date 6/11/2026.</HistoryLine>
+    <ActionDate>2026-03-20T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 120 L 26     </Status>
+  </LegislativeStatus>
+</ArrayOfLegislativeStatus>

@@ -1,0 +1,16 @@
+/* Imported last, so these win over any rule of the same specificity in an area file (K-377). */
+/* Box padding under 640 px (design spec section 4, "Containers"). Last, so it outranks each box class. */
+@media (max-width: 640px) { .pad:not(.box), .filters:not(.box) { padding: 16px; } }
+
+/* Spacing classes last, so they win over any component rule of the same specificity (an
+   .empty box with mt-3 keeps its 12 px; K-207). */
+.mt-1 { margin-top: 4px; }
+.mt-2 { margin-top: 8px; }
+.mt-3 { margin-top: 12px; }
+.mt-4 { margin-top: 16px; }
+.mt-5 { margin-top: 24px; }
+.mt-0 { margin-top: 0; }
+.mb-0 { margin-bottom: 0; }
+.mb-4 { margin-bottom: 16px; }
+.mb-5 { margin-bottom: 24px; }
+.mb-3 { margin-bottom: 12px; }

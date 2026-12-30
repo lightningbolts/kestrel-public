@@ -1,0 +1,16 @@
+{
+  "194_HD6027.pdf": {
+    "fetched_at": "2026-11-25T18:02:00+00:00",
+    "media_type": "application/pdf",
+    "sha256": "51ee8386eca00e06ef039275d81f8db217dfc63c660ef55b85cf9ff44415c19c",
+    "url": "https://malegislature.gov/Bills/194/HD6027.pdf",
+    "user_agent": "Kestrel/0 (+https://kestrel.joinclick.co/bot; contact omitted)"
+  },
+  "194_HD5236.pdf": {
+    "fetched_at": "2026-11-25T18:02:00+00:00",
+    "media_type": "application/pdf",
+    "sha256": "41f301124203e6acfc04b564cc08c3d814060137569c7eb4e594c7a2af959b0b",
+    "url": "https://malegislature.gov/Bills/194/HD5236.pdf",
+    "user_agent": "Kestrel/0 (+https://kestrel.joinclick.co/bot; contact omitted)"
+  }
+}

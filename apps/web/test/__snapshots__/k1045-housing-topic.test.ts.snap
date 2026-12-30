@@ -1,0 +1,27 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`inactive topics keep the old SQL and parameters > several inactive topics 1`] = `
+{
+  "params": [
+    "(school | education | student | teacher | university | college | tuition | classroom) | (tax | taxes | taxation | levy)",
+  ],
+  "where": [
+    "b.removed_at is null",
+    "not coalesce(b.classification && array['appointment'], false)",
+    "b.search @@ to_tsquery('english', $1)",
+  ],
+}
+`;
+
+exports[`inactive topics keep the old SQL and parameters > single inactive topic 1`] = `
+{
+  "params": [
+    "(agriculture | agricultural | farm | farmer | livestock | crop | ranch | pesticide | dairy)",
+  ],
+  "where": [
+    "b.removed_at is null",
+    "not coalesce(b.classification && array['appointment'], false)",
+    "b.search @@ to_tsquery('english', $1)",
+  ],
+}
+`;

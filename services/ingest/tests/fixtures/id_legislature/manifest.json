@@ -1,0 +1,162 @@
+[
+  {
+    "file": "list-2026.html.gz",
+    "url": "https://legislature.idaho.gov/sessioninfo/2026/legislation/",
+    "status": 200,
+    "bytes": 3583119,
+    "sha256": "6d72be5a6abba466d2cfbc3ef0fd8e026658bbe441bc5bc428f36afd5bb93039",
+    "etag": null,
+    "last_modified": null,
+    "fetched_at": "2026-11-27T08:20:09+00:00"
+  },
+  {
+    "file": "bill-H0500.html.gz",
+    "url": "https://legislature.idaho.gov/sessioninfo/2026/legislation/H0500/",
+    "status": 200,
+    "bytes": 92873,
+    "sha256": "757f9951b34f52f902a3c14fd9d583c136b5fb928cdac78213f87be2b0a00314",
+    "etag": null,
+    "last_modified": null,
+    "fetched_at": "2026-11-27T08:20:10+00:00"
+  },
+  {
+    "file": "bill-H0674.html.gz",
+    "url": "https://legislature.idaho.gov/sessioninfo/2026/legislation/H0674/",
+    "status": 200,
+    "bytes": 92720,
+    "sha256": "6282976ae4e46f77b4f91151d61653ffee5537d0063ff306e9d3f6d1f3200a52",
+    "etag": null,
+    "last_modified": null,
+    "fetched_at": "2026-11-27T08:20:11+00:00"
+  },
+  {
+    "file": "bill-H0968.html.gz",
+    "url": "https://legislature.idaho.gov/sessioninfo/2026/legislation/H0968/",
+    "status": 200,
+    "bytes": 92336,
+    "sha256": "7a5e2fb476120baf5fcca516b5d00b60bc796d0ffa0ca453074c239fd5baa152",
+    "etag": null,
+    "last_modified": null,
+    "fetched_at": "2026-11-27T08:20:12+00:00"
+  },
+  {
+    "file": "bill-H0569.html.gz",
+    "url": "https://legislature.idaho.gov/sessioninfo/2026/legislation/H0569/",
+    "status": 200,
+    "bytes": 87768,
+    "sha256": "933e2cb26245df3bbf0878e2dba8d9f1daed0e476467638f63a0fe46ddd20f4b",
+    "etag": null,
+    "last_modified": null,
+    "fetched_at": "2026-11-27T08:20:13+00:00"
+  },
+  {
+    "file": "bill-H0610.html.gz",
+    "url": "https://legislature.idaho.gov/sessioninfo/2026/legislation/H0610/",
+    "status": 200,
+    "bytes": 90453,
+    "sha256": "21a746a4b71b2c2eff25a63b2f0a52dbdb662b52c505284ab3adf35800905157",
+    "etag": null,
+    "last_modified": null,
+    "fetched_at": "2026-11-27T08:20:14+00:00"
+  },
+  {
+    "file": "bill-H0526.html.gz",
+    "url": "https://legislature.idaho.gov/sessioninfo/2026/legislation/H0526/",
+    "status": 200,
+    "bytes": 89713,
+    "sha256": "527245e3fde63afb3349c8d027f2b192f5125a1c307482ec2dbd092fbeaaa49d",
+    "etag": null,
+    "last_modified": null,
+    "fetched_at": "2026-11-27T08:20:15+00:00"
+  },
+  {
+    "file": "bill-S1441.html.gz",
+    "url": "https://legislature.idaho.gov/sessioninfo/2026/legislation/S1441/",
+    "status": 200,
+    "bytes": 85813,
+    "sha256": "bc8a7482987360829268a6a8159082232c9179abe52821f5dabbf251ce6a344a",
+    "etag": null,
+    "last_modified": null,
+    "fetched_at": "2026-11-27T08:20:16+00:00"
+  },
+  {
+    "file": "bill-SCR114.html.gz",
+    "url": "https://legislature.idaho.gov/sessioninfo/2026/legislation/SCR114/",
+    "status": 200,
+    "bytes": 87672,
+    "sha256": "31afa916c9e808f6265864b1b8c70c8d7478785f5951e25da185d2f1a4729158",
+    "etag": null,
+    "last_modified": null,
+    "fetched_at": "2026-11-27T08:20:17+00:00"
+  },
+  {
+    "file": "bill-H0589.html.gz",
+    "url": "https://legislature.idaho.gov/sessioninfo/2026/legislation/H0589/",
+    "status": 200,
+    "bytes": 85139,
+    "sha256": "e784f6d3dc301e25ff1488f84be2640edf7905f83fe2ef140e9506707d366123",
+    "etag": null,
+    "last_modified": null,
+    "fetched_at": "2026-11-27T08:20:18+00:00"
+  },
+  {
+    "file": "bill-HCR020.html.gz",
+    "url": "https://legislature.idaho.gov/sessioninfo/2026/legislation/HCR020/",
+    "status": 200,
+    "bytes": 89139,
+    "sha256": "b56c5308f51c1015b278f64fe75fc37921671bb30c558236e32fedd46f327489",
+    "etag": null,
+    "last_modified": null,
+    "fetched_at": "2026-11-27T08:20:19+00:00"
+  },
+  {
+    "file": "bill-HJM009.html.gz",
+    "url": "https://legislature.idaho.gov/sessioninfo/2026/legislation/HJM009/",
+    "status": 200,
+    "bytes": 92139,
+    "sha256": "7015ad8aa6e1b59c249a303b18357c3eba4c5fd58d8b22ffaf79cf91fd713250",
+    "etag": null,
+    "last_modified": null,
+    "fetched_at": "2026-11-27T08:20:20+00:00"
+  },
+  {
+    "file": "bill-S1221.html.gz",
+    "url": "https://legislature.idaho.gov/sessioninfo/2026/legislation/S1221/",
+    "status": 200,
+    "bytes": 92928,
+    "sha256": "7773919cf7d4a58b9daa5ead187adb27866182b9a37b90ff10e40f6bb40ca036",
+    "etag": null,
+    "last_modified": null,
+    "fetched_at": "2026-11-27T08:20:21+00:00"
+  },
+  {
+    "file": "bill-H0746.html.gz",
+    "url": "https://legislature.idaho.gov/sessioninfo/2026/legislation/H0746/",
+    "status": 200,
+    "bytes": 85910,
+    "sha256": "8de698401194187641b4e18b31b34a36b970d74e9c0ee7031098bb1639e48fa5",
+    "etag": null,
+    "last_modified": null,
+    "fetched_at": "2026-11-27T08:20:22+00:00"
+  },
+  {
+    "file": "bill-S1422.html.gz",
+    "url": "https://legislature.idaho.gov/sessioninfo/2026/legislation/S1422/",
+    "status": 200,
+    "bytes": 87269,
+    "sha256": "9d48fd5319e201516818473e4658ca302b4b8a030272d8f59cda07f21f289038",
+    "etag": null,
+    "last_modified": null,
+    "fetched_at": "2026-11-27T08:20:23+00:00"
+  },
+  {
+    "file": "bill-H0834.html.gz",
+    "url": "https://legislature.idaho.gov/sessioninfo/2026/legislation/H0834/",
+    "status": 200,
+    "bytes": 85900,
+    "sha256": "5e013edb339174ecffde9333027532f97887e0b459694e86cf971941e734432f",
+    "etag": null,
+    "last_modified": null,
+    "fetched_at": "2026-11-27T08:20:24+00:00"
+  }
+]

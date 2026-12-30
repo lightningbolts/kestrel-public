@@ -1,0 +1,210 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<?xml-stylesheet type="text/xsl" href="../../dtds_xslts/history.xslt"?>
+ 
+<!DOCTYPE HISTORY SYSTEM "../../dtds_xslts/history.dtd">
+ 
+<HISTORY>
+	<YEAR>2026</YEAR>
+	<SESSION>Regular Session</SESSION>
+	<SHORTTITLE>Budget; direct disbursements from certain special funds.</SHORTTITLE>
+	<LONGTITLE>AN ACT TO DIRECT THE STATE FISCAL OFFICER TO MAKE DISBURSEMENTS FROM THE 2022 IHL CAPITAL IMPROVEMENTS FUND, THE 2022 COMMUNITY AND JUNIOR COLLEGES CAPITAL IMPROVEMENTS FUND, AND THE 2022 STATE AGENCIES CAPITAL IMPROVEMENTS FUND FOR CERTAIN PROJECTS; TO DIRECT THE STATE FISCAL OFFICER TO MAKE DISBURSEMENTS FROM THE 2022 DEPARTMENT OF FINANCE AND ADMINISTRATION STATEWIDE REPAIR AND RENOVATION FUND TO PAY THE COSTS OF CERTAIN INFRASTRUCTURE IMPROVEMENTS, GENERAL REPAIRS AND RENOVATIONS; TO DIRECT THE STATE FISCAL OFFICER TO MAKE DISBURSEMENTS FROM THE 2026 LOCAL IMPROVEMENTS PROJECTS FUND FOR CERTAIN PROJECTS; TO AUTHORIZE ANY STATE AGENCY THAT RECEIVES CERTAIN MONIES TO ESCALATE ITS BUDGET UPON RECEIVING SUCH MONIES AND EXPEND SUCH MONIES IN ACCORDANCE WITH THE RULES AND REGULATIONS IN A MANNER CONSISTENT WITH THE ESCALATION OF FEDERAL FUNDS; AND FOR RELATED PURPOSES.</LONGTITLE>
+	<DATETIMELASTCHG>06/05/26 at 09:27</DATETIMELASTCHG>
+ 
+	<MEASURE>
+		<MSR_HS>S</MSR_HS>
+		<MSR_TYPE>B</MSR_TYPE>
+		<MSR_NUM>2189</MSR_NUM>
+		<FORMAT_MSRID>Senate Bill 2189</FORMAT_MSRID>
+		<SHORT_MSRID>SB 2189</SHORT_MSRID>
+		<OWNER>S</OWNER>
+	</MEASURE>
+ 
+	<BACKGROUND>
+		<DISPOSITION>Law</DISPOSITION>
+		<DEADLINE>General Bill/Constitutional Amendment</DEADLINE>
+		<REVENUE>No</REVENUE>
+		<VOTETYPE>Majority</VOTETYPE>
+		<EFFECTIVEDATE>Passage</EFFECTIVEDATE>
+		<CHAPNUM> 513</CHAPNUM>
+	</BACKGROUND>
+	<COMMITTEES>
+		<HOUSE>
+			<H_NAME>Appropriations A</H_NAME>
+			<H_INCMTE>F</H_INCMTE>
+			<H_LINK>../../House_cmtes/AP.xml</H_LINK>
+		</HOUSE>
+		<SENATE>
+			<S_NAME>Appropriations</S_NAME>
+			<S_INCMTE>F</S_INCMTE>
+			<S_LINK>../../Senate_cmtes/AP.xml</S_LINK>
+		</SENATE>
+	</COMMITTEES>
+	<AUTHORS>
+		<PRINCIPAL>
+			<P_NAME>Hopson</P_NAME>
+			<P_LINK>../../Senate_authors/Hopson.xml</P_LINK>
+		</PRINCIPAL>
+	</AUTHORS>
+	<ACTION>
+		<ACT_NUMBER> 1</ACT_NUMBER>
+		<ACT_DESC>01/13 (S) Referred To Appropriations</ACT_DESC>
+	</ACTION>
+	<ACTION>
+		<ACT_NUMBER> 2</ACT_NUMBER>
+		<ACT_DESC>02/02 (S) Title Suff Do Pass</ACT_DESC>
+	</ACTION>
+	<ACTION>
+		<ACT_NUMBER> 3</ACT_NUMBER>
+		<ACT_DESC>02/04 (S) Passed</ACT_DESC>
+		<ACT_VOTE>../../../../2026/pdf/votes/senate/0300002.pdf</ACT_VOTE>
+	</ACTION>
+	<ACTION>
+		<ACT_NUMBER> 4</ACT_NUMBER>
+		<ACT_DESC>02/05 (S) Transmitted To House</ACT_DESC>
+	</ACTION>
+	<ACTION>
+		<ACT_NUMBER> 5</ACT_NUMBER>
+		<ACT_DESC>02/06 (H) Referred To Appropriations A</ACT_DESC>
+	</ACTION>
+	<ACTION>
+		<ACT_NUMBER> 6</ACT_NUMBER>
+		<ACT_DESC>02/26 (H) Title Suff Do Pass As Amended</ACT_DESC>
+	</ACTION>
+	<ACTION>
+		<ACT_NUMBER> 7</ACT_NUMBER>
+		<ACT_DESC>03/10 (H) Amended</ACT_DESC>
+	</ACTION>
+	<ACTION>
+		<ACT_NUMBER> 8</ACT_NUMBER>
+		<ACT_DESC>03/10 (H) Passed As Amended</ACT_DESC>
+		<ACT_VOTE>../../../../2026/pdf/votes/house/0640003.pdf</ACT_VOTE>
+	</ACTION>
+	<ACTION>
+		<ACT_NUMBER> 9</ACT_NUMBER>
+		<ACT_DESC>03/11 (H) Returned For Concurrence</ACT_DESC>
+	</ACTION>
+	<ACTION>
+		<ACT_NUMBER>10</ACT_NUMBER>
+		<ACT_DESC>03/12 (S) Decline to Concur/Invite Conf</ACT_DESC>
+	</ACTION>
+	<ACTION>
+		<ACT_NUMBER>11</ACT_NUMBER>
+		<ACT_DESC>03/19 (S) Conferees Named Hopson,DeBar,Harkins</ACT_DESC>
+	</ACTION>
+	<ACTION>
+		<ACT_NUMBER>12</ACT_NUMBER>
+		<ACT_DESC>03/23 (H) Conferees Named Read,Cockerham,Oliver</ACT_DESC>
+	</ACTION>
+	<ACTION>
+		<ACT_NUMBER>13</ACT_NUMBER>
+		<ACT_DESC>03/30 (H) Conference Report Filed</ACT_DESC>
+	</ACTION>
+	<ACTION>
+		<ACT_NUMBER>14</ACT_NUMBER>
+		<ACT_DESC>03/30 (S) Conference Report Filed</ACT_DESC>
+	</ACTION>
+	<ACTION>
+		<ACT_NUMBER>15</ACT_NUMBER>
+		<ACT_DESC>03/30 (H) Recommitted For Further Conf</ACT_DESC>
+	</ACTION>
+	<ACTION>
+		<ACT_NUMBER>16</ACT_NUMBER>
+		<ACT_DESC>03/30 (S) Recommitted For Further Conf</ACT_DESC>
+	</ACTION>
+	<ACTION>
+		<ACT_NUMBER>17</ACT_NUMBER>
+		<ACT_DESC>04/01 (H) Conference Report Filed</ACT_DESC>
+	</ACTION>
+	<ACTION>
+		<ACT_NUMBER>18</ACT_NUMBER>
+		<ACT_DESC>04/01 (S) Conference Report Filed</ACT_DESC>
+	</ACTION>
+	<ACTION>
+		<ACT_NUMBER>19</ACT_NUMBER>
+		<ACT_DESC>04/02 (S) Conference Report Adopted</ACT_DESC>
+		<ACT_VOTE>../../../../2026/pdf/votes/senate/0870010.pdf</ACT_VOTE>
+	</ACTION>
+	<ACTION>
+		<ACT_NUMBER>20</ACT_NUMBER>
+		<ACT_DESC>04/02 (S) Unanimous Consent Granted</ACT_DESC>
+	</ACTION>
+	<ACTION>
+		<ACT_NUMBER>21</ACT_NUMBER>
+		<ACT_DESC>04/02 (H) Conference Report Adopted</ACT_DESC>
+		<ACT_VOTE>../../../../2026/pdf/votes/house/0870007.pdf</ACT_VOTE>
+	</ACTION>
+	<ACTION>
+		<ACT_NUMBER>22</ACT_NUMBER>
+		<ACT_DESC>04/02 (H) Immediate Release</ACT_DESC>
+	</ACTION>
+	<ACTION>
+		<ACT_NUMBER>23</ACT_NUMBER>
+		<ACT_DESC>04/02 (H) Unanimous Consent Granted</ACT_DESC>
+	</ACTION>
+	<ACTION>
+		<ACT_NUMBER>24</ACT_NUMBER>
+		<ACT_DESC>04/02 (S) Unanimous Consent Granted</ACT_DESC>
+	</ACTION>
+	<ACTION>
+		<ACT_NUMBER>25</ACT_NUMBER>
+		<ACT_DESC>04/06 (S) Enrolled Bill Signed</ACT_DESC>
+	</ACTION>
+	<ACTION>
+		<ACT_NUMBER>26</ACT_NUMBER>
+		<ACT_DESC>04/06 (H) Enrolled Bill Signed</ACT_DESC>
+	</ACTION>
+	<ACTION>
+		<ACT_NUMBER>27</ACT_NUMBER>
+		<ACT_DESC>04/13 Partially Vetoed By Governor</ACT_DESC>
+	</ACTION>
+	<DOCUMENTS>
+		<CURRENT>
+			<CURRENT_PDF>../../../../documents/2026/pdf/SB/2100-2199/SB2189SG.pdf</CURRENT_PDF>
+			<CURRENT_OTHER>../../../../documents/2026/html/SB/2100-2199/SB2189SG.htm</CURRENT_OTHER>
+		</CURRENT>
+		<INTRO>
+			<INTRO_PDF>../../../../documents/2026/pdf/SB/2100-2199/SB2189IN.pdf</INTRO_PDF>
+			<INTRO_OTHER>../../../../documents/2026/html/SB/2100-2199/SB2189IN.htm</INTRO_OTHER>
+		</INTRO>
+		<PASSED>
+			<PASSED_PDF>../../../../documents/2026/pdf/SB/2100-2199/SB2189PS.pdf</PASSED_PDF>
+			<PASSED_OTHER>../../../../documents/2026/html/SB/2100-2199/SB2189PS.htm</PASSED_OTHER>
+		</PASSED>
+		<ASG>
+			<ASG_PDF>../../../../documents/2026/pdf/SB/2100-2199/SB2189SG.pdf</ASG_PDF>
+			<ASG_OTHER>../../../../documents/2026/html/SB/2100-2199/SB2189SG.htm</ASG_OTHER>
+		</ASG>
+		<CONFRPTS>
+			<CR_PDF>../../../../documents/2026/pdf/cr/SB2189CR.pdf</CR_PDF>
+			<CR_OTHER>../../../../documents/2026/html/cr/SB2189CR.htm</CR_OTHER>
+			<CR_DESC>Conference Report</CR_DESC>
+		</CONFRPTS>
+		<CONFRPTS>
+			<CR_PDF>../../../../documents/2026/pdf/cr/SB2189CR_2.pdf</CR_PDF>
+			<CR_OTHER>../../../../documents/2026/html/cr/SB2189CR_2.htm</CR_OTHER>
+			<CR_DESC>Conference Report # 2</CR_DESC>
+		</CONFRPTS>
+		<AMENDMENTS>
+			<AMRPT>
+				<AMRPT_DESC>Amendment Report for Senate Bill No. 2189</AMRPT_DESC>
+				<AMRPT_PDF>../../../../documents/2026/pdf/ham/Amendment_Report_for_SB2189.pdf</AMRPT_PDF>
+				<AMRPT_OTHER>../../../../../documents/2026/html/ham/Amendment_Report_for_SB2189.htm</AMRPT_OTHER>
+			</AMRPT>
+			<HAM>
+				<HAM_DESC>Committee Amendment No 1</HAM_DESC>
+				<HAM_DISP>Adopted</HAM_DISP>
+				<HAM_PDF>../../../../documents/2026/pdf/ham/SB2189_H_Cmte_Amend_01.pdf</HAM_PDF>
+				<HAM_OTHER>../../../../../documents/2026/html/ham/SB2189_H_Cmte_Amend_01.htm</HAM_OTHER>
+				<HAM_VDESC>Voice Vote</HAM_VDESC>
+			</HAM>
+		</AMENDMENTS>
+		<VETOMSG>
+			<VETO_PDF>../../../../documents/2026/pdf/veto/SB2189.pdf</VETO_PDF>
+			<VETO_OTHER>../../../../documents/2026/html/veto/SB2189.htm</VETO_OTHER>
+		</VETOMSG>
+		<FISCALNOTE>
+			<FISCALNOTEFLAG>N</FISCALNOTEFLAG>
+			<FISCALNOTEPATH>../../../../documents/2026/pdf/fiscalnotes/SB2189.pdf</FISCALNOTEPATH>
+		</FISCALNOTE>
+	</DOCUMENTS>
+</HISTORY>

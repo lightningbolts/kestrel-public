@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfMember xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://WSLWebServices.leg.wa.gov/">
+  <Member>
+    <Id>28022</Id>
+    <Name>Manka Dhingra</Name>
+    <LongName>Senator Dhingra</LongName>
+    <Agency>Senate</Agency>
+    <Acronym>DHIN</Acronym>
+    <Party>Democrat</Party>
+    <District>45</District>
+    <Phone>(360) 786-7672</Phone>
+    <Email>manka.dhingra@leg.wa.gov</Email>
+    <FirstName>Manka</FirstName>
+    <LastName>Dhingra</LastName>
+  </Member>
+  <Member>
+    <Id>20732</Id>
+    <Name>Yasmin Trudeau</Name>
+    <LongName>Senator Trudeau</LongName>
+    <Agency>Senate</Agency>
+    <Acronym>TRUD</Acronym>
+    <Party>Democrat</Party>
+    <District>27</District>
+    <Phone>(360) 786-7652</Phone>
+    <Email>yasmin.trudeau@leg.wa.gov</Email>
+    <FirstName>Yasmin</FirstName>
+    <LastName>Trudeau</LastName>
+  </Member>
+  <Member>
+    <Id>17223</Id>
+    <Name>Jeff Holy</Name>
+    <LongName>Senator Holy</LongName>
+    <Agency>Senate</Agency>
+    <Acronym>HOLY</Acronym>
+    <Party>Republican</Party>
+    <District>6</District>
+    <Phone>(360) 786-7610</Phone>
+    <Email>jeff.holy@leg.wa.gov</Email>
+    <FirstName>Jeff</FirstName>
+    <LastName>Holy</LastName>
+  </Member>
+  <Member>
+    <Id>3474</Id>
+    <Name>Phil Fortunato</Name>
+    <LongName>Senator Fortunato</LongName>
+    <Agency>Senate</Agency>
+    <Acronym>FORT</Acronym>
+    <Party>Republican</Party>
+    <District>31</District>
+    <Phone>(360) 786-7660</Phone>
+    <Email>phil.fortunato@leg.wa.gov</Email>
+    <FirstName>Phil</FirstName>
+    <LastName>Fortunato</LastName>
+  </Member>
+  <Member>
+    <Id>3476</Id>
+    <Name>John Lovick</Name>
+    <LongName>Senator Lovick</LongName>
+    <Agency>Senate</Agency>
+    <Acronym>LOVI</Acronym>
+    <Party>Democrat</Party>
+    <District>44</District>
+    <Phone>(360) 786-7686</Phone>
+    <Email>john.lovick@leg.wa.gov</Email>
+    <FirstName>John</FirstName>
+    <LastName>Lovick</LastName>
+  </Member>
+  <Member>
+    <Id>29089</Id>
+    <Name>Jesse Salomon</Name>
+    <LongName>Senator Salomon</LongName>
+    <Agency>Senate</Agency>
+    <Acronym>SALO</Acronym>
+    <Party>Democrat</Party>
+    <District>32</District>
+    <Phone>(360) 786-7662</Phone>
+    <Email>jesse.salomon@leg.wa.gov</Email>
+    <FirstName>Jesse</FirstName>
+    <LastName>Salomon</LastName>
+  </Member>
+  <Member>
+    <Id>34047</Id>
+    <Name>Nikki Torres</Name>
+    <LongName>Senator Torres</LongName>
+    <Agency>Senate</Agency>
+    <Acronym>TORR</Acronym>
+    <Party>Republican</Party>
+    <District>15</District>
+    <Phone>(360) 786-7684</Phone>
+    <Email>Nikki.Torres@leg.wa.gov</Email>
+    <FirstName>Nikki</FirstName>
+    <LastName>Torres</LastName>
+  </Member>
+  <Member>
+    <Id>27975</Id>
+    <Name>Javier Valdez</Name>
+    <LongName>Senator Valdez</LongName>
+    <Agency>Senate</Agency>
+    <Acronym>VALD</Acronym>
+    <Party>Democrat</Party>
+    <District>46</District>
+    <Phone>(360) 786-7690</Phone>
+    <Email>javier.valdez@leg.wa.gov</Email>
+    <FirstName>Javier</FirstName>
+    <LastName>Valdez</LastName>
+  </Member>
+  <Member>
+    <Id>28317</Id>
+    <Name>Keith Wagoner</Name>
+    <LongName>Senator Wagoner</LongName>
+    <Agency>Senate</Agency>
+    <Acronym>WAGO</Acronym>
+    <Party>Republican</Party>
+    <District>39</District>
+    <Phone>(360) 786-7676</Phone>
+    <Email>keith.wagoner@leg.wa.gov</Email>
+    <FirstName>Keith</FirstName>
+    <LastName>Wagoner</LastName>
+  </Member>
+</ArrayOfMember>

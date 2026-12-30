@@ -1,0 +1,58 @@
+{
+  "HB01200I.pdf": {
+    "fetched_at": "2026-11-29T06:14:41+00:00",
+    "kind": "file",
+    "path": "/bills/90R/billtext/pdf/house_bills/HB01200_HB01299/HB01200I.pdf",
+    "sha256": "a61c924de68a11864f987c170e84b540f1e61bb535f146962a3729ff9534e178",
+    "user_agent": "Kestrel/0.0.0 (+https://github.com/lightningbolts/kestrel)"
+  },
+  "HB01208I.pdf": {
+    "fetched_at": "2026-11-29T06:14:44+00:00",
+    "kind": "file",
+    "path": "/bills/90R/billtext/pdf/house_bills/HB01200_HB01299/HB01208I.pdf",
+    "sha256": "4992cb53f10756a503414fe34221010d8585b22b6fb43540b21df53538bc3ec2",
+    "user_agent": "Kestrel/0.0.0 (+https://github.com/lightningbolts/kestrel)"
+  },
+  "LIST_bills_90R_billtext_pdf.txt": {
+    "fetched_at": "2026-11-29T06:14:25+00:00",
+    "kind": "listing",
+    "path": "/bills/90R/billtext/pdf",
+    "sha256": "b9c22750af60afb9483d7495ed62e5bf849859e52faf3c51c515a23e40d9da64",
+    "user_agent": "Kestrel/0.0.0 (+https://github.com/lightningbolts/kestrel)"
+  },
+  "LIST_bills_90R_billtext_pdf_house_bills.txt": {
+    "fetched_at": "2026-11-29T06:14:28+00:00",
+    "kind": "listing",
+    "path": "/bills/90R/billtext/pdf/house_bills",
+    "sha256": "1e842f907346ed2526be3dbdd046c3dda4bbdad808632e3a48040708573eddec",
+    "user_agent": "Kestrel/0.0.0 (+https://github.com/lightningbolts/kestrel)"
+  },
+  "LIST_bills_90R_billtext_pdf_house_bills_HB01200_HB01299.txt": {
+    "fetched_at": "2026-11-29T06:14:31+00:00",
+    "kind": "listing",
+    "path": "/bills/90R/billtext/pdf/house_bills/HB01200_HB01299",
+    "sha256": "b321f18fb6bdc73517b2dab6e1b6b5848e34810343079ca9632fbd29e84e4bf7",
+    "user_agent": "Kestrel/0.0.0 (+https://github.com/lightningbolts/kestrel)"
+  },
+  "LIST_bills_90R_billtext_pdf_senate_bills.txt": {
+    "fetched_at": "2026-11-29T06:14:34+00:00",
+    "kind": "listing",
+    "path": "/bills/90R/billtext/pdf/senate_bills",
+    "sha256": "931cd60d8822306a1f000c680205da844d13b01f851a79439a658ac5bec5c36d",
+    "user_agent": "Kestrel/0.0.0 (+https://github.com/lightningbolts/kestrel)"
+  },
+  "LIST_bills_90R_billtext_pdf_senate_bills_SB00001_SB00099.txt": {
+    "fetched_at": "2026-11-29T06:14:37+00:00",
+    "kind": "listing",
+    "path": "/bills/90R/billtext/pdf/senate_bills/SB00001_SB00099",
+    "sha256": "5343ad2b03ecbde9dd37b28393fbf5ec6b7ef4efda93df6793e9b082e785ee02",
+    "user_agent": "Kestrel/0.0.0 (+https://github.com/lightningbolts/kestrel)"
+  },
+  "SB00031I.pdf": {
+    "fetched_at": "2026-11-29T06:14:47+00:00",
+    "kind": "file",
+    "path": "/bills/90R/billtext/pdf/senate_bills/SB00001_SB00099/SB00031I.pdf",
+    "sha256": "edd79bed566567e54ce53461bcfac58697dad5c8ceca685e08e0fd824835c676",
+    "user_agent": "Kestrel/0.0.0 (+https://github.com/lightningbolts/kestrel)"
+  }
+}

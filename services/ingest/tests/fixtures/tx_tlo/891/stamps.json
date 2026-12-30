@@ -1,0 +1,78 @@
+{
+ "HB 164.xml": {
+  "mdtm": "20250903212629",
+  "path": "/bills/891/billhistory/house_bills/HB00100_HB00199/HB 164.xml"
+ },
+ "HB 305.xml": {
+  "mdtm": "20250903212633",
+  "path": "/bills/891/billhistory/house_bills/HB00300_HB00399/HB 305.xml"
+ },
+ "HB 306.xml": {
+  "mdtm": "20250903212633",
+  "path": "/bills/891/billhistory/house_bills/HB00300_HB00399/HB 306.xml"
+ },
+ "HB 307.xml": {
+  "mdtm": "20250903212633",
+  "path": "/bills/891/billhistory/house_bills/HB00300_HB00399/HB 307.xml"
+ },
+ "HB 308.xml": {
+  "mdtm": "20250903212633",
+  "path": "/bills/891/billhistory/house_bills/HB00300_HB00399/HB 308.xml"
+ },
+ "HB 309.xml": {
+  "mdtm": "20250903212633",
+  "path": "/bills/891/billhistory/house_bills/HB00300_HB00399/HB 309.xml"
+ },
+ "HB 5.xml": {
+  "mdtm": "20250903212624",
+  "path": "/bills/891/billhistory/house_bills/HB00001_HB00099/HB 5.xml"
+ },
+ "HB 84.xml": {
+  "mdtm": "20250903212626",
+  "path": "/bills/891/billhistory/house_bills/HB00001_HB00099/HB 84.xml"
+ },
+ "HJR 20.xml": {
+  "mdtm": "20250903212634",
+  "path": "/bills/891/billhistory/house_joint_resolutions/HJR00001_HJR00099/HJR 20.xml"
+ },
+ "HR 72.xml": {
+  "mdtm": "20250903212637",
+  "path": "/bills/891/billhistory/house_resolutions/HR00001_HR00099/HR 72.xml"
+ },
+ "HR 73.xml": {
+  "mdtm": "20250903212637",
+  "path": "/bills/891/billhistory/house_resolutions/HR00001_HR00099/HR 73.xml"
+ },
+ "HR 74.xml": {
+  "mdtm": "20250903212637",
+  "path": "/bills/891/billhistory/house_resolutions/HR00001_HR00099/HR 74.xml"
+ },
+ "HR 75.xml": {
+  "mdtm": "20250903212637",
+  "path": "/bills/891/billhistory/house_resolutions/HR00001_HR00099/HR 75.xml"
+ },
+ "HR 76.xml": {
+  "mdtm": "20250903212637",
+  "path": "/bills/891/billhistory/house_resolutions/HR00001_HR00099/HR 76.xml"
+ },
+ "SR 94.xml": {
+  "mdtm": "20250903212650",
+  "path": "/bills/891/billhistory/senate_resolutions/SR00001_SR00099/SR 94.xml"
+ },
+ "SR 95.xml": {
+  "mdtm": "20250903212650",
+  "path": "/bills/891/billhistory/senate_resolutions/SR00001_SR00099/SR 95.xml"
+ },
+ "SR 96.xml": {
+  "mdtm": "20250903212650",
+  "path": "/bills/891/billhistory/senate_resolutions/SR00001_SR00099/SR 96.xml"
+ },
+ "history.xml": {
+  "mdtm": "20250815070002",
+  "path": "/bills/891/billhistory/history.xml"
+ },
+ "history_periodic.xml": {
+  "mdtm": "20250815150004",
+  "path": "/bills/891/billhistory/history_periodic.xml"
+ }
+}

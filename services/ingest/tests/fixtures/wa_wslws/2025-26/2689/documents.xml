@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfLegislativeDocument xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://WSLWebServices.leg.wa.gov/">
+  <LegislativeDocument>
+    <Name>2689</Name>
+    <ShortFriendlyName>Original Bill</ShortFriendlyName>
+    <Biennium>2025-26</Biennium>
+    <LongFriendlyName>House Bill 2689</LongFriendlyName>
+    <Description />
+    <Type>House Bills</Type>
+    <Class>Bills</Class>
+    <HtmUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bills/House Bills/2689.htm</HtmUrl>
+    <HtmCreateDate>2026-01-27T10:16:43.397</HtmCreateDate>
+    <HtmLastModifiedDate>2026-01-27T10:16:43.397</HtmLastModifiedDate>
+    <PdfUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/House Bills/2689.pdf</PdfUrl>
+    <PdfCreateDate>2026-01-27T10:16:43.6</PdfCreateDate>
+    <PdfLastModifiedDate>2026-01-27T10:16:43.6</PdfLastModifiedDate>
+    <BillId>HB 2689</BillId>
+  </LegislativeDocument>
+  <LegislativeDocument>
+    <Name>2689-S</Name>
+    <ShortFriendlyName>Substitute Bill</ShortFriendlyName>
+    <Biennium>2025-26</Biennium>
+    <LongFriendlyName>Substitute House Bill 2689 as Recommended by Appropriations</LongFriendlyName>
+    <Description />
+    <Type>House Bills</Type>
+    <Class>Bills</Class>
+    <HtmUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bills/House Bills/2689-S.htm</HtmUrl>
+    <HtmCreateDate>2026-03-03T11:34:27.44</HtmCreateDate>
+    <HtmLastModifiedDate>2026-03-03T11:34:27.44</HtmLastModifiedDate>
+    <PdfUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/House Bills/2689-S.pdf</PdfUrl>
+    <PdfCreateDate>2026-03-03T11:34:27.59</PdfCreateDate>
+    <PdfLastModifiedDate>2026-03-03T11:34:27.59</PdfLastModifiedDate>
+    <BillId>SHB 2689</BillId>
+  </LegislativeDocument>
+  <LegislativeDocument>
+    <Name>2689-S.PL</Name>
+    <ShortFriendlyName>Bill as Passed Legislature</ShortFriendlyName>
+    <Biennium>2025-26</Biennium>
+    <LongFriendlyName>Substitute House Bill 2689 as Recommended by Appropriations - as passed by the Legislature</LongFriendlyName>
+    <Description />
+    <Type>House Passed Legislature</Type>
+    <Class>Bills</Class>
+    <HtmUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bills/House Passed Legislature/2689-S.PL.htm</HtmUrl>
+    <HtmCreateDate>2026-03-11T22:47:38.053</HtmCreateDate>
+    <HtmLastModifiedDate>2026-03-11T22:47:38.053</HtmLastModifiedDate>
+    <PdfUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/House Passed Legislature/2689-S.PL.pdf</PdfUrl>
+    <PdfCreateDate>2026-03-11T22:47:38.24</PdfCreateDate>
+    <PdfLastModifiedDate>2026-03-11T22:47:38.24</PdfLastModifiedDate>
+    <BillId>SHB 2689</BillId>
+  </LegislativeDocument>
+  <LegislativeDocument>
+    <Name>2689-S.SL</Name>
+    <ShortFriendlyName>Session Law</ShortFriendlyName>
+    <Biennium>2025-26</Biennium>
+    <LongFriendlyName>Substitute House Bill 2689 - Session Law Chapter 264 Year 2026 as Recommended by Appropriations</LongFriendlyName>
+    <Description>C 264 L 26</Description>
+    <Type>Session Laws</Type>
+    <Class>Bills</Class>
+    <HtmUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bills/Session Laws/House/2689-S.SL.htm</HtmUrl>
+    <HtmCreateDate>2026-04-02T13:01:42.71</HtmCreateDate>
+    <HtmLastModifiedDate>2026-04-02T13:01:42.71</HtmLastModifiedDate>
+    <PdfUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/Session Laws/House/2689-S.SL.pdf</PdfUrl>
+    <PdfCreateDate>2026-04-02T13:01:42.867</PdfCreateDate>
+    <PdfLastModifiedDate>2026-04-02T13:01:42.867</PdfLastModifiedDate>
+    <BillId>SHB 2689</BillId>
+  </LegislativeDocument>
+</ArrayOfLegislativeDocument>

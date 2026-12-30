@@ -1,0 +1,29 @@
+User-Agent: *
+Allow: /
+Disallow: /SutraFiles/*
+Disallow: /SutraFilesGen/*
+Disallow: /admin
+Disallow: /login
+
+# Block OpenAI's crawler
+User-agent: GPTBot
+Disallow: /
+User-agent: ChatGPT-User
+Disallow: /
+
+# Block all major search engines explicitly
+User-agent: Googlebot
+Disallow: /SutraFiles/*
+Disallow: /SutraFilesGen/*
+
+User-agent: Bingbot
+Disallow: /SutraFiles/*
+Disallow: /SutraFilesGen/*
+
+User-agent: Yandex
+Disallow: /SutraFiles/*
+Disallow: /SutraFilesGen/
+
+User-agent: Baiduspider
+Disallow: /SutraFiles/*
+Disallow: /SutraFilesGen/*

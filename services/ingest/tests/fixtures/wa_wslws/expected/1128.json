@@ -1,0 +1,2741 @@
+{
+ "actions": [
+  {
+   "acted_on": "2025-01-13",
+   "actor": "chamber",
+   "chamber_id": "wa-lower",
+   "classification": [
+    "introduction",
+    "reading-1",
+    "referral-committee"
+   ],
+   "committee_ref": "Labor & Workplace Standards",
+   "committee_source_key": null,
+   "description": "First reading, referred to Labor & Workplace Standards."
+  },
+  {
+   "acted_on": "2025-02-07",
+   "actor": "committee",
+   "chamber_id": "wa-lower",
+   "classification": [],
+   "committee_ref": "LAWS",
+   "committee_source_key": null,
+   "description": "LAWS - Executive action taken by committee."
+  },
+  {
+   "acted_on": "2025-02-07",
+   "actor": "committee",
+   "chamber_id": "wa-lower",
+   "classification": [
+    "committee-passage"
+   ],
+   "committee_ref": "LAWS",
+   "committee_source_key": null,
+   "description": "LAWS - Majority; 1st substitute bill be substituted, do pass."
+  },
+  {
+   "acted_on": "2025-02-07",
+   "actor": "committee",
+   "chamber_id": "wa-lower",
+   "classification": [],
+   "committee_ref": "LAWS",
+   "committee_source_key": null,
+   "description": "Minority; do not pass."
+  },
+  {
+   "acted_on": "2025-02-07",
+   "actor": "committee",
+   "chamber_id": "wa-lower",
+   "classification": [],
+   "committee_ref": "LAWS",
+   "committee_source_key": null,
+   "description": "Minority; without recommendation."
+  },
+  {
+   "acted_on": "2025-02-12",
+   "actor": "chamber",
+   "chamber_id": "wa-lower",
+   "classification": [
+    "referral-committee"
+   ],
+   "committee_ref": "Appropriations",
+   "committee_source_key": null,
+   "description": "Referred to Appropriations."
+  },
+  {
+   "acted_on": "2026-01-12",
+   "actor": "chamber",
+   "chamber_id": "wa-lower",
+   "classification": [],
+   "committee_source_key": null,
+   "description": "By resolution, reintroduced and retained in present status."
+  },
+  {
+   "acted_on": "2026-02-09",
+   "actor": "committee",
+   "chamber_id": "wa-lower",
+   "classification": [],
+   "committee_ref": "APP",
+   "committee_source_key": null,
+   "description": "APP - Executive action taken by committee."
+  },
+  {
+   "acted_on": "2026-02-09",
+   "actor": "committee",
+   "chamber_id": "wa-lower",
+   "classification": [
+    "committee-passage"
+   ],
+   "committee_ref": "APP",
+   "committee_source_key": null,
+   "description": "APP - Majority; 2nd substitute bill be substituted, do pass."
+  },
+  {
+   "acted_on": "2026-02-09",
+   "actor": "committee",
+   "chamber_id": "wa-lower",
+   "classification": [],
+   "committee_ref": "APP",
+   "committee_source_key": null,
+   "description": "Minority; do not pass."
+  },
+  {
+   "acted_on": "2026-02-09",
+   "actor": "committee",
+   "chamber_id": "wa-lower",
+   "classification": [],
+   "committee_ref": "APP",
+   "committee_source_key": null,
+   "description": "Minority; without recommendation."
+  },
+  {
+   "acted_on": "2026-02-09",
+   "actor": "chamber",
+   "chamber_id": "wa-lower",
+   "classification": [
+    "referral-committee"
+   ],
+   "committee_ref": "Rules 2 Review",
+   "committee_source_key": null,
+   "description": "Referred to Rules 2 Review."
+  },
+  {
+   "acted_on": "2026-02-12",
+   "actor": "chamber",
+   "chamber_id": "wa-lower",
+   "classification": [
+    "reading-2"
+   ],
+   "committee_source_key": null,
+   "description": "Rules Committee relieved of further consideration. Placed on second reading."
+  },
+  {
+   "acted_on": "2026-02-13",
+   "actor": "chamber",
+   "chamber_id": "wa-lower",
+   "classification": [],
+   "committee_source_key": null,
+   "description": "2nd substitute bill substituted."
+  },
+  {
+   "acted_on": "2026-02-13",
+   "actor": "chamber",
+   "chamber_id": "wa-lower",
+   "classification": [],
+   "committee_source_key": null,
+   "description": "Rules suspended. Placed on Third Reading."
+  },
+  {
+   "acted_on": "2026-02-13",
+   "actor": "chamber",
+   "chamber_id": "wa-lower",
+   "classification": [
+    "passage"
+   ],
+   "committee_source_key": null,
+   "description": "Third reading, passed; yeas, 63; nays, 29; absent, 0; excused, 6."
+  },
+  {
+   "acted_on": "2026-02-17",
+   "actor": "chamber",
+   "chamber_id": "wa-upper",
+   "classification": [
+    "reading-1",
+    "referral-committee"
+   ],
+   "committee_ref": "Labor & Commerce",
+   "committee_source_key": null,
+   "description": "First reading, referred to Labor & Commerce."
+  },
+  {
+   "acted_on": "2026-02-23",
+   "actor": "committee",
+   "chamber_id": "wa-upper",
+   "classification": [
+    "committee-passage"
+   ],
+   "committee_ref": "LC",
+   "committee_source_key": null,
+   "description": "LC - Majority; do pass."
+  },
+  {
+   "acted_on": "2026-02-23",
+   "actor": "committee",
+   "chamber_id": "wa-upper",
+   "classification": [],
+   "committee_ref": "LC",
+   "committee_source_key": null,
+   "description": "Minority; do not pass."
+  },
+  {
+   "acted_on": "2026-02-24",
+   "actor": "chamber",
+   "chamber_id": "wa-upper",
+   "classification": [],
+   "committee_source_key": null,
+   "description": "Passed to Rules Committee for second reading."
+  },
+  {
+   "acted_on": "2026-02-27",
+   "actor": "chamber",
+   "chamber_id": "wa-upper",
+   "classification": [
+    "reading-2"
+   ],
+   "committee_source_key": null,
+   "description": "Placed on second reading by Rules Committee."
+  },
+  {
+   "acted_on": "2026-03-04",
+   "actor": "chamber",
+   "chamber_id": "wa-upper",
+   "classification": [],
+   "committee_source_key": null,
+   "description": "Held on calendar."
+  },
+  {
+   "acted_on": "2026-03-04",
+   "actor": "chamber",
+   "chamber_id": "wa-upper",
+   "classification": [
+    "amendment-passage"
+   ],
+   "committee_source_key": null,
+   "description": "Floor amendment(s) adopted."
+  },
+  {
+   "acted_on": "2026-03-04",
+   "actor": "chamber",
+   "chamber_id": "wa-upper",
+   "classification": [],
+   "committee_source_key": null,
+   "description": "Rules suspended. Placed on Third Reading."
+  },
+  {
+   "acted_on": "2026-03-04",
+   "actor": "chamber",
+   "chamber_id": "wa-upper",
+   "classification": [
+    "passage"
+   ],
+   "committee_source_key": null,
+   "description": "Third reading, passed; yeas, 28; nays, 19; absent, 0; excused, 2."
+  },
+  {
+   "acted_on": "2026-03-09",
+   "actor": "chamber",
+   "chamber_id": "wa-lower",
+   "classification": [
+    "concurrence"
+   ],
+   "committee_source_key": null,
+   "description": "House concurred in Senate amendments."
+  },
+  {
+   "acted_on": "2026-03-09",
+   "actor": "chamber",
+   "chamber_id": "wa-lower",
+   "classification": [
+    "passage"
+   ],
+   "committee_source_key": null,
+   "description": "Passed final passage; yeas, 68; nays, 27; absent, 0; excused, 3."
+  },
+  {
+   "acted_on": "2026-03-11",
+   "actor": "chamber",
+   "chamber_id": "wa-lower",
+   "classification": [],
+   "committee_source_key": null,
+   "description": "Speaker signed."
+  },
+  {
+   "acted_on": "2026-03-11",
+   "actor": "chamber",
+   "chamber_id": "wa-upper",
+   "classification": [],
+   "committee_source_key": null,
+   "description": "President signed."
+  },
+  {
+   "acted_on": "2026-03-12",
+   "actor": "executive",
+   "chamber_id": null,
+   "classification": [
+    "executive-receipt"
+   ],
+   "committee_source_key": null,
+   "description": "Delivered to Governor."
+  },
+  {
+   "acted_on": "2026-03-23",
+   "actor": "executive",
+   "chamber_id": null,
+   "classification": [
+    "executive-signature"
+   ],
+   "committee_source_key": null,
+   "description": "Governor signed."
+  },
+  {
+   "acted_on": "2026-03-23",
+   "actor": "executive",
+   "chamber_id": null,
+   "classification": [],
+   "committee_source_key": null,
+   "description": "Chapter 148, 2026 Laws."
+  },
+  {
+   "acted_on": "2026-03-23",
+   "actor": "executive",
+   "chamber_id": null,
+   "classification": [],
+   "committee_source_key": null,
+   "description": "Effective date 6/11/2026."
+  }
+ ],
+ "base_number": 1128,
+ "bill_type": "HB",
+ "classification": [
+  "bill"
+ ],
+ "committees": [],
+ "description": "AN ACT Relating to establishing a child care workforce standards board;",
+ "effective_on": "2026-06-11",
+ "hearings": [
+  {
+   "agenda_url": null,
+   "chamber_id": "wa-lower",
+   "committee_name": "House Labor & Workplace Standards",
+   "committee_source_key": "wa-wslws:committee:31645",
+   "items": [
+    {
+     "description": "Establishing a child care workforce standards board. (Remote Testimony Available).",
+     "item_kind": "public_hearing"
+    }
+   ],
+   "kind": "committee",
+   "location": "House Hearing Rm D and Virtual, John L. O'Brien Building",
+   "source_key": "wa-wslws:agenda:32396",
+   "starts_at": "2025-01-15T08:00:00-08:00",
+   "status": "scheduled"
+  },
+  {
+   "agenda_url": null,
+   "chamber_id": "wa-lower",
+   "committee_name": "House Labor & Workplace Standards",
+   "committee_source_key": "wa-wslws:committee:31645",
+   "items": [
+    {
+     "description": "Establishing a child care workforce standards board.",
+     "item_kind": "executive_action"
+    }
+   ],
+   "kind": "committee",
+   "location": "House Hearing Rm D and Virtual, John L. O'Brien Building",
+   "source_key": "wa-wslws:agenda:32684",
+   "starts_at": "2025-02-07T10:30:00-08:00",
+   "status": "scheduled"
+  },
+  {
+   "agenda_url": null,
+   "chamber_id": "wa-lower",
+   "committee_name": "House Appropriations",
+   "committee_source_key": "wa-wslws:committee:31634",
+   "items": [
+    {
+     "description": "Establishing a child care workforce standards board. (Remote Testimony Available).",
+     "item_kind": "public_hearing"
+    }
+   ],
+   "kind": "committee",
+   "location": "House Hearing Rm A and Virtual, John L. O'Brien Building",
+   "source_key": "wa-wslws:agenda:33879",
+   "starts_at": "2026-02-06T10:30:00-08:00",
+   "status": "scheduled"
+  },
+  {
+   "agenda_url": null,
+   "chamber_id": "wa-lower",
+   "committee_name": "House Appropriations",
+   "committee_source_key": "wa-wslws:committee:31634",
+   "items": [
+    {
+     "description": "Establishing a child care workforce standards board.",
+     "item_kind": "executive_action"
+    }
+   ],
+   "kind": "committee",
+   "location": "House Hearing Rm A and Virtual, John L. O'Brien Building",
+   "source_key": "wa-wslws:agenda:33925",
+   "starts_at": "2026-02-09T10:30:00-08:00",
+   "status": "scheduled"
+  },
+  {
+   "agenda_url": null,
+   "chamber_id": "wa-upper",
+   "committee_name": "Senate Labor & Commerce",
+   "committee_source_key": "wa-wslws:committee:28244",
+   "items": [
+    {
+     "description": "Establishing a child care workforce standards board. (Remote Testimony Available).",
+     "item_kind": "public_hearing"
+    }
+   ],
+   "kind": "committee",
+   "location": "Senate Hearing Rm 1 and Virtual, J.A. Cherberg",
+   "source_key": "wa-wslws:agenda:33948",
+   "starts_at": "2026-02-20T08:00:00-08:00",
+   "status": "scheduled"
+  },
+  {
+   "agenda_url": null,
+   "chamber_id": "wa-upper",
+   "committee_name": "Senate Labor & Commerce",
+   "committee_source_key": "wa-wslws:committee:28244",
+   "items": [
+    {
+     "description": "Establishing a child care workforce standards board.",
+     "item_kind": "executive_action"
+    }
+   ],
+   "kind": "committee",
+   "location": "Senate Hearing Rm 1 and Virtual, J.A. Cherberg",
+   "source_key": "wa-wslws:agenda:34020",
+   "starts_at": "2026-02-23T10:30:00-08:00",
+   "status": "scheduled"
+  }
+ ],
+ "identifier": "HB 1128",
+ "introduced_on": "2025-01-13",
+ "jurisdiction_id": "ocd-jurisdiction/country:us/state:wa/government",
+ "origin_chamber_id": "wa-lower",
+ "other_source_keys": [],
+ "session_ended": false,
+ "session_identifier": "2025-2026",
+ "session_law_cite": "Chapter 148, Laws of 2026",
+ "short_title": "Child care workforce board",
+ "simple_resolution": false,
+ "source": "wa-wslws",
+ "source_key": "2025-26/HB 1128",
+ "sponsors": [
+  {
+   "added_on": null,
+   "chamber_id": "wa-lower",
+   "kind": "primary",
+   "name_raw": "Fosse",
+   "ocd_person_id": null,
+   "ordinal": 0,
+   "person_id": null,
+   "removed_on": null,
+   "source_member_id": "31542"
+  },
+  {
+   "added_on": null,
+   "chamber_id": "wa-lower",
+   "kind": "cosponsor",
+   "name_raw": "Stonier",
+   "ocd_person_id": null,
+   "ordinal": 1,
+   "person_id": null,
+   "removed_on": null,
+   "source_member_id": "17279"
+  },
+  {
+   "added_on": null,
+   "chamber_id": "wa-lower",
+   "kind": "cosponsor",
+   "name_raw": "Berry",
+   "ocd_person_id": null,
+   "ordinal": 2,
+   "person_id": null,
+   "removed_on": null,
+   "source_member_id": "31531"
+  },
+  {
+   "added_on": null,
+   "chamber_id": "wa-lower",
+   "kind": "cosponsor",
+   "name_raw": "Bronoske",
+   "ocd_person_id": null,
+   "ordinal": 3,
+   "person_id": null,
+   "removed_on": null,
+   "source_member_id": "31529"
+  },
+  {
+   "added_on": null,
+   "chamber_id": "wa-lower",
+   "kind": "cosponsor",
+   "name_raw": "Davis",
+   "ocd_person_id": null,
+   "ordinal": 4,
+   "person_id": null,
+   "removed_on": null,
+   "source_member_id": "29104"
+  },
+  {
+   "added_on": null,
+   "chamber_id": "wa-lower",
+   "kind": "cosponsor",
+   "name_raw": "Taylor",
+   "ocd_person_id": null,
+   "ordinal": 5,
+   "person_id": null,
+   "removed_on": null,
+   "source_member_id": "31530"
+  },
+  {
+   "added_on": null,
+   "chamber_id": "wa-lower",
+   "kind": "cosponsor",
+   "name_raw": "Wylie",
+   "ocd_person_id": null,
+   "ordinal": 6,
+   "person_id": null,
+   "removed_on": null,
+   "source_member_id": "16462"
+  },
+  {
+   "added_on": null,
+   "chamber_id": "wa-lower",
+   "kind": "cosponsor",
+   "name_raw": "Nance",
+   "ocd_person_id": null,
+   "ordinal": 7,
+   "person_id": null,
+   "removed_on": null,
+   "source_member_id": "34760"
+  },
+  {
+   "added_on": null,
+   "chamber_id": "wa-lower",
+   "kind": "cosponsor",
+   "name_raw": "Pollet",
+   "ocd_person_id": null,
+   "ordinal": 8,
+   "person_id": null,
+   "removed_on": null,
+   "source_member_id": "16596"
+  },
+  {
+   "added_on": null,
+   "chamber_id": "wa-lower",
+   "kind": "cosponsor",
+   "name_raw": "Ormsby",
+   "ocd_person_id": null,
+   "ordinal": 9,
+   "person_id": null,
+   "removed_on": null,
+   "source_member_id": "9207"
+  },
+  {
+   "added_on": null,
+   "chamber_id": "wa-lower",
+   "kind": "cosponsor",
+   "name_raw": "Scott",
+   "ocd_person_id": null,
+   "ordinal": 10,
+   "person_id": null,
+   "removed_on": null,
+   "source_member_id": "35430"
+  },
+  {
+   "added_on": null,
+   "chamber_id": "wa-lower",
+   "kind": "cosponsor",
+   "name_raw": "Mena",
+   "ocd_person_id": null,
+   "ordinal": 11,
+   "person_id": null,
+   "removed_on": null,
+   "source_member_id": "27494"
+  },
+  {
+   "added_on": null,
+   "chamber_id": "wa-lower",
+   "kind": "cosponsor",
+   "name_raw": "Doglio",
+   "ocd_person_id": null,
+   "ordinal": 12,
+   "person_id": null,
+   "removed_on": null,
+   "source_member_id": "26175"
+  },
+  {
+   "added_on": null,
+   "chamber_id": "wa-lower",
+   "kind": "cosponsor",
+   "name_raw": "Alvarado",
+   "ocd_person_id": null,
+   "ordinal": 13,
+   "person_id": null,
+   "removed_on": null,
+   "source_member_id": "34024"
+  },
+  {
+   "added_on": null,
+   "chamber_id": "wa-lower",
+   "kind": "cosponsor",
+   "name_raw": "Berg",
+   "ocd_person_id": null,
+   "ordinal": 14,
+   "person_id": null,
+   "removed_on": null,
+   "source_member_id": "31534"
+  },
+  {
+   "added_on": null,
+   "chamber_id": "wa-lower",
+   "kind": "cosponsor",
+   "name_raw": "Peterson",
+   "ocd_person_id": null,
+   "ordinal": 15,
+   "person_id": null,
+   "removed_on": null,
+   "source_member_id": "20755"
+  },
+  {
+   "added_on": null,
+   "chamber_id": "wa-lower",
+   "kind": "cosponsor",
+   "name_raw": "Goodman",
+   "ocd_person_id": null,
+   "ordinal": 16,
+   "person_id": null,
+   "removed_on": null,
+   "source_member_id": "11999"
+  },
+  {
+   "added_on": null,
+   "chamber_id": "wa-lower",
+   "kind": "cosponsor",
+   "name_raw": "Reeves",
+   "ocd_person_id": null,
+   "ordinal": 17,
+   "person_id": null,
+   "removed_on": null,
+   "source_member_id": "27182"
+  },
+  {
+   "added_on": null,
+   "chamber_id": "wa-lower",
+   "kind": "cosponsor",
+   "name_raw": "Reed",
+   "ocd_person_id": null,
+   "ordinal": 18,
+   "person_id": null,
+   "removed_on": null,
+   "source_member_id": "34033"
+  },
+  {
+   "added_on": null,
+   "chamber_id": "wa-lower",
+   "kind": "cosponsor",
+   "name_raw": "Parshley",
+   "ocd_person_id": null,
+   "ordinal": 19,
+   "person_id": null,
+   "removed_on": null,
+   "source_member_id": "35415"
+  },
+  {
+   "added_on": null,
+   "chamber_id": "wa-lower",
+   "kind": "cosponsor",
+   "name_raw": "Stearns",
+   "ocd_person_id": null,
+   "ordinal": 20,
+   "person_id": null,
+   "removed_on": null,
+   "source_member_id": "34023"
+  },
+  {
+   "added_on": null,
+   "chamber_id": "wa-lower",
+   "kind": "cosponsor",
+   "name_raw": "Simmons",
+   "ocd_person_id": null,
+   "ordinal": 21,
+   "person_id": null,
+   "removed_on": null,
+   "source_member_id": "31527"
+  },
+  {
+   "added_on": null,
+   "chamber_id": "wa-lower",
+   "kind": "cosponsor",
+   "name_raw": "Cortes",
+   "ocd_person_id": null,
+   "ordinal": 22,
+   "person_id": null,
+   "removed_on": null,
+   "source_member_id": "34028"
+  },
+  {
+   "added_on": null,
+   "chamber_id": "wa-lower",
+   "kind": "cosponsor",
+   "name_raw": "Ramel",
+   "ocd_person_id": null,
+   "ordinal": 23,
+   "person_id": null,
+   "removed_on": null,
+   "source_member_id": "30127"
+  },
+  {
+   "added_on": null,
+   "chamber_id": "wa-lower",
+   "kind": "cosponsor",
+   "name_raw": "Ryu",
+   "ocd_person_id": null,
+   "ordinal": 24,
+   "person_id": null,
+   "removed_on": null,
+   "source_member_id": "15736"
+  },
+  {
+   "added_on": null,
+   "chamber_id": "wa-lower",
+   "kind": "cosponsor",
+   "name_raw": "Timmons",
+   "ocd_person_id": null,
+   "ordinal": 25,
+   "person_id": null,
+   "removed_on": null,
+   "source_member_id": "34037"
+  },
+  {
+   "added_on": null,
+   "chamber_id": "wa-lower",
+   "kind": "cosponsor",
+   "name_raw": "Hackney",
+   "ocd_person_id": null,
+   "ordinal": 26,
+   "person_id": null,
+   "removed_on": null,
+   "source_member_id": "31523"
+  },
+  {
+   "added_on": null,
+   "chamber_id": "wa-lower",
+   "kind": "cosponsor",
+   "name_raw": "Kloba",
+   "ocd_person_id": null,
+   "ordinal": 27,
+   "person_id": null,
+   "removed_on": null,
+   "source_member_id": "26168"
+  },
+  {
+   "added_on": null,
+   "chamber_id": "wa-lower",
+   "kind": "cosponsor",
+   "name_raw": "Callan",
+   "ocd_person_id": null,
+   "ordinal": 28,
+   "person_id": null,
+   "removed_on": null,
+   "source_member_id": "29092"
+  },
+  {
+   "added_on": null,
+   "chamber_id": "wa-lower",
+   "kind": "cosponsor",
+   "name_raw": "Farivar",
+   "ocd_person_id": null,
+   "ordinal": 29,
+   "person_id": null,
+   "removed_on": null,
+   "source_member_id": "34030"
+  },
+  {
+   "added_on": null,
+   "chamber_id": "wa-lower",
+   "kind": "cosponsor",
+   "name_raw": "Ortiz-Self",
+   "ocd_person_id": null,
+   "ordinal": 30,
+   "person_id": null,
+   "removed_on": null,
+   "source_member_id": "18546"
+  },
+  {
+   "added_on": null,
+   "chamber_id": "wa-lower",
+   "kind": "cosponsor",
+   "name_raw": "Paul",
+   "ocd_person_id": null,
+   "ordinal": 31,
+   "person_id": null,
+   "removed_on": null,
+   "source_member_id": "29095"
+  },
+  {
+   "added_on": null,
+   "chamber_id": "wa-lower",
+   "kind": "cosponsor",
+   "name_raw": "Morgan",
+   "ocd_person_id": null,
+   "ordinal": 32,
+   "person_id": null,
+   "removed_on": null,
+   "source_member_id": "29103"
+  },
+  {
+   "added_on": null,
+   "chamber_id": "wa-lower",
+   "kind": "cosponsor",
+   "name_raw": "Shavers",
+   "ocd_person_id": null,
+   "ordinal": 33,
+   "person_id": null,
+   "removed_on": null,
+   "source_member_id": "34050"
+  },
+  {
+   "added_on": null,
+   "chamber_id": "wa-lower",
+   "kind": "cosponsor",
+   "name_raw": "Macri",
+   "ocd_person_id": null,
+   "ordinal": 34,
+   "person_id": null,
+   "removed_on": null,
+   "source_member_id": "26178"
+  },
+  {
+   "added_on": null,
+   "chamber_id": "wa-lower",
+   "kind": "cosponsor",
+   "name_raw": "Obras",
+   "ocd_person_id": null,
+   "ordinal": 35,
+   "person_id": null,
+   "removed_on": null,
+   "source_member_id": "35464"
+  },
+  {
+   "added_on": null,
+   "chamber_id": "wa-lower",
+   "kind": "cosponsor",
+   "name_raw": "Rule",
+   "ocd_person_id": null,
+   "ordinal": 36,
+   "person_id": null,
+   "removed_on": null,
+   "source_member_id": "31533"
+  },
+  {
+   "added_on": null,
+   "chamber_id": "wa-lower",
+   "kind": "cosponsor",
+   "name_raw": "Fey",
+   "ocd_person_id": null,
+   "ordinal": 37,
+   "person_id": null,
+   "removed_on": null,
+   "source_member_id": "17241"
+  },
+  {
+   "added_on": null,
+   "chamber_id": "wa-lower",
+   "kind": "cosponsor",
+   "name_raw": "Lekanoff",
+   "ocd_person_id": null,
+   "ordinal": 38,
+   "person_id": null,
+   "removed_on": null,
+   "source_member_id": "29106"
+  },
+  {
+   "added_on": null,
+   "chamber_id": "wa-lower",
+   "kind": "cosponsor",
+   "name_raw": "Bergquist",
+   "ocd_person_id": null,
+   "ordinal": 39,
+   "person_id": null,
+   "removed_on": null,
+   "source_member_id": "17227"
+  },
+  {
+   "added_on": null,
+   "chamber_id": "wa-lower",
+   "kind": "cosponsor",
+   "name_raw": "Salahuddin",
+   "ocd_person_id": null,
+   "ordinal": 40,
+   "person_id": null,
+   "removed_on": null,
+   "source_member_id": "35655"
+  },
+  {
+   "added_on": null,
+   "chamber_id": "wa-lower",
+   "kind": "cosponsor",
+   "name_raw": "Bernbaum",
+   "ocd_person_id": null,
+   "ordinal": 41,
+   "person_id": null,
+   "removed_on": null,
+   "source_member_id": "34240"
+  },
+  {
+   "added_on": null,
+   "chamber_id": "wa-lower",
+   "kind": "cosponsor",
+   "name_raw": "Hill",
+   "ocd_person_id": null,
+   "ordinal": 42,
+   "person_id": null,
+   "removed_on": null,
+   "source_member_id": "35429"
+  }
+ ],
+ "subjects": [],
+ "title": "Establishing a child care workforce standards board.",
+ "unicameral": false,
+ "versions": [
+  {
+   "media_type": "application/pdf",
+   "note": "House Bill 1128",
+   "source_version_key": "1128",
+   "url": "http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/House Bills/1128.pdf",
+   "version_date": "2024-12-23",
+   "version_label": "Original Bill"
+  },
+  {
+   "media_type": "application/pdf",
+   "note": "Substitute House Bill 1128 as Recommended by Labor & Workplace Standards",
+   "source_version_key": "1128-S",
+   "url": "http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/House Bills/1128-S.pdf",
+   "version_date": "2025-02-11",
+   "version_label": "Substitute Bill"
+  },
+  {
+   "media_type": "application/pdf",
+   "note": "Second Substitute House Bill 1128 as Recommended by Appropriations",
+   "source_version_key": "1128-S2",
+   "url": "http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/House Bills/1128-S2.pdf",
+   "version_date": "2026-02-10",
+   "version_label": "Second Substitute"
+  },
+  {
+   "media_type": "application/pdf",
+   "note": "Second Substitute House Bill 1128 as Recommended by Appropriations - as passed by the Legislature",
+   "source_version_key": "1128-S2.PL",
+   "url": "http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/House Passed Legislature/1128-S2.PL.pdf",
+   "version_date": "2026-03-09",
+   "version_label": "Bill as Passed Legislature"
+  },
+  {
+   "media_type": "application/pdf",
+   "note": "Second Substitute House Bill 1128 - Session Law Chapter 148 Year 2026 as Recommended by Appropriations",
+   "source_version_key": "1128-S2.SL",
+   "url": "http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/Session Laws/House/1128-S2.SL.pdf",
+   "version_date": "2026-03-26",
+   "version_label": "Session Law"
+  }
+ ],
+ "votes": [
+  {
+   "casts": [
+    {
+     "name_raw": "Abbarno",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "nay",
+     "source_member_id": "31526"
+    },
+    {
+     "name_raw": "Abell",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "nay",
+     "source_member_id": "35407"
+    },
+    {
+     "name_raw": "Barkis",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "nay",
+     "source_member_id": "24075"
+    },
+    {
+     "name_raw": "Barnard",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "nay",
+     "source_member_id": "34025"
+    },
+    {
+     "name_raw": "Berg",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "31534"
+    },
+    {
+     "name_raw": "Bergquist",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "17227"
+    },
+    {
+     "name_raw": "Bernbaum",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "34240"
+    },
+    {
+     "name_raw": "Berry",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "31531"
+    },
+    {
+     "name_raw": "Bronoske",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "31529"
+    },
+    {
+     "name_raw": "Burnett",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "nay",
+     "source_member_id": "35408"
+    },
+    {
+     "name_raw": "Callan",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "29092"
+    },
+    {
+     "name_raw": "Chase",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "nay",
+     "source_member_id": "31521"
+    },
+    {
+     "name_raw": "Connors",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "nay",
+     "source_member_id": "34027"
+    },
+    {
+     "name_raw": "Corry",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "excused",
+     "source_member_id": "29097"
+    },
+    {
+     "name_raw": "Cortes",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "34028"
+    },
+    {
+     "name_raw": "Couture",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "nay",
+     "source_member_id": "34029"
+    },
+    {
+     "name_raw": "Davis",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "29104"
+    },
+    {
+     "name_raw": "Dent",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "excused",
+     "source_member_id": "20761"
+    },
+    {
+     "name_raw": "Doglio",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "26175"
+    },
+    {
+     "name_raw": "Donaghy",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "33818"
+    },
+    {
+     "name_raw": "Duerr",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "29877"
+    },
+    {
+     "name_raw": "Dufault",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "nay",
+     "source_member_id": "29098"
+    },
+    {
+     "name_raw": "Dye",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "nay",
+     "source_member_id": "21490"
+    },
+    {
+     "name_raw": "Engell",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "nay",
+     "source_member_id": "35409"
+    },
+    {
+     "name_raw": "Entenman",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "11403"
+    },
+    {
+     "name_raw": "Eslick",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "excused",
+     "source_member_id": "27988"
+    },
+    {
+     "name_raw": "Farivar",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "34030"
+    },
+    {
+     "name_raw": "Fey",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "17241"
+    },
+    {
+     "name_raw": "Fitzgibbon",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "13198"
+    },
+    {
+     "name_raw": "Fosse",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "31542"
+    },
+    {
+     "name_raw": "Goodman",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "11999"
+    },
+    {
+     "name_raw": "Graham",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "nay",
+     "source_member_id": "29093"
+    },
+    {
+     "name_raw": "Gregerson",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "18264"
+    },
+    {
+     "name_raw": "Griffey",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "nay",
+     "source_member_id": "20752"
+    },
+    {
+     "name_raw": "Hackney",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "31523"
+    },
+    {
+     "name_raw": "Hall",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "27391"
+    },
+    {
+     "name_raw": "Hill",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "35429"
+    },
+    {
+     "name_raw": "Jacobsen",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "nay",
+     "source_member_id": "31528"
+    },
+    {
+     "name_raw": "Jinkins",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "15817"
+    },
+    {
+     "name_raw": "Keaton",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "nay",
+     "source_member_id": "35411"
+    },
+    {
+     "name_raw": "Klicker",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "nay",
+     "source_member_id": "31524"
+    },
+    {
+     "name_raw": "Kloba",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "26168"
+    },
+    {
+     "name_raw": "Leavitt",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "excused",
+     "source_member_id": "29102"
+    },
+    {
+     "name_raw": "Lekanoff",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "29106"
+    },
+    {
+     "name_raw": "Ley",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "nay",
+     "source_member_id": "35422"
+    },
+    {
+     "name_raw": "Low",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "34031"
+    },
+    {
+     "name_raw": "Macri",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "26178"
+    },
+    {
+     "name_raw": "Manjarrez",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "35412"
+    },
+    {
+     "name_raw": "Marshall",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "nay",
+     "source_member_id": "35413"
+    },
+    {
+     "name_raw": "McClintock",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "nay",
+     "source_member_id": "34032"
+    },
+    {
+     "name_raw": "McEntire",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "nay",
+     "source_member_id": "31525"
+    },
+    {
+     "name_raw": "Mena",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "27494"
+    },
+    {
+     "name_raw": "Mendoza",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "nay",
+     "source_member_id": "35414"
+    },
+    {
+     "name_raw": "Morgan",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "29103"
+    },
+    {
+     "name_raw": "Nance",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "34760"
+    },
+    {
+     "name_raw": "Obras",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "35464"
+    },
+    {
+     "name_raw": "Orcutt",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "nay",
+     "source_member_id": "7635"
+    },
+    {
+     "name_raw": "Ormsby",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "9207"
+    },
+    {
+     "name_raw": "Ortiz-Self",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "18546"
+    },
+    {
+     "name_raw": "Parshley",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "35415"
+    },
+    {
+     "name_raw": "Paul",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "29095"
+    },
+    {
+     "name_raw": "Penner",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "35416"
+    },
+    {
+     "name_raw": "Peterson",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "20755"
+    },
+    {
+     "name_raw": "Pollet",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "16596"
+    },
+    {
+     "name_raw": "Ramel",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "30127"
+    },
+    {
+     "name_raw": "Reed",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "34033"
+    },
+    {
+     "name_raw": "Reeves",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "nay",
+     "source_member_id": "27182"
+    },
+    {
+     "name_raw": "Richards",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "20893"
+    },
+    {
+     "name_raw": "Rude",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "nay",
+     "source_member_id": "20837"
+    },
+    {
+     "name_raw": "Rule",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "31533"
+    },
+    {
+     "name_raw": "Ryu",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "15736"
+    },
+    {
+     "name_raw": "Salahuddin",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "35655"
+    },
+    {
+     "name_raw": "Santos",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "3483"
+    },
+    {
+     "name_raw": "Schmick",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "nay",
+     "source_member_id": "13209"
+    },
+    {
+     "name_raw": "Schmidt",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "34035"
+    },
+    {
+     "name_raw": "Scott",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "35430"
+    },
+    {
+     "name_raw": "Shavers",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "34050"
+    },
+    {
+     "name_raw": "Simmons",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "31527"
+    },
+    {
+     "name_raw": "Springer",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "10039"
+    },
+    {
+     "name_raw": "Stearns",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "34023"
+    },
+    {
+     "name_raw": "Steele",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "10546"
+    },
+    {
+     "name_raw": "Stokesbary",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "nay",
+     "source_member_id": "20756"
+    },
+    {
+     "name_raw": "Stonier",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "17279"
+    },
+    {
+     "name_raw": "Street",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "34036"
+    },
+    {
+     "name_raw": "Stuebe",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "35431"
+    },
+    {
+     "name_raw": "Taylor",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "31530"
+    },
+    {
+     "name_raw": "Thai",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "29107"
+    },
+    {
+     "name_raw": "Tharinger",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "excused",
+     "source_member_id": "15816"
+    },
+    {
+     "name_raw": "Thomas",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "15410"
+    },
+    {
+     "name_raw": "Timmons",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "34037"
+    },
+    {
+     "name_raw": "Valdez",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "nay",
+     "source_member_id": "20760"
+    },
+    {
+     "name_raw": "Volz",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "excused",
+     "source_member_id": "26170"
+    },
+    {
+     "name_raw": "Walen",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "29109"
+    },
+    {
+     "name_raw": "Walsh",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "nay",
+     "source_member_id": "27181"
+    },
+    {
+     "name_raw": "Waters",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "nay",
+     "source_member_id": "34038"
+    },
+    {
+     "name_raw": "Wylie",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "16462"
+    },
+    {
+     "name_raw": "Ybarra",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "29318"
+    },
+    {
+     "name_raw": "Zahn",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "35736"
+    }
+   ],
+   "chamber_id": "wa-lower",
+   "committee_source_key": null,
+   "direction": 1,
+   "motion": "3rd Reading & Final Passage",
+   "motion_kind": "passage",
+   "record_kind": "roll_call",
+   "reported_counts": {
+    "absent": 0,
+    "aye": 63,
+    "excused": 6,
+    "nay": 29
+   },
+   "result": "pass",
+   "source_key": "wa-wslws:2025-26:House:42:2026-02-13",
+   "threshold": "majority_elected",
+   "voted_at": null,
+   "voted_on": "2026-02-13"
+  },
+  {
+   "casts": [
+    {
+     "name_raw": "Abbarno",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "31526"
+    },
+    {
+     "name_raw": "Abell",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "nay",
+     "source_member_id": "35407"
+    },
+    {
+     "name_raw": "Barkis",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "nay",
+     "source_member_id": "24075"
+    },
+    {
+     "name_raw": "Barnard",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "nay",
+     "source_member_id": "34025"
+    },
+    {
+     "name_raw": "Berg",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "31534"
+    },
+    {
+     "name_raw": "Bergquist",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "17227"
+    },
+    {
+     "name_raw": "Bernbaum",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "34240"
+    },
+    {
+     "name_raw": "Berry",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "31531"
+    },
+    {
+     "name_raw": "Bronoske",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "31529"
+    },
+    {
+     "name_raw": "Burnett",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "nay",
+     "source_member_id": "35408"
+    },
+    {
+     "name_raw": "Callan",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "29092"
+    },
+    {
+     "name_raw": "Chase",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "nay",
+     "source_member_id": "31521"
+    },
+    {
+     "name_raw": "Connors",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "nay",
+     "source_member_id": "34027"
+    },
+    {
+     "name_raw": "Corry",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "nay",
+     "source_member_id": "29097"
+    },
+    {
+     "name_raw": "Cortes",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "34028"
+    },
+    {
+     "name_raw": "Couture",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "nay",
+     "source_member_id": "34029"
+    },
+    {
+     "name_raw": "Davis",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "29104"
+    },
+    {
+     "name_raw": "Dent",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "20761"
+    },
+    {
+     "name_raw": "Doglio",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "26175"
+    },
+    {
+     "name_raw": "Donaghy",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "33818"
+    },
+    {
+     "name_raw": "Duerr",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "29877"
+    },
+    {
+     "name_raw": "Dufault",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "nay",
+     "source_member_id": "29098"
+    },
+    {
+     "name_raw": "Dye",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "nay",
+     "source_member_id": "21490"
+    },
+    {
+     "name_raw": "Engell",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "nay",
+     "source_member_id": "35409"
+    },
+    {
+     "name_raw": "Entenman",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "11403"
+    },
+    {
+     "name_raw": "Eslick",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "27988"
+    },
+    {
+     "name_raw": "Farivar",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "34030"
+    },
+    {
+     "name_raw": "Fey",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "17241"
+    },
+    {
+     "name_raw": "Fitzgibbon",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "13198"
+    },
+    {
+     "name_raw": "Fosse",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "31542"
+    },
+    {
+     "name_raw": "Goodman",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "11999"
+    },
+    {
+     "name_raw": "Graham",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "nay",
+     "source_member_id": "29093"
+    },
+    {
+     "name_raw": "Gregerson",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "18264"
+    },
+    {
+     "name_raw": "Griffey",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "nay",
+     "source_member_id": "20752"
+    },
+    {
+     "name_raw": "Hackney",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "31523"
+    },
+    {
+     "name_raw": "Hall",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "27391"
+    },
+    {
+     "name_raw": "Hill",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "35429"
+    },
+    {
+     "name_raw": "Jacobsen",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "nay",
+     "source_member_id": "31528"
+    },
+    {
+     "name_raw": "Jinkins",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "15817"
+    },
+    {
+     "name_raw": "Keaton",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "nay",
+     "source_member_id": "35411"
+    },
+    {
+     "name_raw": "Klicker",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "nay",
+     "source_member_id": "31524"
+    },
+    {
+     "name_raw": "Kloba",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "26168"
+    },
+    {
+     "name_raw": "Leavitt",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "29102"
+    },
+    {
+     "name_raw": "Lekanoff",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "29106"
+    },
+    {
+     "name_raw": "Ley",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "nay",
+     "source_member_id": "35422"
+    },
+    {
+     "name_raw": "Low",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "34031"
+    },
+    {
+     "name_raw": "Macri",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "26178"
+    },
+    {
+     "name_raw": "Manjarrez",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "35412"
+    },
+    {
+     "name_raw": "Marshall",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "nay",
+     "source_member_id": "35413"
+    },
+    {
+     "name_raw": "McClintock",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "34032"
+    },
+    {
+     "name_raw": "McEntire",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "excused",
+     "source_member_id": "31525"
+    },
+    {
+     "name_raw": "Mena",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "27494"
+    },
+    {
+     "name_raw": "Mendoza",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "nay",
+     "source_member_id": "35414"
+    },
+    {
+     "name_raw": "Morgan",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "29103"
+    },
+    {
+     "name_raw": "Nance",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "excused",
+     "source_member_id": "34760"
+    },
+    {
+     "name_raw": "Obras",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "35464"
+    },
+    {
+     "name_raw": "Orcutt",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "nay",
+     "source_member_id": "7635"
+    },
+    {
+     "name_raw": "Ormsby",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "9207"
+    },
+    {
+     "name_raw": "Ortiz-Self",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "18546"
+    },
+    {
+     "name_raw": "Parshley",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "35415"
+    },
+    {
+     "name_raw": "Paul",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "29095"
+    },
+    {
+     "name_raw": "Penner",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "35416"
+    },
+    {
+     "name_raw": "Peterson",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "20755"
+    },
+    {
+     "name_raw": "Pollet",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "16596"
+    },
+    {
+     "name_raw": "Ramel",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "30127"
+    },
+    {
+     "name_raw": "Reed",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "34033"
+    },
+    {
+     "name_raw": "Reeves",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "27182"
+    },
+    {
+     "name_raw": "Richards",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "20893"
+    },
+    {
+     "name_raw": "Rude",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "nay",
+     "source_member_id": "20837"
+    },
+    {
+     "name_raw": "Rule",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "31533"
+    },
+    {
+     "name_raw": "Ryu",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "15736"
+    },
+    {
+     "name_raw": "Salahuddin",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "35655"
+    },
+    {
+     "name_raw": "Santos",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "3483"
+    },
+    {
+     "name_raw": "Schmick",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "nay",
+     "source_member_id": "13209"
+    },
+    {
+     "name_raw": "Schmidt",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "34035"
+    },
+    {
+     "name_raw": "Scott",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "35430"
+    },
+    {
+     "name_raw": "Shavers",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "34050"
+    },
+    {
+     "name_raw": "Simmons",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "31527"
+    },
+    {
+     "name_raw": "Springer",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "10039"
+    },
+    {
+     "name_raw": "Stearns",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "34023"
+    },
+    {
+     "name_raw": "Steele",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "nay",
+     "source_member_id": "10546"
+    },
+    {
+     "name_raw": "Stokesbary",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "nay",
+     "source_member_id": "20756"
+    },
+    {
+     "name_raw": "Stonier",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "17279"
+    },
+    {
+     "name_raw": "Street",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "34036"
+    },
+    {
+     "name_raw": "Stuebe",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "35431"
+    },
+    {
+     "name_raw": "Taylor",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "31530"
+    },
+    {
+     "name_raw": "Thai",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "29107"
+    },
+    {
+     "name_raw": "Tharinger",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "excused",
+     "source_member_id": "15816"
+    },
+    {
+     "name_raw": "Thomas",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "15410"
+    },
+    {
+     "name_raw": "Timmons",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "34037"
+    },
+    {
+     "name_raw": "Valdez",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "nay",
+     "source_member_id": "20760"
+    },
+    {
+     "name_raw": "Volz",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "nay",
+     "source_member_id": "26170"
+    },
+    {
+     "name_raw": "Walen",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "29109"
+    },
+    {
+     "name_raw": "Walsh",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "nay",
+     "source_member_id": "27181"
+    },
+    {
+     "name_raw": "Waters",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "34038"
+    },
+    {
+     "name_raw": "Wylie",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "16462"
+    },
+    {
+     "name_raw": "Ybarra",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "29318"
+    },
+    {
+     "name_raw": "Zahn",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "35736"
+    }
+   ],
+   "chamber_id": "wa-lower",
+   "committee_source_key": null,
+   "direction": 1,
+   "motion": "Final Passage as Amended by the Senate",
+   "motion_kind": "passage",
+   "record_kind": "roll_call",
+   "reported_counts": {
+    "absent": 0,
+    "aye": 68,
+    "excused": 3,
+    "nay": 27
+   },
+   "result": "pass",
+   "source_key": "wa-wslws:2025-26:House:2:2026-03-09",
+   "threshold": "majority_elected",
+   "voted_at": null,
+   "voted_on": "2026-03-09"
+  },
+  {
+   "casts": [
+    {
+     "name_raw": "Alvarado",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "34024"
+    },
+    {
+     "name_raw": "Bateman",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "17117"
+    },
+    {
+     "name_raw": "Boehnke",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "nay",
+     "source_member_id": "29094"
+    },
+    {
+     "name_raw": "Braun",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "nay",
+     "source_member_id": "17289"
+    },
+    {
+     "name_raw": "Chapman",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "26176"
+    },
+    {
+     "name_raw": "Christian",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "nay",
+     "source_member_id": "18458"
+    },
+    {
+     "name_raw": "Cleveland",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "17294"
+    },
+    {
+     "name_raw": "Conway",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "972"
+    },
+    {
+     "name_raw": "Cortes",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "35473"
+    },
+    {
+     "name_raw": "Dhingra",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "28022"
+    },
+    {
+     "name_raw": "Dozier",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "nay",
+     "source_member_id": "31535"
+    },
+    {
+     "name_raw": "Fortunato",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "nay",
+     "source_member_id": "3474"
+    },
+    {
+     "name_raw": "Frame",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "23902"
+    },
+    {
+     "name_raw": "Gildon",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "nay",
+     "source_member_id": "29101"
+    },
+    {
+     "name_raw": "Goehner",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "nay",
+     "source_member_id": "29096"
+    },
+    {
+     "name_raw": "Hansen",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "16499"
+    },
+    {
+     "name_raw": "Harris",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "nay",
+     "source_member_id": "15813"
+    },
+    {
+     "name_raw": "Hasegawa",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "10030"
+    },
+    {
+     "name_raw": "Holy",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "nay",
+     "source_member_id": "17223"
+    },
+    {
+     "name_raw": "Hunt",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "35410"
+    },
+    {
+     "name_raw": "Kauffman",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "excused",
+     "source_member_id": "12073"
+    },
+    {
+     "name_raw": "King",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "nay",
+     "source_member_id": "13199"
+    },
+    {
+     "name_raw": "Krishnadasan",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "35470"
+    },
+    {
+     "name_raw": "Liias",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "13546"
+    },
+    {
+     "name_raw": "Lovelett",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "29548"
+    },
+    {
+     "name_raw": "Lovick",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "3476"
+    },
+    {
+     "name_raw": "MacEwen",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "nay",
+     "source_member_id": "17221"
+    },
+    {
+     "name_raw": "McCune",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "nay",
+     "source_member_id": "2584"
+    },
+    {
+     "name_raw": "Muzzall",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "nay",
+     "source_member_id": "29908"
+    },
+    {
+     "name_raw": "Nobles",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "31536"
+    },
+    {
+     "name_raw": "Orwall",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "14205"
+    },
+    {
+     "name_raw": "Pedersen",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "12002"
+    },
+    {
+     "name_raw": "Riccelli",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "15706"
+    },
+    {
+     "name_raw": "Robinson",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "18265"
+    },
+    {
+     "name_raw": "Saldaña",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "27290"
+    },
+    {
+     "name_raw": "Salomon",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "29089"
+    },
+    {
+     "name_raw": "Schoesler",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "nay",
+     "source_member_id": "652"
+    },
+    {
+     "name_raw": "Shewmake",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "29108"
+    },
+    {
+     "name_raw": "Short",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "nay",
+     "source_member_id": "11952"
+    },
+    {
+     "name_raw": "Slatter",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "27504"
+    },
+    {
+     "name_raw": "Stanford",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "15809"
+    },
+    {
+     "name_raw": "Torres",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "excused",
+     "source_member_id": "34047"
+    },
+    {
+     "name_raw": "Trudeau",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "20732"
+    },
+    {
+     "name_raw": "Valdez",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "27975"
+    },
+    {
+     "name_raw": "Wagoner",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "nay",
+     "source_member_id": "28317"
+    },
+    {
+     "name_raw": "Warnick",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "nay",
+     "source_member_id": "12084"
+    },
+    {
+     "name_raw": "Wellman",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "nay",
+     "source_member_id": "27211"
+    },
+    {
+     "name_raw": "Wilson, C.",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "29090"
+    },
+    {
+     "name_raw": "Wilson, J.",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "nay",
+     "source_member_id": "31537"
+    }
+   ],
+   "chamber_id": "wa-upper",
+   "committee_source_key": null,
+   "direction": 1,
+   "motion": "3rd Reading & Final Passage as Amended by the Senate",
+   "motion_kind": "passage",
+   "record_kind": "roll_call",
+   "reported_counts": {
+    "absent": 0,
+    "aye": 28,
+    "excused": 2,
+    "nay": 19
+   },
+   "result": "pass",
+   "source_key": "wa-wslws:2025-26:Senate:9:2026-03-04",
+   "threshold": "majority_elected",
+   "voted_at": null,
+   "voted_on": "2026-03-04"
+  }
+ ]
+}

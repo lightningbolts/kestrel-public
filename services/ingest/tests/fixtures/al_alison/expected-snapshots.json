@@ -1,0 +1,1324 @@
+[
+ {
+  "source_key": "2026SS1/HB1",
+  "session": "2026s1",
+  "identifier": "HB 1",
+  "origin": "al-lower",
+  "title": "Elections; special primary election for redistricting certain Congressional districts authorized in certain circumstances",
+  "classification": [
+   "bill"
+  ],
+  "introduced_on": "2026-05-04",
+  "effective_on": null,
+  "law": "Act 2026-612",
+  "simple_resolution": false,
+  "session_ended": true,
+  "sponsors": [
+   "Pringle"
+  ],
+  "versions": [
+   "int",
+   "enr"
+  ],
+  "actions": [
+   [
+    "2026-05-04",
+    "al-lower",
+    "chamber",
+    "Read for the first time and referred to the House Committee on Ways and Means General Fund",
+    [
+     "introduction",
+     "reading-1",
+     "referral-committee"
+    ]
+   ],
+   [
+    "2026-05-04",
+    "al-lower",
+    "chamber",
+    "Pending Committee Action in House of Origin (Ways and Means General Fund)",
+    [
+     "referral-committee"
+    ]
+   ],
+   [
+    "2026-05-05",
+    "al-lower",
+    "committee",
+    "Reported Out of Committee House of Origin",
+    [
+     "committee-passage"
+    ]
+   ],
+   [
+    "2026-05-05",
+    "al-lower",
+    "chamber",
+    "Read for the Second Time and placed on the Calendar (Ways and Means General Fund)",
+    [
+     "reading-2"
+    ]
+   ],
+   [
+    "2026-05-06",
+    "al-lower",
+    "chamber",
+    "Lee motion to Previous Question adopted - Adopted Roll Call 1",
+    []
+   ],
+   [
+    "2026-05-06",
+    "al-lower",
+    "chamber",
+    "Motion to Read a Third Time and Pass - Adopted Roll Call 2",
+    [
+     "reading-3",
+     "passage"
+    ]
+   ],
+   [
+    "2026-05-06",
+    "al-upper",
+    "chamber",
+    "Read for the first time and referred to the Senate Committee on County and Municipal Government",
+    [
+     "introduction",
+     "reading-1",
+     "referral-committee"
+    ]
+   ],
+   [
+    "2026-05-06",
+    "al-upper",
+    "chamber",
+    "Pending Committee Action in Second House (County and Municipal Government)",
+    [
+     "referral-committee"
+    ]
+   ],
+   [
+    "2026-05-07",
+    "al-upper",
+    "committee",
+    "Reported Out of Committee Second House",
+    [
+     "committee-passage"
+    ]
+   ],
+   [
+    "2026-05-07",
+    "al-upper",
+    "chamber",
+    "Read for the Second Time and placed on the Calendar (County and Municipal Government)",
+    [
+     "reading-2"
+    ]
+   ],
+   [
+    "2026-05-08",
+    "al-upper",
+    "chamber",
+    "Motion to Read a Third Time and Pass - Adopted Roll Call 10",
+    [
+     "reading-3",
+     "passage"
+    ]
+   ],
+   [
+    "2026-05-08",
+    "al-lower",
+    "chamber",
+    "Ready to Enroll",
+    []
+   ],
+   [
+    "2026-05-08",
+    "al-lower",
+    "chamber",
+    "Enrolled",
+    []
+   ],
+   [
+    "2026-05-08",
+    "al-upper",
+    "chamber",
+    "Signature Requested",
+    []
+   ],
+   [
+    "2026-05-08",
+    "al-lower",
+    "executive",
+    "Delivered to Governor",
+    [
+     "executive-receipt"
+    ]
+   ],
+   [
+    "2026-05-08",
+    "al-lower",
+    "executive",
+    "Enacted",
+    [
+     "became-law"
+    ]
+   ]
+  ]
+ },
+ {
+  "source_key": "2026SS1/HJR1",
+  "session": "2026s1",
+  "identifier": "HJR 1",
+  "origin": "al-lower",
+  "title": "Committee appointed to notify the Governor that the Legislature is in special session",
+  "classification": [
+   "resolution"
+  ],
+  "introduced_on": "2026-05-04",
+  "effective_on": null,
+  "law": null,
+  "simple_resolution": false,
+  "session_ended": true,
+  "sponsors": [
+   "Pringle"
+  ],
+  "versions": [
+   "int"
+  ],
+  "actions": [
+   [
+    "2026-05-04",
+    "al-lower",
+    "chamber",
+    "Read for the first time",
+    [
+     "introduction",
+     "reading-1"
+    ]
+   ],
+   [
+    "2026-05-04",
+    "al-lower",
+    "chamber",
+    "Pringle motion to Adopt - Adopted Voice Vote",
+    [
+     "passage"
+    ]
+   ]
+  ]
+ },
+ {
+  "source_key": "2026SS1/HR2",
+  "session": "2026s1",
+  "identifier": "HR 2",
+  "origin": "al-lower",
+  "title": "Notifying the Senate of the convening of the House of Representatives",
+  "classification": [
+   "resolution"
+  ],
+  "introduced_on": "2026-05-04",
+  "effective_on": null,
+  "law": null,
+  "simple_resolution": true,
+  "session_ended": true,
+  "sponsors": [
+   "Pringle"
+  ],
+  "versions": [
+   "int"
+  ],
+  "actions": [
+   [
+    "2026-05-04",
+    "al-lower",
+    "chamber",
+    "Read for the first time",
+    [
+     "introduction",
+     "reading-1"
+    ]
+   ],
+   [
+    "2026-05-04",
+    "al-lower",
+    "chamber",
+    "Pringle motion to Adopt - Adopted Voice Vote",
+    [
+     "passage"
+    ]
+   ]
+  ]
+ },
+ {
+  "source_key": "2026SS1/HR3",
+  "session": "2026s1",
+  "identifier": "HR 3",
+  "origin": "al-lower",
+  "title": "Eddie Stovall, congratulated",
+  "classification": [
+   "resolution"
+  ],
+  "introduced_on": "2026-05-08",
+  "effective_on": null,
+  "law": null,
+  "simple_resolution": true,
+  "session_ended": true,
+  "sponsors": [
+   "Moore (M)",
+   "Kelvin Datcher",
+   "Juandalynn Givan",
+   "Patrick Sellers"
+  ],
+  "versions": [
+   "int"
+  ],
+  "actions": [
+   [
+    "2026-05-08",
+    "al-lower",
+    "chamber",
+    "Read for the first time",
+    [
+     "introduction",
+     "reading-1"
+    ]
+   ],
+   [
+    "2026-05-08",
+    "al-lower",
+    "chamber",
+    "Joint Rule 11",
+    []
+   ]
+  ]
+ },
+ {
+  "source_key": "2026SS1/SB1",
+  "session": "2026s1",
+  "identifier": "SB 1",
+  "origin": "al-upper",
+  "title": "Elections; special primary election for redistricting certain State Senate districts authorized in certain circumstances",
+  "classification": [
+   "bill"
+  ],
+  "introduced_on": "2026-05-04",
+  "effective_on": null,
+  "law": "Act 2026-613",
+  "simple_resolution": false,
+  "session_ended": true,
+  "sponsors": [
+   "Elliott (C)"
+  ],
+  "versions": [
+   "int",
+   "enr"
+  ],
+  "actions": [
+   [
+    "2026-05-04",
+    "al-upper",
+    "chamber",
+    "Read for the first time and referred to the Senate Committee on Fiscal Responsibility and Economic Development",
+    [
+     "introduction",
+     "reading-1",
+     "referral-committee"
+    ]
+   ],
+   [
+    "2026-05-04",
+    "al-upper",
+    "chamber",
+    "Pending Committee Action in House of Origin (Fiscal Responsibility and Economic Development)",
+    [
+     "referral-committee"
+    ]
+   ],
+   [
+    "2026-05-05",
+    "al-upper",
+    "committee",
+    "Reported Out of Committee House of Origin",
+    [
+     "committee-passage"
+    ]
+   ],
+   [
+    "2026-05-05",
+    "al-upper",
+    "chamber",
+    "Read for the Second Time and placed on the Calendar (Fiscal Responsibility and Economic Development)",
+    [
+     "reading-2"
+    ]
+   ],
+   [
+    "2026-05-06",
+    "al-upper",
+    "chamber",
+    "Coleman 1st Amendment Offered",
+    [
+     "amendment-introduction"
+    ]
+   ],
+   [
+    "2026-05-06",
+    "al-upper",
+    "chamber",
+    "Coleman motion to Adopt - Lost Roll Call 4",
+    [
+     "amendment-failure"
+    ]
+   ],
+   [
+    "2026-05-06",
+    "al-upper",
+    "chamber",
+    "Figures 1st Amendment Offered",
+    [
+     "amendment-introduction"
+    ]
+   ],
+   [
+    "2026-05-06",
+    "al-upper",
+    "chamber",
+    "Coleman motion to Adopt - Lost Roll Call 4",
+    [
+     "amendment-failure"
+    ]
+   ],
+   [
+    "2026-05-06",
+    "al-upper",
+    "chamber",
+    "Figures motion to Adopt - Lost Roll Call 5",
+    [
+     "amendment-failure"
+    ]
+   ],
+   [
+    "2026-05-06",
+    "al-upper",
+    "chamber",
+    "Hatcher 1st Amendment Offered",
+    [
+     "amendment-introduction"
+    ]
+   ],
+   [
+    "2026-05-06",
+    "al-upper",
+    "chamber",
+    "Hatcher motion to Adopt - Lost Roll Call 6",
+    [
+     "amendment-failure"
+    ]
+   ],
+   [
+    "2026-05-06",
+    "al-upper",
+    "chamber",
+    "Motion to Read a Third Time and Pass - Adopted Roll Call 7",
+    [
+     "reading-3",
+     "passage"
+    ]
+   ],
+   [
+    "2026-05-06",
+    "al-lower",
+    "chamber",
+    "Read for the first time and referred to the House Committee on Ways and Means General Fund",
+    [
+     "introduction",
+     "reading-1",
+     "referral-committee"
+    ]
+   ],
+   [
+    "2026-05-06",
+    "al-lower",
+    "chamber",
+    "Pending Committee Action in Second House (Ways and Means General Fund)",
+    [
+     "referral-committee"
+    ]
+   ],
+   [
+    "2026-05-07",
+    "al-lower",
+    "committee",
+    "Reported Out of Committee Second House",
+    [
+     "committee-passage"
+    ]
+   ],
+   [
+    "2026-05-07",
+    "al-lower",
+    "chamber",
+    "Read for the Second Time and placed on the Calendar (Ways and Means General Fund)",
+    [
+     "reading-2"
+    ]
+   ],
+   [
+    "2026-05-08",
+    "al-lower",
+    "chamber",
+    "Lee motion to Previous Question adopted - Adopted Roll Call 3",
+    []
+   ],
+   [
+    "2026-05-08",
+    "al-lower",
+    "chamber",
+    "Motion to Read a Third Time and Pass - Adopted Roll Call 4",
+    [
+     "reading-3",
+     "passage"
+    ]
+   ],
+   [
+    "2026-05-08",
+    "al-upper",
+    "chamber",
+    "Ready to Enroll",
+    []
+   ],
+   [
+    "2026-05-08",
+    "al-upper",
+    "chamber",
+    "Enrolled",
+    []
+   ],
+   [
+    "2026-05-08",
+    "al-lower",
+    "chamber",
+    "Signature Requested",
+    []
+   ],
+   [
+    "2026-05-08",
+    "al-upper",
+    "executive",
+    "Delivered to Governor",
+    [
+     "executive-receipt"
+    ]
+   ],
+   [
+    "2026-05-12",
+    "al-upper",
+    "executive",
+    "Enacted",
+    [
+     "became-law"
+    ]
+   ]
+  ]
+ },
+ {
+  "source_key": "2026SS1/SB2",
+  "session": "2026s1",
+  "identifier": "SB 2",
+  "origin": "al-upper",
+  "title": "Redistricting; U.S. Congressional districts redrawn",
+  "classification": [
+   "bill"
+  ],
+  "introduced_on": "2026-05-04",
+  "effective_on": null,
+  "law": null,
+  "simple_resolution": false,
+  "session_ended": true,
+  "sponsors": [
+   "Smitherman (R)",
+   "Merika Coleman",
+   "Linda Coleman-Madison",
+   "Kirk Hatcher",
+   "Bobby D. Singleton",
+   "Robert Stewart"
+  ],
+  "versions": [
+   "int"
+  ],
+  "actions": [
+   [
+    "2026-05-04",
+    "al-upper",
+    "chamber",
+    "Read for the first time and referred to the Senate Committee on Judiciary",
+    [
+     "introduction",
+     "reading-1",
+     "referral-committee"
+    ]
+   ],
+   [
+    "2026-05-04",
+    "al-upper",
+    "chamber",
+    "Pending Committee Action in House of Origin (Judiciary)",
+    [
+     "referral-committee"
+    ]
+   ]
+  ]
+ },
+ {
+  "source_key": "2026SS1/SB3",
+  "session": "2026s1",
+  "identifier": "SB 3",
+  "origin": "al-upper",
+  "title": "Redistricting; U.S. Congressional districts redrawn",
+  "classification": [
+   "bill"
+  ],
+  "introduced_on": "2026-05-04",
+  "effective_on": null,
+  "law": null,
+  "simple_resolution": false,
+  "session_ended": true,
+  "sponsors": [
+   "Singleton (B)",
+   "Rodger M. Smitherman"
+  ],
+  "versions": [
+   "int"
+  ],
+  "actions": [
+   [
+    "2026-05-04",
+    "al-upper",
+    "chamber",
+    "Read for the first time and referred to the Senate Committee on Judiciary",
+    [
+     "introduction",
+     "reading-1",
+     "referral-committee"
+    ]
+   ],
+   [
+    "2026-05-04",
+    "al-upper",
+    "chamber",
+    "Pending Committee Action in House of Origin (Judiciary)",
+    [
+     "referral-committee"
+    ]
+   ]
+  ]
+ },
+ {
+  "source_key": "2026SS1/SJR2",
+  "session": "2026s1",
+  "identifier": "SJR 2",
+  "origin": "al-upper",
+  "title": "Committee appointed to notify the Governor that the Legislature is in special session",
+  "classification": [
+   "resolution"
+  ],
+  "introduced_on": "2026-05-04",
+  "effective_on": null,
+  "law": null,
+  "simple_resolution": false,
+  "session_ended": true,
+  "sponsors": [
+   "Waggoner"
+  ],
+  "versions": [
+   "int"
+  ],
+  "actions": [
+   [
+    "2026-05-04",
+    "al-upper",
+    "chamber",
+    "Read for the first time",
+    [
+     "introduction",
+     "reading-1"
+    ]
+   ],
+   [
+    "2026-05-04",
+    "al-upper",
+    "chamber",
+    "Waggoner motion to Adopt - Adopted Voice Vote",
+    [
+     "passage"
+    ]
+   ],
+   [
+    "2026-05-04",
+    "al-lower",
+    "chamber",
+    "Received in the House and referred to the House committee on Rules",
+    [
+     "receipt",
+     "referral-committee"
+    ]
+   ],
+   [
+    "2026-05-04",
+    "al-lower",
+    "chamber",
+    "Pending Committee Action in Second House (Rules)",
+    [
+     "referral-committee"
+    ]
+   ],
+   [
+    "2026-05-05",
+    "al-lower",
+    "chamber",
+    "Lovvorn Motion to Suspend Rules and Concur In and Adopt - Adopted Voice Vote",
+    [
+     "passage"
+    ]
+   ]
+  ]
+ },
+ {
+  "source_key": "2026SS1/SR1",
+  "session": "2026s1",
+  "identifier": "SR 1",
+  "origin": "al-upper",
+  "title": "Notifying the House of Representatives of the convening of the Senate",
+  "classification": [
+   "resolution"
+  ],
+  "introduced_on": "2026-05-04",
+  "effective_on": null,
+  "law": null,
+  "simple_resolution": true,
+  "session_ended": true,
+  "sponsors": [
+   "Waggoner"
+  ],
+  "versions": [
+   "int"
+  ],
+  "actions": [
+   [
+    "2026-05-04",
+    "al-upper",
+    "chamber",
+    "Introduced",
+    [
+     "introduction"
+    ]
+   ],
+   [
+    "2026-05-04",
+    "al-upper",
+    "chamber",
+    "Waggoner motion to Adopt - Adopted Voice Vote",
+    [
+     "passage"
+    ]
+   ]
+  ]
+ },
+ {
+  "source_key": "2026RS/HB1",
+  "session": "2026rs",
+  "identifier": "HB 1",
+  "origin": "al-lower",
+  "title": "Motor vehicles; suspension of driver license and ignition interlock device following first driving while under the influence conviction required",
+  "classification": [
+   "bill"
+  ],
+  "introduced_on": "2026-01-13",
+  "effective_on": null,
+  "law": null,
+  "simple_resolution": false,
+  "session_ended": true,
+  "sponsors": [
+   "Boyd (B)",
+   "Prince Chestnut",
+   "Chris England",
+   "Phillip Ensler",
+   "Berry Forte",
+   "Jeremy Gray",
+   "Kenyatté Hassell",
+   "Rolanda Hollis",
+   "Thomas Jackson",
+   "Sam Jones",
+   "Marilyn Lands",
+   "Patrice McClammy",
+   "Ontario Tillman",
+   "Curtis Travis",
+   "Pebblin W. Warren"
+  ],
+  "versions": [
+   "int",
+   "eng"
+  ],
+  "actions": [
+   [
+    "2025-06-25",
+    "al-lower",
+    "chamber",
+    "Filed",
+    [
+     "filing"
+    ]
+   ],
+   [
+    "2026-01-13",
+    "al-lower",
+    "chamber",
+    "Read for the first time and referred to the House Committee on Public Safety and Homeland Security",
+    [
+     "introduction",
+     "reading-1",
+     "referral-committee"
+    ]
+   ],
+   [
+    "2026-01-13",
+    "al-lower",
+    "chamber",
+    "Pending Committee Action in House of Origin (Public Safety and Homeland Security)",
+    [
+     "referral-committee"
+    ]
+   ],
+   [
+    "2026-01-21",
+    "al-lower",
+    "committee",
+    "Reported Out of Committee House of Origin",
+    [
+     "committee-passage"
+    ]
+   ],
+   [
+    "2026-01-21",
+    "al-lower",
+    "chamber",
+    "Read for the Second Time and placed on the Calendar (Public Safety and Homeland Security)",
+    [
+     "reading-2"
+    ]
+   ],
+   [
+    "2026-02-03",
+    "al-lower",
+    "chamber",
+    "Third Reading in House of Origin",
+    [
+     "reading-3"
+    ]
+   ],
+   [
+    "2026-02-03",
+    "al-lower",
+    "chamber",
+    "Tillman 1st Amendment Offered",
+    [
+     "amendment-introduction"
+    ]
+   ],
+   [
+    "2026-02-03",
+    "al-lower",
+    "chamber",
+    "Motion to Adopt - Adopted Roll Call 224",
+    [
+     "amendment-passage"
+    ]
+   ],
+   [
+    "2026-02-03",
+    "al-lower",
+    "chamber",
+    "Motion to Read a Third Time and Pass as Amended - Adopted Roll Call 225",
+    [
+     "reading-3",
+     "passage"
+    ]
+   ],
+   [
+    "2026-02-03",
+    "al-lower",
+    "chamber",
+    "Motion to Add Cosponsor - Adopted Roll Call 226",
+    []
+   ],
+   [
+    "2026-02-03",
+    "al-lower",
+    "chamber",
+    "Engrossed",
+    []
+   ],
+   [
+    "2026-03-11",
+    "al-upper",
+    "chamber",
+    "Read for the first time and referred to the Senate Committee on Fiscal Responsibility and Economic Development",
+    [
+     "introduction",
+     "reading-1",
+     "referral-committee"
+    ]
+   ],
+   [
+    "2026-03-11",
+    "al-upper",
+    "chamber",
+    "Pending Committee Action in Second House (Fiscal Responsibility and Economic Development)",
+    [
+     "referral-committee"
+    ]
+   ]
+  ]
+ },
+ {
+  "source_key": "2026RS/HR1",
+  "session": "2026rs",
+  "identifier": "HR 1",
+  "origin": "al-lower",
+  "title": "Notifying the Senate of the convening of the House of Representatives",
+  "classification": [
+   "resolution"
+  ],
+  "introduced_on": "2026-01-13",
+  "effective_on": null,
+  "law": null,
+  "simple_resolution": true,
+  "session_ended": true,
+  "sponsors": [
+   "Pringle"
+  ],
+  "versions": [
+   "int"
+  ],
+  "actions": [
+   [
+    "2026-01-13",
+    "al-lower",
+    "chamber",
+    "Read for the first time",
+    [
+     "introduction",
+     "reading-1"
+    ]
+   ],
+   [
+    "2026-01-13",
+    "al-lower",
+    "chamber",
+    "Pringle motion to Adopt - Adopted Voice Vote",
+    [
+     "passage"
+    ]
+   ]
+  ]
+ },
+ {
+  "source_key": "2026RS/SB361",
+  "session": "2026rs",
+  "identifier": "SB 361",
+  "origin": "al-upper",
+  "title": "Dogs; tethering and confinement requirements provided; persons and activities exempted; criminal penalties for, animal control officer enforcement of, violations established",
+  "classification": [
+   "bill"
+  ],
+  "introduced_on": "2026-03-10",
+  "effective_on": "2026-10-01",
+  "law": "Act 2026-427",
+  "simple_resolution": false,
+  "session_ended": true,
+  "sponsors": [
+   "Gudger"
+  ],
+  "versions": [
+   "int",
+   "enr"
+  ],
+  "actions": [
+   [
+    "2026-03-10",
+    "al-upper",
+    "chamber",
+    "Read for the first time and referred to the Senate Committee on State Governmental Affairs",
+    [
+     "introduction",
+     "reading-1",
+     "referral-committee"
+    ]
+   ],
+   [
+    "2026-03-10",
+    "al-upper",
+    "chamber",
+    "Pending Committee Action in House of Origin (State Governmental Affairs)",
+    [
+     "referral-committee"
+    ]
+   ],
+   [
+    "2026-03-11",
+    "al-upper",
+    "committee",
+    "Reported Out of Committee House of Origin",
+    [
+     "committee-passage"
+    ]
+   ],
+   [
+    "2026-03-11",
+    "al-upper",
+    "chamber",
+    "Read for the Second Time and placed on the Calendar (State Governmental Affairs)",
+    [
+     "reading-2"
+    ]
+   ],
+   [
+    "2026-03-12",
+    "al-upper",
+    "chamber",
+    "Third Reading in House of Origin",
+    [
+     "reading-3"
+    ]
+   ],
+   [
+    "2026-03-12",
+    "al-upper",
+    "chamber",
+    "Motion to Read a Third Time and Pass - Adopted Roll Call 857",
+    [
+     "reading-3",
+     "passage"
+    ]
+   ],
+   [
+    "2026-03-12",
+    "al-lower",
+    "chamber",
+    "Read for the first time and referred to the House Committee on Agriculture and Forestry",
+    [
+     "introduction",
+     "reading-1",
+     "referral-committee"
+    ]
+   ],
+   [
+    "2026-03-12",
+    "al-lower",
+    "chamber",
+    "Pending Committee Action in Second House (Agriculture and Forestry)",
+    [
+     "referral-committee"
+    ]
+   ],
+   [
+    "2026-03-18",
+    "al-lower",
+    "committee",
+    "Reported Out of Committee Second House (Agriculture and Forestry)",
+    [
+     "committee-passage"
+    ]
+   ],
+   [
+    "2026-03-19",
+    "al-lower",
+    "chamber",
+    "Read for the Second Time and placed on the Calendar (Agriculture and Forestry)",
+    [
+     "reading-2"
+    ]
+   ],
+   [
+    "2026-04-08",
+    "al-lower",
+    "chamber",
+    "Third Reading in Second House",
+    [
+     "reading-3"
+    ]
+   ],
+   [
+    "2026-04-08",
+    "al-lower",
+    "chamber",
+    "Agriculture and Forestry  Engrossed Substitute Offered (Agriculture and Forestry)",
+    [
+     "amendment-introduction"
+    ]
+   ],
+   [
+    "2026-04-08",
+    "al-lower",
+    "chamber",
+    "Motion to Adopt - Adopted Roll Call 1267",
+    [
+     "amendment-passage"
+    ]
+   ],
+   [
+    "2026-04-08",
+    "al-lower",
+    "chamber",
+    "Lovvorn 1st Amendment Offered",
+    [
+     "amendment-introduction"
+    ]
+   ],
+   [
+    "2026-04-08",
+    "al-lower",
+    "chamber",
+    "Motion to Adopt - Adopted Roll Call 1268",
+    [
+     "amendment-passage"
+    ]
+   ],
+   [
+    "2026-04-08",
+    "al-lower",
+    "chamber",
+    "Brinyark 1st Amendment Offered",
+    [
+     "amendment-introduction"
+    ]
+   ],
+   [
+    "2026-04-08",
+    "al-lower",
+    "chamber",
+    "Ensler motion to Table - Lost Roll Call 1269",
+    []
+   ],
+   [
+    "2026-04-08",
+    "al-lower",
+    "chamber",
+    "Motion to Adopt - Adopted Roll Call 1270",
+    [
+     "amendment-passage"
+    ]
+   ],
+   [
+    "2026-04-08",
+    "al-lower",
+    "chamber",
+    "Rigsby 1st Amendment Offered",
+    [
+     "amendment-introduction"
+    ]
+   ],
+   [
+    "2026-04-08",
+    "al-lower",
+    "chamber",
+    "Hammett 1st Amendment Offered",
+    [
+     "amendment-introduction"
+    ]
+   ],
+   [
+    "2026-04-08",
+    "al-lower",
+    "chamber",
+    "Ensler motion to Table - Adopted Roll Call 1271",
+    []
+   ],
+   [
+    "2026-04-08",
+    "al-lower",
+    "chamber",
+    "Rigsby 2nd Amendment Offered",
+    [
+     "amendment-introduction"
+    ]
+   ],
+   [
+    "2026-04-08",
+    "al-lower",
+    "chamber",
+    "Motion to Adopt - Adopted Roll Call 1272",
+    [
+     "amendment-passage"
+    ]
+   ],
+   [
+    "2026-04-08",
+    "al-lower",
+    "chamber",
+    "Lovvorn 2nd Amendment Offered",
+    [
+     "amendment-introduction"
+    ]
+   ],
+   [
+    "2026-04-08",
+    "al-lower",
+    "chamber",
+    "Motion to Adopt - Adopted Roll Call 1273",
+    [
+     "amendment-passage"
+    ]
+   ],
+   [
+    "2026-04-08",
+    "al-lower",
+    "chamber",
+    "Rehm 1st Amendment Offered",
+    [
+     "amendment-introduction"
+    ]
+   ],
+   [
+    "2026-04-08",
+    "al-lower",
+    "chamber",
+    "Ensler motion to Table - Lost Roll Call 1274",
+    []
+   ],
+   [
+    "2026-04-08",
+    "al-lower",
+    "chamber",
+    "Colvin 1st Amendment Offered",
+    [
+     "amendment-introduction"
+    ]
+   ],
+   [
+    "2026-04-08",
+    "al-lower",
+    "chamber",
+    "Motion to Adopt - Adopted Roll Call 1275",
+    [
+     "amendment-passage"
+    ]
+   ],
+   [
+    "2026-04-08",
+    "al-lower",
+    "chamber",
+    "Smith 1st Amendment Offered",
+    [
+     "amendment-introduction"
+    ]
+   ],
+   [
+    "2026-04-08",
+    "al-lower",
+    "chamber",
+    "Ensler motion to Table - Adopted Roll Call 1276",
+    []
+   ],
+   [
+    "2026-04-08",
+    "al-lower",
+    "chamber",
+    "Fidler 1st Amendment Offered",
+    [
+     "amendment-introduction"
+    ]
+   ],
+   [
+    "2026-04-08",
+    "al-lower",
+    "chamber",
+    "Ensler motion to Table - Lost Roll Call 1277",
+    []
+   ],
+   [
+    "2026-04-08",
+    "al-lower",
+    "chamber",
+    "Ellis motion to Table - Adopted Roll Call 1278",
+    []
+   ],
+   [
+    "2026-04-08",
+    "al-lower",
+    "chamber",
+    "Faulkner 1st Amendment Offered",
+    [
+     "amendment-introduction"
+    ]
+   ],
+   [
+    "2026-04-08",
+    "al-lower",
+    "chamber",
+    "Motion to Adopt - Adopted Roll Call 1279",
+    [
+     "amendment-passage"
+    ]
+   ],
+   [
+    "2026-04-08",
+    "al-lower",
+    "chamber",
+    "Motion to Read a Third Time and Pass as Amended - Adopted Roll Call 1280",
+    [
+     "reading-3",
+     "passage"
+    ]
+   ],
+   [
+    "2026-04-08",
+    "al-upper",
+    "chamber",
+    "Gudger motion to Concur In and Adopt House Amendment - Adopted Roll Call 1267",
+    [
+     "concurrence"
+    ]
+   ],
+   [
+    "2026-04-09",
+    "al-upper",
+    "chamber",
+    "Ready to Enroll",
+    []
+   ],
+   [
+    "2026-04-09",
+    "al-upper",
+    "chamber",
+    "Enrolled",
+    []
+   ],
+   [
+    "2026-04-09",
+    "al-upper",
+    "executive",
+    "Delivered to Governor",
+    [
+     "executive-receipt"
+    ]
+   ],
+   [
+    "2026-04-09",
+    "al-lower",
+    "chamber",
+    "Signature Requested",
+    []
+   ],
+   [
+    "2026-04-13",
+    "al-upper",
+    "executive",
+    "Enacted",
+    [
+     "became-law"
+    ]
+   ]
+  ]
+ }
+]

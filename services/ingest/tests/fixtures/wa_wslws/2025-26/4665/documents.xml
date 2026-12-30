@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfLegislativeDocument xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://WSLWebServices.leg.wa.gov/">
+  <LegislativeDocument>
+    <Name>4665</Name>
+    <ShortFriendlyName>Original Bill</ShortFriendlyName>
+    <Biennium>2025-26</Biennium>
+    <LongFriendlyName>House Resolution 4665</LongFriendlyName>
+    <Description />
+    <Type>House Resolutions</Type>
+    <Class>Bills</Class>
+    <HtmUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bills/House Resolutions/4665-House organized, ready.htm</HtmUrl>
+    <HtmCreateDate>2025-12-08T11:35:56.907</HtmCreateDate>
+    <HtmLastModifiedDate>2025-12-08T11:35:56.907</HtmLastModifiedDate>
+    <PdfUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/House Resolutions/4665-House organized, ready.pdf</PdfUrl>
+    <PdfCreateDate>2025-12-08T11:35:57.123</PdfCreateDate>
+    <PdfLastModifiedDate>2025-12-08T11:35:57.123</PdfLastModifiedDate>
+    <BillId>HR 4665</BillId>
+  </LegislativeDocument>
+</ArrayOfLegislativeDocument>

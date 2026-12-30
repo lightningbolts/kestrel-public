@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfSponsor xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://WSLWebServices.leg.wa.gov/">
+  <Sponsor>
+    <Id>18264</Id>
+    <Name>Gregerson</Name>
+    <LongName>Representative Gregerson</LongName>
+    <Agency>House</Agency>
+    <Acronym>GREG</Acronym>
+    <Type>Primary</Type>
+    <Order>0</Order>
+    <Phone>(360) 786-7868</Phone>
+    <Email>mia.gregerson@leg.wa.gov</Email>
+    <FirstName>Mia</FirstName>
+    <LastName>Gregerson</LastName>
+  </Sponsor>
+  <Sponsor>
+    <Id>9207</Id>
+    <Name>Ormsby</Name>
+    <LongName>Representative Ormsby</LongName>
+    <Agency>House</Agency>
+    <Acronym>ORMS</Acronym>
+    <Type>Secondary</Type>
+    <Order>1</Order>
+    <Phone>(360) 786-7946</Phone>
+    <Email>timm.ormsby@leg.wa.gov</Email>
+    <FirstName>Timm</FirstName>
+    <LastName>Ormsby</LastName>
+  </Sponsor>
+  <Sponsor>
+    <Id>26178</Id>
+    <Name>Macri</Name>
+    <LongName>Representative Macri</LongName>
+    <Agency>House</Agency>
+    <Acronym>MACR</Acronym>
+    <Type>Secondary</Type>
+    <Order>2</Order>
+    <Phone>(360) 786-7826</Phone>
+    <Email>nicole.macri@leg.wa.gov</Email>
+    <FirstName>Nicole</FirstName>
+    <LastName>Macri</LastName>
+  </Sponsor>
+</ArrayOfSponsor>

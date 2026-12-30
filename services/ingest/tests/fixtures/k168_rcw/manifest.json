@@ -1,0 +1,12 @@
+{
+  "root.html": "https://lawfilesext.leg.wa.gov/law/RCW/",
+  "title49.html": "https://lawfilesext.leg.wa.gov/law/RCW/RCW%20%2049%20%20TITLE/",
+  "title49_sub.html": "https://lawfilesext.leg.wa.gov/law/RCW/RCW%20%2049%20%20TITLE/RCW%20%2049%20%20%20TITLE/",
+  "title49.htm": "https://lawfilesext.leg.wa.gov/law/RCW/RCW%20%2049%20%20TITLE/RCW%20%2049%20%20%20TITLE/RCW%20%2049%20%20%20TITLE.htm",
+  "ch4946.html": "https://lawfilesext.leg.wa.gov/law/RCW/RCW%20%2049%20%20TITLE/RCW%20%2049%20.%2046%20%20CHAPTER/",
+  "ch4946.htm": "https://lawfilesext.leg.wa.gov/law/RCW/RCW%20%2049%20%20TITLE/RCW%20%2049%20.%2046%20%20CHAPTER/RCW%20%2049%20.%2046%20%20CHAPTER.htm",
+  "s4946010.htm": "https://lawfilesext.leg.wa.gov/law/RCW/RCW%20%2049%20%20TITLE/RCW%20%2049%20.%2046%20%20CHAPTER/RCW%20%2049%20.%2046%20.010.htm",
+  "s4946020.htm": "https://lawfilesext.leg.wa.gov/law/RCW/RCW%20%2049%20%20TITLE/RCW%20%2049%20.%2046%20%20CHAPTER/RCW%20%2049%20.%2046%20.020.htm",
+  "s8204260.htm": "https://lawfilesext.leg.wa.gov/law/RCW/RCW%20%2082%20%20TITLE/RCW%20%2082%20.%2004%20%20CHAPTER/RCW%20%2082%20.%2004%20.260.htm",
+  "RcwPublishInfo.xml": "https://lawfilesext.leg.wa.gov/law/LawPublishInfo/RcwPublishInfo.xml"
+}

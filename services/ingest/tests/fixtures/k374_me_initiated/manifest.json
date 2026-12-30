@@ -1,0 +1,6 @@
+{
+  "initiated": {
+    "read": "https://legislature.maine.gov/backendLM/breeze/data/LegislativeItem?$filter=(LegislativeItemID%20eq%20280097656%20or%20LegislativeItemID%20eq%20280102063)%20and%20LDNum%20gt%200&$orderby=LegislativeItemID&$expand=Stamps,Sponsors,Rollcalls/RollcallDetails",
+    "runner_url": "https://legislature.maine.gov/backendLM/breeze/data/LegislativeItem?$filter=(LegislativeItemID%20eq%20280097656%20or%20LegislativeItemID%20eq%20280102063)%20and%20LDNum%20gt%200&$orderby=LegislativeItemID&$expand=Stamps,Sponsors,Rollcalls/RollcallDetails"
+  }
+}

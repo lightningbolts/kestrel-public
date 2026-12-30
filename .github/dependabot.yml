@@ -1,0 +1,14 @@
+# Decision 0776: GitHub Actions only, monthly, one grouped pull request. Package updates stay manual
+# (AGENTS.md section 7, Safety: ask before adding a large, copyleft, or networked dependency).
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly
+    open-pull-requests-limit: 1
+    groups:
+      actions:
+        patterns: ["*"]
+    commit-message:
+      prefix: "Update"

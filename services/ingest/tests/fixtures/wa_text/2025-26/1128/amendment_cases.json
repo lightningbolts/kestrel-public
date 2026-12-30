@@ -1,0 +1,226 @@
+{
+ "note": "Expected amendment lines for test drafts on HB 1128 (2025-26). Each case edits one section (by ordinal) of one version; `find` occurs once in that section. `on_line` is text that must appear on the cited printed line of the PDF (services/ingest/tests/text/test_sections.py). apps/web/test/amendment-lines.test.ts checks the generated lines.",
+ "cases": [
+  {
+   "name": "strike and insert a number",
+   "version": "1128-S2",
+   "section": 3,
+   "find": "small business of 15 or fewer",
+   "replace": "small business of 25 or fewer",
+   "expected": [
+    {
+     "text": "On page 3, line 19, after \"business of\" strike \"15\" and insert \"25\"",
+     "page": 3,
+     "line": 19,
+     "on_line": [
+      "business of 15 or fewer"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "strike and insert a word",
+   "version": "1128-S2",
+   "section": 3,
+   "find": "affirmative vote of six board",
+   "replace": "affirmative vote of seven board",
+   "expected": [
+    {
+     "text": "On page 4, line 15, after \"vote of\" strike \"six\" and insert \"seven\"",
+     "page": 4,
+     "line": 15,
+     "on_line": [
+      "vote of six board"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "strike only, anchor ends the line before",
+   "version": "1128-S2",
+   "section": 3,
+   "find": "the initial staggered lot",
+   "replace": "the initial lot",
+   "expected": [
+    {
+     "text": "On page 3, line 29, after \"the initial\" strike \"staggered\"",
+     "page": 3,
+     "line": 29,
+     "on_line": [
+      "following the initial"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "insert only at the end of a paragraph",
+   "version": "1128-S2",
+   "section": 3,
+   "find": "served by the chairperson.",
+   "replace": "served by the chairperson. The chair serves a two-year term.",
+   "expected": [
+    {
+     "text": "On page 4, line 11, after \"the chairperson.\" insert \"The chair serves a two-year term.\"",
+     "page": 4,
+     "line": 11,
+     "on_line": [
+      "chairperson."
+     ]
+    }
+   ]
+  },
+  {
+   "name": "insert only mid-line",
+   "version": "1128-S2",
+   "section": 4,
+   "find": "make recommendations to the director",
+   "replace": "make recommendations to the director and the legislature",
+   "expected": [
+    {
+     "text": "On page 4, line 31, after \"the director\" insert \"and the legislature\"",
+     "page": 4,
+     "line": 31,
+     "on_line": [
+      "to the director that"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "strike across two lines",
+   "version": "1128-S2",
+   "section": 3,
+   "find": "hold public hearings that include public comment on, gather data on, and conduct investigations into, working",
+   "replace": "hold public hearings on working",
+   "expected": [
+    {
+     "text": "On page 4, line 17, after \"public hearings\" strike \"that include public comment on, gather data on, and conduct investigations into,\" and insert \"on\"",
+     "page": 4,
+     "line": 17,
+     "on_line": [
+      "hold public hearings"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "long strike",
+   "version": "1128-S2",
+   "section": 3,
+   "find": " The governor shall fill vacancies occurring prior to the expiration of a member's term by appointment for the unexpired term.",
+   "replace": "",
+   "expected": [
+    {
+     "text": "On page 3, beginning on line 32, after \"four-year terms.\", strike all material through \"unexpired term.\" on line 33",
+     "page": 3,
+     "line": 32,
+     "on_line": [
+      "terms. The governor shall fill"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "long strike across a page",
+   "version": "1128-S2",
+   "section": 3,
+   "find": " The initial terms for board members appointed under subsection (1)(a) and (b) of this section must be determined by lot as follows:\n(i) One member appointed under subsection (1)(a) and (b) of this section shall serve a two-year term;",
+   "replace": "",
+   "expected": [
+    {
+     "text": "On page 3, beginning on line 36, after \"1, 2026.\", strike all material through \"two-year term;\" on page 4, line 2",
+     "page": 3,
+     "line": 36,
+     "on_line": [
+      "no later than September 1, 2026. The initial terms"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "title",
+   "version": "1128-S2",
+   "section": 0,
+   "find": "workforce standards board;",
+   "replace": "workforce standards council;",
+   "expected": [
+    {
+     "text": "On page 1, line 1 of the title, after \"workforce standards\" strike \"board\" and insert \"council\"",
+     "page": 1,
+     "line": 1,
+     "on_line": [
+      "child care workforce standards"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "paragraph start",
+   "version": "1128-S2",
+   "section": 3,
+   "find": "(iii) One member must represent",
+   "replace": "(iii) Two members must represent",
+   "expected": [
+    {
+     "text": "On page 3, line 16, after \"(iii)\" strike \"One member\" and insert \"Two members\"",
+     "page": 3,
+     "line": 16,
+     "on_line": [
+      "(iii) One member must represent"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "quoted term",
+   "version": "1128-S2",
+   "section": 2,
+   "find": "(4) \"Department\"",
+   "replace": "(4) \"Agency\"",
+   "expected": [
+    {
+     "text": "On page 2, line 32, after \"(4)\" strike \"\"Department\"\" and insert \"\"Agency\"\"",
+     "page": 2,
+     "line": 32,
+     "on_line": [
+      "(4) \"Department\" means"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "new subsection",
+   "version": "1128-S2",
+   "section": 1,
+   "find": "NEW SECTION. Sec. 1. (1)",
+   "replace": "NEW SECTION. Sec. 1. (1) The legislature intends to act.\n(2)",
+   "expected": [
+    {
+     "text": "On page 1, line 5, after \"1. (1)\" insert the following:\n\"The legislature intends to act.\n(2)\"",
+     "page": 1,
+     "line": 5,
+     "on_line": [
+      "Sec. 1. (1) The legislature finds"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "original bill, page 4",
+   "version": "1128",
+   "section": 3,
+   "find": "affirmative vote of five board",
+   "replace": "affirmative vote of six board",
+   "expected": [
+    {
+     "text": "On page 4, line 17, after \"vote of\" strike \"five\" and insert \"six\"",
+     "page": 4,
+     "line": 17,
+     "on_line": [
+      "vote of five board"
+     ]
+    }
+   ]
+  }
+ ]
+}

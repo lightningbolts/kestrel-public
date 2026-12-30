@@ -1,0 +1,42 @@
+{
+  "_about": "K-78 parser fixtures: each intent in email and Slack wording, and the structured intent the regex parser must give. Email text is the stripped reply body K-79 hands over; Slack text is the slash command text or the app_mention text K-82 hands over.",
+  "cases": [
+    { "channel": "email", "text": "Hi Kestrel,\n\nPlease track HB 1234 and SB 5678 in Washington.\n\nThanks,\nDana\n-- \nDana Ruiz | Ruiz Public Affairs",
+      "intent": { "kind": "track", "bills": [{ "identifier": "HB 1234", "state": "wa", "session": null }, { "identifier": "SB 5678", "state": "wa", "session": null }] } },
+    { "channel": "email", "text": "Add ESSB 5001 to our list", "intent": { "kind": "track", "bills": [{ "identifier": "ESSB 5001", "state": null, "session": null }] } },
+    { "channel": "slack", "text": "track wa hb 1234", "intent": { "kind": "track", "bills": [{ "identifier": "HB 1234", "state": "wa", "session": null }] } },
+    { "channel": "slack", "text": "<@U07KESTREL> follow Oregon's SB 5 from 2025", "intent": { "kind": "track", "bills": [{ "identifier": "SB 5", "state": "or", "session": "2025" }] } },
+
+    { "channel": "email", "text": "Can you brief me on HB 1000?", "intent": { "kind": "brief", "bills": [{ "identifier": "HB 1000", "state": null, "session": null }] } },
+    { "channel": "email", "text": "What's the status of H.R. 1 in Congress?", "intent": { "kind": "brief", "bills": [{ "identifier": "HR 1", "state": "us", "session": null }] } },
+    { "channel": "slack", "text": "/kestrel brief 2SHB 1100", "intent": { "kind": "brief", "bills": [{ "identifier": "2SHB 1100", "state": null, "session": null }] } },
+    { "channel": "slack", "text": "sb5001?", "intent": { "kind": "brief", "bills": [{ "identifier": "SB 5001", "state": null, "session": null }] } },
+
+    { "channel": "email", "text": "Note on HB 1000: Spoke with the chair, moving Thursday.\nPosition: support if amended for Acme Health because the rate cap is too low",
+      "intent": { "kind": "note", "bills": [{ "identifier": "HB 1000", "state": null, "session": null }], "body": "Spoke with the chair, moving Thursday.", "position": { "grade": "support_if_amended", "client": "Acme Health", "reason": "the rate cap is too low" } } },
+    { "channel": "email", "text": "Position: oppose\nThe sponsor will not take our amendment.",
+      "intent": { "kind": "note", "bills": [], "body": "The sponsor will not take our amendment.", "position": { "grade": "oppose", "client": null, "reason": null } } },
+    { "channel": "slack", "text": "note SB 5001 met with sponsor position: strongly oppose",
+      "intent": { "kind": "note", "bills": [{ "identifier": "SB 5001", "state": null, "session": null }], "body": "met with sponsor", "position": { "grade": "strong_oppose", "client": null, "reason": null } } },
+    { "channel": "slack", "text": "note wa hb 1000 - hearing moved to 3 PM, room 2B",
+      "intent": { "kind": "note", "bills": [{ "identifier": "HB 1000", "state": "wa", "session": null }], "body": "hearing moved to 3 PM, room 2B", "position": null } },
+
+    { "channel": "email", "text": "Alert me when SB 5001 gets a hearing or a floor vote.",
+      "intent": { "kind": "alert", "bills": [{ "identifier": "SB 5001", "state": null, "session": null }], "events": ["hearing.scheduled", "hearing.changed", "vote.recorded"] } },
+    { "channel": "email", "text": "Let me know about anything on HB 1000",
+      "intent": { "kind": "alert", "bills": [{ "identifier": "HB 1000", "state": null, "session": null }], "events": ["action.added"] } },
+    { "channel": "slack", "text": "alert hb 1000", "intent": { "kind": "alert", "bills": [{ "identifier": "HB 1000", "state": null, "session": null }], "events": ["stage.changed", "hearing.scheduled", "hearing.changed", "vote.recorded", "version.added", "bill.enacted", "bill.vetoed"] } },
+
+    { "channel": "email", "text": "How did the Senate vote on SB 5001?", "intent": { "kind": "votes", "bills": [{ "identifier": "SB 5001", "state": null, "session": null }] } },
+    { "channel": "slack", "text": "votes ESSB 5001 2025-26", "intent": { "kind": "votes", "bills": [{ "identifier": "ESSB 5001", "state": null, "session": "2025" }] } },
+
+    { "channel": "email", "text": "Please send me this week's report.", "intent": { "kind": "report", "days": 7 } },
+    { "channel": "slack", "text": "report", "intent": { "kind": "report", "days": 7 } }
+  ],
+  "unreadable": [
+    "Thanks!",
+    "It's 5 o'clock somewhere",
+    "Can we talk about the session tomorrow?",
+    "Position: lukewarm"
+  ]
+}

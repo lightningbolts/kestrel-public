@@ -1,0 +1,132 @@
+{
+  "items": [
+    {
+      "description": "Authored by Senator Tester",
+      "date": "2027-01-06T00:00:00",
+      "chamber": {
+        "link": "/2027/chambers/senate",
+        "name": "Senate"
+      }
+    },
+    {
+      "description": "First reading: referred to Committee on Education and Career Development",
+      "date": "2027-01-06T00:00:00",
+      "chamber": {
+        "link": "/2027/chambers/senate",
+        "name": "Senate"
+      }
+    },
+    {
+      "description": "Committee report: amend do pass, adopted",
+      "date": "2027-01-20T00:00:00",
+      "chamber": {
+        "link": "/2027/chambers/senate",
+        "name": "Senate"
+      }
+    },
+    {
+      "description": "Second reading: ordered engrossed",
+      "date": "2027-01-22T00:00:00",
+      "chamber": {
+        "link": "/2027/chambers/senate",
+        "name": "Senate"
+      }
+    },
+    {
+      "description": "Third reading: passed; Roll Call 12: yeas 45, nays 4",
+      "date": "2027-01-27T00:00:00",
+      "chamber": {
+        "link": "/2027/chambers/senate",
+        "name": "Senate"
+      }
+    },
+    {
+      "description": "Referred to the House",
+      "date": "2027-01-28T00:00:00",
+      "chamber": {
+        "link": "/2027/chambers/senate",
+        "name": "Senate"
+      }
+    },
+    {
+      "description": "House sponsor: Representative Builder",
+      "date": "2027-01-28T00:00:00",
+      "chamber": {
+        "link": "/2027/chambers/house",
+        "name": "House"
+      }
+    },
+    {
+      "description": "First reading: referred to Committee on Education",
+      "date": "2027-02-03T00:00:00",
+      "chamber": {
+        "link": "/2027/chambers/house",
+        "name": "House"
+      }
+    },
+    {
+      "description": "Committee report: do pass, adopted",
+      "date": "2027-02-24T00:00:00",
+      "chamber": {
+        "link": "/2027/chambers/house",
+        "name": "House"
+      }
+    },
+    {
+      "description": "Second reading: ordered engrossed",
+      "date": "2027-02-26T00:00:00",
+      "chamber": {
+        "link": "/2027/chambers/house",
+        "name": "House"
+      }
+    },
+    {
+      "description": "Third reading: passed; Roll Call 210: yeas 80, nays 17",
+      "date": "2027-03-02T00:00:00",
+      "chamber": {
+        "link": "/2027/chambers/house",
+        "name": "House"
+      }
+    },
+    {
+      "description": "Returned to the Senate without amendments",
+      "date": "2027-03-03T00:00:00",
+      "chamber": {
+        "link": "/2027/chambers/house",
+        "name": "House"
+      }
+    },
+    {
+      "description": "Signed by the President Pro Tempore",
+      "date": "2027-03-10T00:00:00",
+      "chamber": {
+        "link": "/2027/chambers/senate",
+        "name": "Senate"
+      }
+    },
+    {
+      "description": "Signed by the Speaker",
+      "date": "2027-03-11T00:00:00",
+      "chamber": {
+        "link": "/2027/chambers/house",
+        "name": "House"
+      }
+    },
+    {
+      "description": "Signed by the Governor",
+      "date": "2027-03-14T00:00:00",
+      "chamber": {
+        "link": "/2027/chambers/senate",
+        "name": "Senate"
+      }
+    },
+    {
+      "description": "Public Law 12",
+      "date": "2027-03-14T00:00:00",
+      "chamber": {
+        "link": "/2027/chambers/senate",
+        "name": "Senate"
+      }
+    }
+  ]
+}

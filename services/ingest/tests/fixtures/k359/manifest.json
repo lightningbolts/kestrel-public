@@ -1,0 +1,50 @@
+[
+  {
+    "file": "ia-history-SF100.html.gz",
+    "url": "https://www.legis.iowa.gov/legislation/billTracking/billHistory?ga=91&billName=SF100",
+    "status": 200,
+    "bytes": 14650,
+    "sha256": "88042fc993290dce51e19b9c72ffcf8450e5329445cebf9d577a65e14ce8e71d",
+    "fetched": "2026-12-01"
+  },
+  {
+    "file": "vt-status-H.1.html.gz",
+    "url": "https://legislature.vermont.gov/bill/status/2026/H.1",
+    "status": 200,
+    "bytes": 106629,
+    "sha256": "179044b9da812ab1eaf9126e49e898d3b8e8a0793e13596c4e0e3f3b8654f84f",
+    "fetched": "2026-12-01"
+  },
+  {
+    "file": "ri-H7100.pdf",
+    "url": "https://webserver.rilegislature.gov/BillText26/HouseText26/H7100.pdf",
+    "status": 200,
+    "bytes": 83556,
+    "sha256": "4be95a4aff58ea265eabcc7bea2ff781186a186400d41708d703364a49aa39dd",
+    "fetched": "2026-12-01"
+  },
+  {
+    "file": "ok-robots.txt",
+    "url": "https://www.oklegislature.gov/robots.txt",
+    "status": 200,
+    "bytes": 2215,
+    "sha256": "a676c21fd1960ed2b3b586d43e258958c02b1173e13d5f24968aa9d65554884a",
+    "fetched": "2026-12-01"
+  },
+  {
+    "file": "ri-status-robots.txt",
+    "url": "https://status.rilegislature.gov/robots.txt",
+    "status": 200,
+    "bytes": 32,
+    "sha256": "e6a5cb82e369277ded1feebbf2ca5888abefca999be1b4ea4e29a7c423f7a422",
+    "fetched": "2026-12-01"
+  },
+  {
+    "file": "or-measures-HB4177.json.gz",
+    "url": "https://api.oregonlegislature.gov/odata/odataservice.svc/Measures?$format=json&$filter=SessionKey%20eq%20'2026R1'%20and%20((MeasurePrefix%20eq%20'HB'%20and%20(MeasureNumber%20eq%204177)))&$expand=MeasureSponsors/Committee,MeasureDocuments,MeasureHistoryActions/MeasureVotes",
+    "status": 200,
+    "bytes": 40699,
+    "sha256": "409a0f221713f250c70af3787a9fd459f024e46db827c69d04f824e2f3713f00",
+    "fetched": "2026-12-01"
+  }
+]

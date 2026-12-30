@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfCommittee xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://WSLWebServices.leg.wa.gov/">
+  <Committee>
+    <Id>31649</Id>
+    <Name>Agriculture &amp; Natural Resources</Name>
+    <LongName>House Committee on Agriculture &amp; Natural Resources</LongName>
+    <Agency>House</Agency>
+    <Acronym>AGNR</Acronym>
+    <Phone>(360) 786-7292</Phone>
+  </Committee>
+  <Committee>
+    <Id>31634</Id>
+    <Name>Appropriations</Name>
+    <LongName>House Committee on Appropriations</LongName>
+    <Agency>House</Agency>
+    <Acronym>APP</Acronym>
+    <Phone>(360) 786-7155</Phone>
+  </Committee>
+  <Committee>
+    <Id>31635</Id>
+    <Name>Capital Budget</Name>
+    <LongName>House Committee on Capital Budget</LongName>
+    <Agency>House</Agency>
+    <Acronym>CB</Acronym>
+    <Phone>(360) 786-7144</Phone>
+  </Committee>
+  <Committee>
+    <Id>31636</Id>
+    <Name>Civil Rights &amp; Judiciary</Name>
+    <LongName>House Committee on Civil Rights &amp; Judiciary</LongName>
+    <Agency>House</Agency>
+    <Acronym>CRJ</Acronym>
+    <Phone>(360) 786-7144</Phone>
+  </Committee>
+  <Committee>
+    <Id>31647</Id>
+    <Name>Community Safety</Name>
+    <LongName>House Committee on Community Safety</LongName>
+    <Agency>House</Agency>
+    <Acronym>CS</Acronym>
+    <Phone>(360) 786-7306</Phone>
+  </Committee>
+  <Committee>
+    <Id>31640</Id>
+    <Name>Consumer Protection &amp; Business</Name>
+    <LongName>House Committee on Consumer Protection &amp; Business</LongName>
+    <Agency>House</Agency>
+    <Acronym>CPB</Acronym>
+    <Phone>(360) 786-7132</Phone>
+  </Committee>
+  <Committee>
+    <Id>31631</Id>
+    <Name>Early Learning &amp; Human Services</Name>
+    <LongName>House Committee on Early Learning &amp; Human Services</LongName>
+    <Agency>House</Agency>
+    <Acronym>ELHS</Acronym>
+    <Phone>(360) 786-7144</Phone>
+  </Committee>
+  <Committee>
+    <Id>31641</Id>
+    <Name>Education</Name>
+    <LongName>House Committee on Education</LongName>
+    <Agency>House</Agency>
+    <Acronym>ED</Acronym>
+    <Phone>(360) 786-7126</Phone>
+  </Committee>
+  <Committee>
+    <Id>31642</Id>
+    <Name>Environment &amp; Energy</Name>
+    <LongName>House Committee on Environment &amp; Energy</LongName>
+    <Agency>House</Agency>
+    <Acronym>ENVI</Acronym>
+    <Phone>(360) 786-7113</Phone>
+  </Committee>
+  <Committee>
+    <Id>31643</Id>
+    <Name>Finance</Name>
+    <LongName>House Committee on Finance</LongName>
+    <Agency>House</Agency>
+    <Acronym>FIN</Acronym>
+    <Phone>(360) 786-7155</Phone>
+  </Committee>
+  <Committee>
+    <Id>31644</Id>
+    <Name>Health Care &amp; Wellness</Name>
+    <LongName>House Committee on Health Care &amp; Wellness</LongName>
+    <Agency>House</Agency>
+    <Acronym>HCW</Acronym>
+    <Phone>(360) 786-7160</Phone>
+  </Committee>
+  <Committee>
+    <Id>31633</Id>
+    <Name>Housing</Name>
+    <LongName>House Committee on Housing</LongName>
+    <Agency>House</Agency>
+    <Acronym>HOUS</Acronym>
+    <Phone>(360) 786-7160</Phone>
+  </Committee>
+  <Committee>
+    <Id>31645</Id>
+    <Name>Labor &amp; Workplace Standards</Name>
+    <LongName>House Committee on Labor &amp; Workplace Standards</LongName>
+    <Agency>House</Agency>
+    <Acronym>LAWS</Acronym>
+    <Phone>(360) 786-7113</Phone>
+  </Committee>
+  <Committee>
+    <Id>31646</Id>
+    <Name>Local Government</Name>
+    <LongName>House Committee on Local Government</LongName>
+    <Agency>House</Agency>
+    <Acronym>LG</Acronym>
+    <Phone>(360) 786-7397</Phone>
+  </Committee>
+  <Committee>
+    <Id>31638</Id>
+    <Name>Postsecondary Education &amp; Workforce</Name>
+    <LongName>House Committee on Postsecondary Education &amp; Workforce</LongName>
+    <Agency>House</Agency>
+    <Acronym>PEW</Acronym>
+    <Phone>(360) 786-7167</Phone>
+  </Committee>
+  <Committee>
+    <Id>31652</Id>
+    <Name>Rules</Name>
+    <LongName>House Committee on Rules</LongName>
+    <Agency>House</Agency>
+    <Acronym>RUL</Acronym>
+    <Phone />
+  </Committee>
+  <Committee>
+    <Id>31650</Id>
+    <Name>State Government &amp; Tribal Relations</Name>
+    <LongName>House Committee on State Government &amp; Tribal Relations</LongName>
+    <Agency>House</Agency>
+    <Acronym>SGOV</Acronym>
+    <Phone>(360) 786-7126</Phone>
+  </Committee>
+  <Committee>
+    <Id>31632</Id>
+    <Name>Technology, Economic Development, &amp; Veterans</Name>
+    <LongName>House Committee on Technology, Economic Development, &amp; Veterans</LongName>
+    <Agency>House</Agency>
+    <Acronym>TEDV</Acronym>
+    <Phone>(360) 786-7306</Phone>
+  </Committee>
+  <Committee>
+    <Id>31651</Id>
+    <Name>Transportation</Name>
+    <LongName>House Committee on Transportation</LongName>
+    <Agency>House</Agency>
+    <Acronym>TR</Acronym>
+    <Phone>(360) 786-7397</Phone>
+  </Committee>
+</ArrayOfCommittee>

@@ -1,0 +1,35 @@
+{
+  "billName": "SB0002",
+  "displayName": "SB0002",
+  "originChamber": "senate",
+  "year": 2027,
+  "description": "Courts.",
+  "authors": [
+    {
+      "firstName": "Cal",
+      "lastName": "Tester",
+      "link": "/2027/legislators/cal_tester_3"
+    }
+  ],
+  "coauthors": [],
+  "sponsors": [],
+  "cosponsors": [],
+  "actions": {
+    "link": "/2027/bills/sb0002/actions"
+  },
+  "versions": [
+    {
+      "billName": "SB0002",
+      "printVersionName": "SB0002.01.INTR",
+      "stageVerbose": "Introduced Senate Bill (S)",
+      "filed": "2027-01-06",
+      "link": "/2027/bills/sb0002/versions/sb0002.01.intr"
+    }
+  ],
+  "latestVersion": {
+    "shortDescription": "Courts",
+    "digest": "",
+    "subjects": []
+  },
+  "all_rollcalls": []
+}

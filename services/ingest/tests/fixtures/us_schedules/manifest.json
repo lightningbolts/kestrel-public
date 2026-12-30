@@ -1,0 +1,228 @@
+{
+ "https://docs.house.gov/Committee/RSS.ashx?Code=AG00": {
+  "file": "feed-AG00.gz",
+  "media_type": "text/xml",
+  "status": 200
+ },
+ "https://docs.house.gov/Committee/RSS.ashx?Code=AP00": {
+  "file": "feed-AP00.gz",
+  "media_type": "text/xml",
+  "status": 200
+ },
+ "https://docs.house.gov/Committee/RSS.ashx?Code=AS00": {
+  "file": "feed-AS00.gz",
+  "media_type": "text/xml",
+  "status": 200
+ },
+ "https://docs.house.gov/Committee/RSS.ashx?Code=BA00": {
+  "file": "feed-BA00.gz",
+  "media_type": "text/xml",
+  "status": 200
+ },
+ "https://docs.house.gov/Committee/RSS.ashx?Code=BU00": {
+  "file": "feed-BU00.gz",
+  "media_type": "text/xml",
+  "status": 200
+ },
+ "https://docs.house.gov/Committee/RSS.ashx?Code=ED00": {
+  "file": "feed-ED00.gz",
+  "media_type": "text/xml",
+  "status": 200
+ },
+ "https://docs.house.gov/Committee/RSS.ashx?Code=FA00": {
+  "file": "feed-FA00.gz",
+  "media_type": "text/xml",
+  "status": 200
+ },
+ "https://docs.house.gov/Committee/RSS.ashx?Code=GO00": {
+  "file": "feed-GO00.gz",
+  "media_type": "text/xml",
+  "status": 200
+ },
+ "https://docs.house.gov/Committee/RSS.ashx?Code=HA00": {
+  "file": "feed-HA00.gz",
+  "media_type": "text/xml",
+  "status": 200
+ },
+ "https://docs.house.gov/Committee/RSS.ashx?Code=HM00": {
+  "file": "feed-HM00.gz",
+  "media_type": "text/xml",
+  "status": 200
+ },
+ "https://docs.house.gov/Committee/RSS.ashx?Code=IF00": {
+  "file": "feed-IF00.gz",
+  "media_type": "text/xml",
+  "status": 200
+ },
+ "https://docs.house.gov/Committee/RSS.ashx?Code=IG00": {
+  "file": "feed-IG00.gz",
+  "media_type": "text/xml",
+  "status": 200
+ },
+ "https://docs.house.gov/Committee/RSS.ashx?Code=II00": {
+  "file": "feed-II00.gz",
+  "media_type": "text/xml",
+  "status": 200
+ },
+ "https://docs.house.gov/Committee/RSS.ashx?Code=JU00": {
+  "file": "feed-JU00.gz",
+  "media_type": "text/xml",
+  "status": 200
+ },
+ "https://docs.house.gov/Committee/RSS.ashx?Code=PW00": {
+  "file": "feed-PW00.gz",
+  "media_type": "text/xml",
+  "status": 200
+ },
+ "https://docs.house.gov/Committee/RSS.ashx?Code=QJ00": {
+  "file": "feed-QJ00.gz",
+  "media_type": "text/xml",
+  "status": 200
+ },
+ "https://docs.house.gov/Committee/RSS.ashx?Code=RU00": {
+  "file": "feed-RU00.gz",
+  "media_type": "text/xml",
+  "status": 200
+ },
+ "https://docs.house.gov/Committee/RSS.ashx?Code=SM00": {
+  "file": "feed-SM00.gz",
+  "media_type": "text/xml",
+  "status": 200
+ },
+ "https://docs.house.gov/Committee/RSS.ashx?Code=SO00": {
+  "file": "feed-SO00.gz",
+  "media_type": "text/xml",
+  "status": 200
+ },
+ "https://docs.house.gov/Committee/RSS.ashx?Code=SY00": {
+  "file": "feed-SY00.gz",
+  "media_type": "text/xml",
+  "status": 200
+ },
+ "https://docs.house.gov/Committee/RSS.ashx?Code=VR00": {
+  "file": "feed-VR00.gz",
+  "media_type": "text/xml",
+  "status": 200
+ },
+ "https://docs.house.gov/Committee/RSS.ashx?Code=WM00": {
+  "file": "feed-WM00.gz",
+  "media_type": "text/xml",
+  "status": 200
+ },
+ "https://docs.house.gov/Committee/RSS.ashx?Code=ZS00": {
+  "file": "feed-ZS00.gz",
+  "media_type": "text/xml",
+  "status": 200
+ },
+ "https://docs.house.gov/Meetings/BA/BA00/20261201/119615/HHRG-119-BA00-20261201.xml": {
+  "etag": "\"2312536d5f7cdd1:0\"",
+  "file": "meeting-119615.gz",
+  "last_modified": "Tue, 24 Nov 2026 22:01:58 GMT",
+  "media_type": "text/xml",
+  "status": 200
+ },
+ "https://docs.house.gov/Meetings/BA/BA00/20261202/119616/HHRG-119-BA00-20261202.xml": {
+  "etag": "\"4bb3466b7cdd1:0\"",
+  "file": "meeting-119616.gz",
+  "last_modified": "Tue, 24 Nov 2026 23:24:59 GMT",
+  "media_type": "text/xml",
+  "status": 200
+ },
+ "https://docs.house.gov/Meetings/ED/ED02/20261203/119622/HHRG-119-ED02-20261203.xml": {
+  "etag": "\"161a7e68ec7cdd1:0\"",
+  "file": "meeting-119622.gz",
+  "last_modified": "Wed, 25 Nov 2026 14:51:09 GMT",
+  "media_type": "text/xml",
+  "status": 200
+ },
+ "https://docs.house.gov/Meetings/FA/FA14/20261202/119618/HHRG-119-FA14-20261202.xml": {
+  "etag": "\"12711aa9397ddd1:0\"",
+  "file": "meeting-119618.gz",
+  "last_modified": "Thu, 26 Nov 2026 00:04:09 GMT",
+  "media_type": "text/xml",
+  "status": 200
+ },
+ "https://docs.house.gov/Meetings/GO/GO05/20261202/119619/HHRG-119-GO05-20261202.xml": {
+  "etag": "\"6c6d1db8587cdd1:0\"",
+  "file": "meeting-119619.gz",
+  "last_modified": "Tue, 24 Nov 2026 21:13:57 GMT",
+  "media_type": "text/xml",
+  "status": 200
+ },
+ "https://docs.house.gov/Meetings/GO/GO12/20261202/119610/HMTG-119-GO12-20261202.xml": {
+  "etag": "\"f54335b8587cdd1:0\"",
+  "file": "meeting-119610.gz",
+  "last_modified": "Tue, 24 Nov 2026 21:13:58 GMT",
+  "media_type": "text/xml",
+  "status": 200
+ },
+ "https://docs.house.gov/Meetings/GO/GO12/20261202/119620/HHRG-119-GO12-20261202.xml": {
+  "etag": "\"1525f8ee5b7cdd1:0\"",
+  "file": "meeting-119620.gz",
+  "last_modified": "Tue, 24 Nov 2026 21:36:58 GMT",
+  "media_type": "text/xml",
+  "status": 200
+ },
+ "https://docs.house.gov/Meetings/HM/HM05/20261202/119614/HMTG-119-HM05-20261202.xml": {
+  "etag": "\"3cad88401f7cdd1:0\"",
+  "file": "meeting-119614.gz",
+  "last_modified": "Tue, 24 Nov 2026 14:22:35 GMT",
+  "media_type": "text/xml",
+  "status": 200
+ },
+ "https://docs.house.gov/Meetings/JU/JU03/20261201/119601/HHRG-119-JU03-20261201.xml": {
+  "etag": "\"c4c99091c7cdd1:0\"",
+  "file": "meeting-119601.gz",
+  "last_modified": "Tue, 24 Nov 2026 13:59:35 GMT",
+  "media_type": "text/xml",
+  "status": 200
+ },
+ "https://docs.house.gov/Meetings/JU/JU10/20261202/119621/HHRG-119-JU10-20261202.xml": {
+  "etag": "\"82fd1dfbe57cdd1:0\"",
+  "file": "meeting-119621.gz",
+  "last_modified": "Wed, 25 Nov 2026 14:05:09 GMT",
+  "media_type": "text/xml",
+  "status": 200
+ },
+ "https://docs.house.gov/Meetings/RU/RU00/20261130/118863/HMTG-119-RU00-20261130.xml": {
+  "etag": "\"e884c072fe7cdd1:0\"",
+  "file": "meeting-118863.gz",
+  "last_modified": "Wed, 25 Nov 2026 17:00:17 GMT",
+  "media_type": "text/xml",
+  "status": 200
+ },
+ "https://docs.house.gov/Meetings/SM/SM27/20261201/119617/HHRG-119-SM27-20261201.xml": {
+  "etag": "\"55ecffed207cdd1:0\"",
+  "file": "meeting-119617.gz",
+  "last_modified": "Tue, 24 Nov 2026 14:34:36 GMT",
+  "media_type": "text/xml",
+  "status": 200
+ },
+ "https://docs.house.gov/floor/Download.aspx?file=/billsthisweek/20261116/20261116.xml": {
+  "file": "week-20261116.gz",
+  "media_type": "application/x-octet-stream",
+  "status": 200
+ },
+ "https://docs.house.gov/floor/Download.aspx?file=/billsthisweek/20261123/20261123.xml": {
+  "file": "week-20261123.gz",
+  "media_type": "text/html",
+  "status": 200
+ },
+ "https://docs.house.gov/floor/Download.aspx?file=/billsthisweek/20261130/20261130.xml": {
+  "file": "week-20261130.gz",
+  "media_type": "application/x-octet-stream",
+  "status": 200
+ },
+ "https://docs.house.gov/floor/Download.aspx?file=/billsthisweek/20261207/20261207.xml": {
+  "file": "week-20261207.gz",
+  "media_type": "text/html",
+  "status": 200
+ },
+ "https://www.senate.gov/general/committee_schedules/hearings.xml": {
+  "etag": "\"77e3-6613af001aa4e\"",
+  "file": "senate-hearings.gz",
+  "last_modified": "Fri, 27 Nov 2026 05:00:22 GMT",
+  "media_type": "text/xml",
+  "status": 200
+ }
+}

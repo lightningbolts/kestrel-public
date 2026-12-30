@@ -1,0 +1,191 @@
+/* How a skeleton gives way to its content (K-476, decision 0528). lib/reveal.ts adds these classes
+   for one fade when a skeleton that was on screen leaves; nothing else uses them. The content that
+   took its place fades in and rises 3px; the skeleton, put back over it out of the page's flow and
+   clipped to the window, fades out over the same time on the shared easing curve. */
+@keyframes k-reveal-in { from { opacity: 0; translate: 0 3px; } }
+@keyframes k-reveal-out { to { opacity: 0; } }
+.k-reveal-in { animation: k-reveal-in 220ms cubic-bezier(0.32, 0.72, 0, 1) backwards; }
+.k-reveal-out { position: absolute; z-index: 1; box-sizing: border-box; min-height: 0; max-height: none; margin: 0; padding: 0; overflow: hidden; pointer-events: none; animation: k-reveal-out 220ms cubic-bezier(0.32, 0.72, 0, 1) forwards; }
+/* A page skeleton's pin carries the page's frame classes; in the ghost it fills the box exactly. */
+.k-reveal-out > .sk-pin { position: static; margin: 0; max-width: none; }
+@media (prefers-reduced-motion: reduce) { .k-reveal-in { animation: none; } .k-reveal-out { display: none; } }
+
+/* K-1044 (decision 0912): a part that opens in place (components/Unfold.tsx: the topic alert editor,
+   its preview's answer) unfolds on the reveal's motion: its row grows from nothing as it fades in
+   and rises 3 px, so what is under it slides down; folding plays it backward. Its content is
+   clipped only while it moves, so a focus ring or a menu inside shows whole once it has settled. */
+@keyframes k-unfold { from { grid-template-rows: 0fr; opacity: 0; translate: 0 3px; } }
+@keyframes k-fold { to { grid-template-rows: 0fr; opacity: 0; translate: 0 3px; } }
+.k-unfold { display: grid; grid-template-rows: 1fr; animation: k-unfold 220ms cubic-bezier(0.32, 0.72, 0, 1) backwards; }
+.k-unfold.k-folding { animation: k-fold 220ms cubic-bezier(0.32, 0.72, 0, 1) forwards; pointer-events: none; }
+.k-unfold > .k-unfold-in { min-height: 0; }
+.k-unfold[data-moving] > .k-unfold-in { overflow: hidden; }
+/* A part that comes back whole fades in and rises as content after a skeleton does, on the same
+   keyframes. */
+.k-arrive { animation: k-reveal-in 220ms cubic-bezier(0.32, 0.72, 0, 1) backwards; }
+/* A draft the page opened with is already there: nothing moves on page load (design spec 10). */
+.k-unfold.k-unfold-still:not(.k-folding) { animation: none; }
+/* K-1046 (decision 0913): what a <details> opens in place (New list, New workspace, Edit position, the
+   bill filters, the embed code, Show all sponsors) fades in and rises 3 px on the reveal's motion.
+   Zero specificity, so a menu's own drop, the account menu and the footer's slide keep theirs; the
+   folds left out open by height at the end of this file (K-1051). */
+:where(details[open]:not(.menu, .avatar-menu, .foot-group, .bill-fold, .more, .saved-views, .saved-view-edit, .add-entry, .pos-fold, .bill-jump-fold, .alert-details, .follow-alert-box, .source-disclosure)) > :where(:not(summary)) { animation: k-reveal-in 220ms cubic-bezier(0.32, 0.72, 0, 1) backwards; }
+@media (prefers-reduced-motion: reduce) { :where(details[open]) > :where(:not(summary)) { animation: none; } }
+
+/* K-1048 (decision 0915): one element that comes or goes in the page's flow (components/Unfold.tsx,
+   Grow: a saved topic alert, the sentence box, the empty note) grows from nothing to its own height,
+   measured into --k-h, or folds back to nothing, with its padding, border, and margins, as it fades.
+   On the same 220 ms and curve as the unfold, so a part that folds while another unfolds in the same
+   frame moves what is under them once. A border cannot grow from nothing: the browser draws any width
+   over 0 as a whole pixel, so it would come in one frame. It keeps its width, and a negative top margin of
+   --k-b, its measured size, gives back the room it takes at nothing (K-1206). Clipped only while it moves. In a grid or flex column, --k-gap
+   names the gap the part brings with it, so the gap opens and closes with it too (K-1051). */
+@keyframes k-grow {
+  from { height: 0; padding-top: 0; padding-bottom: 0; margin-top: calc(-1 * var(--k-gap, 0px) - var(--k-b, 0px)); margin-bottom: 0; opacity: 0; }
+  to { height: var(--k-h); }
+}
+@keyframes k-shrink {
+  from { height: var(--k-h); }
+  to { height: 0; padding-top: 0; padding-bottom: 0; margin-top: calc(-1 * var(--k-gap, 0px) - var(--k-b, 0px)); margin-bottom: 0; opacity: 0; }
+}
+.k-grow { overflow: hidden; animation: k-grow 220ms cubic-bezier(0.32, 0.72, 0, 1) backwards; }
+.k-shrink { overflow: hidden; pointer-events: none; animation: k-shrink 220ms cubic-bezier(0.32, 0.72, 0, 1) forwards; }
+@media (prefers-reduced-motion: reduce) { .k-unfold, .k-unfold.k-folding, .k-arrive, .k-grow, .k-shrink { animation: none; } }
+
+/* Parts that trade places, and folds that open on the same motion (K-1051, decision 0919). The parts
+   that only come or go (Grow, Unfold) are in reveal.css; this file adds what they do not cover. */
+
+/* components/Swap.tsx. At rest an inline swap draws no box, so the page lays out as if it were not
+   there; while it moves it is one box, sized by the script, with the old part's copy and the new part
+   on top of each other. A little is let through the clip, so a focus ring shows whole. */
+.k-swap, .k-swap > .k-swap-view { display: contents; }
+.k-swap[data-moving] { position: relative; display: inline-grid; grid-template-columns: minmax(0, 1fr); flex: none; box-sizing: border-box; align-items: start; overflow: clip; overflow-clip-margin: 4px; }
+.k-swap[data-moving] > .k-swap-view { grid-area: 1 / 1; display: flex; box-sizing: border-box; min-width: 0; }
+.k-swap[data-moving] > .k-swap-view > * { flex: 0 1 auto; }
+.k-swap.k-swap-block { display: grid; grid-template-columns: minmax(0, 1fr); }
+.k-swap.k-swap-block > .k-swap-view { display: block; min-width: 0; grid-area: 1 / 1; }
+[data-ghost] { pointer-events: none; }
+/* An answer's first line stands where it did: its margin joins the 12 px over the box, as before. */
+.add-said > .k-swap-view > :first-child, .add-said > [data-ghost] > :first-child { margin-top: calc(1em - 12px); }
+
+/* Grown, a part keeps its measured height until its class goes, so margins inside it never add a frame
+   of their own. */
+.k-grow { animation-fill-mode: both; }
+
+/* Grow, opening in width: a field that joins a row pushes the next one along instead of down. The
+   row's gap opens with it. Its content keeps its full width, so no word breaks anew. */
+@keyframes k-grow-x { from { width: 0; margin-left: calc(-1 * var(--k-gap, 0px)); opacity: 0; } to { width: var(--k-w); } }
+@keyframes k-shrink-x { from { width: var(--k-w); } to { width: 0; margin-left: calc(-1 * var(--k-gap, 0px)); opacity: 0; } }
+:is(.k-grow-x, .k-shrink-x) { flex: none; overflow: hidden; }
+:is(.k-grow-x, .k-shrink-x) > .k-fields > * { width: var(--k-w); }
+.k-grow-x { animation: k-grow-x 220ms var(--ease) both; }
+.k-shrink-x { pointer-events: none; animation: k-shrink-x 220ms var(--ease) forwards; }
+
+/* A group of fields that comes and goes as one: disabled on its way out, so a form sent meanwhile
+   leaves it out, but drawn as it was. */
+.k-fields { display: contents; min-width: 0; margin: 0; padding: 0; border: 0; }
+
+/* A saved view takes the list's gap with it. A column, since a grid row cannot take back its gap. */
+ul.saved-view-list { display: flex; flex-direction: column; }
+.saved-view-list > li { --k-gap: 6px; }
+
+/* Its margins no longer join across the swap's box and the fold's, so each gap is given once. */
+.saved-views > .saved-view-none { margin: 1em 0; }
+.saved-views > .k-swap-block :is(.saved-view-form, .saved-view-none) { margin: 0; }
+.saved-views > .source { margin-bottom: 0; }
+
+/* The write and preview panes trade places (components/MarkdownEditor.tsx): the script gives each its
+   place while they move. In Preview the field is hidden; its own `display` would show it again. */
+.md-field[hidden] { display: none; }
+.md-panes[data-moving] { position: relative; display: block; overflow: clip; }
+.md-panes[data-moving] > * { position: absolute; min-height: 0; max-height: none; overflow: hidden; }
+
+/* Unchanged words shown or hidden inside a change (lib/foldText.ts): the paragraph grows while what
+   follows the words fades from its old place to its new one. */
+.redline[data-moving] { position: relative; overflow: clip; }
+.redline > [data-ghost] { position: absolute; inset: 0 0 auto; display: block; }
+
+/* The position form's condition and drafts, and the lobbying entry's expense fields. */
+.pos-when { display: grid; gap: 8px; --k-gap: 8px; }
+/* No wider than its card: the text editor's tools wrap instead of pushing the fields past its edge. */
+.pos-form label, .pos-when { grid-template-columns: minmax(0, 1fr); }
+.lob-amount { --k-gap: 12px; }
+/* A form's row of fields: each field fills its column, so nothing is cut short and no gap is left beside
+   it. Each brings its own 16 px under it, so a row that wraps adds none and every gap is the same. */
+.row.top:has(> .field) { row-gap: 0; }
+.field.grow > input { width: 100%; box-sizing: border-box; }
+@media (min-width: 641px) { .lob-expense > .field.grow { flex: 1 1 0; min-width: 160px; } }
+@media (max-width: 640px) {
+  .row.top > :is(.field:has(> input), .lob-amount, .lob-all) { flex: 1 1 100%; }
+  .row.top .field > input { width: 100%; box-sizing: border-box; }
+  .lob-amount { --k-gap: 0px; }
+}
+/* A search field's hint (components/SearchHint.tsx): a note under the field on a phone, in the place of
+   the placeholder the field is too narrow for. */
+.search-hint { display: none; margin: 0; }
+@media (max-width: 640px) {
+  .bill-search:has(> .search-hint) { flex-wrap: wrap; row-gap: 6px; }
+  .bill-search:has(> .search-hint) > input { flex: 1 1 0; }
+  .bill-search:has(> .search-hint) > input::placeholder { color: transparent; }
+  .search-hint { display: block; flex: 0 0 100%; }
+}
+/* Without scripts every expense field shows; with them, none does until its kind is picked, from the
+   first paint, so the page never moves as its scripts start. */
+@media (scripting: enabled) { .lob-all { display: none; } }
+
+/* The sentence box's examples (K-1048): each on its own line, with no dots, where they do not fit on
+   one. */
+.topic-say { container-type: inline-size; }
+@container (width < 68em) {
+  .topic-try .topic-try-ex { display: block; }
+  .topic-try .topic-try-sep { display: none; }
+}
+
+/* A <details> fold in the page's flow opens and closes on the same motion, with no script. It replaces
+   that part of decision 0525. It moves only while the reader is on what opens it: focus in the fold,
+   the pointer on its summary (a browser that gives a clicked summary no focus), or either on the box
+   above an alert's choices, which opens them (K-1046). A fold opened by find-in-page, by a link to what it holds, or
+   as the page loads opens at once, so the browser scrolls to the right place and nothing moves by
+   itself. Opening, the content can take focus from the first frame, and is clipped only until it has
+   opened; closing, it takes no keys or clicks. Menus and panels that float over the page are not in
+   this list. A browser without these properties opens and closes the fold at once, as before. */
+@supports (interpolate-size: allow-keywords) {
+  :is(.bill-fold, .more, .saved-views, .saved-view-edit, .add-entry, .pos-fold, .bill-jump-fold, .alert-details, .follow-alert-box, .source-disclosure:not(:is(.section-head, .k-head) *))::details-content { interpolate-size: allow-keywords; display: flow-root; height: 0; opacity: 0; overflow: clip; interactivity: inert; }
+  :is(.bill-fold, .more, .saved-views, .saved-view-edit, .add-entry, .pos-fold, .bill-jump-fold, .alert-details, .follow-alert-box, .source-disclosure:not(:is(.section-head, .k-head) *))[open]::details-content { height: auto; opacity: 1; overflow: visible; interactivity: auto; }
+  :is(.bill-fold, .more, .saved-views, .saved-view-edit, .add-entry, .pos-fold, .bill-jump-fold, .alert-details, .follow-alert-box, .source-disclosure:not(:is(.section-head, .k-head) *)):is(:focus-within, :has(> summary:hover), .alert-on:is(:focus-within, :hover) + *)::details-content { transition: height 220ms var(--ease), opacity 220ms var(--ease), content-visibility 220ms allow-discrete; }
+  :is(.bill-fold, .more, .saved-views, .saved-view-edit, .add-entry, .pos-fold, .bill-jump-fold, .alert-details, .follow-alert-box, .source-disclosure:not(:is(.section-head, .k-head) *))[open]:is(:focus-within, :has(> summary:hover), .alert-on:is(:focus-within, :hover) + *)::details-content { transition: height 220ms var(--ease), opacity 220ms var(--ease), overflow 220ms step-end allow-discrete; }
+}
+/* The site's arrow on every fold, in the place of the browser's triangle: right when closed, down when
+   open. A new fold gets it with no rule of its own. Left out are the folds that draw their own arrow, the
+   menus and buttons, and four lists that have never had a mark. No specificity, so any rule wins. */
+:where(details > summary) { list-style: none; }
+:where(details > summary)::-webkit-details-marker { display: none; }
+:where(details[open] > summary) { --k-turn: 0deg; }
+:where(details:not(.more, .box, .cited-es, .kmap-seats-table, .conn-filter-links, .bill-fold, .bill-jump-fold, .source-disclosure, .ask-worked, .ask-sources, .ws-bill .aside *, .menu, .pub-menu, .law-nav, .avatar-menu, .foot-group, .kmap-legend, .fn-pkg, .fn-agency, .what-amends) > summary)::before {
+  content: ""; display: inline-block; flex: none; width: 10px; height: 10px; margin-inline-end: 8px; vertical-align: -1px;
+  background: var(--caret) no-repeat center / 10px 10px; transform: rotate(var(--k-turn, -90deg)); transition: transform 140ms var(--ease);
+}
+:where(details > summary:is(.btn, .law-outline-row))::before { content: none; }
+/* The last margin inside these two folds stands on the fold itself, where it still joins the margin of
+   what follows, so an open fold takes the room it always did. */
+.pos-fold > .pos-form { margin-bottom: 0; }
+.pos-fold[open] { margin-bottom: 16px; }
+.more > ul:not([class]):last-child { margin-bottom: 0; }
+.more[open]:has(> ul:not([class]):last-child) { margin-bottom: 1em; }
+:is(.pos-fold, .more):focus-within { transition: margin-bottom 220ms var(--ease); }
+@media (prefers-reduced-motion: reduce) {
+  .k-grow-x, .k-shrink-x { animation: none; }
+  .pos-fold, .more { transition: none !important; }
+  details::details-content { transition: none !important; animation: none !important; }
+}
+.k-flow { display: flow-root; }
+/* The invitation form's answer: beside its button where there is room, and on a phone always on a line of
+   its own under it, whose gap comes with the answer. */
+.form-actions > .invite-status { flex: 1 1 0; min-width: 0; }
+@media (max-width: 640px) {
+  .form-actions:has(> .invite-status) { row-gap: 0; }
+  .form-actions > .invite-status { flex-basis: 100%; }
+  .invite-status .k-swap-view > :first-child, .invite-status [data-ghost] > :first-child { padding-top: 12px; }
+}
+/* The folder field in the invitation form keeps the space under it: it is not the form's last field. */
+.form-box .form-grid .k-fields > .field { margin-bottom: 16px; }

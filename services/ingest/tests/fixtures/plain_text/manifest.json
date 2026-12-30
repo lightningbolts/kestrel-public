@@ -1,0 +1,70 @@
+{
+  "ca-SB633-billNavClient.html": {
+    "fetched_at": "2026-11-25T02:26:47+00:00",
+    "media_type": "text/html",
+    "sha256": "41288a82abf17e92fc89d4a8d25ce6de9d6185e41b7aebc0bdaad81a25a99298",
+    "status": 403,
+    "url": "http://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB633",
+    "user_agent": "Kestrel/0.0.0 (+https://github.com/lightningbolts/kestrel)"
+  },
+  "mn-HF2614-v0.html": {
+    "fetched_at": "2026-11-25T02:31:51+00:00",
+    "media_type": "text/html",
+    "sha256": "c9419e019c7514c42444c7808d3554fc1f8b6c930d9a29ebc6276c7ac6b211b2",
+    "url": "https://www.revisor.mn.gov/bills/94/2025/0/HF/2614/versions/0/",
+    "user_agent": "Kestrel/0.0.0 (+https://github.com/lightningbolts/kestrel)"
+  },
+  "pr-RC0367.docx": {
+    "fetched_at": "2026-11-25T02:26:31+00:00",
+    "media_type": "application/octet-stream",
+    "sha256": "0e54077560e04554a2d8d0887cd8261f0931d6adf02c036a7ea310950abe0bdf",
+    "url": "https://sutra.oslpr.org/SutraFilesGen/156552/RC0367.docx",
+    "user_agent": "Kestrel/0.0.0 (+https://github.com/lightningbolts/kestrel)"
+  },
+  "pr-ps0355a-25.doc": {
+    "fetched_at": "2026-11-25T02:26:32+00:00",
+    "media_type": "application/octet-stream",
+    "sha256": "784246da8c7b9009ec43ba060cf4fa9104f63366ffd81e7c6c911ec19b4d13b2",
+    "url": "https://sutra.oslpr.org/SutraFilesGen/153904/ps0355a-25.doc",
+    "user_agent": "Kestrel/0.0.0 (+https://github.com/lightningbolts/kestrel)"
+  },
+  "sc-bill-4754.htm": {
+    "edited": "the Cloudflare analytics beacon token in the page footer is zeroed, so secret scanners pass",
+    "fetched_at": "2026-11-25T02:31:49+00:00",
+    "media_type": "text/html",
+    "recorded_sha256": "4ceb644247e4d7367c9ac85a57c2555e8c9c2b062ca84d4fbf04954b6d94e523",
+    "sha256": "aed5a6ca11d3380f05903a3ae0c8adb944c7f5620df9538e0d3a0538db750a63",
+    "url": "https://www.scstatehouse.gov/sess126_2025-2026/bills/4754.htm",
+    "user_agent": "Kestrel/0.0.0 (+https://github.com/lightningbolts/kestrel)"
+  },
+  "sc-prever-3663_20250115.htm": {
+    "edited": "the Cloudflare analytics beacon token in the page footer is zeroed, so secret scanners pass",
+    "fetched_at": "2026-11-25T02:31:50+00:00",
+    "media_type": "text/html",
+    "recorded_sha256": "6f83ebeb6d35cad5f208bc641de7e17a107bf33a457b4f0bed48350d70093e89",
+    "sha256": "3f5afdeea2e4499e128effb7040d04f84e8fe717d74d0dae833f6e3651523e05",
+    "url": "https://www.scstatehouse.gov/sess126_2025-2026/prever/3663_20250115.htm",
+    "user_agent": "Kestrel/0.0.0 (+https://github.com/lightningbolts/kestrel)"
+  },
+  "va-1064382.HTML": {
+    "fetched_at": "2026-11-25T02:26:29+00:00",
+    "media_type": "text/html",
+    "sha256": "d768c54809e239d78020695e5714453c5a70e54421154cbfc75d6ee0782a651c",
+    "url": "https://lis.blob.core.windows.net/files/1064382.HTML",
+    "user_agent": "Kestrel/0.0.0 (+https://github.com/lightningbolts/kestrel)"
+  },
+  "va-1115384.HTML": {
+    "fetched_at": "2026-11-25T02:31:53+00:00",
+    "media_type": "text/html",
+    "sha256": "3c3ac331a2da29f7492a14387402164dae025531dc4db1a127cf8a7ec7a4ee31",
+    "url": "https://lis.blob.core.windows.net/files/1115384.HTML",
+    "user_agent": "Kestrel/0.0.0 (+https://github.com/lightningbolts/kestrel)"
+  },
+  "va-1219075.HTML": {
+    "fetched_at": "2026-11-25T02:26:28+00:00",
+    "media_type": "text/html",
+    "sha256": "0a881e89fca2bddd4388759d437de67d2a5aad644d8034b42daff78bee69cf26",
+    "url": "https://lis.blob.core.windows.net/files/1219075.HTML",
+    "user_agent": "Kestrel/0.0.0 (+https://github.com/lightningbolts/kestrel)"
+  }
+}

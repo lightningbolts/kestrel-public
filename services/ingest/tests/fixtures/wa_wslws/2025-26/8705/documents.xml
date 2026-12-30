@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfLegislativeDocument xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://WSLWebServices.leg.wa.gov/">
+  <LegislativeDocument>
+    <Name>8705</Name>
+    <ShortFriendlyName>Original Bill</ShortFriendlyName>
+    <Biennium>2025-26</Biennium>
+    <LongFriendlyName>Senate Resolution 8705</LongFriendlyName>
+    <Description />
+    <Type>Senate Resolutions</Type>
+    <Class>Bills</Class>
+    <HtmUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bills/Senate Resolutions/8705-Senator Boehnke.htm</HtmUrl>
+    <HtmCreateDate>2026-03-12T13:44:33.41</HtmCreateDate>
+    <HtmLastModifiedDate>2026-03-12T13:44:33.41</HtmLastModifiedDate>
+    <PdfUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/Senate Resolutions/8705-Senator Boehnke.pdf</PdfUrl>
+    <PdfCreateDate>2026-03-12T13:44:33.61</PdfCreateDate>
+    <PdfLastModifiedDate>2026-03-12T13:44:33.61</PdfLastModifiedDate>
+    <BillId>SR 8705</BillId>
+  </LegislativeDocument>
+</ArrayOfLegislativeDocument>

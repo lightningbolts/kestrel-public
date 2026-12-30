@@ -1,0 +1,288 @@
+{
+ "description": "Documents published from 12/22/2026 to 12/22/2026 and of type Rule, Proposed Rule, and Notice",
+ "count": 7,
+ "total_pages": 1,
+ "results": [
+  {
+   "document_number": "2026-26074",
+   "title": "Reducing Bureaucracy and Burden in the Child Care and Development Fund (CCDF)",
+   "type": "Proposed Rule",
+   "action": "Notice of proposed rulemaking.",
+   "abstract": "This NPRM proposes to remove and replace the Child Care and Development Fund (CCDF) Regulations, last revised in May 2026. If finalized, the revised CCDF Regulations would significantly reduce Federal bureaucratic burden on States, Territories, and Tribes; reduce unnecessary duplication of CCDF regulations with Federal statute and other regulations; continue to protect health and safety in child care settings; increase child care options for parents; and increase program integrity to ensure that CCDF funds are going to eligible children and providers.",
+   "agencies": [
+    {
+     "raw_name": "DEPARTMENT OF HEALTH AND HUMAN SERVICES",
+     "name": "Health and Human Services Department",
+     "id": 221,
+     "url": "https://www.federalregister.gov/agencies/health-and-human-services-department",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/221",
+     "parent_id": null,
+     "slug": "health-and-human-services-department"
+    }
+   ],
+   "comments_close_on": "2027-02-22",
+   "cfr_references": [
+    {
+     "chapter": null,
+     "citation_url": null,
+     "part": "98",
+     "title": 45
+    },
+    {
+     "chapter": null,
+     "citation_url": null,
+     "part": "99",
+     "title": 45
+    }
+   ],
+   "docket_ids": [],
+   "regulation_id_numbers": [
+    "0970-AD29"
+   ],
+   "publication_date": "2026-12-22",
+   "effective_on": null,
+   "comment_url": "http://www.regulations.gov/commenton/HHS_FRDOC_0001-1060",
+   "html_url": "https://www.federalregister.gov/documents/2026/12/22/2026-26074/reducing-bureaucracy-and-burden-in-the-child-care-and-development-fund-ccdf",
+   "full_text_xml_url": "https://www.federalregister.gov/documents/full_text/xml/2026/12/22/2026-26074.xml"
+  },
+  {
+   "document_number": "2026-26085",
+   "title": "Home Mortgage Disclosure (Regulation C) Adjustment to Asset-Size Exemption Threshold",
+   "type": "Rule",
+   "action": "Final rule; official interpretation.",
+   "abstract": "The Consumer Financial Protection Bureau (Bureau) is amending official commentary interpreting requirements of the Bureau's Regulation C to reflect the asset-size exemption threshold for banks, savings associations, and credit unions based on the annual percentage change in the average of the Consumer Price Index for Urban Wage Earners and Clerical Workers (CPI-W). Based on the 3.5 average percent increase in the CPI-W for the 12-month period ending November 2026, the exemption threshold is adjusted to $61 million from $59 million. Institutions with assets of $61 million or less as of December 31, 2026, are exempt from collecting data in 2027.",
+   "agencies": [
+    {
+     "raw_name": "Consumer Financial Protection Bureau",
+     "name": "Consumer Financial Protection Bureau",
+     "id": 573,
+     "url": "https://www.federalregister.gov/agencies/consumer-financial-protection-bureau",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/573",
+     "parent_id": null,
+     "slug": "consumer-financial-protection-bureau"
+    }
+   ],
+   "comments_close_on": null,
+   "cfr_references": [
+    {
+     "chapter": null,
+     "citation_url": null,
+     "part": "1003",
+     "title": 12
+    }
+   ],
+   "docket_ids": [],
+   "regulation_id_numbers": [],
+   "publication_date": "2026-12-22",
+   "effective_on": "2027-01-01",
+   "comment_url": null,
+   "html_url": "https://www.federalregister.gov/documents/2026/12/22/2026-26085/home-mortgage-disclosure-regulation-c-adjustment-to-asset-size-exemption-threshold",
+   "full_text_xml_url": "https://www.federalregister.gov/documents/full_text/xml/2026/12/22/2026-26085.xml"
+  },
+  {
+   "document_number": "2026-26073",
+   "title": "DPAS Directive Allocation Order and Additional Requirements for Recoverable Critical Minerals and Materials; Correction",
+   "type": "Rule",
+   "action": "Temporary final rule; Correction.",
+   "abstract": "The Bureau of Industry and Security (BIS) is publishing this correction to the temporary final rule \"DPAS Directive Allocation Order and Additional Requirements for Recoverable Critical Minerals and Materials\" (DPAS Rule) to clarify the black mass items covered under that rule and to add definitions for lithium-ion battery scrap and end- of-life lithium-ion battery. Specifically, BIS is amending the definition of black mass to include whole end-of-life lithium-ion batteries as well as lithium-ion battery scrap in a processed form. Previously, the definition of black mass inadvertently only referenced shredded lithium-ion battery scrap. In addition, BIS is revising the list of information companies should provide when requesting a DPAS license to support more efficient reviews of such requests. The additional information includes items such as the Schedule B code, material description, and material quantity and value. BIS invites the public to submit comments on whether any additional sales requirements are necessary or appropriate to promote the national defense.",
+   "agencies": [
+    {
+     "raw_name": "DEPARTMENT OF COMMERCE",
+     "name": "Commerce Department",
+     "id": 54,
+     "url": "https://www.federalregister.gov/agencies/commerce-department",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/54",
+     "parent_id": null,
+     "slug": "commerce-department"
+    },
+    {
+     "raw_name": "Bureau of Industry and Security",
+     "name": "Industry and Security Bureau",
+     "id": 241,
+     "url": "https://www.federalregister.gov/agencies/industry-and-security-bureau",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/241",
+     "parent_id": 54,
+     "slug": "industry-and-security-bureau"
+    }
+   ],
+   "comments_close_on": null,
+   "cfr_references": [
+    {
+     "chapter": null,
+     "citation_url": null,
+     "part": "700",
+     "title": 15
+    }
+   ],
+   "docket_ids": [
+    "Docket No. 261210-0008"
+   ],
+   "regulation_id_numbers": [
+    "0694-AK51"
+   ],
+   "publication_date": "2026-12-22",
+   "effective_on": "2027-01-21",
+   "comment_url": null,
+   "html_url": "https://www.federalregister.gov/documents/2026/12/22/2026-26073/dpas-directive-allocation-order-and-additional-requirements-for-recoverable-critical-minerals-and",
+   "full_text_xml_url": "https://www.federalregister.gov/documents/full_text/xml/2026/12/22/2026-26073.xml"
+  },
+  {
+   "document_number": "2026-25981",
+   "title": "Federal Sector Labor Arbitration; Correction and Extension of Comment Period",
+   "type": "Proposed Rule",
+   "action": "Proposed rule; correction and extension of comment period.",
+   "abstract": "On December 4, 2026, the Federal Mediation and Conciliation Service (FMCS) published in the Federal Register a proposed rule to establish a Roster of Federal Arbitrators for Federal sector labor disputes and to make related amendments to its arbitration services regulations. This document corrects errors in the preamble and the proposed regulatory text, announces the availability of corrected versions of the three information collection forms that accompany the proposed rule, requests comment on the date on which the proposed Federal sector panel procedures would apply, and extends the comment period.",
+   "agencies": [
+    {
+     "raw_name": "FEDERAL MEDIATION AND CONCILIATION SERVICE",
+     "name": "Federal Mediation and Conciliation Service",
+     "id": 179,
+     "url": "https://www.federalregister.gov/agencies/federal-mediation-and-conciliation-service",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/179",
+     "parent_id": null,
+     "slug": "federal-mediation-and-conciliation-service"
+    }
+   ],
+   "comments_close_on": "2027-01-19",
+   "cfr_references": [
+    {
+     "chapter": null,
+     "citation_url": null,
+     "part": "1404",
+     "title": 29
+    }
+   ],
+   "docket_ids": [],
+   "regulation_id_numbers": [
+    "3076-AA32"
+   ],
+   "publication_date": "2026-12-22",
+   "effective_on": null,
+   "comment_url": "http://www.regulations.gov/commenton/FMCS_FRDOC_0001-0005",
+   "html_url": "https://www.federalregister.gov/documents/2026/12/22/2026-25981/federal-sector-labor-arbitration-correction-and-extension-of-comment-period",
+   "full_text_xml_url": "https://www.federalregister.gov/documents/full_text/xml/2026/12/22/2026-25981.xml"
+  },
+  {
+   "document_number": "2026-26084",
+   "title": "Safety Management Safety Data, Designating Certain Safety Management System (SMS) Related Reports, Data, and Information Protected From Public Disclosure When Voluntarily Submitted to FAA",
+   "type": "Proposed Rule",
+   "action": "Notice of availability and request for comments.",
+   "abstract": "The FAA proposes to designate certain Safety Management System (SMS) reports, data, and information as protected from public disclosure when an aviation organization voluntarily provides the information to the agency. Specifically, the FAA proposes to expand information protections under the United States Code (U.S.C.) of voluntarily-provided SMS-related data and designate it as protected using FAA regulations. This proposed designation also describes requirements for protecting SMS-related information that airports certificated under FAA regulations provide to the FAA. This notification will also discuss the protections of SMS data under the U.S.C. Finally, this notification establishes the process for submitting information to the FAA that will be protected from public disclosure.",
+   "agencies": [
+    {
+     "raw_name": "DEPARTMENT OF TRANSPORTATION",
+     "name": "Transportation Department",
+     "id": 492,
+     "url": "https://www.federalregister.gov/agencies/transportation-department",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/492",
+     "parent_id": null,
+     "slug": "transportation-department"
+    },
+    {
+     "raw_name": "Federal Aviation Administration",
+     "name": "Federal Aviation Administration",
+     "id": 159,
+     "url": "https://www.federalregister.gov/agencies/federal-aviation-administration",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/159",
+     "parent_id": 492,
+     "slug": "federal-aviation-administration"
+    }
+   ],
+   "comments_close_on": "2027-01-29",
+   "cfr_references": [
+    {
+     "chapter": null,
+     "citation_url": null,
+     "part": "193",
+     "title": 14
+    }
+   ],
+   "docket_ids": [
+    "Docket No.: FAA-2026-2732"
+   ],
+   "regulation_id_numbers": [],
+   "publication_date": "2026-12-22",
+   "effective_on": null,
+   "comment_url": "http://www.regulations.gov/commenton/FAA-2026-2732-0001",
+   "html_url": "https://www.federalregister.gov/documents/2026/12/22/2026-26084/safety-management-safety-data-designating-certain-safety-management-system-sms-related-reports-data",
+   "full_text_xml_url": "https://www.federalregister.gov/documents/full_text/xml/2026/12/22/2026-26084.xml"
+  },
+  {
+   "document_number": "2026-26034",
+   "title": "Action Levels for Cadmium in Processed Food Intended for Babies and Young Children; Draft Guidance for Industry; Extension of Comment Period",
+   "type": "Notice",
+   "action": "Notice; extension of comment period.",
+   "abstract": "The Food and Drug Administration (FDA or we) is extending the comment period for a draft guidance for industry titled \"Action Levels for Cadmium in Processed Food Intended for Babies and Young Children,\" which appeared in the Federal Register of October 23, 2026. The draft guidance, when finalized, would establish action levels for cadmium in certain processed foods intended for babies and young children less than two years old. We are taking this action in response to requests from stakeholders to extend the comment period to allow additional time for interested persons to submit comments.",
+   "agencies": [
+    {
+     "raw_name": "DEPARTMENT OF HEALTH AND HUMAN SERVICES",
+     "name": "Health and Human Services Department",
+     "id": 221,
+     "url": "https://www.federalregister.gov/agencies/health-and-human-services-department",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/221",
+     "parent_id": null,
+     "slug": "health-and-human-services-department"
+    },
+    {
+     "raw_name": "Food and Drug Administration",
+     "name": "Food and Drug Administration",
+     "id": 199,
+     "url": "https://www.federalregister.gov/agencies/food-and-drug-administration",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/199",
+     "parent_id": 221,
+     "slug": "food-and-drug-administration"
+    }
+   ],
+   "comments_close_on": "2027-02-22",
+   "cfr_references": [],
+   "docket_ids": [
+    "Docket No. FDA-2025-D-4023"
+   ],
+   "regulation_id_numbers": [],
+   "publication_date": "2026-12-22",
+   "effective_on": null,
+   "comment_url": "http://www.regulations.gov/commenton/FDA_FRDOC_0001-14678",
+   "html_url": "https://www.federalregister.gov/documents/2026/12/22/2026-26034/action-levels-for-cadmium-in-processed-food-intended-for-babies-and-young-children-draft-guidance",
+   "full_text_xml_url": "https://www.federalregister.gov/documents/full_text/xml/2026/12/22/2026-26034.xml"
+  },
+  {
+   "document_number": "2026-26083",
+   "title": "Notice of Proposed CERCLA Section 122(h)(1) Settlement Agreement for Recovery of Response Costs; Great Kills Park, Gateway National Recreation Area, New York",
+   "type": "Notice",
+   "action": "Notice of proposed settlement agreement; request for comment.",
+   "abstract": "In accordance with the Comprehensive Environmental Response, Compensation, and Liability Act of 1980, as amended (\"CERCLA\"), notice is hereby given by the United States Department of the Interior, National Park Service (\"NPS\"), of a proposed cost recovery settlement agreement pursuant to CERCLA with the City of New York for past and future response costs related to the Great Kills Park Site located in Gateway National Recreation Area, New York.",
+   "agencies": [
+    {
+     "raw_name": "DEPARTMENT OF THE INTERIOR",
+     "name": "Interior Department",
+     "id": 253,
+     "url": "https://www.federalregister.gov/agencies/interior-department",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/253",
+     "parent_id": null,
+     "slug": "interior-department"
+    },
+    {
+     "raw_name": "National Park Service",
+     "name": "National Park Service",
+     "id": 362,
+     "url": "https://www.federalregister.gov/agencies/national-park-service",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/362",
+     "parent_id": 253,
+     "slug": "national-park-service"
+    }
+   ],
+   "comments_close_on": "2027-01-21",
+   "cfr_references": [],
+   "docket_ids": [
+    "NPS-GATE-DTS-NPS0043946",
+    "PXXPPFLGR16-25XP112167-PPWOPPFLE1"
+   ],
+   "regulation_id_numbers": [],
+   "publication_date": "2026-12-22",
+   "effective_on": null,
+   "comment_url": null,
+   "html_url": "https://www.federalregister.gov/documents/2026/12/22/2026-26083/notice-of-proposed-cercla-section-122h1-settlement-agreement-for-recovery-of-response-costs-great",
+   "full_text_xml_url": "https://www.federalregister.gov/documents/full_text/xml/2026/12/22/2026-26083.xml"
+  }
+ ]
+}

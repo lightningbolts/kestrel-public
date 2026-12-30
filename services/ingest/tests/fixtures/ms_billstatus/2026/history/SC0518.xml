@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<?xml-stylesheet type="text/xsl" href="../../dtds_xslts/history.xslt"?>
+ 
+<!DOCTYPE HISTORY SYSTEM "../../dtds_xslts/history.dtd">
+ 
+<HISTORY>
+	<YEAR>2026</YEAR>
+	<SESSION>Regular Session</SESSION>
+	<SHORTTITLE>Constitution; amend to provide that the people have the right to propose new statutes and amend or repeal existing statutes.</SHORTTITLE>
+	<LONGTITLE>A CONCURRENT RESOLUTION PROPOSING AMENDMENTS TO SECTIONS 33, 56, 61 AND 72, MISSISSIPPI CONSTITUTION OF 1890, TO PROVIDE THAT THE PEOPLE RESERVE TO THEMSELVES THE RIGHT TO EXERCISE THE LEGISLATIVE POWER OF THE STATE TO PROPOSE NEW LAWS AND TO AMEND OR REPEAL EXISTING LAWS BY INITIATIVE, AND TO APPROVE OR REJECT THE SAME IN AN ELECTION INDEPENDENT OF THE LEGISLATURE; AND FOR RELATED PURPOSES.</LONGTITLE>
+	<DATETIMELASTCHG>02/11/26 at 18:54</DATETIMELASTCHG>
+ 
+	<MEASURE>
+		<MSR_HS>S</MSR_HS>
+		<MSR_TYPE>C</MSR_TYPE>
+		<MSR_NUM> 518</MSR_NUM>
+		<FORMAT_MSRID>Senate Concurrent Resolution  518</FORMAT_MSRID>
+		<SHORT_MSRID>SC 518</SHORT_MSRID>
+		<OWNER>S</OWNER>
+	</MEASURE>
+ 
+	<BACKGROUND>
+		<DISPOSITION>Dead</DISPOSITION>
+		<DEADLINE>General Bill/Constitutional Amendment</DEADLINE>
+		<REVENUE>No</REVENUE>
+		<VOTETYPE>Two/Thirds</VOTETYPE>
+		<EFFECTIVEDATE>No Effective Date</EFFECTIVEDATE>
+	</BACKGROUND>
+	<COMMITTEES>
+		<SENATE>
+			<S_NAME>Elections</S_NAME>
+			<S_INCMTE>F</S_INCMTE>
+			<S_LINK>../../Senate_cmtes/EL.xml</S_LINK>
+		</SENATE>
+	</COMMITTEES>
+	<AUTHORS>
+		<PRINCIPAL>
+			<P_NAME>England</P_NAME>
+			<P_LINK>../../Senate_authors/England.xml</P_LINK>
+		</PRINCIPAL>
+	</AUTHORS>
+	<ACTION>
+		<ACT_NUMBER> 1</ACT_NUMBER>
+		<ACT_DESC>01/19 (S) Referred To Elections</ACT_DESC>
+	</ACTION>
+	<ACTION>
+		<ACT_NUMBER> 2</ACT_NUMBER>
+		<ACT_DESC>02/03 (S) Title Suff Adopted Comm Sub</ACT_DESC>
+	</ACTION>
+	<ACTION>
+		<ACT_NUMBER> 3</ACT_NUMBER>
+		<ACT_DESC>02/11 (S) Tabled</ACT_DESC>
+	</ACTION>
+	<DOCUMENTS>
+		<CURRENT>
+			<CURRENT_PDF>../../../../documents/2026/pdf/SC/SC0518CS.pdf</CURRENT_PDF>
+			<CURRENT_OTHER>../../../../documents/2026/html/SC/SC0518CS.htm</CURRENT_OTHER>
+		</CURRENT>
+		<INTRO>
+			<INTRO_PDF>../../../../documents/2026/pdf/SC/SC0518IN.pdf</INTRO_PDF>
+			<INTRO_OTHER>../../../../documents/2026/html/SC/SC0518IN.htm</INTRO_OTHER>
+		</INTRO>
+		<CMTESUB>
+			<CMTESUB_PDF>../../../../documents/2026/pdf/SC/SC0518CS.pdf</CMTESUB_PDF>
+			<CMTESUB_OTHER>../../../../documents/2026/html/SC/SC0518CS.htm</CMTESUB_OTHER>
+		</CMTESUB>
+		<FISCALNOTE>
+			<FISCALNOTEFLAG>N</FISCALNOTEFLAG>
+			<FISCALNOTEPATH>../../../../documents/2026/pdf/fiscalnotes/SC0518.pdf</FISCALNOTEPATH>
+		</FISCALNOTE>
+	</DOCUMENTS>
+</HISTORY>

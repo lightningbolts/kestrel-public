@@ -1,0 +1,9 @@
+<rss version="2.0">
+  <channel xmlns:derss="http://legis.delaware.gov/RssFeed/Extensions">
+    <title>Delaware Legislature - House Passed Legislation</title>
+    <link>http://www.legis.delaware.gov/</link>
+    <description>Legislation Passed by the Delaware House of Representatives</description>
+    <language>en-us</language>
+    <lastBuildDate>Thu, 17 Dec 2026 18:25:41 -0500</lastBuildDate>
+  </channel>
+</rss>

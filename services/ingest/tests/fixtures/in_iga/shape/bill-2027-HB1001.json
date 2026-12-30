@@ -1,0 +1,48 @@
+{
+  "billName": "HB1001",
+  "displayName": "HB1001",
+  "originChamber": "house",
+  "year": 2027,
+  "description": "Property tax relief.",
+  "authors": [
+    {
+      "firstName": "Ann",
+      "lastName": "Example",
+      "link": "/2027/legislators/ann_example_1"
+    }
+  ],
+  "coauthors": [
+    {
+      "firstName": "Ben",
+      "lastName": "Sample",
+      "link": "/2027/legislators/ben_sample_2"
+    }
+  ],
+  "sponsors": [],
+  "cosponsors": [],
+  "actions": {
+    "link": "/2027/bills/hb1001/actions"
+  },
+  "versions": [
+    {
+      "billName": "HB1001",
+      "printVersionName": "HB1001.01.INTR",
+      "stageVerbose": "Introduced House Bill (H)",
+      "filed": "2027-01-08",
+      "link": "/2027/bills/hb1001/versions/hb1001.01.intr"
+    }
+  ],
+  "latestVersion": {
+    "shortDescription": "Property tax relief",
+    "digest": "Property tax relief. Provides a credit against property taxes for homesteads.",
+    "subjects": [
+      {
+        "entry": "PROPERTY TAX"
+      },
+      {
+        "entry": "TAXATION"
+      }
+    ]
+  },
+  "all_rollcalls": []
+}

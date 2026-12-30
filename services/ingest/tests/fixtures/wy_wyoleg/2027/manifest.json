@@ -1,0 +1,36 @@
+{
+  "recorded_at": "2026-11-28T19:40:00+00:00",
+  "user_agent": "Kestrel/0.0.0 (+https://github.com/lightningbolts/kestrel)",
+  "year": 2027,
+  "bills": [
+    "HR0001",
+    "HR0002",
+    "JR0001"
+  ],
+  "files": {
+    "list-2027": {
+      "url": "https://api.wyoleg.gov/v1/odata/BillInformations?select=billNum,lastActionDate,lastAction,billStatus&filter=Year%20eq%202027%20and%20SpecialSessionValue%20eq%20null&orderby=billNum",
+      "status": 200,
+      "bytes": 730,
+      "sha256": "bf5a3441a012dd443da36fc2b3506ce387862c99204ee6b3cf69d3e780bf50cd"
+    },
+    "bill-HR0001": {
+      "url": "https://api.wyoleg.gov/v1/odata/BillReferences?year=2027&billNumber=HR0001&select=bill,year,billType,catchTitle,billTitle,billStatus,lastAction,lastActionDate,specialSessionValue,signedDate,effectiveDate,chapter,enrolledNumber,introduced,substitute,engrossedVersion,enrolledAct,billActions,rollCalls,sponsors&expand=substituteBills,vetoes",
+      "status": 200,
+      "bytes": 1026,
+      "sha256": "6a620376ac7d64f1846ebc5b1777b4aadb7ce0d2fb19d5b51393aa6a6082b979"
+    },
+    "bill-HR0002": {
+      "url": "https://api.wyoleg.gov/v1/odata/BillReferences?year=2027&billNumber=HR0002&select=bill,year,billType,catchTitle,billTitle,billStatus,lastAction,lastActionDate,specialSessionValue,signedDate,effectiveDate,chapter,enrolledNumber,introduced,substitute,engrossedVersion,enrolledAct,billActions,rollCalls,sponsors&expand=substituteBills,vetoes",
+      "status": 200,
+      "bytes": 1028,
+      "sha256": "a8ba61149d3a9c0508864b906c62eaa9e92d16f1d3b0a176ab765b3ec2c7e636"
+    },
+    "bill-JR0001": {
+      "url": "https://api.wyoleg.gov/v1/odata/BillReferences?year=2027&billNumber=JR0001&select=bill,year,billType,catchTitle,billTitle,billStatus,lastAction,lastActionDate,specialSessionValue,signedDate,effectiveDate,chapter,enrolledNumber,introduced,substitute,engrossedVersion,enrolledAct,billActions,rollCalls,sponsors&expand=substituteBills,vetoes",
+      "status": 200,
+      "bytes": 1000,
+      "sha256": "e0bcc3d215da4c831e2b3ea540eaeacf18264af6fbb10417b9b9c19cd85267f0"
+    }
+  }
+}

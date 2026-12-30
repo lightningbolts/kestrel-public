@@ -1,0 +1,20 @@
+{
+  "items": [
+    {
+      "description": "Authored by Representative Sample",
+      "date": "2027-01-14T00:00:00",
+      "chamber": {
+        "link": "/2027/chambers/house",
+        "name": "House"
+      }
+    },
+    {
+      "description": "First reading: referred to Committee on Public Policy",
+      "date": "2027-01-14T00:00:00",
+      "chamber": {
+        "link": "/2027/chambers/house",
+        "name": "House"
+      }
+    }
+  ]
+}

@@ -1,0 +1,698 @@
+{
+  "success" : true,
+  "message" : "Listing of consolidated and unconsolidated NYS Laws",
+  "responseType" : "law-info list",
+  "total" : 137,
+  "offsetStart" : 1,
+  "offsetEnd" : 137,
+  "limit" : 1000,
+  "result" : {
+    "items" : [ {
+      "lawId" : "ABC",
+      "name" : "Alcoholic Beverage Control",
+      "lawType" : "CONSOLIDATED",
+      "chapter" : "3-B"
+    }, {
+      "lawId" : "ABP",
+      "name" : "Abandoned Property",
+      "lawType" : "CONSOLIDATED",
+      "chapter" : "1"
+    }, {
+      "lawId" : "ACA",
+      "name" : "Arts and Cultural Affairs",
+      "lawType" : "CONSOLIDATED",
+      "chapter" : "11-C"
+    }, {
+      "lawId" : "ACG",
+      "name" : "Alternative County Government",
+      "lawType" : "CONSOLIDATED",
+      "chapter" : "11-B"
+    }, {
+      "lawId" : "AGM",
+      "name" : "Agriculture & Markets",
+      "lawType" : "CONSOLIDATED",
+      "chapter" : "69"
+    }, {
+      "lawId" : "BAT",
+      "name" : "Bridges and Tunnels New York/New Jersey 47/31",
+      "lawType" : "UNCONSOLIDATED",
+      "chapter" : ""
+    }, {
+      "lawId" : "BNK",
+      "name" : "Banking",
+      "lawType" : "CONSOLIDATED",
+      "chapter" : "2"
+    }, {
+      "lawId" : "BSC",
+      "name" : "Business Corporation",
+      "lawType" : "CONSOLIDATED",
+      "chapter" : "4"
+    }, {
+      "lawId" : "BSW",
+      "name" : "Boxing, Sparring and Wrestling Ch. 912/20",
+      "lawType" : "UNCONSOLIDATED",
+      "chapter" : ""
+    }, {
+      "lawId" : "BVO",
+      "name" : "Benevolent Orders",
+      "lawType" : "CONSOLIDATED",
+      "chapter" : "3"
+    }, {
+      "lawId" : "CAL",
+      "name" : "Canal",
+      "lawType" : "CONSOLIDATED",
+      "chapter" : "5"
+    }, {
+      "lawId" : "CAN",
+      "name" : "Cannabis",
+      "lawType" : "CONSOLIDATED",
+      "chapter" : "7-A"
+    }, {
+      "lawId" : "CCA",
+      "name" : "New York City Civil Court",
+      "lawType" : "COURT_ACTS",
+      "chapter" : "693"
+    }, {
+      "lawId" : "CCO",
+      "name" : "Cooperative Corporations",
+      "lawType" : "CONSOLIDATED",
+      "chapter" : "77"
+    }, {
+      "lawId" : "CCT",
+      "name" : "Cigarettes, Cigars, Tobacco 235/52",
+      "lawType" : "UNCONSOLIDATED",
+      "chapter" : ""
+    }, {
+      "lawId" : "CMA",
+      "name" : "Assembly Rules",
+      "lawType" : "RULES",
+      "chapter" : ""
+    }, {
+      "lawId" : "CMS",
+      "name" : "Senate Rules",
+      "lawType" : "RULES",
+      "chapter" : ""
+    }, {
+      "lawId" : "CNS",
+      "name" : "Constitution",
+      "lawType" : "MISC",
+      "chapter" : ""
+    }, {
+      "lawId" : "CNT",
+      "name" : "County",
+      "lawType" : "CONSOLIDATED",
+      "chapter" : "11"
+    }, {
+      "lawId" : "COM",
+      "name" : "Economic Development Law",
+      "lawType" : "CONSOLIDATED",
+      "chapter" : "15"
+    }, {
+      "lawId" : "COR",
+      "name" : "Correction",
+      "lawType" : "CONSOLIDATED",
+      "chapter" : "43"
+    }, {
+      "lawId" : "CPL",
+      "name" : "Criminal Procedure",
+      "lawType" : "CONSOLIDATED",
+      "chapter" : "11-A"
+    }, {
+      "lawId" : "CRC",
+      "name" : "New York City Criminal Court Act",
+      "lawType" : "COURT_ACTS",
+      "chapter" : "697"
+    }, {
+      "lawId" : "CTC",
+      "name" : "Court of Claims",
+      "lawType" : "COURT_ACTS",
+      "chapter" : "860"
+    }, {
+      "lawId" : "CVP",
+      "name" : "Civil Practice Law & Rules",
+      "lawType" : "CONSOLIDATED",
+      "chapter" : "8"
+    }, {
+      "lawId" : "CVR",
+      "name" : "Civil Rights",
+      "lawType" : "CONSOLIDATED",
+      "chapter" : "6"
+    }, {
+      "lawId" : "CVS",
+      "name" : "Civil Service",
+      "lawType" : "CONSOLIDATED",
+      "chapter" : "7"
+    }, {
+      "lawId" : "DCD",
+      "name" : "Debtor & Creditor",
+      "lawType" : "CONSOLIDATED",
+      "chapter" : "12"
+    }, {
+      "lawId" : "DEA",
+      "name" : "Defense Emergency Act 1951 784/51",
+      "lawType" : "UNCONSOLIDATED",
+      "chapter" : "784-51"
+    }, {
+      "lawId" : "DOM",
+      "name" : "Domestic Relations",
+      "lawType" : "CONSOLIDATED",
+      "chapter" : "14"
+    }, {
+      "lawId" : "DPN",
+      "name" : "Development of Port of New York 43/22",
+      "lawType" : "UNCONSOLIDATED",
+      "chapter" : ""
+    }, {
+      "lawId" : "EDN",
+      "name" : "Education",
+      "lawType" : "CONSOLIDATED",
+      "chapter" : "16"
+    }, {
+      "lawId" : "EDP",
+      "name" : "Eminent Domain Procedure",
+      "lawType" : "CONSOLIDATED",
+      "chapter" : "73"
+    }, {
+      "lawId" : "EHC",
+      "name" : "Expanded Health Care Coverage Act 703/88",
+      "lawType" : "UNCONSOLIDATED",
+      "chapter" : ""
+    }, {
+      "lawId" : "ELD",
+      "name" : "Elder",
+      "lawType" : "CONSOLIDATED",
+      "chapter" : "35-A"
+    }, {
+      "lawId" : "ELN",
+      "name" : "Election",
+      "lawType" : "CONSOLIDATED",
+      "chapter" : "17"
+    }, {
+      "lawId" : "EML",
+      "name" : "Employers' Liability",
+      "lawType" : "CONSOLIDATED",
+      "chapter" : "74"
+    }, {
+      "lawId" : "ENG",
+      "name" : "Energy",
+      "lawType" : "CONSOLIDATED",
+      "chapter" : "17-A"
+    }, {
+      "lawId" : "ENV",
+      "name" : "Environmental Conservation",
+      "lawType" : "CONSOLIDATED",
+      "chapter" : "43-B"
+    }, {
+      "lawId" : "EPT",
+      "name" : "Estates, Powers & Trusts",
+      "lawType" : "CONSOLIDATED",
+      "chapter" : "17-B"
+    }, {
+      "lawId" : "ERL",
+      "name" : "Emergency Housing Rent Control Law 274/46 337/61",
+      "lawType" : "UNCONSOLIDATED",
+      "chapter" : ""
+    }, {
+      "lawId" : "ETP",
+      "name" : "Emergency Tenant Protection Act 576/74",
+      "lawType" : "UNCONSOLIDATED",
+      "chapter" : "1974"
+    }, {
+      "lawId" : "EXC",
+      "name" : "Executive",
+      "lawType" : "CONSOLIDATED",
+      "chapter" : "18"
+    }, {
+      "lawId" : "FCT",
+      "name" : "Family Court Act",
+      "lawType" : "COURT_ACTS",
+      "chapter" : "686"
+    }, {
+      "lawId" : "FDC",
+      "name" : "Facilities Development Corporation Act 359/68",
+      "lawType" : "UNCONSOLIDATED",
+      "chapter" : ""
+    }, {
+      "lawId" : "FEA",
+      "name" : "NYS Financial Emergency Act for the city of NY 868/75",
+      "lawType" : "UNCONSOLIDATED",
+      "chapter" : "0"
+    }, {
+      "lawId" : "FIS",
+      "name" : "Financial Services Law",
+      "lawType" : "CONSOLIDATED",
+      "chapter" : "18-A"
+    }, {
+      "lawId" : "GAS",
+      "name" : "General Associations",
+      "lawType" : "CONSOLIDATED",
+      "chapter" : "29"
+    }, {
+      "lawId" : "GBS",
+      "name" : "General Business",
+      "lawType" : "CONSOLIDATED",
+      "chapter" : "20"
+    }, {
+      "lawId" : "GCM",
+      "name" : "General City Model 772/66",
+      "lawType" : "UNCONSOLIDATED",
+      "chapter" : "772"
+    }, {
+      "lawId" : "GCN",
+      "name" : "General Construction",
+      "lawType" : "CONSOLIDATED",
+      "chapter" : "22"
+    }, {
+      "lawId" : "GCT",
+      "name" : "General City",
+      "lawType" : "CONSOLIDATED",
+      "chapter" : "21"
+    }, {
+      "lawId" : "GMU",
+      "name" : "General Municipal",
+      "lawType" : "CONSOLIDATED",
+      "chapter" : "24"
+    }, {
+      "lawId" : "GOB",
+      "name" : "General Obligations",
+      "lawType" : "CONSOLIDATED",
+      "chapter" : "24-A"
+    }, {
+      "lawId" : "HAY",
+      "name" : "Highway",
+      "lawType" : "CONSOLIDATED",
+      "chapter" : "25"
+    }, {
+      "lawId" : "HHC",
+      "name" : "New York City health and hospitals corporation act 1016/69",
+      "lawType" : "UNCONSOLIDATED",
+      "chapter" : "1016"
+    }, {
+      "lawId" : "IND",
+      "name" : "Indian",
+      "lawType" : "CONSOLIDATED",
+      "chapter" : "26"
+    }, {
+      "lawId" : "ISC",
+      "name" : "Insurance",
+      "lawType" : "CONSOLIDATED",
+      "chapter" : "28"
+    }, {
+      "lawId" : "JUD",
+      "name" : "Judiciary",
+      "lawType" : "CONSOLIDATED",
+      "chapter" : "30"
+    }, {
+      "lawId" : "LAB",
+      "name" : "Labor",
+      "lawType" : "CONSOLIDATED",
+      "chapter" : "31"
+    }, {
+      "lawId" : "LEG",
+      "name" : "Legislative",
+      "lawType" : "CONSOLIDATED",
+      "chapter" : "32"
+    }, {
+      "lawId" : "LEH",
+      "name" : "Local Emergency Housing Rent Control Act 21/62",
+      "lawType" : "UNCONSOLIDATED",
+      "chapter" : "21-1962"
+    }, {
+      "lawId" : "LFN",
+      "name" : "Local Finance",
+      "lawType" : "CONSOLIDATED",
+      "chapter" : "33-A"
+    }, {
+      "lawId" : "LIE",
+      "name" : "Lien",
+      "lawType" : "CONSOLIDATED",
+      "chapter" : "33"
+    }, {
+      "lawId" : "LLC",
+      "name" : "Limited Liability Company Law",
+      "lawType" : "CONSOLIDATED",
+      "chapter" : "34"
+    }, {
+      "lawId" : "LSA",
+      "name" : "Lost and Strayed Animals 115/1894",
+      "lawType" : "UNCONSOLIDATED",
+      "chapter" : "115"
+    }, {
+      "lawId" : "MCF",
+      "name" : "Medical Care Facilities Finance Agency 392/73",
+      "lawType" : "UNCONSOLIDATED",
+      "chapter" : "392"
+    }, {
+      "lawId" : "MDW",
+      "name" : "Multiple Dwelling",
+      "lawType" : "CONSOLIDATED",
+      "chapter" : "61-A"
+    }, {
+      "lawId" : "MHA",
+      "name" : "Municipal Housing Authorities",
+      "lawType" : "CONSOLIDATED",
+      "chapter" : ""
+    }, {
+      "lawId" : "MHR",
+      "name" : "Municipal Home Rule",
+      "lawType" : "CONSOLIDATED",
+      "chapter" : "36-A"
+    }, {
+      "lawId" : "MHY",
+      "name" : "Mental Hygiene",
+      "lawType" : "CONSOLIDATED",
+      "chapter" : "27"
+    }, {
+      "lawId" : "MIL",
+      "name" : "Military",
+      "lawType" : "CONSOLIDATED",
+      "chapter" : "36"
+    }, {
+      "lawId" : "MRE",
+      "name" : "Multiple Residence",
+      "lawType" : "CONSOLIDATED",
+      "chapter" : "61-B"
+    }, {
+      "lawId" : "NAV",
+      "name" : "Navigation",
+      "lawType" : "CONSOLIDATED",
+      "chapter" : "37"
+    }, {
+      "lawId" : "NNY",
+      "name" : "New, New York Bond Act 649/92",
+      "lawType" : "UNCONSOLIDATED",
+      "chapter" : "649-1992"
+    }, {
+      "lawId" : "NPC",
+      "name" : "Not-for-Profit Corporation",
+      "lawType" : "CONSOLIDATED",
+      "chapter" : "35"
+    }, {
+      "lawId" : "NYP",
+      "name" : "NYS Project Finance Agency Act7/75",
+      "lawType" : "UNCONSOLIDATED",
+      "chapter" : "7"
+    }, {
+      "lawId" : "NYW",
+      "name" : "N. Y. wine/grape 80/85",
+      "lawType" : "UNCONSOLIDATED",
+      "chapter" : "80"
+    }, {
+      "lawId" : "PAB",
+      "name" : "Private Activity Bond 47/90",
+      "lawType" : "UNCONSOLIDATED",
+      "chapter" : ""
+    }, {
+      "lawId" : "PAR",
+      "name" : "Parks, Recreation and Historic Preservation",
+      "lawType" : "CONSOLIDATED",
+      "chapter" : "36-B"
+    }, {
+      "lawId" : "PBA",
+      "name" : "Public Authorities",
+      "lawType" : "CONSOLIDATED",
+      "chapter" : "43-A"
+    }, {
+      "lawId" : "PBB",
+      "name" : "Public Buildings",
+      "lawType" : "CONSOLIDATED",
+      "chapter" : "44"
+    }, {
+      "lawId" : "PBG",
+      "name" : "Public Housing",
+      "lawType" : "CONSOLIDATED",
+      "chapter" : "44-A"
+    }, {
+      "lawId" : "PBH",
+      "name" : "Public Health",
+      "lawType" : "CONSOLIDATED",
+      "chapter" : "45"
+    }, {
+      "lawId" : "PBL",
+      "name" : "Public Lands",
+      "lawType" : "CONSOLIDATED",
+      "chapter" : "46"
+    }, {
+      "lawId" : "PBO",
+      "name" : "Public Officers",
+      "lawType" : "CONSOLIDATED",
+      "chapter" : "47"
+    }, {
+      "lawId" : "PBS",
+      "name" : "Public Service",
+      "lawType" : "CONSOLIDATED",
+      "chapter" : "48"
+    }, {
+      "lawId" : "PCM",
+      "name" : "Police Certain Municipalities 360/11",
+      "lawType" : "UNCONSOLIDATED",
+      "chapter" : ""
+    }, {
+      "lawId" : "PEN",
+      "name" : "Penal",
+      "lawType" : "CONSOLIDATED",
+      "chapter" : "40"
+    }, {
+      "lawId" : "PEP",
+      "name" : "Personal Property",
+      "lawType" : "CONSOLIDATED",
+      "chapter" : "41"
+    }, {
+      "lawId" : "PML",
+      "name" : "Racing, Pari-Mutuel Wagering and Breeding Law",
+      "lawType" : "CONSOLIDATED",
+      "chapter" : "47-A"
+    }, {
+      "lawId" : "PNY",
+      "name" : "Port of New York Authority 154/21",
+      "lawType" : "UNCONSOLIDATED",
+      "chapter" : ""
+    }, {
+      "lawId" : "POA",
+      "name" : "Port of Albany 192/25",
+      "lawType" : "UNCONSOLIDATED",
+      "chapter" : "192"
+    }, {
+      "lawId" : "PPD",
+      "name" : "New York State Printing and Public Documents",
+      "lawType" : "CONSOLIDATED",
+      "chapter" : "58"
+    }, {
+      "lawId" : "PTR",
+      "name" : "Partnership",
+      "lawType" : "CONSOLIDATED",
+      "chapter" : "39"
+    }, {
+      "lawId" : "PVH",
+      "name" : "Private Housing Finance",
+      "lawType" : "CONSOLIDATED",
+      "chapter" : "44-B"
+    }, {
+      "lawId" : "RAT",
+      "name" : "Rapid Transit",
+      "lawType" : "CONSOLIDATED",
+      "chapter" : "48-A"
+    }, {
+      "lawId" : "RCO",
+      "name" : "Religious Corporations",
+      "lawType" : "CONSOLIDATED",
+      "chapter" : "51"
+    }, {
+      "lawId" : "REL",
+      "name" : "Rural Electric Cooperative",
+      "lawType" : "CONSOLIDATED",
+      "chapter" : "77-A"
+    }, {
+      "lawId" : "RLA",
+      "name" : "Regulation of Lobbying Act 1040/81",
+      "lawType" : "UNCONSOLIDATED",
+      "chapter" : ""
+    }, {
+      "lawId" : "RPA",
+      "name" : "Real Property Actions & Proceedings",
+      "lawType" : "CONSOLIDATED",
+      "chapter" : "81"
+    }, {
+      "lawId" : "RPP",
+      "name" : "Real Property",
+      "lawType" : "CONSOLIDATED",
+      "chapter" : "50"
+    }, {
+      "lawId" : "RPT",
+      "name" : "Real Property Tax",
+      "lawType" : "CONSOLIDATED",
+      "chapter" : "50-A"
+    }, {
+      "lawId" : "RRD",
+      "name" : "Railroad",
+      "lawType" : "CONSOLIDATED",
+      "chapter" : "49"
+    }, {
+      "lawId" : "RSS",
+      "name" : "Retirement & Social Security",
+      "lawType" : "CONSOLIDATED",
+      "chapter" : "51-A"
+    }, {
+      "lawId" : "SAP",
+      "name" : "State Administrative Procedure Act",
+      "lawType" : "CONSOLIDATED",
+      "chapter" : "82"
+    }, {
+      "lawId" : "SCC",
+      "name" : "Second Class Cities",
+      "lawType" : "CONSOLIDATED",
+      "chapter" : "53"
+    }, {
+      "lawId" : "SCP",
+      "name" : "Surrogate's Court Procedure",
+      "lawType" : "COURT_ACTS",
+      "chapter" : "59-A"
+    }, {
+      "lawId" : "SCT",
+      "name" : "Suffolk County Tax Act",
+      "lawType" : "UNCONSOLIDATED",
+      "chapter" : ""
+    }, {
+      "lawId" : "SLG",
+      "name" : "Statute of Local Governments",
+      "lawType" : "CONSOLIDATED",
+      "chapter" : "58-A"
+    }, {
+      "lawId" : "SNH",
+      "name" : "Special Needs Housing Act 261/88",
+      "lawType" : "UNCONSOLIDATED",
+      "chapter" : "1988"
+    }, {
+      "lawId" : "SOS",
+      "name" : "Social Services",
+      "lawType" : "CONSOLIDATED",
+      "chapter" : "55"
+    }, {
+      "lawId" : "STF",
+      "name" : "State Finance",
+      "lawType" : "CONSOLIDATED",
+      "chapter" : "56"
+    }, {
+      "lawId" : "STL",
+      "name" : "State",
+      "lawType" : "CONSOLIDATED",
+      "chapter" : "57"
+    }, {
+      "lawId" : "STT",
+      "name" : "State Technology",
+      "lawType" : "CONSOLIDATED",
+      "chapter" : "57-A"
+    }, {
+      "lawId" : "SWC",
+      "name" : "Soil & Water Conservation Districts",
+      "lawType" : "CONSOLIDATED",
+      "chapter" : "9-B"
+    }, {
+      "lawId" : "TAX",
+      "name" : "Tax",
+      "lawType" : "CONSOLIDATED",
+      "chapter" : "60"
+    }, {
+      "lawId" : "TCP",
+      "name" : "Transportation Corporations",
+      "lawType" : "CONSOLIDATED",
+      "chapter" : "63"
+    }, {
+      "lawId" : "TRA",
+      "name" : "Transportation",
+      "lawType" : "CONSOLIDATED",
+      "chapter" : "61-A"
+    }, {
+      "lawId" : "TRY",
+      "name" : "City of Troy Issuance of Serial Bonds",
+      "lawType" : "UNCONSOLIDATED",
+      "chapter" : ""
+    }, {
+      "lawId" : "TSF",
+      "name" : "Tobacco Settlement Financing Corporation Act",
+      "lawType" : "UNCONSOLIDATED",
+      "chapter" : "CONTENTS"
+    }, {
+      "lawId" : "TWN",
+      "name" : "Town",
+      "lawType" : "CONSOLIDATED",
+      "chapter" : "62"
+    }, {
+      "lawId" : "UCC",
+      "name" : "Uniform Commercial Code",
+      "lawType" : "CONSOLIDATED",
+      "chapter" : "38"
+    }, {
+      "lawId" : "UCT",
+      "name" : "Uniform City Court Act",
+      "lawType" : "COURT_ACTS",
+      "chapter" : "497"
+    }, {
+      "lawId" : "UDA",
+      "name" : "Urban Development Corporation Act 174/68",
+      "lawType" : "UNCONSOLIDATED",
+      "chapter" : "INTRO"
+    }, {
+      "lawId" : "UDC",
+      "name" : "Uniform District Court Act",
+      "lawType" : "COURT_ACTS",
+      "chapter" : "565"
+    }, {
+      "lawId" : "UDG",
+      "name" : "Urban development guarantee fund of New York 175/68",
+      "lawType" : "UNCONSOLIDATED",
+      "chapter" : ""
+    }, {
+      "lawId" : "UDR",
+      "name" : "Urban development research corporation act 173/68",
+      "lawType" : "UNCONSOLIDATED",
+      "chapter" : "173"
+    }, {
+      "lawId" : "UJC",
+      "name" : "Uniform Justice Court Act",
+      "lawType" : "COURT_ACTS",
+      "chapter" : "898"
+    }, {
+      "lawId" : "VAT",
+      "name" : "Vehicle & Traffic",
+      "lawType" : "CONSOLIDATED",
+      "chapter" : "71"
+    }, {
+      "lawId" : "VAW",
+      "name" : "Volunteer Ambulance Workers' Benefit",
+      "lawType" : "CONSOLIDATED",
+      "chapter" : "64-B"
+    }, {
+      "lawId" : "VET",
+      "name" : "Veterans' Services",
+      "lawType" : "CONSOLIDATED",
+      "chapter" : "13"
+    }, {
+      "lawId" : "VIL",
+      "name" : "Village",
+      "lawType" : "CONSOLIDATED",
+      "chapter" : "64"
+    }, {
+      "lawId" : "VOL",
+      "name" : "Volunteer Firefighters' Benefit",
+      "lawType" : "CONSOLIDATED",
+      "chapter" : "64-A"
+    }, {
+      "lawId" : "WKC",
+      "name" : "Workers' Compensation",
+      "lawType" : "CONSOLIDATED",
+      "chapter" : "67"
+    }, {
+      "lawId" : "YFA",
+      "name" : "Yonkers financial emergency act 103/84",
+      "lawType" : "UNCONSOLIDATED",
+      "chapter" : "1984"
+    }, {
+      "lawId" : "YTS",
+      "name" : "Yonkers income tax surcharge",
+      "lawType" : "UNCONSOLIDATED",
+      "chapter" : ""
+    } ],
+    "size" : 137
+  }
+}

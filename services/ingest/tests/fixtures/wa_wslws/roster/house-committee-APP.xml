@@ -1,0 +1,393 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfMember xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://WSLWebServices.leg.wa.gov/">
+  <Member>
+    <Id>9207</Id>
+    <Name>Timm Ormsby</Name>
+    <LongName>Representative Ormsby</LongName>
+    <Agency>House</Agency>
+    <Acronym>ORMS</Acronym>
+    <Party>Democrat</Party>
+    <District>3</District>
+    <Phone>(360) 786-7946</Phone>
+    <Email>timm.ormsby@leg.wa.gov</Email>
+    <FirstName>Timm</FirstName>
+    <LastName>Ormsby</LastName>
+  </Member>
+  <Member>
+    <Id>18264</Id>
+    <Name>Mia Gregerson</Name>
+    <LongName>Representative Gregerson</LongName>
+    <Agency>House</Agency>
+    <Acronym>GREG</Acronym>
+    <Party>Democrat</Party>
+    <District>33</District>
+    <Phone>(360) 786-7868</Phone>
+    <Email>mia.gregerson@leg.wa.gov</Email>
+    <FirstName>Mia</FirstName>
+    <LastName>Gregerson</LastName>
+  </Member>
+  <Member>
+    <Id>26178</Id>
+    <Name>Nicole Macri</Name>
+    <LongName>Representative Macri</LongName>
+    <Agency>House</Agency>
+    <Acronym>MACR</Acronym>
+    <Party>Democrat</Party>
+    <District>43</District>
+    <Phone>(360) 786-7826</Phone>
+    <Email>nicole.macri@leg.wa.gov</Email>
+    <FirstName>Nicole</FirstName>
+    <LastName>Macri</LastName>
+  </Member>
+  <Member>
+    <Id>34029</Id>
+    <Name>Travis Couture</Name>
+    <LongName>Representative Couture</LongName>
+    <Agency>House</Agency>
+    <Acronym>COUT</Acronym>
+    <Party>Republican</Party>
+    <District>35</District>
+    <Phone>(360) 786-7902</Phone>
+    <Email>Travis.Couture@leg.wa.gov</Email>
+    <FirstName>Travis</FirstName>
+    <LastName>Couture</LastName>
+  </Member>
+  <Member>
+    <Id>34027</Id>
+    <Name>April Connors</Name>
+    <LongName>Representative Connors</LongName>
+    <Agency>House</Agency>
+    <Acronym>CONN</Acronym>
+    <Party>Republican</Party>
+    <District>8</District>
+    <Phone>(360) 786-7882</Phone>
+    <Email>April.Connors@leg.wa.gov</Email>
+    <FirstName>April</FirstName>
+    <LastName>Connors</LastName>
+  </Member>
+  <Member>
+    <Id>35416</Id>
+    <Name>Joshua Penner</Name>
+    <LongName>Representative Penner</LongName>
+    <Agency>House</Agency>
+    <Acronym>PENN</Acronym>
+    <Party>Republican</Party>
+    <District>31</District>
+    <Phone>(360) 786-7866</Phone>
+    <Email>Joshua.Penner@leg.wa.gov</Email>
+    <FirstName>Joshua</FirstName>
+    <LastName>Penner</LastName>
+  </Member>
+  <Member>
+    <Id>13209</Id>
+    <Name>Joe Schmick</Name>
+    <LongName>Representative Schmick</LongName>
+    <Agency>House</Agency>
+    <Acronym>SHMK</Acronym>
+    <Party>Republican</Party>
+    <District>9</District>
+    <Phone>(360) 786-7844</Phone>
+    <Email>joe.schmick@leg.wa.gov</Email>
+    <FirstName>Joe</FirstName>
+    <LastName>Schmick</LastName>
+  </Member>
+  <Member>
+    <Id>31534</Id>
+    <Name>April Berg</Name>
+    <LongName>Representative Berg</LongName>
+    <Agency>House</Agency>
+    <Acronym>BER</Acronym>
+    <Party>Democrat</Party>
+    <District>44</District>
+    <Phone>(360) 786-7892</Phone>
+    <Email>April.Berg@leg.wa.gov</Email>
+    <FirstName>April</FirstName>
+    <LastName>Berg</LastName>
+  </Member>
+  <Member>
+    <Id>17227</Id>
+    <Name>Steve Bergquist</Name>
+    <LongName>Representative Bergquist</LongName>
+    <Agency>House</Agency>
+    <Acronym>BERG</Acronym>
+    <Party>Democrat</Party>
+    <District>11</District>
+    <Phone>(360) 786-7862</Phone>
+    <Email>steve.bergquist@leg.wa.gov</Email>
+    <FirstName>Steve</FirstName>
+    <LastName>Bergquist</LastName>
+  </Member>
+  <Member>
+    <Id>35408</Id>
+    <Name>Brian Burnett</Name>
+    <LongName>Representative Burnett</LongName>
+    <Agency>House</Agency>
+    <Acronym>BURN</Acronym>
+    <Party>Republican</Party>
+    <District>12</District>
+    <Phone>(360) 786-7954</Phone>
+    <Email>Brian.Burnett@leg.wa.gov</Email>
+    <FirstName>Brian</FirstName>
+    <LastName>Burnett</LastName>
+  </Member>
+  <Member>
+    <Id>29092</Id>
+    <Name>Lisa Callan</Name>
+    <LongName>Representative Callan</LongName>
+    <Agency>House</Agency>
+    <Acronym>CALL</Acronym>
+    <Party>Democrat</Party>
+    <District>5</District>
+    <Phone>(360) 786-7876</Phone>
+    <Email>Lisa.Callan@leg.wa.gov</Email>
+    <FirstName>Lisa</FirstName>
+    <LastName>Callan</LastName>
+  </Member>
+  <Member>
+    <Id>29097</Id>
+    <Name>Chris Corry</Name>
+    <LongName>Representative Corry</LongName>
+    <Agency>House</Agency>
+    <Acronym>CORR</Acronym>
+    <Party>Republican</Party>
+    <District>15</District>
+    <Phone>(360) 786-7810</Phone>
+    <Email>chris.corry@leg.wa.gov</Email>
+    <FirstName>Chris</FirstName>
+    <LastName>Corry</LastName>
+  </Member>
+  <Member>
+    <Id>34028</Id>
+    <Name>Julio Cortes</Name>
+    <LongName>Representative Cortes</LongName>
+    <Agency>House</Agency>
+    <Acronym>CORT</Acronym>
+    <Party>Democrat</Party>
+    <District>38</District>
+    <Phone>(360) 786-7840</Phone>
+    <Email>Julio.Cortes@leg.wa.gov</Email>
+    <FirstName>Julio</FirstName>
+    <LastName>Cortes</LastName>
+  </Member>
+  <Member>
+    <Id>26175</Id>
+    <Name>Beth Doglio</Name>
+    <LongName>Representative Doglio</LongName>
+    <Agency>House</Agency>
+    <Acronym>DOGL</Acronym>
+    <Party>Democrat</Party>
+    <District>22</District>
+    <Phone>(360) 786-7940</Phone>
+    <Email>beth.doglio@leg.wa.gov</Email>
+    <FirstName>Beth</FirstName>
+    <LastName>Doglio</LastName>
+  </Member>
+  <Member>
+    <Id>21490</Id>
+    <Name>Mary Dye</Name>
+    <LongName>Representative Dye</LongName>
+    <Agency>House</Agency>
+    <Acronym>DYEM</Acronym>
+    <Party>Republican</Party>
+    <District>9</District>
+    <Phone>(360) 786-7942</Phone>
+    <Email>mary.dye@leg.wa.gov</Email>
+    <FirstName>Mary</FirstName>
+    <LastName>Dye</LastName>
+  </Member>
+  <Member>
+    <Id>13198</Id>
+    <Name>Joe Fitzgibbon</Name>
+    <LongName>Representative Fitzgibbon</LongName>
+    <Agency>House</Agency>
+    <Acronym>FITZ</Acronym>
+    <Party>Democrat</Party>
+    <District>34</District>
+    <Phone>(360) 786-7952</Phone>
+    <Email>joe.fitzgibbon@leg.wa.gov</Email>
+    <FirstName>Joe</FirstName>
+    <LastName>Fitzgibbon</LastName>
+  </Member>
+  <Member>
+    <Id>35411</Id>
+    <Name>Michael Keaton</Name>
+    <LongName>Representative Keaton</LongName>
+    <Agency>House</Agency>
+    <Acronym>KEAT</Acronym>
+    <Party>Republican</Party>
+    <District>25</District>
+    <Phone>(360) 786-7948</Phone>
+    <Email>Michael.Keaton@leg.wa.gov</Email>
+    <FirstName>Michael</FirstName>
+    <LastName>Keaton</LastName>
+  </Member>
+  <Member>
+    <Id>29102</Id>
+    <Name>Mari Leavitt</Name>
+    <LongName>Representative Leavitt</LongName>
+    <Agency>House</Agency>
+    <Acronym>LEAV</Acronym>
+    <Party>Democrat</Party>
+    <District>28</District>
+    <Phone>(360) 786-7890</Phone>
+    <Email>mari.leavitt@leg.wa.gov</Email>
+    <FirstName>Mari</FirstName>
+    <LastName>Leavitt</LastName>
+  </Member>
+  <Member>
+    <Id>29106</Id>
+    <Name>Debra Lekanoff</Name>
+    <LongName>Representative Lekanoff</LongName>
+    <Agency>House</Agency>
+    <Acronym>LEKA</Acronym>
+    <Party>Democrat</Party>
+    <District>40</District>
+    <Phone>(360) 786-7800</Phone>
+    <Email>debra.lekanoff@leg.wa.gov</Email>
+    <FirstName>Debra</FirstName>
+    <LastName>Lekanoff</LastName>
+  </Member>
+  <Member>
+    <Id>35412</Id>
+    <Name>Deb Manjarrez</Name>
+    <LongName>Representative Manjarrez</LongName>
+    <Agency>House</Agency>
+    <Acronym>MANJ</Acronym>
+    <Party>Republican</Party>
+    <District>14</District>
+    <Phone>(360) 786-7856</Phone>
+    <Email>Deb.Manjarrez@leg.wa.gov</Email>
+    <FirstName>Deb</FirstName>
+    <LastName>Manjarrez</LastName>
+  </Member>
+  <Member>
+    <Id>35413</Id>
+    <Name>Matt Marshall</Name>
+    <LongName>Representative Marshall</LongName>
+    <Agency>House</Agency>
+    <Acronym>MARS</Acronym>
+    <Party>Republican</Party>
+    <District>2</District>
+    <Phone>(360) 786-7912</Phone>
+    <Email>Matt.Marshall@leg.wa.gov</Email>
+    <FirstName>Matt</FirstName>
+    <LastName>Marshall</LastName>
+  </Member>
+  <Member>
+    <Id>20755</Id>
+    <Name>Strom Peterson</Name>
+    <LongName>Representative Peterson</LongName>
+    <Agency>House</Agency>
+    <Acronym>PETE</Acronym>
+    <Party>Democrat</Party>
+    <District>21</District>
+    <Phone>(360) 786-7950</Phone>
+    <Email>strom.peterson@leg.wa.gov</Email>
+    <FirstName>Strom</FirstName>
+    <LastName>Peterson</LastName>
+  </Member>
+  <Member>
+    <Id>16596</Id>
+    <Name>Gerry Pollet</Name>
+    <LongName>Representative Pollet</LongName>
+    <Agency>House</Agency>
+    <Acronym>POLL</Acronym>
+    <Party>Democrat</Party>
+    <District>46</District>
+    <Phone>(360) 786-7886</Phone>
+    <Email>gerry.pollet@leg.wa.gov</Email>
+    <FirstName>Gerry</FirstName>
+    <LastName>Pollet</LastName>
+  </Member>
+  <Member>
+    <Id>15736</Id>
+    <Name>Cindy Ryu</Name>
+    <LongName>Representative Ryu</LongName>
+    <Agency>House</Agency>
+    <Acronym>RYUC</Acronym>
+    <Party>Democrat</Party>
+    <District>32</District>
+    <Phone>(360) 786-7880</Phone>
+    <Email>cindy.ryu@leg.wa.gov</Email>
+    <FirstName>Cindy</FirstName>
+    <LastName>Ryu</LastName>
+  </Member>
+  <Member>
+    <Id>10039</Id>
+    <Name>Larry Springer</Name>
+    <LongName>Representative Springer</LongName>
+    <Agency>House</Agency>
+    <Acronym>SPRI</Acronym>
+    <Party>Democrat</Party>
+    <District>45</District>
+    <Phone>(360) 786-7822</Phone>
+    <Email>larry.springer@leg.wa.gov</Email>
+    <FirstName>Larry</FirstName>
+    <LastName>Springer</LastName>
+  </Member>
+  <Member>
+    <Id>17279</Id>
+    <Name>Monica Jurado Stonier</Name>
+    <LongName>Representative Stonier</LongName>
+    <Agency>House</Agency>
+    <Acronym>STON</Acronym>
+    <Party>Democrat</Party>
+    <District>49</District>
+    <Phone>(360) 786-7872</Phone>
+    <Email>monica.stonier@leg.wa.gov</Email>
+    <FirstName>Monica Jurado</FirstName>
+    <LastName>Stonier</LastName>
+  </Member>
+  <Member>
+    <Id>34036</Id>
+    <Name>Chipalo Street</Name>
+    <LongName>Representative Street</LongName>
+    <Agency>House</Agency>
+    <Acronym>STRE</Acronym>
+    <Party>Democrat</Party>
+    <District>37</District>
+    <Phone>(360) 786-7838</Phone>
+    <Email>Chipalo.Street@leg.wa.gov</Email>
+    <FirstName>Chipalo</FirstName>
+    <LastName>Street</LastName>
+  </Member>
+  <Member>
+    <Id>29107</Id>
+    <Name>My-Linh Thai</Name>
+    <LongName>Representative Thai</LongName>
+    <Agency>House</Agency>
+    <Acronym>THAI</Acronym>
+    <Party>Democrat</Party>
+    <District>41</District>
+    <Phone>(360) 786-7926</Phone>
+    <Email>my-linh.thai@leg.wa.gov</Email>
+    <FirstName>My-Linh</FirstName>
+    <LastName>Thai</LastName>
+  </Member>
+  <Member>
+    <Id>15816</Id>
+    <Name>Steve Tharinger</Name>
+    <LongName>Representative Tharinger</LongName>
+    <Agency>House</Agency>
+    <Acronym>THAR</Acronym>
+    <Party>Democrat</Party>
+    <District>24</District>
+    <Phone>(360) 786-7904</Phone>
+    <Email>steve.tharinger@leg.wa.gov</Email>
+    <FirstName>Steve</FirstName>
+    <LastName>Tharinger</LastName>
+  </Member>
+  <Member>
+    <Id>20760</Id>
+    <Name>Michelle Valdez</Name>
+    <LongName>Representative Valdez</LongName>
+    <Agency>House</Agency>
+    <Acronym>VALM</Acronym>
+    <Party>Republican</Party>
+    <District>26</District>
+    <Phone>(360) 786-7802</Phone>
+    <Email>Michelle.Valdez@leg.wa.gov</Email>
+    <FirstName>Michelle</FirstName>
+    <LastName>Valdez</LastName>
+  </Member>
+</ArrayOfMember>

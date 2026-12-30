@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<?xml-stylesheet type="text/xsl" href="../../dtds_xslts/history.xslt"?>
+ 
+<!DOCTYPE HISTORY SYSTEM "../../dtds_xslts/history.dtd">
+ 
+<HISTORY>
+	<YEAR>2025</YEAR>
+	<SESSION>Regular Session</SESSION>
+	<SHORTTITLE>Bonds; authorize issuance to assist City of Natchez with Concord Avenue drainage improvement project.</SHORTTITLE>
+	<LONGTITLE>AN ACT TO AUTHORIZE THE ISSUANCE OF STATE GENERAL OBLIGATION BONDS TO PROVIDE FUNDS TO ASSIST THE CITY OF NATCHEZ, MISSISSIPPI, IN PAYING COSTS ASSOCIATED WITH THE CITY'S CONCORD AVENUE DRAINAGE IMPROVEMENT PROJECT; AND FOR RELATED PURPOSES.</LONGTITLE>
+	<DATETIMELASTCHG>03/09/25 at 08:47</DATETIMELASTCHG>
+ 
+	<MEASURE>
+		<MSR_HS>H</MSR_HS>
+		<MSR_TYPE>B</MSR_TYPE>
+		<MSR_NUM>   2</MSR_NUM>
+		<FORMAT_MSRID>House Bill    2</FORMAT_MSRID>
+		<SHORT_MSRID>HB 2</SHORT_MSRID>
+		<OWNER>H</OWNER>
+	</MEASURE>
+ 
+	<BACKGROUND>
+		<DISPOSITION>Dead</DISPOSITION>
+		<DEADLINE>Revenue</DEADLINE>
+		<REVENUE>Yes</REVENUE>
+		<VOTETYPE>Three/Fifths</VOTETYPE>
+		<EFFECTIVEDATE>July 1, 2025</EFFECTIVEDATE>
+	</BACKGROUND>
+	<COMMITTEES>
+		<HOUSE>
+			<H_NAME>Ways and Means</H_NAME>
+			<H_INCMTE>T</H_INCMTE>
+			<H_LINK>../../House_cmtes/WM.xml</H_LINK>
+		</HOUSE>
+	</COMMITTEES>
+	<AUTHORS>
+		<PRINCIPAL>
+			<P_NAME>Johnson</P_NAME>
+			<P_LINK>../../House_authors/Johnson.xml</P_LINK>
+		</PRINCIPAL>
+	</AUTHORS>
+	<ACTION>
+		<ACT_NUMBER> 1</ACT_NUMBER>
+		<ACT_DESC>01/10 (H) Referred To Ways and Means</ACT_DESC>
+	</ACTION>
+	<ACTION>
+		<ACT_NUMBER> 2</ACT_NUMBER>
+		<ACT_DESC>02/26 (H) Died In Committee</ACT_DESC>
+	</ACTION>
+	<DOCUMENTS>
+		<CURRENT>
+			<CURRENT_PDF>../../../../documents/2025/pdf/HB/0001-0099/HB0002IN.pdf</CURRENT_PDF>
+			<CURRENT_OTHER>../../../../documents/2025/html/HB/0001-0099/HB0002IN.htm</CURRENT_OTHER>
+		</CURRENT>
+		<INTRO>
+			<INTRO_PDF>../../../../documents/2025/pdf/HB/0001-0099/HB0002IN.pdf</INTRO_PDF>
+			<INTRO_OTHER>../../../../documents/2025/html/HB/0001-0099/HB0002IN.htm</INTRO_OTHER>
+		</INTRO>
+		<FISCALNOTE>
+			<FISCALNOTEFLAG>N</FISCALNOTEFLAG>
+			<FISCALNOTEPATH>../../../../documents/2025/pdf/fiscalnotes/HB0002.pdf</FISCALNOTEPATH>
+		</FISCALNOTE>
+	</DOCUMENTS>
+</HISTORY>

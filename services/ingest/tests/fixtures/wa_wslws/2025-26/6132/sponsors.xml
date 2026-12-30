@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfSponsor xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://WSLWebServices.leg.wa.gov/">
+  <Sponsor>
+    <Id>12084</Id>
+    <Name>Warnick</Name>
+    <LongName>Senator Warnick</LongName>
+    <Agency>Senate</Agency>
+    <Acronym>WARN</Acronym>
+    <Type>Primary</Type>
+    <Order>0</Order>
+    <Phone>(360) 786-7624</Phone>
+    <Email>judith.warnick@leg.wa.gov</Email>
+    <FirstName>Judy</FirstName>
+    <LastName>Warnick</LastName>
+  </Sponsor>
+  <Sponsor>
+    <Id>27975</Id>
+    <Name>Valdez</Name>
+    <LongName>Senator Valdez</LongName>
+    <Agency>Senate</Agency>
+    <Acronym>VALD</Acronym>
+    <Type>Secondary</Type>
+    <Order>1</Order>
+    <Phone>(360) 786-7690</Phone>
+    <Email>javier.valdez@leg.wa.gov</Email>
+    <FirstName>Javier</FirstName>
+    <LastName>Valdez</LastName>
+  </Sponsor>
+</ArrayOfSponsor>

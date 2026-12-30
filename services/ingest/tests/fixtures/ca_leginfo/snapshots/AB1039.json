@@ -1,0 +1,2383 @@
+{
+ "actions": [
+  {
+   "acted_on": "2025-02-20",
+   "actor": "chamber",
+   "chamber_id": "ca-lower",
+   "classification": [
+    "reading-1"
+   ],
+   "committee_source_key": null,
+   "description": "Read first time. To print."
+  },
+  {
+   "acted_on": "2025-02-21",
+   "actor": "chamber",
+   "chamber_id": "ca-lower",
+   "classification": [],
+   "committee_source_key": null,
+   "description": "From printer. May be heard in committee March 23."
+  },
+  {
+   "acted_on": "2025-03-10",
+   "actor": "chamber",
+   "chamber_id": "ca-lower",
+   "classification": [
+    "referral-committee"
+   ],
+   "committee_ref": "Governmental Organization",
+   "committee_source_key": null,
+   "description": "Referred to Com. on G.O."
+  },
+  {
+   "acted_on": "2025-04-24",
+   "actor": "chamber",
+   "chamber_id": "ca-lower",
+   "classification": [],
+   "committee_source_key": null,
+   "description": "Coauthors revised."
+  },
+  {
+   "acted_on": "2025-04-24",
+   "actor": "chamber",
+   "chamber_id": "ca-lower",
+   "classification": [
+    "committee-passage-favorable"
+   ],
+   "committee_source_key": null,
+   "description": "From committee: Do pass and re-refer to Com. on APPR. (Ayes 22. Noes 0.) (April 23). Re-referred to Com. on APPR."
+  },
+  {
+   "acted_on": "2025-05-07",
+   "actor": "chamber",
+   "chamber_id": "ca-lower",
+   "classification": [],
+   "committee_source_key": null,
+   "description": "In committee: Set, first hearing. Referred to APPR. suspense file."
+  },
+  {
+   "acted_on": "2025-05-23",
+   "actor": "chamber",
+   "chamber_id": "ca-lower",
+   "classification": [
+    "committee-passage-favorable"
+   ],
+   "committee_source_key": null,
+   "description": "From committee: Do pass. (Ayes 14. Noes 0.) (May 23)."
+  },
+  {
+   "acted_on": "2025-05-27",
+   "actor": "chamber",
+   "chamber_id": "ca-lower",
+   "classification": [
+    "reading-2"
+   ],
+   "committee_source_key": null,
+   "description": "Read second time. Ordered to third reading."
+  },
+  {
+   "acted_on": "2025-06-02",
+   "actor": "chamber",
+   "chamber_id": "ca-lower",
+   "classification": [
+    "passage"
+   ],
+   "committee_source_key": null,
+   "description": "Read third time. Passed. Ordered to the Senate. (Ayes 79. Noes 0. Page 1873.)"
+  },
+  {
+   "acted_on": "2025-06-03",
+   "actor": "chamber",
+   "chamber_id": "ca-upper",
+   "classification": [
+    "reading-1"
+   ],
+   "committee_source_key": null,
+   "description": "In Senate. Read first time. To Com. on RLS. for assignment."
+  },
+  {
+   "acted_on": "2025-06-11",
+   "actor": "chamber",
+   "chamber_id": "ca-upper",
+   "classification": [
+    "referral-committee"
+   ],
+   "committee_ref": "Governmental Organization",
+   "committee_source_key": null,
+   "description": "Referred to Com. on G.O."
+  },
+  {
+   "acted_on": "2025-06-18",
+   "actor": "chamber",
+   "chamber_id": "ca-upper",
+   "classification": [
+    "reading-2"
+   ],
+   "committee_source_key": null,
+   "description": "From committee chair, with author's amendments: Amend, and re-refer to committee. Read second time, amended, and re-referred to Com. on G.O."
+  },
+  {
+   "acted_on": "2025-07-08",
+   "actor": "chamber",
+   "chamber_id": "ca-upper",
+   "classification": [
+    "committee-passage-favorable"
+   ],
+   "committee_source_key": null,
+   "description": "From committee: Do pass and re-refer to Com. on APPR. with recommendation: To Consent Calendar. (Ayes 15. Noes 0.) (July 8). Re-referred to Com. on APPR."
+  },
+  {
+   "acted_on": "2025-08-07",
+   "actor": "chamber",
+   "chamber_id": "ca-upper",
+   "classification": [],
+   "committee_source_key": null,
+   "description": "In committee: Set, first hearing. Hearing canceled at the request of author."
+  },
+  {
+   "acted_on": "2026-08-03",
+   "actor": "chamber",
+   "chamber_id": "ca-upper",
+   "classification": [],
+   "committee_source_key": null,
+   "description": "In committee: Referred to APPR. suspense file."
+  },
+  {
+   "acted_on": "2026-08-13",
+   "actor": "chamber",
+   "chamber_id": "ca-upper",
+   "classification": [],
+   "committee_source_key": null,
+   "description": "From committee: Amend, and do pass as amended. (Ayes 7. Noes 0.) (August 13)."
+  },
+  {
+   "acted_on": "2026-08-13",
+   "actor": "chamber",
+   "chamber_id": "ca-upper",
+   "classification": [
+    "reading-2"
+   ],
+   "committee_source_key": null,
+   "description": "Read second time and amended. Ordered returned to second reading."
+  },
+  {
+   "acted_on": "2026-08-17",
+   "actor": "chamber",
+   "chamber_id": "ca-upper",
+   "classification": [
+    "reading-2"
+   ],
+   "committee_source_key": null,
+   "description": "Read second time. Ordered to third reading."
+  },
+  {
+   "acted_on": "2026-08-21",
+   "actor": "chamber",
+   "chamber_id": "ca-upper",
+   "classification": [],
+   "committee_source_key": null,
+   "description": "Read third time and amended. Ordered to second reading."
+  },
+  {
+   "acted_on": "2026-08-24",
+   "actor": "chamber",
+   "chamber_id": "ca-upper",
+   "classification": [
+    "reading-2"
+   ],
+   "committee_source_key": null,
+   "description": "Read second time. Ordered to third reading."
+  },
+  {
+   "acted_on": "2026-08-28",
+   "actor": "chamber",
+   "chamber_id": "ca-upper",
+   "classification": [
+    "passage"
+   ],
+   "committee_source_key": null,
+   "description": "Read third time. Passed. Ordered to the Assembly. (Ayes 40. Noes 0. Page 6074.)."
+  },
+  {
+   "acted_on": "2026-08-28",
+   "actor": "chamber",
+   "chamber_id": "ca-lower",
+   "classification": [],
+   "committee_source_key": null,
+   "description": "In Assembly. Concurrence in Senate amendments pending."
+  },
+  {
+   "acted_on": "2026-08-30",
+   "actor": "chamber",
+   "chamber_id": "ca-lower",
+   "classification": [
+    "concurrence"
+   ],
+   "committee_source_key": null,
+   "description": "Senate amendments concurred in. To Engrossing and Enrolling. (Ayes 75. Noes 3. Page 6864.)."
+  },
+  {
+   "acted_on": "2026-09-09",
+   "actor": "executive",
+   "chamber_id": null,
+   "classification": [
+    "executive-receipt"
+   ],
+   "committee_source_key": null,
+   "description": "Enrolled and presented to the Governor at 1 p.m."
+  },
+  {
+   "acted_on": "2026-09-27",
+   "actor": "chamber",
+   "chamber_id": "ca-lower",
+   "classification": [
+    "executive-veto"
+   ],
+   "committee_source_key": null,
+   "description": "Vetoed by Governor."
+  }
+ ],
+ "base_number": 1039,
+ "bill_type": "AB",
+ "classification": [
+  "bill"
+ ],
+ "committees": [],
+ "description": null,
+ "effective_on": null,
+ "hearings": [
+  {
+   "agenda_url": null,
+   "chamber_id": "ca-upper",
+   "committee_name": "Governmental Organization",
+   "committee_source_key": null,
+   "items": [],
+   "kind": "committee",
+   "location": null,
+   "source_key": "ca-leginfo:CS48/2025-07-08",
+   "starts_at": "2025-07-08T09:00:00-07:00",
+   "status": "scheduled"
+  },
+  {
+   "agenda_url": null,
+   "chamber_id": "ca-upper",
+   "committee_name": "Appropriations",
+   "committee_source_key": null,
+   "items": [],
+   "kind": "committee",
+   "location": null,
+   "source_key": "ca-leginfo:CS61/2026-08-03",
+   "starts_at": "2026-08-03T10:00:00-07:00",
+   "status": "scheduled"
+  },
+  {
+   "agenda_url": null,
+   "chamber_id": "ca-lower",
+   "committee_name": "Governmental Organization",
+   "committee_source_key": null,
+   "items": [],
+   "kind": "committee",
+   "location": null,
+   "source_key": "ca-leginfo:CX07/2025-04-23",
+   "starts_at": "2025-04-23T13:30:00-07:00",
+   "status": "scheduled"
+  },
+  {
+   "agenda_url": null,
+   "chamber_id": "ca-lower",
+   "committee_name": "Appropriations",
+   "committee_source_key": null,
+   "items": [],
+   "kind": "committee",
+   "location": null,
+   "source_key": "ca-leginfo:CX25/2025-05-07",
+   "starts_at": "2025-05-07T09:00:00-07:00",
+   "status": "scheduled"
+  }
+ ],
+ "identifier": "AB 1039",
+ "introduced_on": "2025-02-20",
+ "jurisdiction_id": "ocd-jurisdiction/country:us/state:ca/government",
+ "origin_chamber_id": "ca-lower",
+ "other_source_keys": [],
+ "session_ended": false,
+ "session_identifier": "20252026",
+ "session_law_cite": null,
+ "short_title": null,
+ "simple_resolution": false,
+ "source": "ca-leginfo",
+ "source_key": "202520260AB1039",
+ "sponsors": [
+  {
+   "added_on": null,
+   "chamber_id": "ca-lower",
+   "kind": "primary",
+   "name_raw": "Hart",
+   "ocd_person_id": null,
+   "ordinal": 1,
+   "person_id": null,
+   "removed_on": null,
+   "source_member_id": null
+  },
+  {
+   "added_on": null,
+   "chamber_id": "ca-lower",
+   "kind": "cosponsor",
+   "name_raw": "Soria",
+   "ocd_person_id": null,
+   "ordinal": 2,
+   "person_id": null,
+   "removed_on": null,
+   "source_member_id": null
+  }
+ ],
+ "subjects": [],
+ "title": "State-funded assistance grants and contracts: advance payments.",
+ "unicameral": false,
+ "versions": [
+  {
+   "media_type": "application/pdf",
+   "note": null,
+   "source_version_key": "20250AB103999INT",
+   "url": "https://leginfo.legislature.ca.gov/faces/billPdf.xhtml?bill_id=202520260AB1039&version=20250AB103999INT",
+   "version_date": "2025-02-20",
+   "version_label": "Introduced"
+  },
+  {
+   "media_type": "application/pdf",
+   "note": null,
+   "source_version_key": "20250AB103998AMD",
+   "url": "https://leginfo.legislature.ca.gov/faces/billPdf.xhtml?bill_id=202520260AB1039&version=20250AB103998AMD",
+   "version_date": "2025-06-18",
+   "version_label": "Amended Senate"
+  },
+  {
+   "media_type": "application/pdf",
+   "note": null,
+   "source_version_key": "20250AB103997AMD",
+   "url": "https://leginfo.legislature.ca.gov/faces/billPdf.xhtml?bill_id=202520260AB1039&version=20250AB103997AMD",
+   "version_date": "2026-08-13",
+   "version_label": "Amended Senate"
+  },
+  {
+   "media_type": "application/pdf",
+   "note": null,
+   "source_version_key": "20250AB103996AMD",
+   "url": "https://leginfo.legislature.ca.gov/faces/billPdf.xhtml?bill_id=202520260AB1039&version=20250AB103996AMD",
+   "version_date": "2026-08-21",
+   "version_label": "Amended Senate"
+  },
+  {
+   "media_type": "application/pdf",
+   "note": null,
+   "source_version_key": "20250AB103995ENR",
+   "url": "https://leginfo.legislature.ca.gov/faces/billPdf.xhtml?bill_id=202520260AB1039&version=20250AB103995ENR",
+   "version_date": "2026-09-03",
+   "version_label": "Enrolled"
+  }
+ ],
+ "votes": [
+  {
+   "casts": [
+    {
+     "name_raw": "Hadwick",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Rogers",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Gallagher",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Aguiar-Curry",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Patterson",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Krell",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Hoover",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Tangipa",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Flora",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Nguyen",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Wilson",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Connolly",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Ransom",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Wicks",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "\u00c1vila Far\u00edas",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Bauer-Kahan",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Haney",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Bonta",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Stefani",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Ortega",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Papan",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Alanis",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Berman",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Lee",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Kalra",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Ahrens",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Soria",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Pellerin",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Rivas",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Addis",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Arambula",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Ellis",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Macedo",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Lackey",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Bains",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Jeff Gonzalez",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Hart",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Bennett",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Carrillo",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Schiavo",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Harabedian",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Irwin",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Celeste Rodriguez",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Schultz",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Ramos",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Gabriel",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Wallis",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Blanca Rubio",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Fong",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Garcia",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Zbur",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Caloza",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Michelle Rodriguez",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Mark Gonz\u00e1lez",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Bryan",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Calderon",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Elhawary",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Castillo",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Chen",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Jackson",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "McKinnor",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Solache",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Pacheco",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Gipson",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Muratsuchi",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Quirk-Silva",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Valencia",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Lowenthal",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Ta",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Sanchez",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Dixon",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Petrie-Norris",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Davies",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "DeMaio",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Patel",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Boerner",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Ward",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Sharp-Collins",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Alvarez",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    }
+   ],
+   "chamber_id": "ca-lower",
+   "committee_source_key": null,
+   "direction": null,
+   "motion": "AB 1039 Hart Assembly Third Reading",
+   "motion_kind": "passage",
+   "record_kind": "roll_call",
+   "reported_counts": {
+    "aye": 79,
+    "nay": 0
+   },
+   "result": "pass",
+   "source_key": "ca-leginfo:202520260AB1039:AFLOOR|2025-06-02 16:31:33|1115|184958",
+   "threshold": "majority_elected",
+   "voted_at": "2025-06-02T16:31:33-07:00",
+   "voted_on": "2025-06-02"
+  },
+  {
+   "casts": [
+    {
+     "name_raw": "Hadwick",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Rogers",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Aguiar-Curry",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Patterson",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Krell",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Hoover",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Tangipa",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "nay",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Flora",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Nguyen",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Wilson",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Connolly",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Ransom",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Wicks",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "\u00c1vila Far\u00edas",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Bauer-Kahan",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Haney",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Bonta",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Stefani",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Ortega",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Papan",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Alanis",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Berman",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Lee",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Kalra",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Ahrens",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Soria",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Pellerin",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Rivas",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Addis",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Arambula",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Ellis",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Macedo",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "nay",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Lackey",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "not_voting",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Bains",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Jeff Gonzalez",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Hart",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Bennett",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Carrillo",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Schiavo",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Harabedian",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Irwin",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Celeste Rodriguez",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Schultz",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Ramos",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Gabriel",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Wallis",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Blanca Rubio",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Fong",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Garcia",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Zbur",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Caloza",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Michelle Rodriguez",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Mark Gonz\u00e1lez",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Bryan",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Calderon",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Elhawary",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Castillo",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Chen",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Jackson",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "McKinnor",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Solache",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Johnson",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Pacheco",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Gipson",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Muratsuchi",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Quirk-Silva",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Valencia",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Lowenthal",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Ta",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Sanchez",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "nay",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Dixon",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Petrie-Norris",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Davies",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "DeMaio",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Patel",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Boerner",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Ward",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Sharp-Collins",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Alvarez",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    }
+   ],
+   "chamber_id": "ca-lower",
+   "committee_source_key": null,
+   "direction": null,
+   "motion": "AB 1039 Hart Concurrence in Senate Amendments",
+   "motion_kind": "concurrence",
+   "record_kind": "roll_call",
+   "reported_counts": {
+    "aye": 75,
+    "nay": 3,
+    "not_voting": 1
+   },
+   "result": "pass",
+   "source_key": "ca-leginfo:202520260AB1039:AFLOOR|2026-08-30 16:50:07|1031|191011",
+   "threshold": "majority_elected",
+   "voted_at": "2026-08-30T16:50:07-07:00",
+   "voted_on": "2026-08-30"
+  },
+  {
+   "casts": [
+    {
+     "name_raw": "Padilla",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Valladares",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Archuleta",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Ashby",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Blakespear",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Cervantes",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Dahle",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Hurtado",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Jones",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Ochoa Bogh",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Richardson",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Rubio",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Smallwood-Cuevas",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Wahab",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Weber Pierson",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    }
+   ],
+   "chamber_id": "ca-upper",
+   "committee_source_key": null,
+   "direction": null,
+   "motion": "Do pass, but first be re-referred to the Committee on [Appropriations] with the recommendation: To Consent Calendar",
+   "motion_kind": "committee",
+   "record_kind": "roll_call",
+   "reported_counts": {
+    "aye": 15,
+    "nay": 0
+   },
+   "result": "pass",
+   "source_key": "ca-leginfo:202520260AB1039:CS48|2025-07-08 00:00:00|1|147622",
+   "threshold": "majority_committee",
+   "voted_at": null,
+   "voted_on": "2025-07-08"
+  },
+  {
+   "casts": [
+    {
+     "name_raw": "Cervantes",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Seyarto",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Cabaldon",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Dahle",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Grayson",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Richardson",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Wahab",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    }
+   ],
+   "chamber_id": "ca-upper",
+   "committee_source_key": null,
+   "direction": null,
+   "motion": "Placed on suspense file",
+   "motion_kind": "committee",
+   "record_kind": "roll_call",
+   "reported_counts": {
+    "aye": 7,
+    "nay": 0
+   },
+   "result": "pass",
+   "source_key": "ca-leginfo:202520260AB1039:CS61|2026-08-03 00:00:00|1|147718",
+   "threshold": "majority_committee",
+   "voted_at": null,
+   "voted_on": "2026-08-03"
+  },
+  {
+   "casts": [
+    {
+     "name_raw": "Cervantes",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Seyarto",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Cabaldon",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Dahle",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Grayson",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Richardson",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Wahab",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    }
+   ],
+   "chamber_id": "ca-upper",
+   "committee_source_key": null,
+   "direction": null,
+   "motion": "Do pass as amended",
+   "motion_kind": "committee",
+   "record_kind": "roll_call",
+   "reported_counts": {
+    "aye": 7,
+    "nay": 0
+   },
+   "result": "pass",
+   "source_key": "ca-leginfo:202520260AB1039:CS61|2026-08-13 00:00:00|1|147619",
+   "threshold": "majority_committee",
+   "voted_at": null,
+   "voted_on": "2026-08-13"
+  },
+  {
+   "casts": [
+    {
+     "name_raw": "Blanca Rubio",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Davies",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Alvarez",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Berman",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Bryan",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Carrillo",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Dixon",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Fong",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Gabriel",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Gipson",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Macedo",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "McKinnor",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Nguyen",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Pacheco",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Ramos",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Michelle Rodriguez",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Sanchez",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Solache",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Soria",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Ta",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Valencia",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Wallis",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    }
+   ],
+   "chamber_id": "ca-lower",
+   "committee_source_key": null,
+   "direction": null,
+   "motion": "Do pass and be re-referred to the Committee on [Appropriations]",
+   "motion_kind": "committee",
+   "record_kind": "roll_call",
+   "reported_counts": {
+    "aye": 22,
+    "nay": 0
+   },
+   "result": "pass",
+   "source_key": "ca-leginfo:202520260AB1039:CX07|2025-04-23 00:00:00|1|147510",
+   "threshold": "majority_committee",
+   "voted_at": null,
+   "voted_on": "2025-04-23"
+  },
+  {
+   "casts": [
+    {
+     "name_raw": "Wicks",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Sanchez",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "not_voting",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Arambula",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Calderon",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Caloza",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Dixon",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Elhawary",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Fong",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Mark Gonz\u00e1lez",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Hart",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Pacheco",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Pellerin",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Solache",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Ta",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Tangipa",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    }
+   ],
+   "chamber_id": "ca-lower",
+   "committee_source_key": null,
+   "direction": null,
+   "motion": "Do pass.",
+   "motion_kind": "committee",
+   "record_kind": "roll_call",
+   "reported_counts": {
+    "aye": 14,
+    "nay": 0,
+    "not_voting": 1
+   },
+   "result": "pass",
+   "source_key": "ca-leginfo:202520260AB1039:CX25|2025-05-23 00:00:00|1|3310",
+   "threshold": "majority_committee",
+   "voted_at": null,
+   "voted_on": "2025-05-23"
+  },
+  {
+   "casts": [
+    {
+     "name_raw": "Allen",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Alvarado-Gil",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Archuleta",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Arregu\u00edn",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Ashby",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Becker",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Blakespear",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Cabaldon",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Caballero",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Cervantes",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Choi",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Cortese",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Dahle",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Durazo",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Gonzalez",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Grayson",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Grove",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Hurtado",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Jones",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Laird",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Lim\u00f3n",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "McGuire",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "McNerney",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Menjivar",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Niello",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Ochoa Bogh",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Padilla",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "P\u00e9rez",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Reyes",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Richardson",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Rubio",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Seyarto",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Smallwood-Cuevas",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Stern",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Strickland",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Umberg",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Valladares",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Wahab",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Weber Pierson",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Wiener",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": null
+    }
+   ],
+   "chamber_id": "ca-upper",
+   "committee_source_key": null,
+   "direction": null,
+   "motion": "Assembly 3rd Reading AB1039 Hart et al. By McNerney",
+   "motion_kind": "passage",
+   "record_kind": "roll_call",
+   "reported_counts": {
+    "aye": 40,
+    "nay": 0
+   },
+   "result": "pass",
+   "source_key": "ca-leginfo:202520260AB1039:SFLOOR|2026-08-28 00:00:00|1044|190848",
+   "threshold": "majority_elected",
+   "voted_at": null,
+   "voted_on": "2026-08-28"
+  }
+ ]
+}

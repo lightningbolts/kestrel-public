@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfSponsor xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://WSLWebServices.leg.wa.gov/">
+  <Sponsor>
+    <Id>18264</Id>
+    <Name>Gregerson</Name>
+    <LongName>Representative Gregerson</LongName>
+    <Agency>House</Agency>
+    <Acronym>GREG</Acronym>
+    <Type>Primary</Type>
+    <Order>0</Order>
+    <Phone>(360) 786-7868</Phone>
+    <Email>mia.gregerson@leg.wa.gov</Email>
+    <FirstName>Mia</FirstName>
+    <LastName>Gregerson</LastName>
+  </Sponsor>
+  <Sponsor>
+    <Id>35464</Id>
+    <Name>Obras</Name>
+    <LongName>Representative Obras</LongName>
+    <Agency>House</Agency>
+    <Acronym>OBRA</Acronym>
+    <Type>Secondary</Type>
+    <Order>1</Order>
+    <Phone>(360) 786-7834</Phone>
+    <Email>Edwin.Obras@leg.wa.gov</Email>
+    <FirstName>Edwin</FirstName>
+    <LastName>Obras</LastName>
+  </Sponsor>
+  <Sponsor>
+    <Id>34036</Id>
+    <Name>Street</Name>
+    <LongName>Representative Street</LongName>
+    <Agency>House</Agency>
+    <Acronym>STRE</Acronym>
+    <Type>Secondary</Type>
+    <Order>2</Order>
+    <Phone>(360) 786-7838</Phone>
+    <Email>Chipalo.Street@leg.wa.gov</Email>
+    <FirstName>Chipalo</FirstName>
+    <LastName>Street</LastName>
+  </Sponsor>
+  <Sponsor>
+    <Id>9207</Id>
+    <Name>Ormsby</Name>
+    <LongName>Representative Ormsby</LongName>
+    <Agency>House</Agency>
+    <Acronym>ORMS</Acronym>
+    <Type>Secondary</Type>
+    <Order>3</Order>
+    <Phone>(360) 786-7946</Phone>
+    <Email>timm.ormsby@leg.wa.gov</Email>
+    <FirstName>Timm</FirstName>
+    <LastName>Ormsby</LastName>
+  </Sponsor>
+  <Sponsor>
+    <Id>35429</Id>
+    <Name>Hill</Name>
+    <LongName>Representative Hill</LongName>
+    <Agency>House</Agency>
+    <Acronym>HILL</Acronym>
+    <Type>Secondary</Type>
+    <Order>4</Order>
+    <Phone>(360) 786-7888</Phone>
+    <Email>Natasha.Hill@leg.wa.gov</Email>
+    <FirstName>Natasha</FirstName>
+    <LastName>Hill</LastName>
+  </Sponsor>
+</ArrayOfSponsor>

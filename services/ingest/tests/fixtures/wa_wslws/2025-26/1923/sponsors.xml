@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfSponsor xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://WSLWebServices.leg.wa.gov/">
+  <Sponsor>
+    <Id>34760</Id>
+    <Name>Nance</Name>
+    <LongName>Representative Nance</LongName>
+    <Agency>House</Agency>
+    <Acronym>NANC</Acronym>
+    <Type>Primary</Type>
+    <Order>0</Order>
+    <Phone>(360) 786-7842</Phone>
+    <Email>Greg.Nance@leg.wa.gov</Email>
+    <FirstName>Greg</FirstName>
+    <LastName>Nance</LastName>
+  </Sponsor>
+  <Sponsor>
+    <Id>31531</Id>
+    <Name>Berry</Name>
+    <LongName>Representative Berry</LongName>
+    <Agency>House</Agency>
+    <Acronym>BERR</Acronym>
+    <Type>Secondary</Type>
+    <Order>1</Order>
+    <Phone>(360) 786-7860</Phone>
+    <Email>Liz.Berry@leg.wa.gov</Email>
+    <FirstName>Liz</FirstName>
+    <LastName>Berry</LastName>
+  </Sponsor>
+  <Sponsor>
+    <Id>13198</Id>
+    <Name>Fitzgibbon</Name>
+    <LongName>Representative Fitzgibbon</LongName>
+    <Agency>House</Agency>
+    <Acronym>FITZ</Acronym>
+    <Type>Secondary</Type>
+    <Order>2</Order>
+    <Phone>(360) 786-7952</Phone>
+    <Email>joe.fitzgibbon@leg.wa.gov</Email>
+    <FirstName>Joe</FirstName>
+    <LastName>Fitzgibbon</LastName>
+  </Sponsor>
+  <Sponsor>
+    <Id>31527</Id>
+    <Name>Simmons</Name>
+    <LongName>Representative Simmons</LongName>
+    <Agency>House</Agency>
+    <Acronym>SIMM</Acronym>
+    <Type>Secondary</Type>
+    <Order>3</Order>
+    <Phone>(360) 786-7934</Phone>
+    <Email>Tarra.Simmons@leg.wa.gov</Email>
+    <FirstName>Tarra</FirstName>
+    <LastName>Simmons</LastName>
+  </Sponsor>
+  <Sponsor>
+    <Id>20893</Id>
+    <Name>Richards</Name>
+    <LongName>Representative Richards</LongName>
+    <Agency>House</Agency>
+    <Acronym>RICH</Acronym>
+    <Type>Secondary</Type>
+    <Order>4</Order>
+    <Phone>(360) 786-7964</Phone>
+    <Email>RICHARDS_AD@leg.wa.gov</Email>
+    <FirstName>Adison</FirstName>
+    <LastName>Richards</LastName>
+  </Sponsor>
+  <Sponsor>
+    <Id>15410</Id>
+    <Name>Thomas</Name>
+    <LongName>Representative Thomas</LongName>
+    <Agency>House</Agency>
+    <Acronym>THOM</Acronym>
+    <Type>Secondary</Type>
+    <Order>5</Order>
+    <Phone>(360) 786-7978</Phone>
+    <Email>THOMAS_BR@leg.wa.gov</Email>
+    <FirstName>Brianna</FirstName>
+    <LastName>Thomas</LastName>
+  </Sponsor>
+  <Sponsor>
+    <Id>35430</Id>
+    <Name>Scott</Name>
+    <LongName>Representative Scott</LongName>
+    <Agency>House</Agency>
+    <Acronym>SCOT</Acronym>
+    <Type>Secondary</Type>
+    <Order>6</Order>
+    <Phone>(360) 786-7920</Phone>
+    <Email>Shaun.Scott@leg.wa.gov</Email>
+    <FirstName>Shaun</FirstName>
+    <LastName>Scott</LastName>
+  </Sponsor>
+  <Sponsor>
+    <Id>35415</Id>
+    <Name>Parshley</Name>
+    <LongName>Representative Parshley</LongName>
+    <Agency>House</Agency>
+    <Acronym>PARS</Acronym>
+    <Type>Secondary</Type>
+    <Order>7</Order>
+    <Phone>(360) 786-7992</Phone>
+    <Email>Lisa.Parshley@leg.wa.gov</Email>
+    <FirstName>Lisa</FirstName>
+    <LastName>Parshley</LastName>
+  </Sponsor>
+  <Sponsor>
+    <Id>16596</Id>
+    <Name>Pollet</Name>
+    <LongName>Representative Pollet</LongName>
+    <Agency>House</Agency>
+    <Acronym>POLL</Acronym>
+    <Type>Secondary</Type>
+    <Order>8</Order>
+    <Phone>(360) 786-7886</Phone>
+    <Email>gerry.pollet@leg.wa.gov</Email>
+    <FirstName>Gerry</FirstName>
+    <LastName>Pollet</LastName>
+  </Sponsor>
+  <Sponsor>
+    <Id>34050</Id>
+    <Name>Shavers</Name>
+    <LongName>Representative Shavers</LongName>
+    <Agency>House</Agency>
+    <Acronym>SHAV</Acronym>
+    <Type>Secondary</Type>
+    <Order>9</Order>
+    <Phone>(360) 786-7884</Phone>
+    <Email>Clyde.Shavers@leg.wa.gov</Email>
+    <FirstName>Clyde</FirstName>
+    <LastName>Shavers</LastName>
+  </Sponsor>
+  <Sponsor>
+    <Id>29104</Id>
+    <Name>Davis</Name>
+    <LongName>Representative Davis</LongName>
+    <Agency>House</Agency>
+    <Acronym>DAVI</Acronym>
+    <Type>Secondary</Type>
+    <Order>10</Order>
+    <Phone>(360) 786-7910</Phone>
+    <Email>Lauren.Davis@leg.wa.gov</Email>
+    <FirstName>Lauren</FirstName>
+    <LastName>Davis</LastName>
+  </Sponsor>
+</ArrayOfSponsor>

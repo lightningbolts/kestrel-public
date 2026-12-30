@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfMember xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://WSLWebServices.leg.wa.gov/">
+  <Member>
+    <Id>26176</Id>
+    <Name>Mike Chapman</Name>
+    <LongName>Senator Chapman</LongName>
+    <Agency>Senate</Agency>
+    <Acronym>CHAP</Acronym>
+    <Party>Democrat</Party>
+    <District>24</District>
+    <Phone>(360) 786-7646</Phone>
+    <Email>mike.chapman@leg.wa.gov</Email>
+    <FirstName>Mike</FirstName>
+    <LastName>Chapman</LastName>
+  </Member>
+  <Member>
+    <Id>35470</Id>
+    <Name>Deborah Krishnadasan</Name>
+    <LongName>Senator Krishnadasan</LongName>
+    <Agency>Senate</Agency>
+    <Acronym>KRIS</Acronym>
+    <Party>Democrat</Party>
+    <District>26</District>
+    <Phone>(360) 786-7650</Phone>
+    <Email>Deborah.Krishnadasan@leg.wa.gov</Email>
+    <FirstName>Deborah</FirstName>
+    <LastName>Krishnadasan</LastName>
+  </Member>
+  <Member>
+    <Id>11952</Id>
+    <Name>Shelly Short</Name>
+    <LongName>Senator Short</LongName>
+    <Agency>Senate</Agency>
+    <Acronym>SHOR</Acronym>
+    <Party>Republican</Party>
+    <District>7</District>
+    <Phone>(360) 786-7612</Phone>
+    <Email>shelly.short@leg.wa.gov</Email>
+    <FirstName>Shelly</FirstName>
+    <LastName>Short</LastName>
+  </Member>
+  <Member>
+    <Id>13546</Id>
+    <Name>Marko Liias</Name>
+    <LongName>Senator Liias</LongName>
+    <Agency>Senate</Agency>
+    <Acronym>LIIA</Acronym>
+    <Party>Democrat</Party>
+    <District>21</District>
+    <Phone>(360) 786-7640</Phone>
+    <Email>marko.liias@leg.wa.gov</Email>
+    <FirstName>Marko</FirstName>
+    <LastName>Liias</LastName>
+  </Member>
+  <Member>
+    <Id>29908</Id>
+    <Name>Ron Muzzall</Name>
+    <LongName>Senator Muzzall</LongName>
+    <Agency>Senate</Agency>
+    <Acronym>MUZZ</Acronym>
+    <Party>Republican</Party>
+    <District>10</District>
+    <Phone>(360) 786-7618</Phone>
+    <Email>ron.muzzall@leg.wa.gov</Email>
+    <FirstName>Ron</FirstName>
+    <LastName>Muzzall</LastName>
+  </Member>
+  <Member>
+    <Id>27290</Id>
+    <Name>Rebecca Saldaña</Name>
+    <LongName>Senator Saldaña</LongName>
+    <Agency>Senate</Agency>
+    <Acronym>SALD</Acronym>
+    <Party>Democrat</Party>
+    <District>37</District>
+    <Phone>(360) 786-7688</Phone>
+    <Email>rebecca.saldana@leg.wa.gov</Email>
+    <FirstName>Rebecca</FirstName>
+    <LastName>Saldaña</LastName>
+  </Member>
+  <Member>
+    <Id>652</Id>
+    <Name>Mark Schoesler</Name>
+    <LongName>Senator Schoesler</LongName>
+    <Agency>Senate</Agency>
+    <Acronym>SCHO</Acronym>
+    <Party>Republican</Party>
+    <District>9</District>
+    <Phone>(360) 786-7620</Phone>
+    <Email>mark.schoesler@leg.wa.gov</Email>
+    <FirstName>Mark</FirstName>
+    <LastName>Schoesler</LastName>
+  </Member>
+  <Member>
+    <Id>29108</Id>
+    <Name>Sharon Shewmake</Name>
+    <LongName>Senator Shewmake</LongName>
+    <Agency>Senate</Agency>
+    <Acronym>SHEW</Acronym>
+    <Party>Democrat</Party>
+    <District>42</District>
+    <Phone>(360) 786-7682</Phone>
+    <Email>sharon.shewmake@leg.wa.gov</Email>
+    <FirstName>Sharon</FirstName>
+    <LastName>Shewmake</LastName>
+  </Member>
+  <Member>
+    <Id>28317</Id>
+    <Name>Keith Wagoner</Name>
+    <LongName>Senator Wagoner</LongName>
+    <Agency>Senate</Agency>
+    <Acronym>WAGO</Acronym>
+    <Party>Republican</Party>
+    <District>39</District>
+    <Phone>(360) 786-7676</Phone>
+    <Email>keith.wagoner@leg.wa.gov</Email>
+    <FirstName>Keith</FirstName>
+    <LastName>Wagoner</LastName>
+  </Member>
+</ArrayOfMember>

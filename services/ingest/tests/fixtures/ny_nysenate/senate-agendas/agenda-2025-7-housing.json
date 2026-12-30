@@ -1,0 +1,3854 @@
+{
+  "success" : true,
+  "message" : "",
+  "responseType" : "agenda-committee",
+  "result" : {
+    "agenda" : {
+      "id" : {
+        "number" : 7,
+        "year" : 2025
+      },
+      "weekOf" : "2025-03-03",
+      "publishedDateTime" : "2025-02-27T17:00:12.576867",
+      "totalAddendum" : 5,
+      "totalBillsConsidered" : 124,
+      "totalBillsVotedOn" : 74,
+      "totalCommittees" : 14
+    },
+    "committee" : {
+      "committeeId" : {
+        "chamber" : "SENATE",
+        "name" : "Housing, Construction And Community Development"
+      },
+      "addenda" : {
+        "items" : [ {
+          "agendaId" : {
+            "number" : 7,
+            "year" : 2025
+          },
+          "addendumId" : "",
+          "committeeId" : {
+            "chamber" : "SENATE",
+            "name" : "Housing, Construction And Community Development"
+          },
+          "modifiedDateTime" : "2025-02-27T17:00:11",
+          "hasVotes" : true,
+          "meeting" : {
+            "chair" : "Brian P. Kavanagh",
+            "location" : "Room 511 LOB",
+            "meetingDateTime" : "2025-03-03T11:30:00",
+            "notes" : "\n"
+          },
+          "bills" : {
+            "items" : [ {
+              "billId" : {
+                "basePrintNo" : "S595",
+                "session" : 2025,
+                "basePrintNoStr" : "S595-2025",
+                "printNo" : "S595",
+                "version" : ""
+              },
+              "billInfo" : {
+                "basePrintNo" : "S595",
+                "session" : 2025,
+                "basePrintNoStr" : "S595-2025",
+                "printNo" : "S595A",
+                "billType" : {
+                  "chamber" : "SENATE",
+                  "desc" : "Senate",
+                  "resolution" : false
+                },
+                "title" : "Establishes the small rental housing development initiative to provide funding to eligible applicants to construct small rental housing developments in eligible areas",
+                "activeVersion" : "A",
+                "year" : 2026,
+                "publishedDateTime" : "2025-01-02T15:30:57.596798",
+                "substitutedBy" : null,
+                "sponsor" : {
+                  "member" : {
+                    "memberId" : 1497,
+                    "chamber" : "SENATE",
+                    "incumbent" : true,
+                    "fullName" : "Michelle Hinchey",
+                    "shortName" : "HINCHEY",
+                    "imgName" : "1314_Michelle_Hinchey.jpg",
+                    "sessionMemberId" : 2358,
+                    "sessionYear" : 2025,
+                    "districtCode" : 41,
+                    "alternate" : false
+                  },
+                  "budget" : false,
+                  "rules" : false,
+                  "redistricting" : false
+                },
+                "reprintOf" : null,
+                "summary" : "Establishes the small rental housing development initiative to provide funding to eligible applicants to construct small rental housing developments in eligible areas.",
+                "signed" : false,
+                "adopted" : false,
+                "vetoed" : false,
+                "status" : {
+                  "statusType" : "IN_SENATE_COMM",
+                  "statusDesc" : "In Senate Committee",
+                  "actionDate" : "2026-02-25",
+                  "committeeName" : "Finance",
+                  "billCalNo" : null
+                },
+                "milestones" : {
+                  "items" : [ {
+                    "statusType" : "IN_SENATE_COMM",
+                    "statusDesc" : "In Senate Committee",
+                    "actionDate" : "2026-02-25",
+                    "committeeName" : "Finance",
+                    "billCalNo" : null
+                  } ],
+                  "size" : 1
+                },
+                "actions" : {
+                  "items" : [ {
+                    "billId" : {
+                      "basePrintNo" : "S595",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S595-2025",
+                      "printNo" : "S595",
+                      "version" : ""
+                    },
+                    "date" : "2025-01-08",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 1,
+                    "text" : "REFERRED TO HOUSING, CONSTRUCTION AND COMMUNITY DEVELOPMENT"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S595",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S595-2025",
+                      "printNo" : "S595",
+                      "version" : ""
+                    },
+                    "date" : "2025-03-03",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 2,
+                    "text" : "REPORTED AND COMMITTED TO FINANCE"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S595",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S595-2025",
+                      "printNo" : "S595",
+                      "version" : ""
+                    },
+                    "date" : "2025-06-04",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 3,
+                    "text" : "COMMITTEE DISCHARGED AND COMMITTED TO RULES"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S595",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S595-2025",
+                      "printNo" : "S595",
+                      "version" : ""
+                    },
+                    "date" : "2025-06-04",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 4,
+                    "text" : "ORDERED TO THIRD READING CAL.1520"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S595",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S595-2025",
+                      "printNo" : "S595",
+                      "version" : ""
+                    },
+                    "date" : "2025-06-11",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 5,
+                    "text" : "PASSED SENATE"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S595",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S595-2025",
+                      "printNo" : "S595",
+                      "version" : ""
+                    },
+                    "date" : "2025-06-11",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 6,
+                    "text" : "DELIVERED TO ASSEMBLY"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S595",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S595-2025",
+                      "printNo" : "S595",
+                      "version" : ""
+                    },
+                    "date" : "2025-06-11",
+                    "chamber" : "ASSEMBLY",
+                    "sequenceNo" : 7,
+                    "text" : "REFERRED TO HOUSING"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S595",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S595-2025",
+                      "printNo" : "S595",
+                      "version" : ""
+                    },
+                    "date" : "2026-01-07",
+                    "chamber" : "ASSEMBLY",
+                    "sequenceNo" : 8,
+                    "text" : "DIED IN ASSEMBLY"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S595",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S595-2025",
+                      "printNo" : "S595",
+                      "version" : ""
+                    },
+                    "date" : "2026-01-07",
+                    "chamber" : "ASSEMBLY",
+                    "sequenceNo" : 9,
+                    "text" : "RETURNED TO SENATE"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S595",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S595-2025",
+                      "printNo" : "S595",
+                      "version" : ""
+                    },
+                    "date" : "2026-01-07",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 10,
+                    "text" : "REFERRED TO HOUSING, CONSTRUCTION AND COMMUNITY DEVELOPMENT"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S595",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S595-2025",
+                      "printNo" : "S595",
+                      "version" : ""
+                    },
+                    "date" : "2026-01-09",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 11,
+                    "text" : "AMEND AND RECOMMIT TO HOUSING, CONSTRUCTION AND COMMUNITY DEVELOPMENT"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S595",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S595-2025",
+                      "printNo" : "S595A",
+                      "version" : "A"
+                    },
+                    "date" : "2026-01-09",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 12,
+                    "text" : "PRINT NUMBER 595A"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S595",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S595-2025",
+                      "printNo" : "S595A",
+                      "version" : "A"
+                    },
+                    "date" : "2026-02-25",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 13,
+                    "text" : "REPORTED AND COMMITTED TO FINANCE"
+                  } ],
+                  "size" : 13
+                },
+                "publishStatusMap" : {
+                  "items" : {
+                    "" : {
+                      "version" : "",
+                      "published" : true,
+                      "effectDateTime" : "2025-01-02T15:30:57.596798"
+                    },
+                    "A" : {
+                      "version" : "A",
+                      "published" : true,
+                      "effectDateTime" : "2026-01-09T00:00"
+                    }
+                  },
+                  "size" : 2
+                },
+                "programInfo" : null
+              },
+              "message" : "Refer to Finance"
+            }, {
+              "billId" : {
+                "basePrintNo" : "S733",
+                "session" : 2025,
+                "basePrintNoStr" : "S733-2025",
+                "printNo" : "S733",
+                "version" : ""
+              },
+              "billInfo" : {
+                "basePrintNo" : "S733",
+                "session" : 2025,
+                "basePrintNoStr" : "S733-2025",
+                "printNo" : "S733",
+                "billType" : {
+                  "chamber" : "SENATE",
+                  "desc" : "Senate",
+                  "resolution" : false
+                },
+                "title" : "Establishes a housing project revolving loan program and fund",
+                "activeVersion" : "",
+                "year" : 2026,
+                "publishedDateTime" : "2025-01-06T09:14:01.794866",
+                "substitutedBy" : null,
+                "sponsor" : {
+                  "member" : {
+                    "memberId" : 1237,
+                    "chamber" : "SENATE",
+                    "incumbent" : true,
+                    "fullName" : "Rachel May",
+                    "shortName" : "MAY",
+                    "imgName" : "1057_Rachel_May.jpg",
+                    "sessionMemberId" : 2365,
+                    "sessionYear" : 2025,
+                    "districtCode" : 48,
+                    "alternate" : false
+                  },
+                  "budget" : false,
+                  "rules" : false,
+                  "redistricting" : false
+                },
+                "reprintOf" : null,
+                "summary" : "Establishes a housing project revolving loan program and housing project revolving loan fund to encourage the development of mixed income housing by providing zero-percent interest or low-interest loans.",
+                "signed" : false,
+                "adopted" : false,
+                "vetoed" : false,
+                "status" : {
+                  "statusType" : "IN_SENATE_COMM",
+                  "statusDesc" : "In Senate Committee",
+                  "actionDate" : "2026-01-07",
+                  "committeeName" : "Housing, Construction And Community Development",
+                  "billCalNo" : null
+                },
+                "milestones" : {
+                  "items" : [ {
+                    "statusType" : "IN_SENATE_COMM",
+                    "statusDesc" : "In Senate Committee",
+                    "actionDate" : "2026-01-07",
+                    "committeeName" : "Housing, Construction And Community Development",
+                    "billCalNo" : null
+                  } ],
+                  "size" : 1
+                },
+                "actions" : {
+                  "items" : [ {
+                    "billId" : {
+                      "basePrintNo" : "S733",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S733-2025",
+                      "printNo" : "S733",
+                      "version" : ""
+                    },
+                    "date" : "2025-01-08",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 1,
+                    "text" : "REFERRED TO HOUSING, CONSTRUCTION AND COMMUNITY DEVELOPMENT"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S733",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S733-2025",
+                      "printNo" : "S733",
+                      "version" : ""
+                    },
+                    "date" : "2025-03-03",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 2,
+                    "text" : "REPORTED AND COMMITTED TO FINANCE"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S733",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S733-2025",
+                      "printNo" : "S733",
+                      "version" : ""
+                    },
+                    "date" : "2026-01-07",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 3,
+                    "text" : "REFERRED TO HOUSING, CONSTRUCTION AND COMMUNITY DEVELOPMENT"
+                  } ],
+                  "size" : 3
+                },
+                "publishStatusMap" : {
+                  "items" : {
+                    "" : {
+                      "version" : "",
+                      "published" : true,
+                      "effectDateTime" : "2025-01-06T09:14:01.794866"
+                    }
+                  },
+                  "size" : 1
+                },
+                "programInfo" : null
+              },
+              "message" : "Refer to Finance"
+            }, {
+              "billId" : {
+                "basePrintNo" : "S852",
+                "session" : 2025,
+                "basePrintNoStr" : "S852-2025",
+                "printNo" : "S852",
+                "version" : ""
+              },
+              "billInfo" : {
+                "basePrintNo" : "S852",
+                "session" : 2025,
+                "basePrintNoStr" : "S852-2025",
+                "printNo" : "S852",
+                "billType" : {
+                  "chamber" : "SENATE",
+                  "desc" : "Senate",
+                  "resolution" : false
+                },
+                "title" : "Enacts the \"homebuyer renovation property tax exemption act\"",
+                "activeVersion" : "",
+                "year" : 2026,
+                "publishedDateTime" : "2025-01-06T13:04:22.411166",
+                "substitutedBy" : null,
+                "sponsor" : {
+                  "member" : {
+                    "memberId" : 951,
+                    "chamber" : "SENATE",
+                    "incumbent" : true,
+                    "fullName" : "Pamela Helming",
+                    "shortName" : "HELMING",
+                    "imgName" : "773_Pamela_Helming.jpg",
+                    "sessionMemberId" : 2371,
+                    "sessionYear" : 2025,
+                    "districtCode" : 54,
+                    "alternate" : false
+                  },
+                  "budget" : false,
+                  "rules" : false,
+                  "redistricting" : false
+                },
+                "reprintOf" : null,
+                "summary" : "Enacts the \"homebuyer renovation property tax exemption act\" to grant an exemption of up to fifteen thousand dollars from taxation levied by or on behalf of any county, city, town, village or school district in which such residential property is located for a period of five years from the date of purchase of the property; defines \"primary residential property\".",
+                "signed" : false,
+                "adopted" : false,
+                "vetoed" : false,
+                "status" : {
+                  "statusType" : "IN_SENATE_COMM",
+                  "statusDesc" : "In Senate Committee",
+                  "actionDate" : "2026-04-20",
+                  "committeeName" : "Finance",
+                  "billCalNo" : null
+                },
+                "milestones" : {
+                  "items" : [ {
+                    "statusType" : "IN_SENATE_COMM",
+                    "statusDesc" : "In Senate Committee",
+                    "actionDate" : "2026-04-20",
+                    "committeeName" : "Finance",
+                    "billCalNo" : null
+                  } ],
+                  "size" : 1
+                },
+                "actions" : {
+                  "items" : [ {
+                    "billId" : {
+                      "basePrintNo" : "S852",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S852-2025",
+                      "printNo" : "S852",
+                      "version" : ""
+                    },
+                    "date" : "2025-01-08",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 1,
+                    "text" : "REFERRED TO HOUSING, CONSTRUCTION AND COMMUNITY DEVELOPMENT"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S852",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S852-2025",
+                      "printNo" : "S852",
+                      "version" : ""
+                    },
+                    "date" : "2025-03-03",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 2,
+                    "text" : "REPORTED AND COMMITTED TO FINANCE"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S852",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S852-2025",
+                      "printNo" : "S852",
+                      "version" : ""
+                    },
+                    "date" : "2026-01-07",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 3,
+                    "text" : "REFERRED TO HOUSING, CONSTRUCTION AND COMMUNITY DEVELOPMENT"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S852",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S852-2025",
+                      "printNo" : "S852",
+                      "version" : ""
+                    },
+                    "date" : "2026-04-20",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 4,
+                    "text" : "REPORTED AND COMMITTED TO FINANCE"
+                  } ],
+                  "size" : 4
+                },
+                "publishStatusMap" : {
+                  "items" : { },
+                  "size" : 0
+                },
+                "programInfo" : null
+              },
+              "message" : "Refer to Finance"
+            }, {
+              "billId" : {
+                "basePrintNo" : "S956",
+                "session" : 2025,
+                "basePrintNoStr" : "S956-2025",
+                "printNo" : "S956",
+                "version" : ""
+              },
+              "billInfo" : {
+                "basePrintNo" : "S956",
+                "session" : 2025,
+                "basePrintNoStr" : "S956-2025",
+                "printNo" : "S956",
+                "billType" : {
+                  "chamber" : "SENATE",
+                  "desc" : "Senate",
+                  "resolution" : false
+                },
+                "title" : "Establishes an affordable independent senior housing assistance program",
+                "activeVersion" : "",
+                "year" : 2026,
+                "publishedDateTime" : "2025-01-07T11:36:30.334945",
+                "substitutedBy" : null,
+                "sponsor" : {
+                  "member" : {
+                    "memberId" : 1140,
+                    "chamber" : "SENATE",
+                    "incumbent" : true,
+                    "fullName" : "Brian Kavanagh",
+                    "shortName" : "KAVANAGH",
+                    "imgName" : "526_brian_kavanagh.jpg",
+                    "sessionMemberId" : 2344,
+                    "sessionYear" : 2025,
+                    "districtCode" : 27,
+                    "alternate" : false
+                  },
+                  "budget" : false,
+                  "rules" : false,
+                  "redistricting" : false
+                },
+                "reprintOf" : null,
+                "summary" : "Establishes an affordable independent senior housing assistance program which shall provide grants within amounts appropriated or otherwise available therefor to affordable independent senior housing properties to establish and operate resident assistance programs.",
+                "signed" : false,
+                "adopted" : false,
+                "vetoed" : false,
+                "status" : {
+                  "statusType" : "STRICKEN",
+                  "statusDesc" : "Stricken",
+                  "actionDate" : "2026-02-13",
+                  "committeeName" : null,
+                  "billCalNo" : null
+                },
+                "milestones" : {
+                  "items" : [ {
+                    "statusType" : "IN_SENATE_COMM",
+                    "statusDesc" : "In Senate Committee",
+                    "actionDate" : "2026-01-07",
+                    "committeeName" : "Housing, Construction And Community Development",
+                    "billCalNo" : null
+                  } ],
+                  "size" : 1
+                },
+                "actions" : {
+                  "items" : [ {
+                    "billId" : {
+                      "basePrintNo" : "S956",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S956-2025",
+                      "printNo" : "S956",
+                      "version" : ""
+                    },
+                    "date" : "2025-01-08",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 1,
+                    "text" : "REFERRED TO HOUSING, CONSTRUCTION AND COMMUNITY DEVELOPMENT"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S956",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S956-2025",
+                      "printNo" : "S956",
+                      "version" : ""
+                    },
+                    "date" : "2025-03-03",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 2,
+                    "text" : "REPORTED AND COMMITTED TO FINANCE"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S956",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S956-2025",
+                      "printNo" : "S956",
+                      "version" : ""
+                    },
+                    "date" : "2026-01-07",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 3,
+                    "text" : "REFERRED TO HOUSING, CONSTRUCTION AND COMMUNITY DEVELOPMENT"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S956",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S956-2025",
+                      "printNo" : "S956",
+                      "version" : ""
+                    },
+                    "date" : "2026-02-13",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 4,
+                    "text" : "RECOMMIT, ENACTING CLAUSE STRICKEN"
+                  } ],
+                  "size" : 4
+                },
+                "publishStatusMap" : {
+                  "items" : {
+                    "" : {
+                      "version" : "",
+                      "published" : true,
+                      "effectDateTime" : "2025-01-07T11:36:30.334945"
+                    }
+                  },
+                  "size" : 1
+                },
+                "programInfo" : null
+              },
+              "message" : "Refer to Finance"
+            }, {
+              "billId" : {
+                "basePrintNo" : "S1461",
+                "session" : 2025,
+                "basePrintNoStr" : "S1461-2025",
+                "printNo" : "S1461",
+                "version" : ""
+              },
+              "billInfo" : {
+                "basePrintNo" : "S1461",
+                "session" : 2025,
+                "basePrintNoStr" : "S1461-2025",
+                "printNo" : "S1461",
+                "billType" : {
+                  "chamber" : "SENATE",
+                  "desc" : "Senate",
+                  "resolution" : false
+                },
+                "title" : "Extends the answer time when a major capital improvement rent increase has been filed to ninety days",
+                "activeVersion" : "",
+                "year" : 2026,
+                "publishedDateTime" : "2025-01-10T09:29:23.468621",
+                "substitutedBy" : null,
+                "sponsor" : {
+                  "member" : {
+                    "memberId" : 1140,
+                    "chamber" : "SENATE",
+                    "incumbent" : true,
+                    "fullName" : "Brian Kavanagh",
+                    "shortName" : "KAVANAGH",
+                    "imgName" : "526_brian_kavanagh.jpg",
+                    "sessionMemberId" : 2344,
+                    "sessionYear" : 2025,
+                    "districtCode" : 27,
+                    "alternate" : false
+                  },
+                  "budget" : false,
+                  "rules" : false,
+                  "redistricting" : false
+                },
+                "reprintOf" : null,
+                "summary" : "Extends the answer time when a major capital improvement rent increase has been filed to ninety days.",
+                "signed" : false,
+                "adopted" : false,
+                "vetoed" : false,
+                "status" : {
+                  "statusType" : "PASSED_ASSEMBLY",
+                  "statusDesc" : "Passed Assembly",
+                  "actionDate" : "2026-05-28",
+                  "committeeName" : null,
+                  "billCalNo" : null
+                },
+                "milestones" : {
+                  "items" : [ {
+                    "statusType" : "IN_SENATE_COMM",
+                    "statusDesc" : "In Senate Committee",
+                    "actionDate" : "2026-01-07",
+                    "committeeName" : "Housing, Construction And Community Development",
+                    "billCalNo" : null
+                  }, {
+                    "statusType" : "SENATE_FLOOR",
+                    "statusDesc" : "Senate Floor Calendar",
+                    "actionDate" : "2026-02-09",
+                    "committeeName" : null,
+                    "billCalNo" : 233
+                  }, {
+                    "statusType" : "PASSED_SENATE",
+                    "statusDesc" : "Passed Senate",
+                    "actionDate" : "2026-02-25",
+                    "committeeName" : null,
+                    "billCalNo" : null
+                  }, {
+                    "statusType" : "IN_ASSEMBLY_COMM",
+                    "statusDesc" : "In Assembly Committee",
+                    "actionDate" : "2026-02-25",
+                    "committeeName" : "Codes",
+                    "billCalNo" : null
+                  }, {
+                    "statusType" : "ASSEMBLY_FLOOR",
+                    "statusDesc" : "Assembly Floor Calendar",
+                    "actionDate" : "2026-03-16",
+                    "committeeName" : null,
+                    "billCalNo" : 288
+                  }, {
+                    "statusType" : "PASSED_ASSEMBLY",
+                    "statusDesc" : "Passed Assembly",
+                    "actionDate" : "2026-05-28",
+                    "committeeName" : null,
+                    "billCalNo" : null
+                  } ],
+                  "size" : 6
+                },
+                "actions" : {
+                  "items" : [ {
+                    "billId" : {
+                      "basePrintNo" : "S1461",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S1461-2025",
+                      "printNo" : "S1461",
+                      "version" : ""
+                    },
+                    "date" : "2025-01-10",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 1,
+                    "text" : "REFERRED TO HOUSING, CONSTRUCTION AND COMMUNITY DEVELOPMENT"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S1461",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S1461-2025",
+                      "printNo" : "S1461",
+                      "version" : ""
+                    },
+                    "date" : "2025-03-03",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 2,
+                    "text" : "1ST REPORT CAL.427"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S1461",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S1461-2025",
+                      "printNo" : "S1461",
+                      "version" : ""
+                    },
+                    "date" : "2025-03-04",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 3,
+                    "text" : "2ND REPORT CAL."
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S1461",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S1461-2025",
+                      "printNo" : "S1461",
+                      "version" : ""
+                    },
+                    "date" : "2025-03-05",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 4,
+                    "text" : "ADVANCED TO THIRD READING"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S1461",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S1461-2025",
+                      "printNo" : "S1461",
+                      "version" : ""
+                    },
+                    "date" : "2025-06-13",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 5,
+                    "text" : "COMMITTED TO RULES"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S1461",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S1461-2025",
+                      "printNo" : "S1461",
+                      "version" : ""
+                    },
+                    "date" : "2026-01-07",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 6,
+                    "text" : "REFERRED TO HOUSING, CONSTRUCTION AND COMMUNITY DEVELOPMENT"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S1461",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S1461-2025",
+                      "printNo" : "S1461",
+                      "version" : ""
+                    },
+                    "date" : "2026-02-04",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 7,
+                    "text" : "1ST REPORT CAL.233"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S1461",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S1461-2025",
+                      "printNo" : "S1461",
+                      "version" : ""
+                    },
+                    "date" : "2026-02-05",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 8,
+                    "text" : "2ND REPORT CAL."
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S1461",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S1461-2025",
+                      "printNo" : "S1461",
+                      "version" : ""
+                    },
+                    "date" : "2026-02-09",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 9,
+                    "text" : "ADVANCED TO THIRD READING"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S1461",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S1461-2025",
+                      "printNo" : "S1461",
+                      "version" : ""
+                    },
+                    "date" : "2026-02-25",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 10,
+                    "text" : "PASSED SENATE"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S1461",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S1461-2025",
+                      "printNo" : "S1461",
+                      "version" : ""
+                    },
+                    "date" : "2026-02-25",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 11,
+                    "text" : "DELIVERED TO ASSEMBLY"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S1461",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S1461-2025",
+                      "printNo" : "S1461",
+                      "version" : ""
+                    },
+                    "date" : "2026-02-25",
+                    "chamber" : "ASSEMBLY",
+                    "sequenceNo" : 12,
+                    "text" : "REFERRED TO CODES"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S1461",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S1461-2025",
+                      "printNo" : "S1461",
+                      "version" : ""
+                    },
+                    "date" : "2026-03-16",
+                    "chamber" : "ASSEMBLY",
+                    "sequenceNo" : 13,
+                    "text" : "SUBSTITUTED FOR A1646"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S1461",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S1461-2025",
+                      "printNo" : "S1461",
+                      "version" : ""
+                    },
+                    "date" : "2026-03-16",
+                    "chamber" : "ASSEMBLY",
+                    "sequenceNo" : 14,
+                    "text" : "ORDERED TO THIRD READING CAL.288"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S1461",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S1461-2025",
+                      "printNo" : "S1461",
+                      "version" : ""
+                    },
+                    "date" : "2026-05-28",
+                    "chamber" : "ASSEMBLY",
+                    "sequenceNo" : 15,
+                    "text" : "PASSED ASSEMBLY"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S1461",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S1461-2025",
+                      "printNo" : "S1461",
+                      "version" : ""
+                    },
+                    "date" : "2026-05-28",
+                    "chamber" : "ASSEMBLY",
+                    "sequenceNo" : 16,
+                    "text" : "RETURNED TO SENATE"
+                  } ],
+                  "size" : 16
+                },
+                "publishStatusMap" : {
+                  "items" : { },
+                  "size" : 0
+                },
+                "programInfo" : null
+              },
+              "message" : ""
+            }, {
+              "billId" : {
+                "basePrintNo" : "S2320",
+                "session" : 2025,
+                "basePrintNoStr" : "S2320-2025",
+                "printNo" : "S2320",
+                "version" : ""
+              },
+              "billInfo" : {
+                "basePrintNo" : "S2320",
+                "session" : 2025,
+                "basePrintNoStr" : "S2320-2025",
+                "printNo" : "S2320A",
+                "billType" : {
+                  "chamber" : "SENATE",
+                  "desc" : "Senate",
+                  "resolution" : false
+                },
+                "title" : "Changes the amount of the exemption permitted for capital improvements to residential buildings",
+                "activeVersion" : "A",
+                "year" : 2026,
+                "publishedDateTime" : "2025-01-16T13:04:38.73702",
+                "substitutedBy" : null,
+                "sponsor" : {
+                  "member" : {
+                    "memberId" : 1571,
+                    "chamber" : "SENATE",
+                    "incumbent" : true,
+                    "fullName" : "Patricia Fahy",
+                    "shortName" : "FAHY",
+                    "imgName" : "657_patricia_fahy.jpg",
+                    "sessionMemberId" : 2532,
+                    "sessionYear" : 2025,
+                    "districtCode" : 46,
+                    "alternate" : false
+                  },
+                  "budget" : false,
+                  "rules" : false,
+                  "redistricting" : false
+                },
+                "reprintOf" : null,
+                "summary" : "Changes the amount of the exemption permitted for capital improvements to residential buildings to $200,000 where a local law or resolution is adopted on or after January 1, 2026.",
+                "signed" : false,
+                "adopted" : false,
+                "vetoed" : false,
+                "status" : {
+                  "statusType" : "IN_SENATE_COMM",
+                  "statusDesc" : "In Senate Committee",
+                  "actionDate" : "2026-05-15",
+                  "committeeName" : "Housing, Construction And Community Development",
+                  "billCalNo" : null
+                },
+                "milestones" : {
+                  "items" : [ {
+                    "statusType" : "IN_SENATE_COMM",
+                    "statusDesc" : "In Senate Committee",
+                    "actionDate" : "2026-05-15",
+                    "committeeName" : "Housing, Construction And Community Development",
+                    "billCalNo" : null
+                  } ],
+                  "size" : 1
+                },
+                "actions" : {
+                  "items" : [ {
+                    "billId" : {
+                      "basePrintNo" : "S2320",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S2320-2025",
+                      "printNo" : "S2320",
+                      "version" : ""
+                    },
+                    "date" : "2025-01-16",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 1,
+                    "text" : "REFERRED TO HOUSING, CONSTRUCTION AND COMMUNITY DEVELOPMENT"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S2320",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S2320-2025",
+                      "printNo" : "S2320",
+                      "version" : ""
+                    },
+                    "date" : "2025-03-03",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 2,
+                    "text" : "REPORTED AND COMMITTED TO FINANCE"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S2320",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S2320-2025",
+                      "printNo" : "S2320",
+                      "version" : ""
+                    },
+                    "date" : "2026-01-07",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 3,
+                    "text" : "REFERRED TO HOUSING, CONSTRUCTION AND COMMUNITY DEVELOPMENT"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S2320",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S2320-2025",
+                      "printNo" : "S2320",
+                      "version" : ""
+                    },
+                    "date" : "2026-05-15",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 4,
+                    "text" : "AMEND AND RECOMMIT TO HOUSING, CONSTRUCTION AND COMMUNITY DEVELOPMENT"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S2320",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S2320-2025",
+                      "printNo" : "S2320A",
+                      "version" : "A"
+                    },
+                    "date" : "2026-05-15",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 5,
+                    "text" : "PRINT NUMBER 2320A"
+                  } ],
+                  "size" : 5
+                },
+                "publishStatusMap" : {
+                  "items" : {
+                    "" : {
+                      "version" : "",
+                      "published" : true,
+                      "effectDateTime" : "2025-01-16T13:04:38.737020"
+                    },
+                    "A" : {
+                      "version" : "A",
+                      "published" : true,
+                      "effectDateTime" : "2026-05-15T00:00"
+                    }
+                  },
+                  "size" : 2
+                },
+                "programInfo" : null
+              },
+              "message" : "Refer to Finance"
+            }, {
+              "billId" : {
+                "basePrintNo" : "S3218",
+                "session" : 2025,
+                "basePrintNoStr" : "S3218-2025",
+                "printNo" : "S3218",
+                "version" : ""
+              },
+              "billInfo" : {
+                "basePrintNo" : "S3218",
+                "session" : 2025,
+                "basePrintNoStr" : "S3218-2025",
+                "printNo" : "S3218",
+                "billType" : {
+                  "chamber" : "SENATE",
+                  "desc" : "Senate",
+                  "resolution" : false
+                },
+                "title" : "Prohibits certain surcharges on self-installed dishwashers in housing accommodations subject to rent control",
+                "activeVersion" : "",
+                "year" : 2026,
+                "publishedDateTime" : "2025-01-24T11:22:25.768488",
+                "substitutedBy" : null,
+                "sponsor" : {
+                  "member" : {
+                    "memberId" : 1140,
+                    "chamber" : "SENATE",
+                    "incumbent" : true,
+                    "fullName" : "Brian Kavanagh",
+                    "shortName" : "KAVANAGH",
+                    "imgName" : "526_brian_kavanagh.jpg",
+                    "sessionMemberId" : 2344,
+                    "sessionYear" : 2025,
+                    "districtCode" : 27,
+                    "alternate" : false
+                  },
+                  "budget" : false,
+                  "rules" : false,
+                  "redistricting" : false
+                },
+                "reprintOf" : null,
+                "summary" : "Prohibits surcharges on self-installed dishwashers in housing accommodations subject to rent control when the tenant pays for electric utility service.",
+                "signed" : false,
+                "adopted" : false,
+                "vetoed" : false,
+                "status" : {
+                  "statusType" : "STRICKEN",
+                  "statusDesc" : "Stricken",
+                  "actionDate" : "2026-04-27",
+                  "committeeName" : null,
+                  "billCalNo" : null
+                },
+                "milestones" : {
+                  "items" : [ {
+                    "statusType" : "IN_SENATE_COMM",
+                    "statusDesc" : "In Senate Committee",
+                    "actionDate" : "2026-01-07",
+                    "committeeName" : "Housing, Construction And Community Development",
+                    "billCalNo" : null
+                  } ],
+                  "size" : 1
+                },
+                "actions" : {
+                  "items" : [ {
+                    "billId" : {
+                      "basePrintNo" : "S3218",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S3218-2025",
+                      "printNo" : "S3218",
+                      "version" : ""
+                    },
+                    "date" : "2025-01-24",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 1,
+                    "text" : "REFERRED TO HOUSING, CONSTRUCTION AND COMMUNITY DEVELOPMENT"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S3218",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S3218-2025",
+                      "printNo" : "S3218",
+                      "version" : ""
+                    },
+                    "date" : "2025-03-03",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 2,
+                    "text" : "1ST REPORT CAL.428"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S3218",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S3218-2025",
+                      "printNo" : "S3218",
+                      "version" : ""
+                    },
+                    "date" : "2025-03-04",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 3,
+                    "text" : "2ND REPORT CAL."
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S3218",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S3218-2025",
+                      "printNo" : "S3218",
+                      "version" : ""
+                    },
+                    "date" : "2025-03-05",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 4,
+                    "text" : "ADVANCED TO THIRD READING"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S3218",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S3218-2025",
+                      "printNo" : "S3218",
+                      "version" : ""
+                    },
+                    "date" : "2025-06-13",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 5,
+                    "text" : "COMMITTED TO RULES"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S3218",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S3218-2025",
+                      "printNo" : "S3218",
+                      "version" : ""
+                    },
+                    "date" : "2026-01-07",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 6,
+                    "text" : "REFERRED TO HOUSING, CONSTRUCTION AND COMMUNITY DEVELOPMENT"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S3218",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S3218-2025",
+                      "printNo" : "S3218",
+                      "version" : ""
+                    },
+                    "date" : "2026-04-27",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 7,
+                    "text" : "RECOMMIT, ENACTING CLAUSE STRICKEN"
+                  } ],
+                  "size" : 7
+                },
+                "publishStatusMap" : {
+                  "items" : {
+                    "" : {
+                      "version" : "",
+                      "published" : true,
+                      "effectDateTime" : "2025-01-24T11:22:25.768488"
+                    }
+                  },
+                  "size" : 1
+                },
+                "programInfo" : null
+              },
+              "message" : ""
+            }, {
+              "billId" : {
+                "basePrintNo" : "S3569",
+                "session" : 2025,
+                "basePrintNoStr" : "S3569-2025",
+                "printNo" : "S3569",
+                "version" : ""
+              },
+              "billInfo" : {
+                "basePrintNo" : "S3569",
+                "session" : 2025,
+                "basePrintNoStr" : "S3569-2025",
+                "printNo" : "S3569",
+                "billType" : {
+                  "chamber" : "SENATE",
+                  "desc" : "Senate",
+                  "resolution" : false
+                },
+                "title" : "Allows prospective tenants of rent controlled or rent stabilized housing accommodations to request the complete rent history of such housing accommodations",
+                "activeVersion" : "",
+                "year" : 2026,
+                "publishedDateTime" : "2025-01-28T14:18:56.333672",
+                "substitutedBy" : null,
+                "sponsor" : {
+                  "member" : {
+                    "memberId" : 1504,
+                    "chamber" : "SENATE",
+                    "incumbent" : true,
+                    "fullName" : "Cordell Cleare",
+                    "shortName" : "CLEARE",
+                    "imgName" : "Cordell Cleare.jpg",
+                    "sessionMemberId" : 2347,
+                    "sessionYear" : 2025,
+                    "districtCode" : 30,
+                    "alternate" : false
+                  },
+                  "budget" : false,
+                  "rules" : false,
+                  "redistricting" : false
+                },
+                "reprintOf" : null,
+                "summary" : "Allows prospective tenants of rent controlled or rent stabilized housing accommodations to request the complete rent history of such housing accommodations.",
+                "signed" : false,
+                "adopted" : false,
+                "vetoed" : false,
+                "status" : {
+                  "statusType" : "IN_ASSEMBLY_COMM",
+                  "statusDesc" : "In Assembly Committee",
+                  "actionDate" : "2026-03-05",
+                  "committeeName" : "Housing",
+                  "billCalNo" : null
+                },
+                "milestones" : {
+                  "items" : [ {
+                    "statusType" : "IN_SENATE_COMM",
+                    "statusDesc" : "In Senate Committee",
+                    "actionDate" : "2026-01-07",
+                    "committeeName" : "Housing, Construction And Community Development",
+                    "billCalNo" : null
+                  }, {
+                    "statusType" : "SENATE_FLOOR",
+                    "statusDesc" : "Senate Floor Calendar",
+                    "actionDate" : "2026-01-29",
+                    "committeeName" : null,
+                    "billCalNo" : 162
+                  }, {
+                    "statusType" : "PASSED_SENATE",
+                    "statusDesc" : "Passed Senate",
+                    "actionDate" : "2026-03-05",
+                    "committeeName" : null,
+                    "billCalNo" : null
+                  }, {
+                    "statusType" : "IN_ASSEMBLY_COMM",
+                    "statusDesc" : "In Assembly Committee",
+                    "actionDate" : "2026-03-05",
+                    "committeeName" : "Housing",
+                    "billCalNo" : null
+                  } ],
+                  "size" : 4
+                },
+                "actions" : {
+                  "items" : [ {
+                    "billId" : {
+                      "basePrintNo" : "S3569",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S3569-2025",
+                      "printNo" : "S3569",
+                      "version" : ""
+                    },
+                    "date" : "2025-01-28",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 1,
+                    "text" : "REFERRED TO HOUSING, CONSTRUCTION AND COMMUNITY DEVELOPMENT"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S3569",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S3569-2025",
+                      "printNo" : "S3569",
+                      "version" : ""
+                    },
+                    "date" : "2025-03-03",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 2,
+                    "text" : "1ST REPORT CAL.429"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S3569",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S3569-2025",
+                      "printNo" : "S3569",
+                      "version" : ""
+                    },
+                    "date" : "2025-03-04",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 3,
+                    "text" : "2ND REPORT CAL."
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S3569",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S3569-2025",
+                      "printNo" : "S3569",
+                      "version" : ""
+                    },
+                    "date" : "2025-03-05",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 4,
+                    "text" : "ADVANCED TO THIRD READING"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S3569",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S3569-2025",
+                      "printNo" : "S3569",
+                      "version" : ""
+                    },
+                    "date" : "2025-03-25",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 5,
+                    "text" : "PASSED SENATE"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S3569",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S3569-2025",
+                      "printNo" : "S3569",
+                      "version" : ""
+                    },
+                    "date" : "2025-03-25",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 6,
+                    "text" : "DELIVERED TO ASSEMBLY"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S3569",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S3569-2025",
+                      "printNo" : "S3569",
+                      "version" : ""
+                    },
+                    "date" : "2025-03-25",
+                    "chamber" : "ASSEMBLY",
+                    "sequenceNo" : 7,
+                    "text" : "REFERRED TO HOUSING"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S3569",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S3569-2025",
+                      "printNo" : "S3569",
+                      "version" : ""
+                    },
+                    "date" : "2026-01-07",
+                    "chamber" : "ASSEMBLY",
+                    "sequenceNo" : 8,
+                    "text" : "DIED IN ASSEMBLY"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S3569",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S3569-2025",
+                      "printNo" : "S3569",
+                      "version" : ""
+                    },
+                    "date" : "2026-01-07",
+                    "chamber" : "ASSEMBLY",
+                    "sequenceNo" : 9,
+                    "text" : "RETURNED TO SENATE"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S3569",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S3569-2025",
+                      "printNo" : "S3569",
+                      "version" : ""
+                    },
+                    "date" : "2026-01-07",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 10,
+                    "text" : "REFERRED TO HOUSING, CONSTRUCTION AND COMMUNITY DEVELOPMENT"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S3569",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S3569-2025",
+                      "printNo" : "S3569",
+                      "version" : ""
+                    },
+                    "date" : "2026-01-27",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 11,
+                    "text" : "1ST REPORT CAL.162"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S3569",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S3569-2025",
+                      "printNo" : "S3569",
+                      "version" : ""
+                    },
+                    "date" : "2026-01-28",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 12,
+                    "text" : "2ND REPORT CAL."
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S3569",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S3569-2025",
+                      "printNo" : "S3569",
+                      "version" : ""
+                    },
+                    "date" : "2026-01-29",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 13,
+                    "text" : "ADVANCED TO THIRD READING"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S3569",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S3569-2025",
+                      "printNo" : "S3569",
+                      "version" : ""
+                    },
+                    "date" : "2026-03-05",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 14,
+                    "text" : "PASSED SENATE"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S3569",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S3569-2025",
+                      "printNo" : "S3569",
+                      "version" : ""
+                    },
+                    "date" : "2026-03-05",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 15,
+                    "text" : "DELIVERED TO ASSEMBLY"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S3569",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S3569-2025",
+                      "printNo" : "S3569",
+                      "version" : ""
+                    },
+                    "date" : "2026-03-05",
+                    "chamber" : "ASSEMBLY",
+                    "sequenceNo" : 16,
+                    "text" : "REFERRED TO HOUSING"
+                  } ],
+                  "size" : 16
+                },
+                "publishStatusMap" : {
+                  "items" : { },
+                  "size" : 0
+                },
+                "programInfo" : null
+              },
+              "message" : ""
+            }, {
+              "billId" : {
+                "basePrintNo" : "S3819",
+                "session" : 2025,
+                "basePrintNoStr" : "S3819-2025",
+                "printNo" : "S3819",
+                "version" : ""
+              },
+              "billInfo" : {
+                "basePrintNo" : "S3819",
+                "session" : 2025,
+                "basePrintNoStr" : "S3819-2025",
+                "printNo" : "S3819B",
+                "billType" : {
+                  "chamber" : "SENATE",
+                  "desc" : "Senate",
+                  "resolution" : false
+                },
+                "title" : "Imposes certain penalties related to violations of building and fire code standards within fourteen days and increases certain fine amounts for violations of housing standards",
+                "activeVersion" : "B",
+                "year" : 2026,
+                "publishedDateTime" : "2025-01-30T10:33:13.663689",
+                "substitutedBy" : null,
+                "sponsor" : {
+                  "member" : {
+                    "memberId" : 377,
+                    "chamber" : "SENATE",
+                    "incumbent" : true,
+                    "fullName" : "Gustavo Rivera",
+                    "shortName" : "RIVERA",
+                    "imgName" : "377_gustavo_rivera.jpg",
+                    "sessionMemberId" : 2350,
+                    "sessionYear" : 2025,
+                    "districtCode" : 33,
+                    "alternate" : false
+                  },
+                  "budget" : false,
+                  "rules" : false,
+                  "redistricting" : false
+                },
+                "reprintOf" : null,
+                "summary" : "Requires that any penalties for violations of housing standards or building and fire codes be assessed and imposed within fourteen days; increases certain fine amounts for violations of housing standards.",
+                "signed" : false,
+                "adopted" : false,
+                "vetoed" : false,
+                "status" : {
+                  "statusType" : "IN_ASSEMBLY_COMM",
+                  "statusDesc" : "In Assembly Committee",
+                  "actionDate" : "2026-06-02",
+                  "committeeName" : "Ways And Means",
+                  "billCalNo" : null
+                },
+                "milestones" : {
+                  "items" : [ {
+                    "statusType" : "IN_SENATE_COMM",
+                    "statusDesc" : "In Senate Committee",
+                    "actionDate" : "2026-01-07",
+                    "committeeName" : "Housing, Construction And Community Development",
+                    "billCalNo" : null
+                  }, {
+                    "statusType" : "SENATE_FLOOR",
+                    "statusDesc" : "Senate Floor Calendar",
+                    "actionDate" : "2026-05-29",
+                    "committeeName" : null,
+                    "billCalNo" : 328
+                  }, {
+                    "statusType" : "PASSED_SENATE",
+                    "statusDesc" : "Passed Senate",
+                    "actionDate" : "2026-06-02",
+                    "committeeName" : null,
+                    "billCalNo" : null
+                  }, {
+                    "statusType" : "IN_ASSEMBLY_COMM",
+                    "statusDesc" : "In Assembly Committee",
+                    "actionDate" : "2026-06-02",
+                    "committeeName" : "Ways And Means",
+                    "billCalNo" : null
+                  } ],
+                  "size" : 4
+                },
+                "actions" : {
+                  "items" : [ {
+                    "billId" : {
+                      "basePrintNo" : "S3819",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S3819-2025",
+                      "printNo" : "S3819",
+                      "version" : ""
+                    },
+                    "date" : "2025-01-30",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 1,
+                    "text" : "REFERRED TO HOUSING, CONSTRUCTION AND COMMUNITY DEVELOPMENT"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S3819",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S3819-2025",
+                      "printNo" : "S3819",
+                      "version" : ""
+                    },
+                    "date" : "2025-03-03",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 2,
+                    "text" : "1ST REPORT CAL.430"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S3819",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S3819-2025",
+                      "printNo" : "S3819",
+                      "version" : ""
+                    },
+                    "date" : "2025-03-04",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 3,
+                    "text" : "2ND REPORT CAL."
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S3819",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S3819-2025",
+                      "printNo" : "S3819",
+                      "version" : ""
+                    },
+                    "date" : "2025-03-05",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 4,
+                    "text" : "ADVANCED TO THIRD READING"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S3819",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S3819-2025",
+                      "printNo" : "S3819A",
+                      "version" : "A"
+                    },
+                    "date" : "2025-03-24",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 5,
+                    "text" : "AMENDED ON THIRD READING 3819A"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S3819",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S3819-2025",
+                      "printNo" : "S3819A",
+                      "version" : "A"
+                    },
+                    "date" : "2025-06-04",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 6,
+                    "text" : "PASSED SENATE"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S3819",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S3819-2025",
+                      "printNo" : "S3819A",
+                      "version" : "A"
+                    },
+                    "date" : "2025-06-04",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 7,
+                    "text" : "DELIVERED TO ASSEMBLY"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S3819",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S3819-2025",
+                      "printNo" : "S3819A",
+                      "version" : "A"
+                    },
+                    "date" : "2025-06-04",
+                    "chamber" : "ASSEMBLY",
+                    "sequenceNo" : 8,
+                    "text" : "REFERRED TO GOVERNMENTAL OPERATIONS"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S3819",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S3819-2025",
+                      "printNo" : "S3819A",
+                      "version" : "A"
+                    },
+                    "date" : "2026-01-07",
+                    "chamber" : "ASSEMBLY",
+                    "sequenceNo" : 9,
+                    "text" : "DIED IN ASSEMBLY"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S3819",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S3819-2025",
+                      "printNo" : "S3819A",
+                      "version" : "A"
+                    },
+                    "date" : "2026-01-07",
+                    "chamber" : "ASSEMBLY",
+                    "sequenceNo" : 10,
+                    "text" : "RETURNED TO SENATE"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S3819",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S3819-2025",
+                      "printNo" : "S3819A",
+                      "version" : "A"
+                    },
+                    "date" : "2026-01-07",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 11,
+                    "text" : "REFERRED TO HOUSING, CONSTRUCTION AND COMMUNITY DEVELOPMENT"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S3819",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S3819-2025",
+                      "printNo" : "S3819A",
+                      "version" : "A"
+                    },
+                    "date" : "2026-02-10",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 12,
+                    "text" : "1ST REPORT CAL.328"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S3819",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S3819-2025",
+                      "printNo" : "S3819A",
+                      "version" : "A"
+                    },
+                    "date" : "2026-02-11",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 13,
+                    "text" : "2ND REPORT CAL."
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S3819",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S3819-2025",
+                      "printNo" : "S3819A",
+                      "version" : "A"
+                    },
+                    "date" : "2026-02-24",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 14,
+                    "text" : "ADVANCED TO THIRD READING"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S3819",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S3819-2025",
+                      "printNo" : "S3819A",
+                      "version" : "A"
+                    },
+                    "date" : "2026-03-17",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 15,
+                    "text" : "PASSED SENATE"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S3819",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S3819-2025",
+                      "printNo" : "S3819A",
+                      "version" : "A"
+                    },
+                    "date" : "2026-03-17",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 16,
+                    "text" : "DELIVERED TO ASSEMBLY"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S3819",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S3819-2025",
+                      "printNo" : "S3819A",
+                      "version" : "A"
+                    },
+                    "date" : "2026-03-17",
+                    "chamber" : "ASSEMBLY",
+                    "sequenceNo" : 17,
+                    "text" : "REFERRED TO GOVERNMENTAL OPERATIONS"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S3819",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S3819-2025",
+                      "printNo" : "S3819A",
+                      "version" : "A"
+                    },
+                    "date" : "2026-05-29",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 18,
+                    "text" : "RECALLED FROM ASSEMBLY"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S3819",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S3819-2025",
+                      "printNo" : "S3819A",
+                      "version" : "A"
+                    },
+                    "date" : "2026-05-29",
+                    "chamber" : "ASSEMBLY",
+                    "sequenceNo" : 19,
+                    "text" : "RETURNED TO SENATE"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S3819",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S3819-2025",
+                      "printNo" : "S3819A",
+                      "version" : "A"
+                    },
+                    "date" : "2026-05-29",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 20,
+                    "text" : "VOTE RECONSIDERED - RESTORED TO THIRD READING"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S3819",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S3819-2025",
+                      "printNo" : "S3819B",
+                      "version" : "B"
+                    },
+                    "date" : "2026-05-29",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 21,
+                    "text" : "AMENDED ON THIRD READING (T) 3819B"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S3819",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S3819-2025",
+                      "printNo" : "S3819B",
+                      "version" : "B"
+                    },
+                    "date" : "2026-06-02",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 22,
+                    "text" : "REPASSED SENATE"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S3819",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S3819-2025",
+                      "printNo" : "S3819B",
+                      "version" : "B"
+                    },
+                    "date" : "2026-06-02",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 23,
+                    "text" : "RETURNED TO ASSEMBLY"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S3819",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S3819-2025",
+                      "printNo" : "S3819B",
+                      "version" : "B"
+                    },
+                    "date" : "2026-06-02",
+                    "chamber" : "ASSEMBLY",
+                    "sequenceNo" : 24,
+                    "text" : "REFERRED TO WAYS AND MEANS"
+                  } ],
+                  "size" : 24
+                },
+                "publishStatusMap" : {
+                  "items" : {
+                    "" : {
+                      "version" : "",
+                      "published" : true,
+                      "effectDateTime" : "2025-01-30T10:33:13.663689"
+                    },
+                    "A" : {
+                      "version" : "A",
+                      "published" : true,
+                      "effectDateTime" : "2025-03-24T00:00"
+                    },
+                    "B" : {
+                      "version" : "B",
+                      "published" : true,
+                      "effectDateTime" : "2026-05-29T00:00"
+                    }
+                  },
+                  "size" : 3
+                },
+                "programInfo" : null
+              },
+              "message" : ""
+            }, {
+              "billId" : {
+                "basePrintNo" : "S4099",
+                "session" : 2025,
+                "basePrintNoStr" : "S4099-2025",
+                "printNo" : "S4099",
+                "version" : ""
+              },
+              "billInfo" : {
+                "basePrintNo" : "S4099",
+                "session" : 2025,
+                "basePrintNoStr" : "S4099-2025",
+                "printNo" : "S4099",
+                "billType" : {
+                  "chamber" : "SENATE",
+                  "desc" : "Senate",
+                  "resolution" : false
+                },
+                "title" : "Requires landlord to grant access to engineer or architect hired by tenants to inspect major capital improvements in certain multiple dwellings",
+                "activeVersion" : "",
+                "year" : 2026,
+                "publishedDateTime" : "2025-01-31T16:17:38.129096",
+                "substitutedBy" : null,
+                "sponsor" : {
+                  "member" : {
+                    "memberId" : 416,
+                    "chamber" : "SENATE",
+                    "incumbent" : true,
+                    "fullName" : "Kevin S. Parker",
+                    "shortName" : "PARKER",
+                    "imgName" : "416_kevin_s._parker.jpg",
+                    "sessionMemberId" : 2338,
+                    "sessionYear" : 2025,
+                    "districtCode" : 21,
+                    "alternate" : false
+                  },
+                  "budget" : false,
+                  "rules" : false,
+                  "redistricting" : false
+                },
+                "reprintOf" : null,
+                "summary" : "Provides that no landlord shall deny access to a licensed professional engineer or licensed registered architect hired by any tenant or tenant association representing tenants of a multiple dwelling of six units or more for the purpose of conducting an inspection of a major capital improvement for which an application for a maximum rent adjustment has been filed by the landlord; provides that such inspection shall be conducted after notice to the landlord and during normal business hours; provides for the filing of such inspection report by such tenants with the New York city rent agency or the state division of housing and community renewal for consideration in such application's determination.",
+                "signed" : false,
+                "adopted" : false,
+                "vetoed" : false,
+                "status" : {
+                  "statusType" : "IN_ASSEMBLY_COMM",
+                  "statusDesc" : "In Assembly Committee",
+                  "actionDate" : "2026-05-28",
+                  "committeeName" : "Codes",
+                  "billCalNo" : null
+                },
+                "milestones" : {
+                  "items" : [ {
+                    "statusType" : "IN_SENATE_COMM",
+                    "statusDesc" : "In Senate Committee",
+                    "actionDate" : "2026-01-07",
+                    "committeeName" : "Housing, Construction And Community Development",
+                    "billCalNo" : null
+                  }, {
+                    "statusType" : "SENATE_FLOOR",
+                    "statusDesc" : "Senate Floor Calendar",
+                    "actionDate" : "2026-03-04",
+                    "committeeName" : null,
+                    "billCalNo" : 404
+                  }, {
+                    "statusType" : "PASSED_SENATE",
+                    "statusDesc" : "Passed Senate",
+                    "actionDate" : "2026-05-28",
+                    "committeeName" : null,
+                    "billCalNo" : null
+                  }, {
+                    "statusType" : "IN_ASSEMBLY_COMM",
+                    "statusDesc" : "In Assembly Committee",
+                    "actionDate" : "2026-05-28",
+                    "committeeName" : "Codes",
+                    "billCalNo" : null
+                  } ],
+                  "size" : 4
+                },
+                "actions" : {
+                  "items" : [ {
+                    "billId" : {
+                      "basePrintNo" : "S4099",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S4099-2025",
+                      "printNo" : "S4099",
+                      "version" : ""
+                    },
+                    "date" : "2025-01-31",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 1,
+                    "text" : "REFERRED TO HOUSING, CONSTRUCTION AND COMMUNITY DEVELOPMENT"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S4099",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S4099-2025",
+                      "printNo" : "S4099",
+                      "version" : ""
+                    },
+                    "date" : "2025-03-03",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 2,
+                    "text" : "1ST REPORT CAL.431"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S4099",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S4099-2025",
+                      "printNo" : "S4099",
+                      "version" : ""
+                    },
+                    "date" : "2025-03-04",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 3,
+                    "text" : "2ND REPORT CAL."
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S4099",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S4099-2025",
+                      "printNo" : "S4099",
+                      "version" : ""
+                    },
+                    "date" : "2025-03-05",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 4,
+                    "text" : "ADVANCED TO THIRD READING"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S4099",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S4099-2025",
+                      "printNo" : "S4099",
+                      "version" : ""
+                    },
+                    "date" : "2025-06-13",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 5,
+                    "text" : "COMMITTED TO RULES"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S4099",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S4099-2025",
+                      "printNo" : "S4099",
+                      "version" : ""
+                    },
+                    "date" : "2026-01-07",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 6,
+                    "text" : "REFERRED TO HOUSING, CONSTRUCTION AND COMMUNITY DEVELOPMENT"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S4099",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S4099-2025",
+                      "printNo" : "S4099",
+                      "version" : ""
+                    },
+                    "date" : "2026-02-25",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 7,
+                    "text" : "1ST REPORT CAL.404"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S4099",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S4099-2025",
+                      "printNo" : "S4099",
+                      "version" : ""
+                    },
+                    "date" : "2026-02-26",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 8,
+                    "text" : "2ND REPORT CAL."
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S4099",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S4099-2025",
+                      "printNo" : "S4099",
+                      "version" : ""
+                    },
+                    "date" : "2026-03-04",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 9,
+                    "text" : "ADVANCED TO THIRD READING"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S4099",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S4099-2025",
+                      "printNo" : "S4099",
+                      "version" : ""
+                    },
+                    "date" : "2026-05-28",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 10,
+                    "text" : "PASSED SENATE"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S4099",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S4099-2025",
+                      "printNo" : "S4099",
+                      "version" : ""
+                    },
+                    "date" : "2026-05-28",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 11,
+                    "text" : "DELIVERED TO ASSEMBLY"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S4099",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S4099-2025",
+                      "printNo" : "S4099",
+                      "version" : ""
+                    },
+                    "date" : "2026-05-28",
+                    "chamber" : "ASSEMBLY",
+                    "sequenceNo" : 12,
+                    "text" : "REFERRED TO CODES"
+                  } ],
+                  "size" : 12
+                },
+                "publishStatusMap" : {
+                  "items" : {
+                    "" : {
+                      "version" : "",
+                      "published" : true,
+                      "effectDateTime" : "2025-01-31T16:17:38.129096"
+                    }
+                  },
+                  "size" : 1
+                },
+                "programInfo" : null
+              },
+              "message" : ""
+            }, {
+              "billId" : {
+                "basePrintNo" : "S4165",
+                "session" : 2025,
+                "basePrintNoStr" : "S4165-2025",
+                "printNo" : "S4165",
+                "version" : ""
+              },
+              "billInfo" : {
+                "basePrintNo" : "S4165",
+                "session" : 2025,
+                "basePrintNoStr" : "S4165-2025",
+                "printNo" : "S4165",
+                "billType" : {
+                  "chamber" : "SENATE",
+                  "desc" : "Senate",
+                  "resolution" : false
+                },
+                "title" : "Relates to increasing the state code enforcement powers of the secretary of state",
+                "activeVersion" : "",
+                "year" : 2026,
+                "publishedDateTime" : "2025-02-03T10:54:29.295212",
+                "substitutedBy" : null,
+                "sponsor" : {
+                  "member" : {
+                    "memberId" : 1102,
+                    "chamber" : "SENATE",
+                    "incumbent" : true,
+                    "fullName" : "Jamaal Bailey",
+                    "shortName" : "BAILEY",
+                    "imgName" : "924_Jamaal_Bailey.jpg",
+                    "sessionMemberId" : 2353,
+                    "sessionYear" : 2025,
+                    "districtCode" : 36,
+                    "alternate" : false
+                  },
+                  "budget" : false,
+                  "rules" : false,
+                  "redistricting" : false
+                },
+                "reprintOf" : null,
+                "summary" : "Increases the state code enforcement powers of the secretary of state by establishing a state code enforcement office headed by an ombudsperson.",
+                "signed" : false,
+                "adopted" : false,
+                "vetoed" : false,
+                "status" : {
+                  "statusType" : "IN_SENATE_COMM",
+                  "statusDesc" : "In Senate Committee",
+                  "actionDate" : "2026-02-04",
+                  "committeeName" : "Finance",
+                  "billCalNo" : null
+                },
+                "milestones" : {
+                  "items" : [ {
+                    "statusType" : "IN_SENATE_COMM",
+                    "statusDesc" : "In Senate Committee",
+                    "actionDate" : "2026-02-04",
+                    "committeeName" : "Finance",
+                    "billCalNo" : null
+                  } ],
+                  "size" : 1
+                },
+                "actions" : {
+                  "items" : [ {
+                    "billId" : {
+                      "basePrintNo" : "S4165",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S4165-2025",
+                      "printNo" : "S4165",
+                      "version" : ""
+                    },
+                    "date" : "2025-02-03",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 1,
+                    "text" : "REFERRED TO HOUSING, CONSTRUCTION AND COMMUNITY DEVELOPMENT"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S4165",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S4165-2025",
+                      "printNo" : "S4165",
+                      "version" : ""
+                    },
+                    "date" : "2025-03-03",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 2,
+                    "text" : "REPORTED AND COMMITTED TO FINANCE"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S4165",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S4165-2025",
+                      "printNo" : "S4165",
+                      "version" : ""
+                    },
+                    "date" : "2026-01-07",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 3,
+                    "text" : "REFERRED TO HOUSING, CONSTRUCTION AND COMMUNITY DEVELOPMENT"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S4165",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S4165-2025",
+                      "printNo" : "S4165",
+                      "version" : ""
+                    },
+                    "date" : "2026-02-04",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 4,
+                    "text" : "REPORTED AND COMMITTED TO FINANCE"
+                  } ],
+                  "size" : 4
+                },
+                "publishStatusMap" : {
+                  "items" : {
+                    "" : {
+                      "version" : "",
+                      "published" : true,
+                      "effectDateTime" : "2025-02-03T10:54:29.295212"
+                    }
+                  },
+                  "size" : 1
+                },
+                "programInfo" : null
+              },
+              "message" : "Refer to Finance"
+            }, {
+              "billId" : {
+                "basePrintNo" : "S4252",
+                "session" : 2025,
+                "basePrintNoStr" : "S4252-2025",
+                "printNo" : "S4252",
+                "version" : ""
+              },
+              "billInfo" : {
+                "basePrintNo" : "S4252",
+                "session" : 2025,
+                "basePrintNoStr" : "S4252-2025",
+                "printNo" : "S4252",
+                "billType" : {
+                  "chamber" : "SENATE",
+                  "desc" : "Senate",
+                  "resolution" : false
+                },
+                "title" : "Provides for a continuation of senior citizen rent increase exemption benefits after a period of ineligibility",
+                "activeVersion" : "",
+                "year" : 2026,
+                "publishedDateTime" : "2025-02-03T14:53:03.746091",
+                "substitutedBy" : null,
+                "sponsor" : {
+                  "member" : {
+                    "memberId" : 416,
+                    "chamber" : "SENATE",
+                    "incumbent" : true,
+                    "fullName" : "Kevin S. Parker",
+                    "shortName" : "PARKER",
+                    "imgName" : "416_kevin_s._parker.jpg",
+                    "sessionMemberId" : 2338,
+                    "sessionYear" : 2025,
+                    "districtCode" : 21,
+                    "alternate" : false
+                  },
+                  "budget" : false,
+                  "rules" : false,
+                  "redistricting" : false
+                },
+                "reprintOf" : null,
+                "summary" : "Provides for a continuation of senior citizen rent increase exemption benefits after a period of ineligibility due to a head of household's temporary increase in income.",
+                "signed" : false,
+                "adopted" : false,
+                "vetoed" : false,
+                "status" : {
+                  "statusType" : "IN_ASSEMBLY_COMM",
+                  "statusDesc" : "In Assembly Committee",
+                  "actionDate" : "2026-02-09",
+                  "committeeName" : "Aging",
+                  "billCalNo" : null
+                },
+                "milestones" : {
+                  "items" : [ {
+                    "statusType" : "IN_SENATE_COMM",
+                    "statusDesc" : "In Senate Committee",
+                    "actionDate" : "2026-01-07",
+                    "committeeName" : "Housing, Construction And Community Development",
+                    "billCalNo" : null
+                  }, {
+                    "statusType" : "SENATE_FLOOR",
+                    "statusDesc" : "Senate Floor Calendar",
+                    "actionDate" : "2026-01-29",
+                    "committeeName" : null,
+                    "billCalNo" : 163
+                  }, {
+                    "statusType" : "PASSED_SENATE",
+                    "statusDesc" : "Passed Senate",
+                    "actionDate" : "2026-02-09",
+                    "committeeName" : null,
+                    "billCalNo" : null
+                  }, {
+                    "statusType" : "IN_ASSEMBLY_COMM",
+                    "statusDesc" : "In Assembly Committee",
+                    "actionDate" : "2026-02-09",
+                    "committeeName" : "Aging",
+                    "billCalNo" : null
+                  } ],
+                  "size" : 4
+                },
+                "actions" : {
+                  "items" : [ {
+                    "billId" : {
+                      "basePrintNo" : "S4252",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S4252-2025",
+                      "printNo" : "S4252",
+                      "version" : ""
+                    },
+                    "date" : "2025-02-03",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 1,
+                    "text" : "REFERRED TO HOUSING, CONSTRUCTION AND COMMUNITY DEVELOPMENT"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S4252",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S4252-2025",
+                      "printNo" : "S4252",
+                      "version" : ""
+                    },
+                    "date" : "2025-03-03",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 2,
+                    "text" : "1ST REPORT CAL.432"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S4252",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S4252-2025",
+                      "printNo" : "S4252",
+                      "version" : ""
+                    },
+                    "date" : "2025-03-04",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 3,
+                    "text" : "2ND REPORT CAL."
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S4252",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S4252-2025",
+                      "printNo" : "S4252",
+                      "version" : ""
+                    },
+                    "date" : "2025-03-05",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 4,
+                    "text" : "ADVANCED TO THIRD READING"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S4252",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S4252-2025",
+                      "printNo" : "S4252",
+                      "version" : ""
+                    },
+                    "date" : "2025-05-15",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 5,
+                    "text" : "PASSED SENATE"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S4252",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S4252-2025",
+                      "printNo" : "S4252",
+                      "version" : ""
+                    },
+                    "date" : "2025-05-15",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 6,
+                    "text" : "DELIVERED TO ASSEMBLY"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S4252",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S4252-2025",
+                      "printNo" : "S4252",
+                      "version" : ""
+                    },
+                    "date" : "2025-05-15",
+                    "chamber" : "ASSEMBLY",
+                    "sequenceNo" : 7,
+                    "text" : "REFERRED TO AGING"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S4252",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S4252-2025",
+                      "printNo" : "S4252",
+                      "version" : ""
+                    },
+                    "date" : "2026-01-07",
+                    "chamber" : "ASSEMBLY",
+                    "sequenceNo" : 8,
+                    "text" : "DIED IN ASSEMBLY"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S4252",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S4252-2025",
+                      "printNo" : "S4252",
+                      "version" : ""
+                    },
+                    "date" : "2026-01-07",
+                    "chamber" : "ASSEMBLY",
+                    "sequenceNo" : 9,
+                    "text" : "RETURNED TO SENATE"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S4252",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S4252-2025",
+                      "printNo" : "S4252",
+                      "version" : ""
+                    },
+                    "date" : "2026-01-07",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 10,
+                    "text" : "REFERRED TO HOUSING, CONSTRUCTION AND COMMUNITY DEVELOPMENT"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S4252",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S4252-2025",
+                      "printNo" : "S4252",
+                      "version" : ""
+                    },
+                    "date" : "2026-01-27",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 11,
+                    "text" : "1ST REPORT CAL.163"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S4252",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S4252-2025",
+                      "printNo" : "S4252",
+                      "version" : ""
+                    },
+                    "date" : "2026-01-28",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 12,
+                    "text" : "2ND REPORT CAL."
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S4252",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S4252-2025",
+                      "printNo" : "S4252",
+                      "version" : ""
+                    },
+                    "date" : "2026-01-29",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 13,
+                    "text" : "ADVANCED TO THIRD READING"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S4252",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S4252-2025",
+                      "printNo" : "S4252",
+                      "version" : ""
+                    },
+                    "date" : "2026-02-09",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 14,
+                    "text" : "PASSED SENATE"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S4252",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S4252-2025",
+                      "printNo" : "S4252",
+                      "version" : ""
+                    },
+                    "date" : "2026-02-09",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 15,
+                    "text" : "DELIVERED TO ASSEMBLY"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S4252",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S4252-2025",
+                      "printNo" : "S4252",
+                      "version" : ""
+                    },
+                    "date" : "2026-02-09",
+                    "chamber" : "ASSEMBLY",
+                    "sequenceNo" : 16,
+                    "text" : "REFERRED TO AGING"
+                  } ],
+                  "size" : 16
+                },
+                "publishStatusMap" : {
+                  "items" : {
+                    "" : {
+                      "version" : "",
+                      "published" : true,
+                      "effectDateTime" : "2025-02-03T14:53:03.746091"
+                    }
+                  },
+                  "size" : 1
+                },
+                "programInfo" : null
+              },
+              "message" : ""
+            }, {
+              "billId" : {
+                "basePrintNo" : "S4534",
+                "session" : 2025,
+                "basePrintNoStr" : "S4534-2025",
+                "printNo" : "S4534",
+                "version" : ""
+              },
+              "billInfo" : {
+                "basePrintNo" : "S4534",
+                "session" : 2025,
+                "basePrintNoStr" : "S4534-2025",
+                "printNo" : "S4534",
+                "billType" : {
+                  "chamber" : "SENATE",
+                  "desc" : "Senate",
+                  "resolution" : false
+                },
+                "title" : "Ensures proper administration and enforcement of the uniform fire prevention and building code and the state energy conservation construction code; and makes conforming technical changes",
+                "activeVersion" : "",
+                "year" : 2026,
+                "publishedDateTime" : "2025-02-06T13:01:35.234232",
+                "substitutedBy" : null,
+                "sponsor" : {
+                  "member" : {
+                    "memberId" : 1232,
+                    "chamber" : "SENATE",
+                    "incumbent" : true,
+                    "fullName" : "James Skoufis",
+                    "shortName" : "SKOUFIS",
+                    "imgName" : "672_james_skoufis.jpg",
+                    "sessionMemberId" : 2359,
+                    "sessionYear" : 2025,
+                    "districtCode" : 42,
+                    "alternate" : false
+                  },
+                  "budget" : false,
+                  "rules" : false,
+                  "redistricting" : false
+                },
+                "reprintOf" : null,
+                "summary" : "Ensures proper administration and enforcement of the uniform fire prevention and building code and the state energy conservation construction code; provides additional definitions; provides remedies for violations of the code; makes conforming technical changes.",
+                "signed" : false,
+                "adopted" : false,
+                "vetoed" : false,
+                "status" : {
+                  "statusType" : "IN_ASSEMBLY_COMM",
+                  "statusDesc" : "In Assembly Committee",
+                  "actionDate" : "2026-04-13",
+                  "committeeName" : "Governmental Operations",
+                  "billCalNo" : null
+                },
+                "milestones" : {
+                  "items" : [ {
+                    "statusType" : "IN_SENATE_COMM",
+                    "statusDesc" : "In Senate Committee",
+                    "actionDate" : "2026-02-04",
+                    "committeeName" : "Finance",
+                    "billCalNo" : null
+                  }, {
+                    "statusType" : "SENATE_FLOOR",
+                    "statusDesc" : "Senate Floor Calendar",
+                    "actionDate" : "2026-03-26",
+                    "committeeName" : null,
+                    "billCalNo" : 600
+                  }, {
+                    "statusType" : "PASSED_SENATE",
+                    "statusDesc" : "Passed Senate",
+                    "actionDate" : "2026-04-13",
+                    "committeeName" : null,
+                    "billCalNo" : null
+                  }, {
+                    "statusType" : "IN_ASSEMBLY_COMM",
+                    "statusDesc" : "In Assembly Committee",
+                    "actionDate" : "2026-04-13",
+                    "committeeName" : "Governmental Operations",
+                    "billCalNo" : null
+                  } ],
+                  "size" : 4
+                },
+                "actions" : {
+                  "items" : [ {
+                    "billId" : {
+                      "basePrintNo" : "S4534",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S4534-2025",
+                      "printNo" : "S4534",
+                      "version" : ""
+                    },
+                    "date" : "2025-02-06",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 1,
+                    "text" : "REFERRED TO HOUSING, CONSTRUCTION AND COMMUNITY DEVELOPMENT"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S4534",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S4534-2025",
+                      "printNo" : "S4534",
+                      "version" : ""
+                    },
+                    "date" : "2025-03-03",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 2,
+                    "text" : "REPORTED AND COMMITTED TO FINANCE"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S4534",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S4534-2025",
+                      "printNo" : "S4534",
+                      "version" : ""
+                    },
+                    "date" : "2025-06-09",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 3,
+                    "text" : "COMMITTEE DISCHARGED AND COMMITTED TO RULES"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S4534",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S4534-2025",
+                      "printNo" : "S4534",
+                      "version" : ""
+                    },
+                    "date" : "2025-06-09",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 4,
+                    "text" : "ORDERED TO THIRD READING CAL.1688"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S4534",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S4534-2025",
+                      "printNo" : "S4534",
+                      "version" : ""
+                    },
+                    "date" : "2025-06-09",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 5,
+                    "text" : "PASSED SENATE"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S4534",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S4534-2025",
+                      "printNo" : "S4534",
+                      "version" : ""
+                    },
+                    "date" : "2025-06-09",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 6,
+                    "text" : "DELIVERED TO ASSEMBLY"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S4534",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S4534-2025",
+                      "printNo" : "S4534",
+                      "version" : ""
+                    },
+                    "date" : "2025-06-09",
+                    "chamber" : "ASSEMBLY",
+                    "sequenceNo" : 7,
+                    "text" : "REFERRED TO GOVERNMENTAL OPERATIONS"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S4534",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S4534-2025",
+                      "printNo" : "S4534",
+                      "version" : ""
+                    },
+                    "date" : "2026-01-07",
+                    "chamber" : "ASSEMBLY",
+                    "sequenceNo" : 8,
+                    "text" : "DIED IN ASSEMBLY"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S4534",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S4534-2025",
+                      "printNo" : "S4534",
+                      "version" : ""
+                    },
+                    "date" : "2026-01-07",
+                    "chamber" : "ASSEMBLY",
+                    "sequenceNo" : 9,
+                    "text" : "RETURNED TO SENATE"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S4534",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S4534-2025",
+                      "printNo" : "S4534",
+                      "version" : ""
+                    },
+                    "date" : "2026-01-07",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 10,
+                    "text" : "REFERRED TO HOUSING, CONSTRUCTION AND COMMUNITY DEVELOPMENT"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S4534",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S4534-2025",
+                      "printNo" : "S4534",
+                      "version" : ""
+                    },
+                    "date" : "2026-02-04",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 11,
+                    "text" : "REPORTED AND COMMITTED TO FINANCE"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S4534",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S4534-2025",
+                      "printNo" : "S4534",
+                      "version" : ""
+                    },
+                    "date" : "2026-03-24",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 12,
+                    "text" : "1ST REPORT CAL.600"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S4534",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S4534-2025",
+                      "printNo" : "S4534",
+                      "version" : ""
+                    },
+                    "date" : "2026-03-25",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 13,
+                    "text" : "2ND REPORT CAL."
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S4534",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S4534-2025",
+                      "printNo" : "S4534",
+                      "version" : ""
+                    },
+                    "date" : "2026-03-26",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 14,
+                    "text" : "ADVANCED TO THIRD READING"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S4534",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S4534-2025",
+                      "printNo" : "S4534",
+                      "version" : ""
+                    },
+                    "date" : "2026-04-13",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 15,
+                    "text" : "PASSED SENATE"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S4534",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S4534-2025",
+                      "printNo" : "S4534",
+                      "version" : ""
+                    },
+                    "date" : "2026-04-13",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 16,
+                    "text" : "DELIVERED TO ASSEMBLY"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S4534",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S4534-2025",
+                      "printNo" : "S4534",
+                      "version" : ""
+                    },
+                    "date" : "2026-04-13",
+                    "chamber" : "ASSEMBLY",
+                    "sequenceNo" : 17,
+                    "text" : "REFERRED TO GOVERNMENTAL OPERATIONS"
+                  } ],
+                  "size" : 17
+                },
+                "publishStatusMap" : {
+                  "items" : {
+                    "" : {
+                      "version" : "",
+                      "published" : true,
+                      "effectDateTime" : "2025-02-06T13:01:35.234232"
+                    }
+                  },
+                  "size" : 1
+                },
+                "programInfo" : null
+              },
+              "message" : "Refer to Finance"
+            }, {
+              "billId" : {
+                "basePrintNo" : "S4535",
+                "session" : 2025,
+                "basePrintNoStr" : "S4535-2025",
+                "printNo" : "S4535",
+                "version" : ""
+              },
+              "billInfo" : {
+                "basePrintNo" : "S4535",
+                "session" : 2025,
+                "basePrintNoStr" : "S4535-2025",
+                "printNo" : "S4535",
+                "billType" : {
+                  "chamber" : "SENATE",
+                  "desc" : "Senate",
+                  "resolution" : false
+                },
+                "title" : "Relates to conducting investigations into the administration and enforcement of the New York state uniform fire prevention and building code and the New York state energy conservation construction code",
+                "activeVersion" : "",
+                "year" : 2026,
+                "publishedDateTime" : "2025-02-06T13:01:57.396229",
+                "substitutedBy" : null,
+                "sponsor" : {
+                  "member" : {
+                    "memberId" : 1232,
+                    "chamber" : "SENATE",
+                    "incumbent" : true,
+                    "fullName" : "James Skoufis",
+                    "shortName" : "SKOUFIS",
+                    "imgName" : "672_james_skoufis.jpg",
+                    "sessionMemberId" : 2359,
+                    "sessionYear" : 2025,
+                    "districtCode" : 42,
+                    "alternate" : false
+                  },
+                  "budget" : false,
+                  "rules" : false,
+                  "redistricting" : false
+                },
+                "reprintOf" : null,
+                "summary" : "Relates to conducting investigations into the administration and enforcement of the New York state uniform fire prevention and building code and the New York state energy conservation construction code by counties.",
+                "signed" : false,
+                "adopted" : false,
+                "vetoed" : false,
+                "status" : {
+                  "statusType" : "IN_ASSEMBLY_COMM",
+                  "statusDesc" : "In Assembly Committee",
+                  "actionDate" : "2026-06-01",
+                  "committeeName" : "Governmental Operations",
+                  "billCalNo" : null
+                },
+                "milestones" : {
+                  "items" : [ {
+                    "statusType" : "IN_SENATE_COMM",
+                    "statusDesc" : "In Senate Committee",
+                    "actionDate" : "2026-02-04",
+                    "committeeName" : "Finance",
+                    "billCalNo" : null
+                  }, {
+                    "statusType" : "SENATE_FLOOR",
+                    "statusDesc" : "Senate Floor Calendar",
+                    "actionDate" : "2026-05-14",
+                    "committeeName" : null,
+                    "billCalNo" : 1050
+                  }, {
+                    "statusType" : "PASSED_SENATE",
+                    "statusDesc" : "Passed Senate",
+                    "actionDate" : "2026-06-01",
+                    "committeeName" : null,
+                    "billCalNo" : null
+                  }, {
+                    "statusType" : "IN_ASSEMBLY_COMM",
+                    "statusDesc" : "In Assembly Committee",
+                    "actionDate" : "2026-06-01",
+                    "committeeName" : "Governmental Operations",
+                    "billCalNo" : null
+                  } ],
+                  "size" : 4
+                },
+                "actions" : {
+                  "items" : [ {
+                    "billId" : {
+                      "basePrintNo" : "S4535",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S4535-2025",
+                      "printNo" : "S4535",
+                      "version" : ""
+                    },
+                    "date" : "2025-02-06",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 1,
+                    "text" : "REFERRED TO HOUSING, CONSTRUCTION AND COMMUNITY DEVELOPMENT"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S4535",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S4535-2025",
+                      "printNo" : "S4535",
+                      "version" : ""
+                    },
+                    "date" : "2025-03-03",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 2,
+                    "text" : "REPORTED AND COMMITTED TO FINANCE"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S4535",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S4535-2025",
+                      "printNo" : "S4535",
+                      "version" : ""
+                    },
+                    "date" : "2025-06-09",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 3,
+                    "text" : "COMMITTEE DISCHARGED AND COMMITTED TO RULES"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S4535",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S4535-2025",
+                      "printNo" : "S4535",
+                      "version" : ""
+                    },
+                    "date" : "2025-06-09",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 4,
+                    "text" : "ORDERED TO THIRD READING CAL.1620"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S4535",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S4535-2025",
+                      "printNo" : "S4535",
+                      "version" : ""
+                    },
+                    "date" : "2025-06-10",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 5,
+                    "text" : "PASSED SENATE"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S4535",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S4535-2025",
+                      "printNo" : "S4535",
+                      "version" : ""
+                    },
+                    "date" : "2025-06-10",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 6,
+                    "text" : "DELIVERED TO ASSEMBLY"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S4535",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S4535-2025",
+                      "printNo" : "S4535",
+                      "version" : ""
+                    },
+                    "date" : "2025-06-10",
+                    "chamber" : "ASSEMBLY",
+                    "sequenceNo" : 7,
+                    "text" : "REFERRED TO GOVERNMENTAL OPERATIONS"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S4535",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S4535-2025",
+                      "printNo" : "S4535",
+                      "version" : ""
+                    },
+                    "date" : "2026-01-07",
+                    "chamber" : "ASSEMBLY",
+                    "sequenceNo" : 8,
+                    "text" : "DIED IN ASSEMBLY"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S4535",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S4535-2025",
+                      "printNo" : "S4535",
+                      "version" : ""
+                    },
+                    "date" : "2026-01-07",
+                    "chamber" : "ASSEMBLY",
+                    "sequenceNo" : 9,
+                    "text" : "RETURNED TO SENATE"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S4535",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S4535-2025",
+                      "printNo" : "S4535",
+                      "version" : ""
+                    },
+                    "date" : "2026-01-07",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 10,
+                    "text" : "REFERRED TO HOUSING, CONSTRUCTION AND COMMUNITY DEVELOPMENT"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S4535",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S4535-2025",
+                      "printNo" : "S4535",
+                      "version" : ""
+                    },
+                    "date" : "2026-02-04",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 11,
+                    "text" : "REPORTED AND COMMITTED TO FINANCE"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S4535",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S4535-2025",
+                      "printNo" : "S4535",
+                      "version" : ""
+                    },
+                    "date" : "2026-05-12",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 12,
+                    "text" : "1ST REPORT CAL.1050"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S4535",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S4535-2025",
+                      "printNo" : "S4535",
+                      "version" : ""
+                    },
+                    "date" : "2026-05-13",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 13,
+                    "text" : "2ND REPORT CAL."
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S4535",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S4535-2025",
+                      "printNo" : "S4535",
+                      "version" : ""
+                    },
+                    "date" : "2026-05-14",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 14,
+                    "text" : "ADVANCED TO THIRD READING"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S4535",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S4535-2025",
+                      "printNo" : "S4535",
+                      "version" : ""
+                    },
+                    "date" : "2026-06-01",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 15,
+                    "text" : "PASSED SENATE"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S4535",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S4535-2025",
+                      "printNo" : "S4535",
+                      "version" : ""
+                    },
+                    "date" : "2026-06-01",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 16,
+                    "text" : "DELIVERED TO ASSEMBLY"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S4535",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S4535-2025",
+                      "printNo" : "S4535",
+                      "version" : ""
+                    },
+                    "date" : "2026-06-01",
+                    "chamber" : "ASSEMBLY",
+                    "sequenceNo" : 17,
+                    "text" : "REFERRED TO GOVERNMENTAL OPERATIONS"
+                  } ],
+                  "size" : 17
+                },
+                "publishStatusMap" : {
+                  "items" : { },
+                  "size" : 0
+                },
+                "programInfo" : null
+              },
+              "message" : "Refer to Finance"
+            }, {
+              "billId" : {
+                "basePrintNo" : "S4852",
+                "session" : 2025,
+                "basePrintNoStr" : "S4852-2025",
+                "printNo" : "S4852",
+                "version" : ""
+              },
+              "billInfo" : {
+                "basePrintNo" : "S4852",
+                "session" : 2025,
+                "basePrintNoStr" : "S4852-2025",
+                "printNo" : "S4852",
+                "billType" : {
+                  "chamber" : "SENATE",
+                  "desc" : "Senate",
+                  "resolution" : false
+                },
+                "title" : "Directs the state fire prevention and building code council to update the state fire prevention and building code and the state energy conservation construction code",
+                "activeVersion" : "",
+                "year" : 2026,
+                "publishedDateTime" : "2025-02-13T11:57:23.634727",
+                "substitutedBy" : null,
+                "sponsor" : {
+                  "member" : {
+                    "memberId" : 1232,
+                    "chamber" : "SENATE",
+                    "incumbent" : true,
+                    "fullName" : "James Skoufis",
+                    "shortName" : "SKOUFIS",
+                    "imgName" : "672_james_skoufis.jpg",
+                    "sessionMemberId" : 2359,
+                    "sessionYear" : 2025,
+                    "districtCode" : 42,
+                    "alternate" : false
+                  },
+                  "budget" : false,
+                  "rules" : false,
+                  "redistricting" : false
+                },
+                "reprintOf" : null,
+                "summary" : "Directs the state fire prevention and building code council to update the state fire prevention and building code and the state energy conservation construction code within 18 months of the publication of any updated or revised edition of the international and national codes relating thereto, so as to ensure that the state's codes reflect such revisions and updates.",
+                "signed" : false,
+                "adopted" : false,
+                "vetoed" : false,
+                "status" : {
+                  "statusType" : "IN_ASSEMBLY_COMM",
+                  "statusDesc" : "In Assembly Committee",
+                  "actionDate" : "2026-02-10",
+                  "committeeName" : "Governmental Operations",
+                  "billCalNo" : null
+                },
+                "milestones" : {
+                  "items" : [ {
+                    "statusType" : "IN_SENATE_COMM",
+                    "statusDesc" : "In Senate Committee",
+                    "actionDate" : "2026-01-07",
+                    "committeeName" : "Housing, Construction And Community Development",
+                    "billCalNo" : null
+                  }, {
+                    "statusType" : "SENATE_FLOOR",
+                    "statusDesc" : "Senate Floor Calendar",
+                    "actionDate" : "2026-02-09",
+                    "committeeName" : null,
+                    "billCalNo" : 235
+                  }, {
+                    "statusType" : "PASSED_SENATE",
+                    "statusDesc" : "Passed Senate",
+                    "actionDate" : "2026-02-10",
+                    "committeeName" : null,
+                    "billCalNo" : null
+                  }, {
+                    "statusType" : "IN_ASSEMBLY_COMM",
+                    "statusDesc" : "In Assembly Committee",
+                    "actionDate" : "2026-02-10",
+                    "committeeName" : "Governmental Operations",
+                    "billCalNo" : null
+                  } ],
+                  "size" : 4
+                },
+                "actions" : {
+                  "items" : [ {
+                    "billId" : {
+                      "basePrintNo" : "S4852",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S4852-2025",
+                      "printNo" : "S4852",
+                      "version" : ""
+                    },
+                    "date" : "2025-02-13",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 1,
+                    "text" : "REFERRED TO HOUSING, CONSTRUCTION AND COMMUNITY DEVELOPMENT"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S4852",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S4852-2025",
+                      "printNo" : "S4852",
+                      "version" : ""
+                    },
+                    "date" : "2025-03-03",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 2,
+                    "text" : "1ST REPORT CAL.433"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S4852",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S4852-2025",
+                      "printNo" : "S4852",
+                      "version" : ""
+                    },
+                    "date" : "2025-03-04",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 3,
+                    "text" : "2ND REPORT CAL."
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S4852",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S4852-2025",
+                      "printNo" : "S4852",
+                      "version" : ""
+                    },
+                    "date" : "2025-03-05",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 4,
+                    "text" : "ADVANCED TO THIRD READING"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S4852",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S4852-2025",
+                      "printNo" : "S4852",
+                      "version" : ""
+                    },
+                    "date" : "2025-03-19",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 5,
+                    "text" : "PASSED SENATE"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S4852",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S4852-2025",
+                      "printNo" : "S4852",
+                      "version" : ""
+                    },
+                    "date" : "2025-03-19",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 6,
+                    "text" : "DELIVERED TO ASSEMBLY"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S4852",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S4852-2025",
+                      "printNo" : "S4852",
+                      "version" : ""
+                    },
+                    "date" : "2025-03-19",
+                    "chamber" : "ASSEMBLY",
+                    "sequenceNo" : 7,
+                    "text" : "REFERRED TO GOVERNMENTAL OPERATIONS"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S4852",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S4852-2025",
+                      "printNo" : "S4852",
+                      "version" : ""
+                    },
+                    "date" : "2026-01-07",
+                    "chamber" : "ASSEMBLY",
+                    "sequenceNo" : 8,
+                    "text" : "DIED IN ASSEMBLY"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S4852",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S4852-2025",
+                      "printNo" : "S4852",
+                      "version" : ""
+                    },
+                    "date" : "2026-01-07",
+                    "chamber" : "ASSEMBLY",
+                    "sequenceNo" : 9,
+                    "text" : "RETURNED TO SENATE"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S4852",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S4852-2025",
+                      "printNo" : "S4852",
+                      "version" : ""
+                    },
+                    "date" : "2026-01-07",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 10,
+                    "text" : "REFERRED TO HOUSING, CONSTRUCTION AND COMMUNITY DEVELOPMENT"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S4852",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S4852-2025",
+                      "printNo" : "S4852",
+                      "version" : ""
+                    },
+                    "date" : "2026-02-04",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 11,
+                    "text" : "1ST REPORT CAL.235"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S4852",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S4852-2025",
+                      "printNo" : "S4852",
+                      "version" : ""
+                    },
+                    "date" : "2026-02-05",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 12,
+                    "text" : "2ND REPORT CAL."
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S4852",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S4852-2025",
+                      "printNo" : "S4852",
+                      "version" : ""
+                    },
+                    "date" : "2026-02-09",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 13,
+                    "text" : "ADVANCED TO THIRD READING"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S4852",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S4852-2025",
+                      "printNo" : "S4852",
+                      "version" : ""
+                    },
+                    "date" : "2026-02-10",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 14,
+                    "text" : "PASSED SENATE"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S4852",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S4852-2025",
+                      "printNo" : "S4852",
+                      "version" : ""
+                    },
+                    "date" : "2026-02-10",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 15,
+                    "text" : "DELIVERED TO ASSEMBLY"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S4852",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S4852-2025",
+                      "printNo" : "S4852",
+                      "version" : ""
+                    },
+                    "date" : "2026-02-10",
+                    "chamber" : "ASSEMBLY",
+                    "sequenceNo" : 16,
+                    "text" : "REFERRED TO GOVERNMENTAL OPERATIONS"
+                  } ],
+                  "size" : 16
+                },
+                "publishStatusMap" : {
+                  "items" : {
+                    "" : {
+                      "version" : "",
+                      "published" : true,
+                      "effectDateTime" : "2025-02-13T11:57:23.634727"
+                    }
+                  },
+                  "size" : 1
+                },
+                "programInfo" : null
+              },
+              "message" : ""
+            }, {
+              "billId" : {
+                "basePrintNo" : "S5001",
+                "session" : 2025,
+                "basePrintNoStr" : "S5001-2025",
+                "printNo" : "S5001",
+                "version" : ""
+              },
+              "billInfo" : {
+                "basePrintNo" : "S5001",
+                "session" : 2025,
+                "basePrintNoStr" : "S5001-2025",
+                "printNo" : "S5001",
+                "billType" : {
+                  "chamber" : "SENATE",
+                  "desc" : "Senate",
+                  "resolution" : false
+                },
+                "title" : "Provides for including siblings of parents and children of siblings in the definition of \"family member\" in relation to regulations pertaining to rights of family members",
+                "activeVersion" : "",
+                "year" : 2025,
+                "publishedDateTime" : "2025-02-14T16:25:57.960005",
+                "substitutedBy" : null,
+                "sponsor" : {
+                  "member" : {
+                    "memberId" : 438,
+                    "chamber" : "SENATE",
+                    "incumbent" : false,
+                    "fullName" : "Brad Hoylman-Sigal",
+                    "shortName" : "HOYLMAN-SIGAL",
+                    "imgName" : "438_brad_hoylman.jpg",
+                    "sessionMemberId" : 2364,
+                    "sessionYear" : 2025,
+                    "districtCode" : 47,
+                    "alternate" : false
+                  },
+                  "budget" : false,
+                  "rules" : false,
+                  "redistricting" : false
+                },
+                "reprintOf" : null,
+                "summary" : "Provides for including siblings of parents and children of siblings in the definition of \"family member\" in relation to regulations pertaining to rights of family members to succeed in certain cases to the rights of certain tenants.",
+                "signed" : false,
+                "adopted" : false,
+                "vetoed" : false,
+                "status" : {
+                  "statusType" : "IN_ASSEMBLY_COMM",
+                  "statusDesc" : "In Assembly Committee",
+                  "actionDate" : "2025-06-10",
+                  "committeeName" : "Housing",
+                  "billCalNo" : null
+                },
+                "milestones" : {
+                  "items" : [ {
+                    "statusType" : "IN_SENATE_COMM",
+                    "statusDesc" : "In Senate Committee",
+                    "actionDate" : "2025-02-14",
+                    "committeeName" : "Housing, Construction And Community Development",
+                    "billCalNo" : null
+                  }, {
+                    "statusType" : "SENATE_FLOOR",
+                    "statusDesc" : "Senate Floor Calendar",
+                    "actionDate" : "2025-03-05",
+                    "committeeName" : null,
+                    "billCalNo" : 434
+                  }, {
+                    "statusType" : "PASSED_SENATE",
+                    "statusDesc" : "Passed Senate",
+                    "actionDate" : "2025-06-10",
+                    "committeeName" : null,
+                    "billCalNo" : null
+                  }, {
+                    "statusType" : "IN_ASSEMBLY_COMM",
+                    "statusDesc" : "In Assembly Committee",
+                    "actionDate" : "2025-06-10",
+                    "committeeName" : "Housing",
+                    "billCalNo" : null
+                  } ],
+                  "size" : 4
+                },
+                "actions" : {
+                  "items" : [ {
+                    "billId" : {
+                      "basePrintNo" : "S5001",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S5001-2025",
+                      "printNo" : "S5001",
+                      "version" : ""
+                    },
+                    "date" : "2025-02-14",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 1,
+                    "text" : "REFERRED TO HOUSING, CONSTRUCTION AND COMMUNITY DEVELOPMENT"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S5001",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S5001-2025",
+                      "printNo" : "S5001",
+                      "version" : ""
+                    },
+                    "date" : "2025-03-03",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 2,
+                    "text" : "1ST REPORT CAL.434"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S5001",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S5001-2025",
+                      "printNo" : "S5001",
+                      "version" : ""
+                    },
+                    "date" : "2025-03-04",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 3,
+                    "text" : "2ND REPORT CAL."
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S5001",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S5001-2025",
+                      "printNo" : "S5001",
+                      "version" : ""
+                    },
+                    "date" : "2025-03-05",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 4,
+                    "text" : "ADVANCED TO THIRD READING"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S5001",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S5001-2025",
+                      "printNo" : "S5001",
+                      "version" : ""
+                    },
+                    "date" : "2025-06-10",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 5,
+                    "text" : "PASSED SENATE"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S5001",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S5001-2025",
+                      "printNo" : "S5001",
+                      "version" : ""
+                    },
+                    "date" : "2025-06-10",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 6,
+                    "text" : "DELIVERED TO ASSEMBLY"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S5001",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S5001-2025",
+                      "printNo" : "S5001",
+                      "version" : ""
+                    },
+                    "date" : "2025-06-10",
+                    "chamber" : "ASSEMBLY",
+                    "sequenceNo" : 7,
+                    "text" : "REFERRED TO HOUSING"
+                  } ],
+                  "size" : 7
+                },
+                "publishStatusMap" : {
+                  "items" : {
+                    "" : {
+                      "version" : "",
+                      "published" : true,
+                      "effectDateTime" : "2025-02-14T16:25:57.960005"
+                    }
+                  },
+                  "size" : 1
+                },
+                "programInfo" : null
+              },
+              "message" : ""
+            } ],
+            "size" : 16
+          },
+          "voteInfo" : {
+            "attendanceList" : {
+              "items" : [ {
+                "member" : {
+                  "memberId" : 1140,
+                  "chamber" : "SENATE",
+                  "incumbent" : true,
+                  "fullName" : "Brian Kavanagh",
+                  "shortName" : "KAVANAGH",
+                  "imgName" : "526_brian_kavanagh.jpg",
+                  "sessionMemberId" : 2344,
+                  "sessionYear" : 2025,
+                  "districtCode" : 27,
+                  "alternate" : false
+                },
+                "rank" : 1,
+                "party" : "D",
+                "attend" : "Present"
+              }, {
+                "member" : {
+                  "memberId" : 1494,
+                  "chamber" : "SENATE",
+                  "incumbent" : true,
+                  "fullName" : "Jabari Brisport",
+                  "shortName" : "BRISPORT",
+                  "imgName" : "1311_Jabari_Brisport.jpg",
+                  "sessionMemberId" : 2342,
+                  "sessionYear" : 2025,
+                  "districtCode" : 25,
+                  "alternate" : false
+                },
+                "rank" : 2,
+                "party" : "D",
+                "attend" : "Present"
+              }, {
+                "member" : {
+                  "memberId" : 1504,
+                  "chamber" : "SENATE",
+                  "incumbent" : true,
+                  "fullName" : "Cordell Cleare",
+                  "shortName" : "CLEARE",
+                  "imgName" : "Cordell Cleare.jpg",
+                  "sessionMemberId" : 2347,
+                  "sessionYear" : 2025,
+                  "districtCode" : 30,
+                  "alternate" : false
+                },
+                "rank" : 3,
+                "party" : "D",
+                "attend" : "Present"
+              }, {
+                "member" : {
+                  "memberId" : 1230,
+                  "chamber" : "SENATE",
+                  "incumbent" : true,
+                  "fullName" : "Robert Jackson",
+                  "shortName" : "JACKSON",
+                  "imgName" : "1050_Robert_Jackson.jpg",
+                  "sessionMemberId" : 2348,
+                  "sessionYear" : 2025,
+                  "districtCode" : 31,
+                  "alternate" : false
+                },
+                "rank" : 4,
+                "party" : "D",
+                "attend" : "Present"
+              }, {
+                "member" : {
+                  "memberId" : 1237,
+                  "chamber" : "SENATE",
+                  "incumbent" : true,
+                  "fullName" : "Rachel May",
+                  "shortName" : "MAY",
+                  "imgName" : "1057_Rachel_May.jpg",
+                  "sessionMemberId" : 2365,
+                  "sessionYear" : 2025,
+                  "districtCode" : 48,
+                  "alternate" : false
+                },
+                "rank" : 5,
+                "party" : "D",
+                "attend" : "Present"
+              }, {
+                "member" : {
+                  "memberId" : 377,
+                  "chamber" : "SENATE",
+                  "incumbent" : true,
+                  "fullName" : "Gustavo Rivera",
+                  "shortName" : "RIVERA",
+                  "imgName" : "377_gustavo_rivera.jpg",
+                  "sessionMemberId" : 2350,
+                  "sessionYear" : 2025,
+                  "districtCode" : 33,
+                  "alternate" : false
+                },
+                "rank" : 6,
+                "party" : "D",
+                "attend" : "Present"
+              }, {
+                "member" : {
+                  "memberId" : 1491,
+                  "chamber" : "SENATE",
+                  "incumbent" : false,
+                  "fullName" : "Sean Ryan",
+                  "shortName" : "RYAN S",
+                  "imgName" : "638_sean_ryan.jpg",
+                  "sessionMemberId" : 2378,
+                  "sessionYear" : 2025,
+                  "districtCode" : 61,
+                  "alternate" : false
+                },
+                "rank" : 7,
+                "party" : "D",
+                "attend" : "Present"
+              }, {
+                "member" : {
+                  "memberId" : 1227,
+                  "chamber" : "SENATE",
+                  "incumbent" : true,
+                  "fullName" : "Julia Salazar",
+                  "shortName" : "SALAZAR",
+                  "imgName" : "1047_Julia_Salazar.jpg",
+                  "sessionMemberId" : 2335,
+                  "sessionYear" : 2025,
+                  "districtCode" : 18,
+                  "alternate" : false
+                },
+                "rank" : 8,
+                "party" : "D",
+                "attend" : "Present"
+              }, {
+                "member" : {
+                  "memberId" : 397,
+                  "chamber" : "SENATE",
+                  "incumbent" : true,
+                  "fullName" : "Jack M. Martins",
+                  "shortName" : "MARTINS",
+                  "imgName" : "397_jack_m._martins.jpg",
+                  "sessionMemberId" : 2324,
+                  "sessionYear" : 2025,
+                  "districtCode" : 7,
+                  "alternate" : false
+                },
+                "rank" : 9,
+                "party" : "R",
+                "attend" : "Present"
+              }, {
+                "member" : {
+                  "memberId" : 951,
+                  "chamber" : "SENATE",
+                  "incumbent" : true,
+                  "fullName" : "Pamela Helming",
+                  "shortName" : "HELMING",
+                  "imgName" : "773_Pamela_Helming.jpg",
+                  "sessionMemberId" : 2371,
+                  "sessionYear" : 2025,
+                  "districtCode" : 54,
+                  "alternate" : false
+                },
+                "rank" : 10,
+                "party" : "R",
+                "attend" : "Present"
+              }, {
+                "member" : {
+                  "memberId" : 1523,
+                  "chamber" : "SENATE",
+                  "incumbent" : true,
+                  "fullName" : "Mark Walczyk",
+                  "shortName" : "WALCZYK",
+                  "imgName" : "1067_Mark_Walczyk.jpg",
+                  "sessionMemberId" : 2366,
+                  "sessionYear" : 2025,
+                  "districtCode" : 49,
+                  "alternate" : false
+                },
+                "rank" : 11,
+                "party" : "R",
+                "attend" : "Present"
+              } ],
+              "size" : 11
+            },
+            "votesList" : {
+              "items" : [ ],
+              "size" : 0
+            }
+          },
+          "committeeAgendaAddendumId" : {
+            "agendaId" : {
+              "number" : 7,
+              "year" : 2025
+            },
+            "committeeId" : {
+              "chamber" : "SENATE",
+              "name" : "Housing, Construction And Community Development"
+            },
+            "addendum" : "ORIGINAL"
+          }
+        } ],
+        "size" : 1
+      }
+    }
+  }
+}

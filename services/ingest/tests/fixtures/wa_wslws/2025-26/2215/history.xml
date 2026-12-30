@@ -1,0 +1,613 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfLegislativeStatus xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://WSLWebServices.leg.wa.gov/">
+  <LegislativeStatus>
+    <BillId>HB 2215</BillId>
+    <HistoryLine>Prefiled for introduction.</HistoryLine>
+    <ActionDate>2025-12-30T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>Hsubst for     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>HB 2215</BillId>
+    <HistoryLine>First reading, referred to Environment &amp; Energy.</HistoryLine>
+    <ActionDate>2026-01-12T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>Hsubst for     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>HB 2215</BillId>
+    <HistoryLine>ENVI - Executive action taken by committee.</HistoryLine>
+    <ActionDate>2026-01-29T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>Hsubst for     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>HB 2215</BillId>
+    <HistoryLine>ENVI - Majority; 1st substitute bill be substituted, do pass.</HistoryLine>
+    <ActionDate>2026-01-29T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>Hsubst for     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>HB 2215</BillId>
+    <HistoryLine>Minority; do not pass.</HistoryLine>
+    <ActionDate>2026-01-29T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>Hsubst for     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>HB 2215</BillId>
+    <HistoryLine>Minority; without recommendation.</HistoryLine>
+    <ActionDate>2026-01-29T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>Hsubst for     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>HB 2215</BillId>
+    <HistoryLine>Referred to Appropriations.</HistoryLine>
+    <ActionDate>2026-01-30T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>Hsubst for     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>HB 2215</BillId>
+    <HistoryLine>APP - Executive action taken by committee.</HistoryLine>
+    <ActionDate>2026-02-07T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>Hsubst for     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>HB 2215</BillId>
+    <HistoryLine>APP - Majority; 2nd substitute bill be substituted, do pass.</HistoryLine>
+    <ActionDate>2026-02-07T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>Hsubst for     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>HB 2215</BillId>
+    <HistoryLine>Minority; do not pass.</HistoryLine>
+    <ActionDate>2026-02-07T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>Hsubst for     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>HB 2215</BillId>
+    <HistoryLine>Minority; without recommendation.</HistoryLine>
+    <ActionDate>2026-02-07T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>Hsubst for     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>HB 2215</BillId>
+    <HistoryLine>Referred to Rules 2 Review.</HistoryLine>
+    <ActionDate>2026-02-09T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>Hsubst for     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>HB 2215</BillId>
+    <HistoryLine>Rules Committee relieved of further consideration.  Placed on second reading.</HistoryLine>
+    <ActionDate>2026-02-11T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>Hsubst for     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>HB 2215</BillId>
+    <HistoryLine>2nd substitute bill substituted.</HistoryLine>
+    <ActionDate>2026-02-12T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>Hsubst for     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>SHB 2215</BillId>
+    <HistoryLine>ENVI - Majority; 1st substitute bill be substituted, do pass.</HistoryLine>
+    <ActionDate>2026-01-29T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>Hsubst for     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>SHB 2215</BillId>
+    <HistoryLine>Minority; do not pass.</HistoryLine>
+    <ActionDate>2026-01-29T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>Hsubst for     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>SHB 2215</BillId>
+    <HistoryLine>Minority; without recommendation.</HistoryLine>
+    <ActionDate>2026-01-29T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>Hsubst for     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>SHB 2215</BillId>
+    <HistoryLine>Referred to Appropriations.</HistoryLine>
+    <ActionDate>2026-01-30T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>Hsubst for     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>SHB 2215</BillId>
+    <HistoryLine>APP - Executive action taken by committee.</HistoryLine>
+    <ActionDate>2026-02-07T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>Hsubst for     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>SHB 2215</BillId>
+    <HistoryLine>APP - Majority; 2nd substitute bill be substituted, do pass.</HistoryLine>
+    <ActionDate>2026-02-07T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>Hsubst for     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>SHB 2215</BillId>
+    <HistoryLine>Minority; do not pass.</HistoryLine>
+    <ActionDate>2026-02-07T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>Hsubst for     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>SHB 2215</BillId>
+    <HistoryLine>Minority; without recommendation.</HistoryLine>
+    <ActionDate>2026-02-07T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>Hsubst for     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>SHB 2215</BillId>
+    <HistoryLine>Referred to Rules 2 Review.</HistoryLine>
+    <ActionDate>2026-02-09T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>Hsubst for     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>SHB 2215</BillId>
+    <HistoryLine>Rules Committee relieved of further consideration.  Placed on second reading.</HistoryLine>
+    <ActionDate>2026-02-11T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>Hsubst for     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>SHB 2215</BillId>
+    <HistoryLine>2nd substitute bill substituted.</HistoryLine>
+    <ActionDate>2026-02-12T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>Hsubst for     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>E2SHB 2215</BillId>
+    <HistoryLine>APP - Majority; 2nd substitute bill be substituted, do pass.</HistoryLine>
+    <ActionDate>2026-02-07T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>true</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 251 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>E2SHB 2215</BillId>
+    <HistoryLine>Minority; do not pass.</HistoryLine>
+    <ActionDate>2026-02-07T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>true</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 251 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>E2SHB 2215</BillId>
+    <HistoryLine>Minority; without recommendation.</HistoryLine>
+    <ActionDate>2026-02-07T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>true</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 251 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>E2SHB 2215</BillId>
+    <HistoryLine>Referred to Rules 2 Review.</HistoryLine>
+    <ActionDate>2026-02-09T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>true</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 251 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>E2SHB 2215</BillId>
+    <HistoryLine>Rules Committee relieved of further consideration.  Placed on second reading.</HistoryLine>
+    <ActionDate>2026-02-11T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>true</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 251 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>E2SHB 2215</BillId>
+    <HistoryLine>2nd substitute bill substituted.</HistoryLine>
+    <ActionDate>2026-02-12T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>true</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 251 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>E2SHB 2215</BillId>
+    <HistoryLine>Floor amendment(s) adopted.</HistoryLine>
+    <ActionDate>2026-02-12T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>true</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 251 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>E2SHB 2215</BillId>
+    <HistoryLine>Rules suspended.  Placed on Third Reading.</HistoryLine>
+    <ActionDate>2026-02-12T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>true</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 251 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>E2SHB 2215</BillId>
+    <HistoryLine>Third reading, passed; yeas, 57; nays, 38; absent, 0; excused, 3.</HistoryLine>
+    <ActionDate>2026-02-12T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>true</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 251 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>E2SHB 2215</BillId>
+    <HistoryLine>First reading, referred to Environment, Energy &amp; Technology.</HistoryLine>
+    <ActionDate>2026-02-16T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>true</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 251 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>E2SHB 2215</BillId>
+    <HistoryLine>ENET - Majority; do pass with amendment(s).</HistoryLine>
+    <ActionDate>2026-02-20T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>true</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 251 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>E2SHB 2215</BillId>
+    <HistoryLine>And refer to Ways &amp; Means.</HistoryLine>
+    <ActionDate>2026-02-20T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>true</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 251 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>E2SHB 2215</BillId>
+    <HistoryLine>Minority; do not pass.</HistoryLine>
+    <ActionDate>2026-02-20T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>true</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 251 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>E2SHB 2215</BillId>
+    <HistoryLine>Referred to Ways &amp; Means.</HistoryLine>
+    <ActionDate>2026-02-23T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>true</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 251 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>E2SHB 2215</BillId>
+    <HistoryLine>WM - Majority; do pass with amendment(s).</HistoryLine>
+    <ActionDate>2026-03-02T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>true</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 251 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>E2SHB 2215</BillId>
+    <HistoryLine>Minority; without recommendation.</HistoryLine>
+    <ActionDate>2026-03-02T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>true</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 251 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>E2SHB 2215</BillId>
+    <HistoryLine>Passed to Rules Committee for second reading.</HistoryLine>
+    <ActionDate>2026-03-02T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>true</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 251 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>E2SHB 2215</BillId>
+    <HistoryLine>Placed on second reading by Rules Committee.</HistoryLine>
+    <ActionDate>2026-03-05T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>true</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 251 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>E2SHB 2215</BillId>
+    <HistoryLine>Committee amendment(s) adopted with no other amendments.</HistoryLine>
+    <ActionDate>2026-03-06T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>true</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 251 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>E2SHB 2215</BillId>
+    <HistoryLine>Rules suspended.  Placed on Third Reading.</HistoryLine>
+    <ActionDate>2026-03-06T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>true</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 251 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>E2SHB 2215</BillId>
+    <HistoryLine>Third reading, passed; yeas, 41; nays, 7; absent, 0; excused, 1.</HistoryLine>
+    <ActionDate>2026-03-06T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>true</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 251 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>E2SHB 2215</BillId>
+    <HistoryLine>House refuses to concur in Senate amendments.  Asks Senate to recede from amendments.</HistoryLine>
+    <ActionDate>2026-03-11T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>true</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 251 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>E2SHB 2215</BillId>
+    <HistoryLine>Senate receded from amendments.</HistoryLine>
+    <ActionDate>2026-03-12T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>true</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 251 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>E2SHB 2215</BillId>
+    <HistoryLine>Rules suspended.</HistoryLine>
+    <ActionDate>2026-03-12T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>true</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 251 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>E2SHB 2215</BillId>
+    <HistoryLine>Returned to second reading for amendment.</HistoryLine>
+    <ActionDate>2026-03-12T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>true</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 251 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>E2SHB 2215</BillId>
+    <HistoryLine>Floor amendment(s) adopted.</HistoryLine>
+    <ActionDate>2026-03-12T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>true</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 251 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>E2SHB 2215</BillId>
+    <HistoryLine>Rules suspended.  Placed on Third Reading.</HistoryLine>
+    <ActionDate>2026-03-12T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>true</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 251 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>E2SHB 2215</BillId>
+    <HistoryLine>Third reading, passed; yeas, 49; nays, 0; absent, 0; excused, 0.</HistoryLine>
+    <ActionDate>2026-03-12T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>true</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 251 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>E2SHB 2215</BillId>
+    <HistoryLine>House concurred in Senate amendments.</HistoryLine>
+    <ActionDate>2026-03-12T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>true</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 251 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>E2SHB 2215</BillId>
+    <HistoryLine>Passed final passage; yeas, 57; nays, 38; absent, 0; excused, 3.</HistoryLine>
+    <ActionDate>2026-03-12T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>true</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 251 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>E2SHB 2215</BillId>
+    <HistoryLine>Speaker signed.</HistoryLine>
+    <ActionDate>2026-03-12T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>true</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 251 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>E2SHB 2215</BillId>
+    <HistoryLine>President signed.</HistoryLine>
+    <ActionDate>2026-03-12T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>true</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 251 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>E2SHB 2215</BillId>
+    <HistoryLine>Delivered to Governor.</HistoryLine>
+    <ActionDate>2026-03-12T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>true</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 251 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>E2SHB 2215</BillId>
+    <HistoryLine>Governor partially vetoed.</HistoryLine>
+    <ActionDate>2026-03-30T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>true</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 251 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>E2SHB 2215</BillId>
+    <HistoryLine>Chapter 251, 2026 Laws.</HistoryLine>
+    <ActionDate>2026-03-30T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>true</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 251 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>E2SHB 2215</BillId>
+    <HistoryLine>Effective date 6/11/2026.</HistoryLine>
+    <ActionDate>2026-03-30T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>true</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 251 L 26     </Status>
+  </LegislativeStatus>
+</ArrayOfLegislativeStatus>

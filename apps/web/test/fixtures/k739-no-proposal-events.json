@@ -1,0 +1,37 @@
+[
+  {
+    "type": "step",
+    "step": 1,
+    "maxSteps": 500,
+    "elapsedMs": 0
+  },
+  {
+    "type": "tool",
+    "name": "find_bills",
+    "ok": true,
+    "row_count": 1
+  },
+  {
+    "type": "step",
+    "step": 2,
+    "maxSteps": 500,
+    "elapsedMs": 0
+  },
+  {
+    "type": "done",
+    "answer": "One bill moved.",
+    "checks": {
+      "ok": true,
+      "nonEmpty": true,
+      "links": {
+        "checked": 0,
+        "unverified": []
+      },
+      "numbers": {
+        "checked": 0,
+        "missing": []
+      },
+      "voteWords": false
+    }
+  }
+]

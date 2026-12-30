@@ -1,0 +1,446 @@
+{
+  "files": {
+    "bills/2025-2026/HF0010.xml.gz": {
+      "etag": null,
+      "last_modified": null,
+      "media_type": "text/xml",
+      "status": 200,
+      "url": "https://api.revisor.mn.gov/bills/v1/94/2025/0/HF/10/"
+    },
+    "bills/2025-2026/HF1049.xml.gz": {
+      "etag": null,
+      "last_modified": null,
+      "media_type": "text/xml",
+      "status": 200,
+      "url": "https://api.revisor.mn.gov/bills/v1/94/2025/0/HF/1049/"
+    },
+    "bills/2025-2026/HF1991.xml.gz": {
+      "etag": null,
+      "last_modified": null,
+      "media_type": "text/xml",
+      "status": 200,
+      "url": "https://api.revisor.mn.gov/bills/v1/94/2025/0/HF/1991/"
+    },
+    "bills/2025-2026/HF2433.xml.gz": {
+      "etag": null,
+      "last_modified": null,
+      "media_type": "text/xml",
+      "status": 200,
+      "url": "https://api.revisor.mn.gov/bills/v1/94/2025/0/HF/2433/"
+    },
+    "bills/2025-2026/HF3024.xml.gz": {
+      "etag": null,
+      "last_modified": null,
+      "media_type": "text/xml",
+      "status": 200,
+      "url": "https://api.revisor.mn.gov/bills/v1/94/2025/0/HF/3024/"
+    },
+    "bills/2025-2026/HF3067.xml.gz": {
+      "etag": null,
+      "last_modified": null,
+      "media_type": "text/xml",
+      "status": 200,
+      "url": "https://api.revisor.mn.gov/bills/v1/94/2025/0/HF/3067/"
+    },
+    "bills/2025-2026/HF3335.xml.gz": {
+      "etag": null,
+      "last_modified": null,
+      "media_type": "text/xml",
+      "status": 200,
+      "url": "https://api.revisor.mn.gov/bills/v1/94/2025/0/HF/3335/"
+    },
+    "bills/2025-2026/HF3426.xml.gz": {
+      "etag": null,
+      "last_modified": null,
+      "media_type": "text/xml",
+      "status": 200,
+      "url": "https://api.revisor.mn.gov/bills/v1/94/2026/0/HF/3426/"
+    },
+    "bills/2025-2026/HF3521.xml.gz": {
+      "etag": null,
+      "last_modified": null,
+      "media_type": "text/xml",
+      "status": 200,
+      "url": "https://api.revisor.mn.gov/bills/v1/94/2026/0/HF/3521/"
+    },
+    "bills/2025-2026/HF3579.xml.gz": {
+      "etag": null,
+      "last_modified": null,
+      "media_type": "text/xml",
+      "status": 200,
+      "url": "https://api.revisor.mn.gov/bills/v1/94/2026/0/HF/3579/"
+    },
+    "bills/2025-2026/HF3769.xml.gz": {
+      "etag": null,
+      "last_modified": null,
+      "media_type": "text/xml",
+      "status": 200,
+      "url": "https://api.revisor.mn.gov/bills/v1/94/2026/0/HF/3769/"
+    },
+    "bills/2025-2026/HF3785.xml.gz": {
+      "etag": null,
+      "last_modified": null,
+      "media_type": "text/xml",
+      "status": 200,
+      "url": "https://api.revisor.mn.gov/bills/v1/94/2026/0/HF/3785/"
+    },
+    "bills/2025-2026/HF4063.xml.gz": {
+      "etag": null,
+      "last_modified": null,
+      "media_type": "text/xml",
+      "status": 200,
+      "url": "https://api.revisor.mn.gov/bills/v1/94/2026/0/HF/4063/"
+    },
+    "bills/2025-2026/HF4074.xml.gz": {
+      "etag": null,
+      "last_modified": null,
+      "media_type": "text/xml",
+      "status": 200,
+      "url": "https://api.revisor.mn.gov/bills/v1/94/2026/0/HF/4074/"
+    },
+    "bills/2025-2026/HF4138.xml.gz": {
+      "etag": null,
+      "last_modified": null,
+      "media_type": "text/xml",
+      "status": 200,
+      "url": "https://api.revisor.mn.gov/bills/v1/94/2026/0/HF/4138/"
+    },
+    "bills/2025-2026/HF4151.xml.gz": {
+      "etag": null,
+      "last_modified": null,
+      "media_type": "text/xml",
+      "status": 200,
+      "url": "https://api.revisor.mn.gov/bills/v1/94/2026/0/HF/4151/"
+    },
+    "bills/2025-2026/HF4239.xml.gz": {
+      "etag": null,
+      "last_modified": null,
+      "media_type": "text/xml",
+      "status": 200,
+      "url": "https://api.revisor.mn.gov/bills/v1/94/2026/0/HF/4239/"
+    },
+    "bills/2025-2026/HF4240.xml.gz": {
+      "etag": null,
+      "last_modified": null,
+      "media_type": "text/xml",
+      "status": 200,
+      "url": "https://api.revisor.mn.gov/bills/v1/94/2026/0/HF/4240/"
+    },
+    "bills/2025-2026/HF4250.xml.gz": {
+      "etag": null,
+      "last_modified": null,
+      "media_type": "text/xml",
+      "status": 200,
+      "url": "https://api.revisor.mn.gov/bills/v1/94/2026/0/HF/4250/"
+    },
+    "bills/2025-2026/HF4276.xml.gz": {
+      "etag": null,
+      "last_modified": null,
+      "media_type": "text/xml",
+      "status": 200,
+      "url": "https://api.revisor.mn.gov/bills/v1/94/2026/0/HF/4276/"
+    },
+    "bills/2025-2026/HF4384.xml.gz": {
+      "etag": null,
+      "last_modified": null,
+      "media_type": "text/xml",
+      "status": 200,
+      "url": "https://api.revisor.mn.gov/bills/v1/94/2026/0/HF/4384/"
+    },
+    "bills/2025-2026/HF4502.xml.gz": {
+      "etag": null,
+      "last_modified": null,
+      "media_type": "text/xml",
+      "status": 200,
+      "url": "https://api.revisor.mn.gov/bills/v1/94/2026/0/HF/4502/"
+    },
+    "bills/2025-2026/HF4696.xml.gz": {
+      "etag": null,
+      "last_modified": null,
+      "media_type": "text/xml",
+      "status": 200,
+      "url": "https://api.revisor.mn.gov/bills/v1/94/2026/0/HF/4696/"
+    },
+    "bills/2025-2026/HF5074.xml.gz": {
+      "etag": null,
+      "last_modified": null,
+      "media_type": "text/xml",
+      "status": 200,
+      "url": "https://api.revisor.mn.gov/bills/v1/94/2026/0/HF/5074/"
+    },
+    "bills/2025-2026/HF5084.xml.gz": {
+      "etag": null,
+      "last_modified": null,
+      "media_type": "text/xml",
+      "status": 200,
+      "url": "https://api.revisor.mn.gov/bills/v1/94/2026/0/HF/5084/"
+    },
+    "bills/2025-2026/HF5103.xml.gz": {
+      "etag": null,
+      "last_modified": null,
+      "media_type": "text/xml",
+      "status": 200,
+      "url": "https://api.revisor.mn.gov/bills/v1/94/2026/0/HF/5103/"
+    },
+    "bills/2025-2026/HF5140.xml.gz": {
+      "etag": null,
+      "last_modified": null,
+      "media_type": "text/xml",
+      "status": 200,
+      "url": "https://api.revisor.mn.gov/bills/v1/94/2026/0/HF/5140/"
+    },
+    "bills/2025-2026/HF5142.xml.gz": {
+      "etag": null,
+      "last_modified": null,
+      "media_type": "text/xml",
+      "status": 200,
+      "url": "https://api.revisor.mn.gov/bills/v1/94/2026/0/HF/5142/"
+    },
+    "bills/2025-2026/HF5143.xml.gz": {
+      "etag": null,
+      "last_modified": null,
+      "media_type": "text/xml",
+      "status": 200,
+      "url": "https://api.revisor.mn.gov/bills/v1/94/2026/0/HF/5143/"
+    },
+    "bills/2025-2026/HF5144.xml.gz": {
+      "etag": null,
+      "last_modified": null,
+      "media_type": "text/xml",
+      "status": 200,
+      "url": "https://api.revisor.mn.gov/bills/v1/94/2026/0/HF/5144/"
+    },
+    "bills/2025-2026/HF5145.xml.gz": {
+      "etag": null,
+      "last_modified": null,
+      "media_type": "text/xml",
+      "status": 200,
+      "url": "https://api.revisor.mn.gov/bills/v1/94/2026/0/HF/5145/"
+    },
+    "bills/2025-2026/HF5146.xml.gz": {
+      "etag": null,
+      "last_modified": null,
+      "media_type": "text/xml",
+      "status": 200,
+      "url": "https://api.revisor.mn.gov/bills/v1/94/2026/0/HF/5146/"
+    },
+    "bills/2025-2026/HF5147.xml.gz": {
+      "etag": null,
+      "last_modified": null,
+      "media_type": "text/xml",
+      "status": 200,
+      "url": "https://api.revisor.mn.gov/bills/v1/94/2026/0/HF/5147/"
+    },
+    "bills/2025-2026/HF5148.xml.gz": {
+      "etag": null,
+      "last_modified": null,
+      "media_type": "text/xml",
+      "status": 200,
+      "url": "https://api.revisor.mn.gov/bills/v1/94/2026/0/HF/5148/"
+    },
+    "bills/2025-2026/HF5149.xml.gz": {
+      "etag": null,
+      "last_modified": null,
+      "media_type": "text/xml",
+      "status": 200,
+      "url": "https://api.revisor.mn.gov/bills/v1/94/2026/0/HF/5149/"
+    },
+    "bills/2025-2026/SF0962.xml.gz": {
+      "etag": null,
+      "last_modified": null,
+      "media_type": "text/xml",
+      "status": 200,
+      "url": "https://api.revisor.mn.gov/bills/v1/94/2025/0/SF/962/"
+    },
+    "bills/2025-2026/SF1714.xml.gz": {
+      "etag": null,
+      "last_modified": null,
+      "media_type": "text/xml",
+      "status": 200,
+      "url": "https://api.revisor.mn.gov/bills/v1/94/2025/0/SF/1714/"
+    },
+    "bills/2025-2026/SF1750.xml.gz": {
+      "etag": null,
+      "last_modified": null,
+      "media_type": "text/xml",
+      "status": 200,
+      "url": "https://api.revisor.mn.gov/bills/v1/94/2025/0/SF/1750/"
+    },
+    "bills/2025-2026/SF1943.xml.gz": {
+      "etag": null,
+      "last_modified": null,
+      "media_type": "text/xml",
+      "status": 200,
+      "url": "https://api.revisor.mn.gov/bills/v1/94/2025/0/SF/1943/"
+    },
+    "bills/2025-2026/SF2373.xml.gz": {
+      "etag": null,
+      "last_modified": null,
+      "media_type": "text/xml",
+      "status": 200,
+      "url": "https://api.revisor.mn.gov/bills/v1/94/2025/0/SF/2373/"
+    },
+    "bills/2025-2026/SF2814.xml.gz": {
+      "etag": null,
+      "last_modified": null,
+      "media_type": "text/xml",
+      "status": 200,
+      "url": "https://api.revisor.mn.gov/bills/v1/94/2025/0/SF/2814/"
+    },
+    "bills/2025-2026/SF3637.xml.gz": {
+      "etag": null,
+      "last_modified": null,
+      "media_type": "text/xml",
+      "status": 200,
+      "url": "https://api.revisor.mn.gov/bills/v1/94/2026/0/SF/3637/"
+    },
+    "bills/2025-2026/SF3720.xml.gz": {
+      "etag": null,
+      "last_modified": null,
+      "media_type": "text/xml",
+      "status": 200,
+      "url": "https://api.revisor.mn.gov/bills/v1/94/2026/0/SF/3720/"
+    },
+    "bills/2025-2026/SF3891.xml.gz": {
+      "etag": null,
+      "last_modified": null,
+      "media_type": "text/xml",
+      "status": 200,
+      "url": "https://api.revisor.mn.gov/bills/v1/94/2026/0/SF/3891/"
+    },
+    "bills/2025-2026/SF4059.xml.gz": {
+      "etag": null,
+      "last_modified": null,
+      "media_type": "text/xml",
+      "status": 200,
+      "url": "https://api.revisor.mn.gov/bills/v1/94/2026/0/SF/4059/"
+    },
+    "bills/2025-2026/SF4171.xml.gz": {
+      "etag": null,
+      "last_modified": null,
+      "media_type": "text/xml",
+      "status": 200,
+      "url": "https://api.revisor.mn.gov/bills/v1/94/2026/0/SF/4171/"
+    },
+    "bills/2025-2026/SF4244.xml.gz": {
+      "etag": null,
+      "last_modified": null,
+      "media_type": "text/xml",
+      "status": 200,
+      "url": "https://api.revisor.mn.gov/bills/v1/94/2026/0/SF/4244/"
+    },
+    "bills/2025-2026/SF4282.xml.gz": {
+      "etag": null,
+      "last_modified": null,
+      "media_type": "text/xml",
+      "status": 200,
+      "url": "https://api.revisor.mn.gov/bills/v1/94/2026/0/SF/4282/"
+    },
+    "bills/2025-2026/SF4339.xml.gz": {
+      "etag": null,
+      "last_modified": null,
+      "media_type": "text/xml",
+      "status": 200,
+      "url": "https://api.revisor.mn.gov/bills/v1/94/2026/0/SF/4339/"
+    },
+    "bills/2025-2026/SF4515.xml.gz": {
+      "etag": null,
+      "last_modified": null,
+      "media_type": "text/xml",
+      "status": 200,
+      "url": "https://api.revisor.mn.gov/bills/v1/94/2026/0/SF/4515/"
+    },
+    "bills/2025-2026/SF4696.xml.gz": {
+      "etag": null,
+      "last_modified": null,
+      "media_type": "text/xml",
+      "status": 200,
+      "url": "https://api.revisor.mn.gov/bills/v1/94/2026/0/SF/4696/"
+    },
+    "bills/2025-2026/SF5073.xml.gz": {
+      "etag": null,
+      "last_modified": null,
+      "media_type": "text/xml",
+      "status": 200,
+      "url": "https://api.revisor.mn.gov/bills/v1/94/2026/0/SF/5073/"
+    },
+    "bills/2025-2026/SF5256.xml.gz": {
+      "etag": null,
+      "last_modified": null,
+      "media_type": "text/xml",
+      "status": 200,
+      "url": "https://api.revisor.mn.gov/bills/v1/94/2026/0/SF/5256/"
+    },
+    "bills/2025-2026/SF5291.xml.gz": {
+      "etag": null,
+      "last_modified": null,
+      "media_type": "text/xml",
+      "status": 200,
+      "url": "https://api.revisor.mn.gov/bills/v1/94/2026/0/SF/5291/"
+    },
+    "bills/2025-2026/SF5292.xml.gz": {
+      "etag": null,
+      "last_modified": null,
+      "media_type": "text/xml",
+      "status": 200,
+      "url": "https://api.revisor.mn.gov/bills/v1/94/2026/0/SF/5292/"
+    },
+    "bills/2025-2026/SF5293.xml.gz": {
+      "etag": null,
+      "last_modified": null,
+      "media_type": "text/xml",
+      "status": 200,
+      "url": "https://api.revisor.mn.gov/bills/v1/94/2026/0/SF/5293/"
+    },
+    "bills/2025-2026/SF5294.xml.gz": {
+      "etag": null,
+      "last_modified": null,
+      "media_type": "text/xml",
+      "status": 200,
+      "url": "https://api.revisor.mn.gov/bills/v1/94/2026/0/SF/5294/"
+    },
+    "bills/2025s1/HF0001.xml.gz": {
+      "etag": null,
+      "last_modified": null,
+      "media_type": "text/xml",
+      "status": 200,
+      "url": "https://api.revisor.mn.gov/bills/v1/94/2025/1/HF/1/"
+    },
+    "house/J0514075.htm.gz": {
+      "etag": "\"4749d66b13e4dc1:0\"",
+      "last_modified": "Fri, 15 May 2026 02:34:57 GMT",
+      "media_type": "text/html",
+      "status": 200,
+      "url": "https://www.house.mn.gov/cco/journals/2025-26/J0514075.htm"
+    },
+    "house/journals.html.gz": {
+      "etag": null,
+      "last_modified": null,
+      "media_type": "text/html",
+      "status": 200,
+      "url": "https://www.house.mn.gov/cco/journals/journl.asp"
+    },
+    "missing.html.gz": {
+      "etag": null,
+      "last_modified": null,
+      "media_type": "text/html",
+      "status": 500,
+      "url": "https://api.revisor.mn.gov/bills/v1/94/2025/0/HF/99999/"
+    },
+    "senate/20260514075.pdf.gz": {
+      "etag": "\"6adba72b-f7f3d\"",
+      "last_modified": "Fri, 23 Oct 2026 18:27:55 GMT",
+      "media_type": "application/pdf",
+      "status": 200,
+      "url": "https://www.mnsenate.gov/journals//2025-2026/20260514075.pdf"
+    },
+    "senate/journal-list.html.gz": {
+      "etag": "\"6b084972-206f3\"",
+      "last_modified": "Thu, 26 Nov 2026 15:00:02 GMT",
+      "media_type": "text/html",
+      "status": 200,
+      "url": "https://www.mnsenate.gov/journals/journal_list.php"
+    }
+  },
+  "user_agent": "Kestrel/0.0.0 (+https://kestrel.joinclick.co/bot; contact omitted)"
+}

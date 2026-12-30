@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfLegislativeDocument xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://WSLWebServices.leg.wa.gov/">
+  <LegislativeDocument>
+    <Name>5998 SBA WM 26</Name>
+    <ShortFriendlyName>Senate Bill Report (Orig.)</ShortFriendlyName>
+    <Biennium>2025-26</Biennium>
+    <LongFriendlyName>Senate Bill Report on Senate Bill 5998</LongFriendlyName>
+    <Description>Initial Bill Report 02-23-26</Description>
+    <Type>Senate Bill Reports</Type>
+    <Class>Bill Reports</Class>
+    <HtmUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill Reports/Senate/5998 SBA WM 26.htm</HtmUrl>
+    <HtmCreateDate>2026-02-23T00:00:00</HtmCreateDate>
+    <HtmLastModifiedDate>2026-02-23T00:00:00</HtmLastModifiedDate>
+    <PdfUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bill Reports/Senate/5998 SBA WM 26.pdf</PdfUrl>
+    <PdfCreateDate>2026-02-23T00:00:00</PdfCreateDate>
+    <PdfLastModifiedDate>2026-02-23T00:00:00</PdfLastModifiedDate>
+    <BillId>SB 5998</BillId>
+  </LegislativeDocument>
+  <LegislativeDocument>
+    <Name>5998 SBR WM OC 26</Name>
+    <ShortFriendlyName>Senate Bill Report</ShortFriendlyName>
+    <Biennium>2025-26</Biennium>
+    <LongFriendlyName>Senate Bill Report on Senate Bill 5998 as Reported by Ways &amp; Means on 02-25-2026</LongFriendlyName>
+    <Description>Reported by WM 02-25-26</Description>
+    <Type>Senate Bill Reports</Type>
+    <Class>Bill Reports</Class>
+    <HtmUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill Reports/Senate/5998 SBR WM OC 26.htm</HtmUrl>
+    <HtmCreateDate>2026-02-25T00:00:00</HtmCreateDate>
+    <HtmLastModifiedDate>2026-02-25T00:00:00</HtmLastModifiedDate>
+    <PdfUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bill Reports/Senate/5998 SBR WM OC 26.pdf</PdfUrl>
+    <PdfCreateDate>2026-02-25T00:00:00</PdfCreateDate>
+    <PdfLastModifiedDate>2026-02-25T00:00:00</PdfLastModifiedDate>
+    <BillId>SB 5998</BillId>
+  </LegislativeDocument>
+  <LegislativeDocument>
+    <Name>5998 SBR WM TA 26</Name>
+    <ShortFriendlyName>Senate Bill Report</ShortFriendlyName>
+    <Biennium>2025-26</Biennium>
+    <LongFriendlyName>Senate Bill Report on Senate Bill 5998 with Testimony Added on 02-23-2026</LongFriendlyName>
+    <Description>Testimony Added 02-23-26</Description>
+    <Type>Senate Bill Reports</Type>
+    <Class>Bill Reports</Class>
+    <HtmUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill Reports/Senate/5998 SBR WM TA 26.htm</HtmUrl>
+    <HtmCreateDate>2026-02-23T00:00:00</HtmCreateDate>
+    <HtmLastModifiedDate>2026-02-23T00:00:00</HtmLastModifiedDate>
+    <PdfUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bill Reports/Senate/5998 SBR WM TA 26.pdf</PdfUrl>
+    <PdfCreateDate>2026-02-23T00:00:00</PdfCreateDate>
+    <PdfLastModifiedDate>2026-02-23T00:00:00</PdfLastModifiedDate>
+    <BillId>SB 5998</BillId>
+  </LegislativeDocument>
+  <LegislativeDocument>
+    <Name>5998-S.E HBR 2ND 26</Name>
+    <ShortFriendlyName>Engrossed Substitute House Bill Report</ShortFriendlyName>
+    <Biennium>2025-26</Biennium>
+    <LongFriendlyName>House Bill Report on Engrossed Substitute Senate Bill 5998-S as of 2nd Reading on 02-27-2026</LongFriendlyName>
+    <Description>As of 2nd Reading 02-27-26</Description>
+    <Type>House Bill Reports</Type>
+    <Class>Bill Reports</Class>
+    <HtmUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill Reports/House/5998-S.E HBR 2ND 26.htm</HtmUrl>
+    <HtmCreateDate>2026-02-27T00:00:00</HtmCreateDate>
+    <HtmLastModifiedDate>2026-02-27T00:00:00</HtmLastModifiedDate>
+    <PdfUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bill Reports/House/5998-S.E HBR 2ND 26.pdf</PdfUrl>
+    <PdfCreateDate>2026-02-27T00:00:00</PdfCreateDate>
+    <PdfLastModifiedDate>2026-02-27T00:00:00</PdfLastModifiedDate>
+    <BillId>ESSB 5998</BillId>
+  </LegislativeDocument>
+  <LegislativeDocument>
+    <Name>5998-S.E HBR APH 26</Name>
+    <ShortFriendlyName>Engrossed Substitute House Bill Report</ShortFriendlyName>
+    <Biennium>2025-26</Biennium>
+    <LongFriendlyName>House Bill Report on Engrossed Substitute Senate Bill 5998-S as Passed House on 02-28-2026</LongFriendlyName>
+    <Description>Passed House 02-28-26</Description>
+    <Type>House Bill Reports</Type>
+    <Class>Bill Reports</Class>
+    <HtmUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill Reports/House/5998-S.E HBR APH 26.htm</HtmUrl>
+    <HtmCreateDate>2026-02-28T00:00:00</HtmCreateDate>
+    <HtmLastModifiedDate>2026-02-28T00:00:00</HtmLastModifiedDate>
+    <PdfUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bill Reports/House/5998-S.E HBR APH 26.pdf</PdfUrl>
+    <PdfCreateDate>2026-02-28T00:00:00</PdfCreateDate>
+    <PdfLastModifiedDate>2026-02-28T00:00:00</PdfLastModifiedDate>
+    <BillId>ESSB 5998</BillId>
+  </LegislativeDocument>
+  <LegislativeDocument>
+    <Name>5998-S.E SBR APS 26</Name>
+    <ShortFriendlyName>Engrossed Substitute Senate Bill Report</ShortFriendlyName>
+    <Biennium>2025-26</Biennium>
+    <LongFriendlyName>Senate Bill Report on Engrossed Substitute Senate Bill 5998-S as Passed Senate on 02-27-2026</LongFriendlyName>
+    <Description>Passed Senate 02-27-26</Description>
+    <Type>Senate Bill Reports</Type>
+    <Class>Bill Reports</Class>
+    <HtmUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill Reports/Senate/5998-S.E SBR APS 26.htm</HtmUrl>
+    <HtmCreateDate>2026-02-27T00:00:00</HtmCreateDate>
+    <HtmLastModifiedDate>2026-02-27T00:00:00</HtmLastModifiedDate>
+    <PdfUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bill Reports/Senate/5998-S.E SBR APS 26.pdf</PdfUrl>
+    <PdfCreateDate>2026-02-27T00:00:00</PdfCreateDate>
+    <PdfLastModifiedDate>2026-02-27T00:00:00</PdfLastModifiedDate>
+    <BillId>ESSB 5998</BillId>
+  </LegislativeDocument>
+  <LegislativeDocument>
+    <Name>5998-S.E SBR FBR 26</Name>
+    <ShortFriendlyName>Final Bill Report</ShortFriendlyName>
+    <Biennium>2025-26</Biennium>
+    <LongFriendlyName>Final Bill Report on Engrossed Substitute Senate Bill 5998-S</LongFriendlyName>
+    <Description>Final Bill Report 2026</Description>
+    <Type>Senate Bill Reports</Type>
+    <Class>Bill Reports</Class>
+    <HtmUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill Reports/Senate/5998-S.E SBR FBR 26.htm</HtmUrl>
+    <HtmCreateDate>2026-03-12T00:00:00</HtmCreateDate>
+    <HtmLastModifiedDate>2026-03-12T00:00:00</HtmLastModifiedDate>
+    <PdfUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bill Reports/Senate/5998-S.E SBR FBR 26.pdf</PdfUrl>
+    <PdfCreateDate>2026-03-12T00:00:00</PdfCreateDate>
+    <PdfLastModifiedDate>2026-03-12T00:00:00</PdfLastModifiedDate>
+    <BillId>ESSB 5998</BillId>
+  </LegislativeDocument>
+  <LegislativeDocument>
+    <Name>5998-S.E SBR HA 26</Name>
+    <ShortFriendlyName>Engrossed Substitute Senate Bill Report</ShortFriendlyName>
+    <Biennium>2025-26</Biennium>
+    <LongFriendlyName>Senate Bill Report on Engrossed Substitute Senate Bill 5998-S as Amended by the House on 02-28-2026</LongFriendlyName>
+    <Description>Amended by House 02-28-26</Description>
+    <Type>Senate Bill Reports</Type>
+    <Class>Bill Reports</Class>
+    <HtmUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill Reports/Senate/5998-S.E SBR HA 26.htm</HtmUrl>
+    <HtmCreateDate>2026-02-28T00:00:00</HtmCreateDate>
+    <HtmLastModifiedDate>2026-02-28T00:00:00</HtmLastModifiedDate>
+    <PdfUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bill Reports/Senate/5998-S.E SBR HA 26.pdf</PdfUrl>
+    <PdfCreateDate>2026-02-28T00:00:00</PdfCreateDate>
+    <PdfLastModifiedDate>2026-02-28T00:00:00</PdfLastModifiedDate>
+    <BillId>ESSB 5998</BillId>
+  </LegislativeDocument>
+</ArrayOfLegislativeDocument>

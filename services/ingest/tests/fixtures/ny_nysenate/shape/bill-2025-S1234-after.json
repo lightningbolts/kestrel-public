@@ -1,0 +1,213 @@
+{
+  "success": true,
+  "message": "Data for bill S1234-2025",
+  "responseType": "bill",
+  "result": {
+    "basePrintNo": "S1234",
+    "session": 2025,
+    "printNo": "S1234",
+    "billType": {
+      "chamber": "SENATE",
+      "desc": "Senate",
+      "resolution": false
+    },
+    "title": "Relates to hospital price transparency",
+    "activeVersion": "",
+    "year": 2025,
+    "publishedDateTime": "2025-01-10T10:36:22",
+    "substitutedBy": null,
+    "sponsor": {
+      "member": {
+        "memberId": 1001,
+        "shortName": "RIVERA",
+        "sessionYear": 2025,
+        "fullName": "Gustavo Rivera",
+        "districtCode": 33
+      },
+      "budget": false,
+      "rules": false
+    },
+    "summary": "Requires hospitals to post prices.",
+    "signed": false,
+    "status": {
+      "statusType": "IN_SENATE_COMM",
+      "statusDesc": "",
+      "actionDate": "2025-03-04",
+      "committeeName": null,
+      "billCalNo": null
+    },
+    "milestones": {
+      "items": [],
+      "size": 0
+    },
+    "programInfo": null,
+    "amendments": {
+      "items": {
+        "": {
+          "basePrintNo": "S1234",
+          "session": 2025,
+          "basePrintNoStr": "S1234-2025",
+          "printNo": "S1234",
+          "version": "",
+          "publishDate": "2025-01-10",
+          "sameAs": {
+            "items": [],
+            "size": 0
+          },
+          "memo": "",
+          "lawSection": "Public Health Law",
+          "lawCode": "",
+          "actClause": "AN ACT to amend",
+          "fullTextFormats": [
+            "PLAIN"
+          ],
+          "fullText": "",
+          "fullTextHtml": null,
+          "fullTextTemplate": null,
+          "coSponsors": {
+            "items": [
+              {
+                "memberId": 1002,
+                "shortName": "HOYLMAN-SIGAL",
+                "sessionYear": 2025,
+                "fullName": "Brad Hoylman-Sigal",
+                "districtCode": 47
+              }
+            ],
+            "size": 1
+          },
+          "multiSponsors": {
+            "items": [],
+            "size": 0
+          },
+          "uniBill": false,
+          "stricken": false
+        }
+      },
+      "size": 1
+    },
+    "votes": {
+      "items": [
+        {
+          "version": "",
+          "voteType": "COMMITTEE",
+          "voteDate": "2025-03-04",
+          "committee": {
+            "chamber": "SENATE",
+            "name": "Health"
+          },
+          "memberVotes": {
+            "items": {
+              "AYE": {
+                "items": [
+                  {
+                    "memberId": 1001,
+                    "shortName": "RIVERA",
+                    "sessionYear": 2025,
+                    "fullName": "Gustavo Rivera"
+                  },
+                  {
+                    "memberId": 1003,
+                    "shortName": "MAY",
+                    "sessionYear": 2025,
+                    "fullName": "Rachel May"
+                  }
+                ],
+                "size": 2
+              },
+              "AYEWR": {
+                "items": [
+                  {
+                    "memberId": 1004,
+                    "shortName": "ORTT",
+                    "sessionYear": 2025,
+                    "fullName": "Robert Ortt"
+                  }
+                ],
+                "size": 1
+              },
+              "NAY": {
+                "items": [
+                  {
+                    "memberId": 1005,
+                    "shortName": "CANZONERI-FITZPATRICK",
+                    "sessionYear": 2025,
+                    "fullName": "Patricia Canzoneri-Fitzpatrick"
+                  }
+                ],
+                "size": 1
+              },
+              "EXC": {
+                "items": [
+                  {
+                    "memberId": 1006,
+                    "shortName": "MURRAY",
+                    "sessionYear": 2025,
+                    "fullName": "Dean Murray"
+                  }
+                ],
+                "size": 1
+              }
+            },
+            "size": 4
+          }
+        }
+      ],
+      "size": 1
+    },
+    "vetoMessages": {
+      "items": [],
+      "size": 0
+    },
+    "approvalMessage": null,
+    "additionalSponsors": {
+      "items": [],
+      "size": 0
+    },
+    "pastCommittees": {
+      "items": [],
+      "size": 0
+    },
+    "actions": {
+      "items": [
+        {
+          "billId": {
+            "basePrintNo": "S1234",
+            "session": 2025,
+            "printNo": "S1234",
+            "version": ""
+          },
+          "date": "2025-01-10",
+          "chamber": "SENATE",
+          "sequenceNo": 1,
+          "text": "REFERRED TO HEALTH"
+        },
+        {
+          "billId": {
+            "basePrintNo": "S1234",
+            "session": 2025,
+            "printNo": "S1234",
+            "version": ""
+          },
+          "date": "2025-03-04",
+          "chamber": "SENATE",
+          "sequenceNo": 2,
+          "text": "REPORTED AND COMMITTED TO FINANCE"
+        }
+      ],
+      "size": 2
+    },
+    "previousVersions": {
+      "items": [],
+      "size": 0
+    },
+    "committeeAgendas": {
+      "items": [],
+      "size": 0
+    },
+    "calendars": {
+      "items": [],
+      "size": 0
+    }
+  }
+}

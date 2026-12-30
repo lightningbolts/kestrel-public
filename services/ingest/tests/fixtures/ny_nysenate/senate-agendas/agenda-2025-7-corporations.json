@@ -1,0 +1,1618 @@
+{
+  "success" : true,
+  "message" : "",
+  "responseType" : "agenda-committee",
+  "result" : {
+    "agenda" : {
+      "id" : {
+        "number" : 7,
+        "year" : 2025
+      },
+      "weekOf" : "2025-03-03",
+      "publishedDateTime" : "2025-02-27T17:00:12.576867",
+      "totalAddendum" : 5,
+      "totalBillsConsidered" : 124,
+      "totalBillsVotedOn" : 74,
+      "totalCommittees" : 14
+    },
+    "committee" : {
+      "committeeId" : {
+        "chamber" : "SENATE",
+        "name" : "Corporations, Authorities And Commissions"
+      },
+      "addenda" : {
+        "items" : [ {
+          "agendaId" : {
+            "number" : 7,
+            "year" : 2025
+          },
+          "addendumId" : "",
+          "committeeId" : {
+            "chamber" : "SENATE",
+            "name" : "Corporations, Authorities And Commissions"
+          },
+          "modifiedDateTime" : "2025-02-27T17:00:11",
+          "hasVotes" : false,
+          "meeting" : {
+            "chair" : "Leroy Comrie",
+            "location" : "Room 912 LOB",
+            "meetingDateTime" : "2025-03-04T10:30:00",
+            "notes" : "\n"
+          },
+          "bills" : {
+            "items" : [ {
+              "billId" : {
+                "basePrintNo" : "S1235",
+                "session" : 2025,
+                "basePrintNoStr" : "S1235-2025",
+                "printNo" : "S1235A",
+                "version" : "A"
+              },
+              "billInfo" : {
+                "basePrintNo" : "S1235",
+                "session" : 2025,
+                "basePrintNoStr" : "S1235-2025",
+                "printNo" : "S1235A",
+                "billType" : {
+                  "chamber" : "SENATE",
+                  "desc" : "Senate",
+                  "resolution" : false
+                },
+                "title" : "Relates to the ability of the New York state medical care facilities finance agency to issue certain bonds and notes",
+                "activeVersion" : "A",
+                "year" : 2025,
+                "publishedDateTime" : "2025-01-08T15:02:49.534432",
+                "substitutedBy" : {
+                  "basePrintNo" : "A3224",
+                  "session" : 2025,
+                  "basePrintNoStr" : "A3224-2025"
+                },
+                "sponsor" : {
+                  "member" : {
+                    "memberId" : 888,
+                    "chamber" : "SENATE",
+                    "incumbent" : true,
+                    "fullName" : "Leroy Comrie",
+                    "shortName" : "COMRIE",
+                    "imgName" : "888_leroy_comrie.jpg",
+                    "sessionMemberId" : 2331,
+                    "sessionYear" : 2025,
+                    "districtCode" : 14,
+                    "alternate" : false
+                  },
+                  "budget" : false,
+                  "rules" : false,
+                  "redistricting" : false
+                },
+                "reprintOf" : null,
+                "summary" : "Allows the New York state medical care facilities finance agency to issue one billion eight hundred thousand dollars more of certain bonds and notes.",
+                "signed" : false,
+                "adopted" : false,
+                "vetoed" : false,
+                "status" : {
+                  "statusType" : "SENATE_FLOOR",
+                  "statusDesc" : "Senate Floor Calendar",
+                  "actionDate" : "2025-03-04",
+                  "committeeName" : null,
+                  "billCalNo" : 443
+                },
+                "milestones" : {
+                  "items" : [ {
+                    "statusType" : "IN_SENATE_COMM",
+                    "statusDesc" : "In Senate Committee",
+                    "actionDate" : "2025-03-04",
+                    "committeeName" : "Rules",
+                    "billCalNo" : null
+                  }, {
+                    "statusType" : "SENATE_FLOOR",
+                    "statusDesc" : "Senate Floor Calendar",
+                    "actionDate" : "2025-03-04",
+                    "committeeName" : null,
+                    "billCalNo" : 443
+                  } ],
+                  "size" : 2
+                },
+                "actions" : {
+                  "items" : [ {
+                    "billId" : {
+                      "basePrintNo" : "S1235",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S1235-2025",
+                      "printNo" : "S1235",
+                      "version" : ""
+                    },
+                    "date" : "2025-01-08",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 1,
+                    "text" : "REFERRED TO CORPORATIONS, AUTHORITIES AND COMMISSIONS"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S1235",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S1235-2025",
+                      "printNo" : "S1235",
+                      "version" : ""
+                    },
+                    "date" : "2025-02-20",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 2,
+                    "text" : "AMEND AND RECOMMIT TO CORPORATIONS, AUTHORITIES AND COMMISSIONS"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S1235",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S1235-2025",
+                      "printNo" : "S1235A",
+                      "version" : "A"
+                    },
+                    "date" : "2025-02-20",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 3,
+                    "text" : "PRINT NUMBER 1235A"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S1235",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S1235-2025",
+                      "printNo" : "S1235A",
+                      "version" : "A"
+                    },
+                    "date" : "2025-03-04",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 4,
+                    "text" : "COMMITTEE DISCHARGED AND COMMITTED TO RULES"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S1235",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S1235-2025",
+                      "printNo" : "S1235A",
+                      "version" : "A"
+                    },
+                    "date" : "2025-03-04",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 5,
+                    "text" : "ORDERED TO THIRD READING CAL.443"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S1235",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S1235-2025",
+                      "printNo" : "S1235A",
+                      "version" : "A"
+                    },
+                    "date" : "2025-03-04",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 6,
+                    "text" : "SUBSTITUTED BY A3224"
+                  } ],
+                  "size" : 6
+                },
+                "publishStatusMap" : {
+                  "items" : { },
+                  "size" : 0
+                },
+                "programInfo" : null
+              },
+              "message" : "Refer to Rules"
+            }, {
+              "billId" : {
+                "basePrintNo" : "S2377",
+                "session" : 2025,
+                "basePrintNoStr" : "S2377-2025",
+                "printNo" : "S2377",
+                "version" : ""
+              },
+              "billInfo" : {
+                "basePrintNo" : "S2377",
+                "session" : 2025,
+                "basePrintNoStr" : "S2377-2025",
+                "printNo" : "S2377",
+                "billType" : {
+                  "chamber" : "SENATE",
+                  "desc" : "Senate",
+                  "resolution" : false
+                },
+                "title" : "Prohibits the formation of a subsidiary of a public authority without prior approval of the legislature",
+                "activeVersion" : "",
+                "year" : 2026,
+                "publishedDateTime" : "2025-01-16T16:13:30.937789",
+                "substitutedBy" : null,
+                "sponsor" : {
+                  "member" : {
+                    "memberId" : 1492,
+                    "chamber" : "SENATE",
+                    "incumbent" : true,
+                    "fullName" : "Mario Mattera",
+                    "shortName" : "MATTERA",
+                    "imgName" : "1309_Mario_Mattera.jpg",
+                    "sessionMemberId" : 2319,
+                    "sessionYear" : 2025,
+                    "districtCode" : 2,
+                    "alternate" : false
+                  },
+                  "budget" : false,
+                  "rules" : false,
+                  "redistricting" : false
+                },
+                "reprintOf" : null,
+                "summary" : "Prohibits the formation of a subsidiary of a public authority without prior approval of the legislature; allows the formation of a subsidiary of a public authority without prior approval of the legislature if such public authority files a written notice sixty days prior to the organization of such subsidiary with the governor and the legislature.",
+                "signed" : false,
+                "adopted" : false,
+                "vetoed" : false,
+                "status" : {
+                  "statusType" : "IN_ASSEMBLY_COMM",
+                  "statusDesc" : "In Assembly Committee",
+                  "actionDate" : "2026-06-04",
+                  "committeeName" : "Corporations, Authorities And Commissions",
+                  "billCalNo" : null
+                },
+                "milestones" : {
+                  "items" : [ {
+                    "statusType" : "IN_SENATE_COMM",
+                    "statusDesc" : "In Senate Committee",
+                    "actionDate" : "2026-01-07",
+                    "committeeName" : "Corporations, Authorities And Commissions",
+                    "billCalNo" : null
+                  }, {
+                    "statusType" : "SENATE_FLOOR",
+                    "statusDesc" : "Senate Floor Calendar",
+                    "actionDate" : "2026-05-21",
+                    "committeeName" : null,
+                    "billCalNo" : 1222
+                  }, {
+                    "statusType" : "PASSED_SENATE",
+                    "statusDesc" : "Passed Senate",
+                    "actionDate" : "2026-06-04",
+                    "committeeName" : null,
+                    "billCalNo" : null
+                  }, {
+                    "statusType" : "IN_ASSEMBLY_COMM",
+                    "statusDesc" : "In Assembly Committee",
+                    "actionDate" : "2026-06-04",
+                    "committeeName" : "Corporations, Authorities And Commissions",
+                    "billCalNo" : null
+                  } ],
+                  "size" : 4
+                },
+                "actions" : {
+                  "items" : [ {
+                    "billId" : {
+                      "basePrintNo" : "S2377",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S2377-2025",
+                      "printNo" : "S2377",
+                      "version" : ""
+                    },
+                    "date" : "2025-01-16",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 1,
+                    "text" : "REFERRED TO CORPORATIONS, AUTHORITIES AND COMMISSIONS"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S2377",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S2377-2025",
+                      "printNo" : "S2377",
+                      "version" : ""
+                    },
+                    "date" : "2025-05-20",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 2,
+                    "text" : "1ST REPORT CAL.1183"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S2377",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S2377-2025",
+                      "printNo" : "S2377",
+                      "version" : ""
+                    },
+                    "date" : "2025-05-21",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 3,
+                    "text" : "2ND REPORT CAL."
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S2377",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S2377-2025",
+                      "printNo" : "S2377",
+                      "version" : ""
+                    },
+                    "date" : "2025-05-22",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 4,
+                    "text" : "ADVANCED TO THIRD READING"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S2377",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S2377-2025",
+                      "printNo" : "S2377",
+                      "version" : ""
+                    },
+                    "date" : "2025-06-06",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 5,
+                    "text" : "PASSED SENATE"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S2377",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S2377-2025",
+                      "printNo" : "S2377",
+                      "version" : ""
+                    },
+                    "date" : "2025-06-06",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 6,
+                    "text" : "DELIVERED TO ASSEMBLY"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S2377",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S2377-2025",
+                      "printNo" : "S2377",
+                      "version" : ""
+                    },
+                    "date" : "2025-06-06",
+                    "chamber" : "ASSEMBLY",
+                    "sequenceNo" : 7,
+                    "text" : "REFERRED TO CORPORATIONS, AUTHORITIES AND COMMISSIONS"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S2377",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S2377-2025",
+                      "printNo" : "S2377",
+                      "version" : ""
+                    },
+                    "date" : "2026-01-07",
+                    "chamber" : "ASSEMBLY",
+                    "sequenceNo" : 8,
+                    "text" : "DIED IN ASSEMBLY"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S2377",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S2377-2025",
+                      "printNo" : "S2377",
+                      "version" : ""
+                    },
+                    "date" : "2026-01-07",
+                    "chamber" : "ASSEMBLY",
+                    "sequenceNo" : 9,
+                    "text" : "RETURNED TO SENATE"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S2377",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S2377-2025",
+                      "printNo" : "S2377",
+                      "version" : ""
+                    },
+                    "date" : "2026-01-07",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 10,
+                    "text" : "REFERRED TO CORPORATIONS, AUTHORITIES AND COMMISSIONS"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S2377",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S2377-2025",
+                      "printNo" : "S2377",
+                      "version" : ""
+                    },
+                    "date" : "2026-05-19",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 11,
+                    "text" : "1ST REPORT CAL.1222"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S2377",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S2377-2025",
+                      "printNo" : "S2377",
+                      "version" : ""
+                    },
+                    "date" : "2026-05-20",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 12,
+                    "text" : "2ND REPORT CAL."
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S2377",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S2377-2025",
+                      "printNo" : "S2377",
+                      "version" : ""
+                    },
+                    "date" : "2026-05-21",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 13,
+                    "text" : "ADVANCED TO THIRD READING"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S2377",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S2377-2025",
+                      "printNo" : "S2377",
+                      "version" : ""
+                    },
+                    "date" : "2026-06-04",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 14,
+                    "text" : "PASSED SENATE"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S2377",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S2377-2025",
+                      "printNo" : "S2377",
+                      "version" : ""
+                    },
+                    "date" : "2026-06-04",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 15,
+                    "text" : "DELIVERED TO ASSEMBLY"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S2377",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S2377-2025",
+                      "printNo" : "S2377",
+                      "version" : ""
+                    },
+                    "date" : "2026-06-04",
+                    "chamber" : "ASSEMBLY",
+                    "sequenceNo" : 16,
+                    "text" : "REFERRED TO CORPORATIONS, AUTHORITIES AND COMMISSIONS"
+                  } ],
+                  "size" : 16
+                },
+                "publishStatusMap" : {
+                  "items" : {
+                    "" : {
+                      "version" : "",
+                      "published" : true,
+                      "effectDateTime" : "2025-01-16T16:13:30.937789"
+                    }
+                  },
+                  "size" : 1
+                },
+                "programInfo" : null
+              },
+              "message" : ""
+            }, {
+              "billId" : {
+                "basePrintNo" : "S3736",
+                "session" : 2025,
+                "basePrintNoStr" : "S3736-2025",
+                "printNo" : "S3736",
+                "version" : ""
+              },
+              "billInfo" : {
+                "basePrintNo" : "S3736",
+                "session" : 2025,
+                "basePrintNoStr" : "S3736-2025",
+                "printNo" : "S3736",
+                "billType" : {
+                  "chamber" : "SENATE",
+                  "desc" : "Senate",
+                  "resolution" : false
+                },
+                "title" : "Relates to project applications and advisory opinions of the public authorities control board",
+                "activeVersion" : "",
+                "year" : 2026,
+                "publishedDateTime" : "2025-01-29T14:39:53.855975",
+                "substitutedBy" : null,
+                "sponsor" : {
+                  "member" : {
+                    "memberId" : 888,
+                    "chamber" : "SENATE",
+                    "incumbent" : true,
+                    "fullName" : "Leroy Comrie",
+                    "shortName" : "COMRIE",
+                    "imgName" : "888_leroy_comrie.jpg",
+                    "sessionMemberId" : 2331,
+                    "sessionYear" : 2025,
+                    "districtCode" : 14,
+                    "alternate" : false
+                  },
+                  "budget" : false,
+                  "rules" : false,
+                  "redistricting" : false
+                },
+                "reprintOf" : null,
+                "summary" : "Relates to project applications and advisory opinions of the public authorities control board.",
+                "signed" : false,
+                "adopted" : false,
+                "vetoed" : false,
+                "status" : {
+                  "statusType" : "IN_ASSEMBLY_COMM",
+                  "statusDesc" : "In Assembly Committee",
+                  "actionDate" : "2026-03-16",
+                  "committeeName" : "Corporations, Authorities And Commissions",
+                  "billCalNo" : null
+                },
+                "milestones" : {
+                  "items" : [ {
+                    "statusType" : "IN_SENATE_COMM",
+                    "statusDesc" : "In Senate Committee",
+                    "actionDate" : "2026-01-07",
+                    "committeeName" : "Corporations, Authorities And Commissions",
+                    "billCalNo" : null
+                  }, {
+                    "statusType" : "SENATE_FLOOR",
+                    "statusDesc" : "Senate Floor Calendar",
+                    "actionDate" : "2026-01-27",
+                    "committeeName" : null,
+                    "billCalNo" : 122
+                  }, {
+                    "statusType" : "PASSED_SENATE",
+                    "statusDesc" : "Passed Senate",
+                    "actionDate" : "2026-03-16",
+                    "committeeName" : null,
+                    "billCalNo" : null
+                  }, {
+                    "statusType" : "IN_ASSEMBLY_COMM",
+                    "statusDesc" : "In Assembly Committee",
+                    "actionDate" : "2026-03-16",
+                    "committeeName" : "Corporations, Authorities And Commissions",
+                    "billCalNo" : null
+                  } ],
+                  "size" : 4
+                },
+                "actions" : {
+                  "items" : [ {
+                    "billId" : {
+                      "basePrintNo" : "S3736",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S3736-2025",
+                      "printNo" : "S3736",
+                      "version" : ""
+                    },
+                    "date" : "2025-01-29",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 1,
+                    "text" : "REFERRED TO CORPORATIONS, AUTHORITIES AND COMMISSIONS"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S3736",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S3736-2025",
+                      "printNo" : "S3736",
+                      "version" : ""
+                    },
+                    "date" : "2025-03-25",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 2,
+                    "text" : "1ST REPORT CAL.598"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S3736",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S3736-2025",
+                      "printNo" : "S3736",
+                      "version" : ""
+                    },
+                    "date" : "2025-03-26",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 3,
+                    "text" : "2ND REPORT CAL."
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S3736",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S3736-2025",
+                      "printNo" : "S3736",
+                      "version" : ""
+                    },
+                    "date" : "2025-03-27",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 4,
+                    "text" : "ADVANCED TO THIRD READING"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S3736",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S3736-2025",
+                      "printNo" : "S3736",
+                      "version" : ""
+                    },
+                    "date" : "2025-04-02",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 5,
+                    "text" : "PASSED SENATE"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S3736",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S3736-2025",
+                      "printNo" : "S3736",
+                      "version" : ""
+                    },
+                    "date" : "2025-04-02",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 6,
+                    "text" : "DELIVERED TO ASSEMBLY"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S3736",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S3736-2025",
+                      "printNo" : "S3736",
+                      "version" : ""
+                    },
+                    "date" : "2025-04-02",
+                    "chamber" : "ASSEMBLY",
+                    "sequenceNo" : 7,
+                    "text" : "REFERRED TO CORPORATIONS, AUTHORITIES AND COMMISSIONS"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S3736",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S3736-2025",
+                      "printNo" : "S3736",
+                      "version" : ""
+                    },
+                    "date" : "2026-01-07",
+                    "chamber" : "ASSEMBLY",
+                    "sequenceNo" : 8,
+                    "text" : "DIED IN ASSEMBLY"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S3736",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S3736-2025",
+                      "printNo" : "S3736",
+                      "version" : ""
+                    },
+                    "date" : "2026-01-07",
+                    "chamber" : "ASSEMBLY",
+                    "sequenceNo" : 9,
+                    "text" : "RETURNED TO SENATE"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S3736",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S3736-2025",
+                      "printNo" : "S3736",
+                      "version" : ""
+                    },
+                    "date" : "2026-01-07",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 10,
+                    "text" : "REFERRED TO CORPORATIONS, AUTHORITIES AND COMMISSIONS"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S3736",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S3736-2025",
+                      "printNo" : "S3736",
+                      "version" : ""
+                    },
+                    "date" : "2026-01-20",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 11,
+                    "text" : "1ST REPORT CAL.122"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S3736",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S3736-2025",
+                      "printNo" : "S3736",
+                      "version" : ""
+                    },
+                    "date" : "2026-01-21",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 12,
+                    "text" : "2ND REPORT CAL."
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S3736",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S3736-2025",
+                      "printNo" : "S3736",
+                      "version" : ""
+                    },
+                    "date" : "2026-01-27",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 13,
+                    "text" : "ADVANCED TO THIRD READING"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S3736",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S3736-2025",
+                      "printNo" : "S3736",
+                      "version" : ""
+                    },
+                    "date" : "2026-03-16",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 14,
+                    "text" : "PASSED SENATE"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S3736",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S3736-2025",
+                      "printNo" : "S3736",
+                      "version" : ""
+                    },
+                    "date" : "2026-03-16",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 15,
+                    "text" : "DELIVERED TO ASSEMBLY"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S3736",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S3736-2025",
+                      "printNo" : "S3736",
+                      "version" : ""
+                    },
+                    "date" : "2026-03-16",
+                    "chamber" : "ASSEMBLY",
+                    "sequenceNo" : 16,
+                    "text" : "REFERRED TO CORPORATIONS, AUTHORITIES AND COMMISSIONS"
+                  } ],
+                  "size" : 16
+                },
+                "publishStatusMap" : {
+                  "items" : {
+                    "" : {
+                      "version" : "",
+                      "published" : true,
+                      "effectDateTime" : "2025-01-29T14:39:53.855975"
+                    }
+                  },
+                  "size" : 1
+                },
+                "programInfo" : null
+              },
+              "message" : ""
+            }, {
+              "billId" : {
+                "basePrintNo" : "S4281",
+                "session" : 2025,
+                "basePrintNoStr" : "S4281-2025",
+                "printNo" : "S4281",
+                "version" : ""
+              },
+              "billInfo" : {
+                "basePrintNo" : "S4281",
+                "session" : 2025,
+                "basePrintNoStr" : "S4281-2025",
+                "printNo" : "S4281",
+                "billType" : {
+                  "chamber" : "SENATE",
+                  "desc" : "Senate",
+                  "resolution" : false
+                },
+                "title" : "Requires database and reporting for contracts with minority and women-owned businesses",
+                "activeVersion" : "",
+                "year" : 2026,
+                "publishedDateTime" : "2025-02-03T15:38:25.020352",
+                "substitutedBy" : null,
+                "sponsor" : {
+                  "member" : {
+                    "memberId" : 416,
+                    "chamber" : "SENATE",
+                    "incumbent" : true,
+                    "fullName" : "Kevin S. Parker",
+                    "shortName" : "PARKER",
+                    "imgName" : "416_kevin_s._parker.jpg",
+                    "sessionMemberId" : 2338,
+                    "sessionYear" : 2025,
+                    "districtCode" : 21,
+                    "alternate" : false
+                  },
+                  "budget" : false,
+                  "rules" : false,
+                  "redistricting" : false
+                },
+                "reprintOf" : null,
+                "summary" : "Requires the creation of a database to track the issuance of contracts by public authorities and state agencies with minority and women-owned businesses.",
+                "signed" : false,
+                "adopted" : false,
+                "vetoed" : false,
+                "status" : {
+                  "statusType" : "IN_SENATE_COMM",
+                  "statusDesc" : "In Senate Committee",
+                  "actionDate" : "2026-01-07",
+                  "committeeName" : "Corporations, Authorities And Commissions",
+                  "billCalNo" : null
+                },
+                "milestones" : {
+                  "items" : [ {
+                    "statusType" : "IN_SENATE_COMM",
+                    "statusDesc" : "In Senate Committee",
+                    "actionDate" : "2026-01-07",
+                    "committeeName" : "Corporations, Authorities And Commissions",
+                    "billCalNo" : null
+                  } ],
+                  "size" : 1
+                },
+                "actions" : {
+                  "items" : [ {
+                    "billId" : {
+                      "basePrintNo" : "S4281",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S4281-2025",
+                      "printNo" : "S4281",
+                      "version" : ""
+                    },
+                    "date" : "2025-02-03",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 1,
+                    "text" : "REFERRED TO CORPORATIONS, AUTHORITIES AND COMMISSIONS"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S4281",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S4281-2025",
+                      "printNo" : "S4281",
+                      "version" : ""
+                    },
+                    "date" : "2025-03-25",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 2,
+                    "text" : "REPORTED AND COMMITTED TO FINANCE"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S4281",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S4281-2025",
+                      "printNo" : "S4281",
+                      "version" : ""
+                    },
+                    "date" : "2026-01-07",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 3,
+                    "text" : "REFERRED TO CORPORATIONS, AUTHORITIES AND COMMISSIONS"
+                  } ],
+                  "size" : 3
+                },
+                "publishStatusMap" : {
+                  "items" : {
+                    "" : {
+                      "version" : "",
+                      "published" : true,
+                      "effectDateTime" : "2025-02-03T15:38:25.020352"
+                    }
+                  },
+                  "size" : 1
+                },
+                "programInfo" : null
+              },
+              "message" : "Refer to Finance"
+            }, {
+              "billId" : {
+                "basePrintNo" : "S4576",
+                "session" : 2025,
+                "basePrintNoStr" : "S4576-2025",
+                "printNo" : "S4576",
+                "version" : ""
+              },
+              "billInfo" : {
+                "basePrintNo" : "S4576",
+                "session" : 2025,
+                "basePrintNoStr" : "S4576-2025",
+                "printNo" : "S4576A",
+                "billType" : {
+                  "chamber" : "SENATE",
+                  "desc" : "Senate",
+                  "resolution" : false
+                },
+                "title" : "Establishes a procedure for appointing a president or chairperson upon a vacancy of such position",
+                "activeVersion" : "A",
+                "year" : 2026,
+                "publishedDateTime" : "2025-02-07T14:04:21.524736",
+                "substitutedBy" : null,
+                "sponsor" : {
+                  "member" : {
+                    "memberId" : 1232,
+                    "chamber" : "SENATE",
+                    "incumbent" : true,
+                    "fullName" : "James Skoufis",
+                    "shortName" : "SKOUFIS",
+                    "imgName" : "672_james_skoufis.jpg",
+                    "sessionMemberId" : 2359,
+                    "sessionYear" : 2025,
+                    "districtCode" : 42,
+                    "alternate" : false
+                  },
+                  "budget" : false,
+                  "rules" : false,
+                  "redistricting" : false
+                },
+                "reprintOf" : null,
+                "summary" : "Establishes a procedure for appointing a president or chairperson upon a vacancy of such position.",
+                "signed" : false,
+                "adopted" : false,
+                "vetoed" : false,
+                "status" : {
+                  "statusType" : "DELIVERED_TO_GOV",
+                  "statusDesc" : "Delivered to Governor",
+                  "actionDate" : "2026-12-04",
+                  "committeeName" : null,
+                  "billCalNo" : null
+                },
+                "milestones" : {
+                  "items" : [ {
+                    "statusType" : "IN_SENATE_COMM",
+                    "statusDesc" : "In Senate Committee",
+                    "actionDate" : "2026-01-07",
+                    "committeeName" : "Corporations, Authorities And Commissions",
+                    "billCalNo" : null
+                  }, {
+                    "statusType" : "SENATE_FLOOR",
+                    "statusDesc" : "Senate Floor Calendar",
+                    "actionDate" : "2026-01-27",
+                    "committeeName" : null,
+                    "billCalNo" : 124
+                  }, {
+                    "statusType" : "PASSED_SENATE",
+                    "statusDesc" : "Passed Senate",
+                    "actionDate" : "2026-04-27",
+                    "committeeName" : null,
+                    "billCalNo" : null
+                  }, {
+                    "statusType" : "IN_ASSEMBLY_COMM",
+                    "statusDesc" : "In Assembly Committee",
+                    "actionDate" : "2026-04-27",
+                    "committeeName" : "Ways And Means",
+                    "billCalNo" : null
+                  }, {
+                    "statusType" : "ASSEMBLY_FLOOR",
+                    "statusDesc" : "Assembly Floor Calendar",
+                    "actionDate" : "2026-05-11",
+                    "committeeName" : null,
+                    "billCalNo" : 466
+                  }, {
+                    "statusType" : "PASSED_ASSEMBLY",
+                    "statusDesc" : "Passed Assembly",
+                    "actionDate" : "2026-05-11",
+                    "committeeName" : null,
+                    "billCalNo" : null
+                  }, {
+                    "statusType" : "DELIVERED_TO_GOV",
+                    "statusDesc" : "Delivered to Governor",
+                    "actionDate" : "2026-12-04",
+                    "committeeName" : null,
+                    "billCalNo" : null
+                  } ],
+                  "size" : 7
+                },
+                "actions" : {
+                  "items" : [ {
+                    "billId" : {
+                      "basePrintNo" : "S4576",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S4576-2025",
+                      "printNo" : "S4576",
+                      "version" : ""
+                    },
+                    "date" : "2025-02-07",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 1,
+                    "text" : "REFERRED TO CORPORATIONS, AUTHORITIES AND COMMISSIONS"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S4576",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S4576-2025",
+                      "printNo" : "S4576",
+                      "version" : ""
+                    },
+                    "date" : "2025-03-25",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 2,
+                    "text" : "1ST REPORT CAL.600"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S4576",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S4576-2025",
+                      "printNo" : "S4576",
+                      "version" : ""
+                    },
+                    "date" : "2025-03-26",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 3,
+                    "text" : "2ND REPORT CAL."
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S4576",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S4576-2025",
+                      "printNo" : "S4576",
+                      "version" : ""
+                    },
+                    "date" : "2025-03-27",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 4,
+                    "text" : "ADVANCED TO THIRD READING"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S4576",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S4576-2025",
+                      "printNo" : "S4576A",
+                      "version" : "A"
+                    },
+                    "date" : "2025-06-09",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 5,
+                    "text" : "AMENDED ON THIRD READING 4576A"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S4576",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S4576-2025",
+                      "printNo" : "S4576A",
+                      "version" : "A"
+                    },
+                    "date" : "2025-06-12",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 6,
+                    "text" : "PASSED SENATE"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S4576",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S4576-2025",
+                      "printNo" : "S4576A",
+                      "version" : "A"
+                    },
+                    "date" : "2025-06-12",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 7,
+                    "text" : "DELIVERED TO ASSEMBLY"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S4576",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S4576-2025",
+                      "printNo" : "S4576A",
+                      "version" : "A"
+                    },
+                    "date" : "2025-06-12",
+                    "chamber" : "ASSEMBLY",
+                    "sequenceNo" : 8,
+                    "text" : "REFERRED TO WAYS AND MEANS"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S4576",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S4576-2025",
+                      "printNo" : "S4576A",
+                      "version" : "A"
+                    },
+                    "date" : "2026-01-07",
+                    "chamber" : "ASSEMBLY",
+                    "sequenceNo" : 9,
+                    "text" : "DIED IN ASSEMBLY"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S4576",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S4576-2025",
+                      "printNo" : "S4576A",
+                      "version" : "A"
+                    },
+                    "date" : "2026-01-07",
+                    "chamber" : "ASSEMBLY",
+                    "sequenceNo" : 10,
+                    "text" : "RETURNED TO SENATE"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S4576",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S4576-2025",
+                      "printNo" : "S4576A",
+                      "version" : "A"
+                    },
+                    "date" : "2026-01-07",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 11,
+                    "text" : "REFERRED TO CORPORATIONS, AUTHORITIES AND COMMISSIONS"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S4576",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S4576-2025",
+                      "printNo" : "S4576A",
+                      "version" : "A"
+                    },
+                    "date" : "2026-01-20",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 12,
+                    "text" : "1ST REPORT CAL.124"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S4576",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S4576-2025",
+                      "printNo" : "S4576A",
+                      "version" : "A"
+                    },
+                    "date" : "2026-01-21",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 13,
+                    "text" : "2ND REPORT CAL."
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S4576",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S4576-2025",
+                      "printNo" : "S4576A",
+                      "version" : "A"
+                    },
+                    "date" : "2026-01-27",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 14,
+                    "text" : "ADVANCED TO THIRD READING"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S4576",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S4576-2025",
+                      "printNo" : "S4576A",
+                      "version" : "A"
+                    },
+                    "date" : "2026-04-27",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 15,
+                    "text" : "PASSED SENATE"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S4576",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S4576-2025",
+                      "printNo" : "S4576A",
+                      "version" : "A"
+                    },
+                    "date" : "2026-04-27",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 16,
+                    "text" : "DELIVERED TO ASSEMBLY"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S4576",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S4576-2025",
+                      "printNo" : "S4576A",
+                      "version" : "A"
+                    },
+                    "date" : "2026-04-27",
+                    "chamber" : "ASSEMBLY",
+                    "sequenceNo" : 17,
+                    "text" : "REFERRED TO WAYS AND MEANS"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S4576",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S4576-2025",
+                      "printNo" : "S4576A",
+                      "version" : "A"
+                    },
+                    "date" : "2026-05-11",
+                    "chamber" : "ASSEMBLY",
+                    "sequenceNo" : 18,
+                    "text" : "SUBSTITUTED FOR A8570"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S4576",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S4576-2025",
+                      "printNo" : "S4576A",
+                      "version" : "A"
+                    },
+                    "date" : "2026-05-11",
+                    "chamber" : "ASSEMBLY",
+                    "sequenceNo" : 19,
+                    "text" : "ORDERED TO THIRD READING CAL.466"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S4576",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S4576-2025",
+                      "printNo" : "S4576A",
+                      "version" : "A"
+                    },
+                    "date" : "2026-05-11",
+                    "chamber" : "ASSEMBLY",
+                    "sequenceNo" : 20,
+                    "text" : "PASSED ASSEMBLY"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S4576",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S4576-2025",
+                      "printNo" : "S4576A",
+                      "version" : "A"
+                    },
+                    "date" : "2026-05-11",
+                    "chamber" : "ASSEMBLY",
+                    "sequenceNo" : 21,
+                    "text" : "RETURNED TO SENATE"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S4576",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S4576-2025",
+                      "printNo" : "S4576A",
+                      "version" : "A"
+                    },
+                    "date" : "2026-12-04",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 22,
+                    "text" : "DELIVERED TO GOVERNOR"
+                  } ],
+                  "size" : 22
+                },
+                "publishStatusMap" : {
+                  "items" : {
+                    "" : {
+                      "version" : "",
+                      "published" : true,
+                      "effectDateTime" : "2025-02-07T14:04:21.524736"
+                    },
+                    "A" : {
+                      "version" : "A",
+                      "published" : true,
+                      "effectDateTime" : "2025-06-09T00:00"
+                    }
+                  },
+                  "size" : 2
+                },
+                "programInfo" : null
+              },
+              "message" : ""
+            }, {
+              "billId" : {
+                "basePrintNo" : "S5551",
+                "session" : 2025,
+                "basePrintNoStr" : "S5551-2025",
+                "printNo" : "S5551",
+                "version" : ""
+              },
+              "billInfo" : {
+                "basePrintNo" : "S5551",
+                "session" : 2025,
+                "basePrintNoStr" : "S5551-2025",
+                "printNo" : "S5551",
+                "billType" : {
+                  "chamber" : "SENATE",
+                  "desc" : "Senate",
+                  "resolution" : false
+                },
+                "title" : "Requires the recording and posting of certain public hearings",
+                "activeVersion" : "",
+                "year" : 2026,
+                "publishedDateTime" : "2025-02-24T15:17:48.875704",
+                "substitutedBy" : null,
+                "sponsor" : {
+                  "member" : {
+                    "memberId" : 1504,
+                    "chamber" : "SENATE",
+                    "incumbent" : true,
+                    "fullName" : "Cordell Cleare",
+                    "shortName" : "CLEARE",
+                    "imgName" : "Cordell Cleare.jpg",
+                    "sessionMemberId" : 2347,
+                    "sessionYear" : 2025,
+                    "districtCode" : 30,
+                    "alternate" : false
+                  },
+                  "budget" : false,
+                  "rules" : false,
+                  "redistricting" : false
+                },
+                "reprintOf" : null,
+                "summary" : "Requires certain public hearings held by the New York state urban development corporation to be recorded and such recordings be posted to the corporation's website within forty-eight hours.",
+                "signed" : false,
+                "adopted" : false,
+                "vetoed" : false,
+                "status" : {
+                  "statusType" : "IN_ASSEMBLY_COMM",
+                  "statusDesc" : "In Assembly Committee",
+                  "actionDate" : "2026-02-03",
+                  "committeeName" : "Governmental Operations",
+                  "billCalNo" : null
+                },
+                "milestones" : {
+                  "items" : [ {
+                    "statusType" : "IN_SENATE_COMM",
+                    "statusDesc" : "In Senate Committee",
+                    "actionDate" : "2026-01-07",
+                    "committeeName" : "Corporations, Authorities And Commissions",
+                    "billCalNo" : null
+                  }, {
+                    "statusType" : "SENATE_FLOOR",
+                    "statusDesc" : "Senate Floor Calendar",
+                    "actionDate" : "2026-01-27",
+                    "committeeName" : null,
+                    "billCalNo" : 125
+                  }, {
+                    "statusType" : "PASSED_SENATE",
+                    "statusDesc" : "Passed Senate",
+                    "actionDate" : "2026-02-03",
+                    "committeeName" : null,
+                    "billCalNo" : null
+                  }, {
+                    "statusType" : "IN_ASSEMBLY_COMM",
+                    "statusDesc" : "In Assembly Committee",
+                    "actionDate" : "2026-02-03",
+                    "committeeName" : "Governmental Operations",
+                    "billCalNo" : null
+                  } ],
+                  "size" : 4
+                },
+                "actions" : {
+                  "items" : [ {
+                    "billId" : {
+                      "basePrintNo" : "S5551",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S5551-2025",
+                      "printNo" : "S5551",
+                      "version" : ""
+                    },
+                    "date" : "2025-02-24",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 1,
+                    "text" : "REFERRED TO CORPORATIONS, AUTHORITIES AND COMMISSIONS"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S5551",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S5551-2025",
+                      "printNo" : "S5551",
+                      "version" : ""
+                    },
+                    "date" : "2025-03-25",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 2,
+                    "text" : "1ST REPORT CAL.601"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S5551",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S5551-2025",
+                      "printNo" : "S5551",
+                      "version" : ""
+                    },
+                    "date" : "2025-03-26",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 3,
+                    "text" : "2ND REPORT CAL."
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S5551",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S5551-2025",
+                      "printNo" : "S5551",
+                      "version" : ""
+                    },
+                    "date" : "2025-03-27",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 4,
+                    "text" : "ADVANCED TO THIRD READING"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S5551",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S5551-2025",
+                      "printNo" : "S5551",
+                      "version" : ""
+                    },
+                    "date" : "2025-06-06",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 5,
+                    "text" : "PASSED SENATE"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S5551",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S5551-2025",
+                      "printNo" : "S5551",
+                      "version" : ""
+                    },
+                    "date" : "2025-06-06",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 6,
+                    "text" : "DELIVERED TO ASSEMBLY"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S5551",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S5551-2025",
+                      "printNo" : "S5551",
+                      "version" : ""
+                    },
+                    "date" : "2025-06-06",
+                    "chamber" : "ASSEMBLY",
+                    "sequenceNo" : 7,
+                    "text" : "REFERRED TO GOVERNMENTAL OPERATIONS"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S5551",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S5551-2025",
+                      "printNo" : "S5551",
+                      "version" : ""
+                    },
+                    "date" : "2026-01-07",
+                    "chamber" : "ASSEMBLY",
+                    "sequenceNo" : 8,
+                    "text" : "DIED IN ASSEMBLY"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S5551",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S5551-2025",
+                      "printNo" : "S5551",
+                      "version" : ""
+                    },
+                    "date" : "2026-01-07",
+                    "chamber" : "ASSEMBLY",
+                    "sequenceNo" : 9,
+                    "text" : "RETURNED TO SENATE"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S5551",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S5551-2025",
+                      "printNo" : "S5551",
+                      "version" : ""
+                    },
+                    "date" : "2026-01-07",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 10,
+                    "text" : "REFERRED TO CORPORATIONS, AUTHORITIES AND COMMISSIONS"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S5551",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S5551-2025",
+                      "printNo" : "S5551",
+                      "version" : ""
+                    },
+                    "date" : "2026-01-20",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 11,
+                    "text" : "1ST REPORT CAL.125"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S5551",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S5551-2025",
+                      "printNo" : "S5551",
+                      "version" : ""
+                    },
+                    "date" : "2026-01-21",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 12,
+                    "text" : "2ND REPORT CAL."
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S5551",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S5551-2025",
+                      "printNo" : "S5551",
+                      "version" : ""
+                    },
+                    "date" : "2026-01-27",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 13,
+                    "text" : "ADVANCED TO THIRD READING"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S5551",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S5551-2025",
+                      "printNo" : "S5551",
+                      "version" : ""
+                    },
+                    "date" : "2026-02-03",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 14,
+                    "text" : "PASSED SENATE"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S5551",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S5551-2025",
+                      "printNo" : "S5551",
+                      "version" : ""
+                    },
+                    "date" : "2026-02-03",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 15,
+                    "text" : "DELIVERED TO ASSEMBLY"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S5551",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S5551-2025",
+                      "printNo" : "S5551",
+                      "version" : ""
+                    },
+                    "date" : "2026-02-03",
+                    "chamber" : "ASSEMBLY",
+                    "sequenceNo" : 16,
+                    "text" : "REFERRED TO GOVERNMENTAL OPERATIONS"
+                  } ],
+                  "size" : 16
+                },
+                "publishStatusMap" : {
+                  "items" : {
+                    "" : {
+                      "version" : "",
+                      "published" : true,
+                      "effectDateTime" : "2025-02-24T15:17:48.875704"
+                    }
+                  },
+                  "size" : 1
+                },
+                "programInfo" : null
+              },
+              "message" : ""
+            } ],
+            "size" : 6
+          },
+          "voteInfo" : null,
+          "committeeAgendaAddendumId" : {
+            "agendaId" : {
+              "number" : 7,
+              "year" : 2025
+            },
+            "committeeId" : {
+              "chamber" : "SENATE",
+              "name" : "Corporations, Authorities And Commissions"
+            },
+            "addendum" : "ORIGINAL"
+          }
+        }, {
+          "agendaId" : {
+            "number" : 7,
+            "year" : 2025
+          },
+          "addendumId" : "B",
+          "committeeId" : {
+            "chamber" : "SENATE",
+            "name" : "Corporations, Authorities And Commissions"
+          },
+          "modifiedDateTime" : "2025-03-03T16:30:11",
+          "hasVotes" : false,
+          "meeting" : {
+            "chair" : "Leroy Comrie",
+            "location" : "",
+            "meetingDateTime" : "2025-03-04T00:00:00",
+            "notes" : "\nThe meeting of the Committee on Corporations, Authorities & Commissions previously scheduled for March 4, 2025 has been postponed.\n"
+          },
+          "bills" : {
+            "items" : [ ],
+            "size" : 0
+          },
+          "voteInfo" : null,
+          "committeeAgendaAddendumId" : {
+            "agendaId" : {
+              "number" : 7,
+              "year" : 2025
+            },
+            "committeeId" : {
+              "chamber" : "SENATE",
+              "name" : "Corporations, Authorities And Commissions"
+            },
+            "addendum" : "B"
+          }
+        } ],
+        "size" : 2
+      }
+    }
+  }
+}

@@ -1,0 +1,1606 @@
+/* Design tokens: docs/spec/design-spec.md section 3. */
+:root {
+  /* One height for every control on a line (design spec section 4, "Controls"; decision 0447): 44 px
+     pills, 36 px for a small control in a table row, and 44 px for both at 900 px and below. */
+  --control-h: 44px;
+  --control-h-sm: 36px;
+  /* One type scale (design spec section 3, "Type"; decisions 0083 and 0447). Every text size in this file
+     is one of these, except control text and the 16 px address field. Title, section, figure, and lede
+     step down at 900 px and below (the block after the dark ones). */
+  --text-display: 44px; /* a big figure: a vote tally, a stat */
+  --text-title: 56px; /* page titles */
+  --text-section: 36px; /* section headings */
+  --text-sub: 22px; /* sub-section and aside headings */
+  --text-lede: 18px; /* the lede under a title, a summary, a day's heading */
+  --text-control: 14px; /* navigation links, buttons, segments, menus */
+  --text-body: 15px; /* body text */
+  --text-row: 14.5px; /* table cells, lists, panels */
+  --text-small: 13.5px; /* notes, meta lines, sources, captions, labels, table heads */
+  /* The page frame (design spec section 4): 28 px gutters and 80 px between bands, 16 and 48 when narrow. */
+  --gutter: 28px;
+  --section-gap: 80px;
+  /* One spacing scale (K-465, decision 0518). Every gap the shared row, toolbar, and empty-state rules
+     set is one of these steps, so two pages never space the same pattern two ways. */
+  --space-1: 4px;
+  --space-2: 8px; /* a field and its button; controls in one form row */
+  --space-3: 12px;
+  --space-4: 16px; /* between the rows of a toolbar */
+  --space-5: 24px; /* between the groups in a toolbar row; under an empty state */
+  --space-6: 32px; /* under a toolbar, before what it controls */
+  /* One easing curve for every state change and menu (K-473, decision 0525): the segmented thumb's
+     soft iOS-like curve (decision 0463), so a hover, a press and a menu all move alike. */
+  --ease: cubic-bezier(0.32, 0.72, 0, 1);
+  /* A native select's chevron, in the ink of each theme. */
+  --caret: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231A2332' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+  --bg: #f4f2ee;
+  --surface: #faf9f7;
+  --raised: #ffffff;
+  --sunk: #efece7;
+  --line: #dcd8d0;
+  --line-strong: #b8b2a8;
+  --ink: #1a2332;
+  --muted: #5c6573;
+  --ink-2: #3a4556; /* the second ink: ledes, labels, control text */
+  --navy-hover: #12263f; /* a primary button under the pointer */
+  --track: #e9e6e0; /* the segmented control's track */
+  --broke-bg: #faf6e9; /* a roll call row that broke with its party */
+  /* Pale party fills, for seats and bars beside the full party color (always with a legend). */
+  --dem-pale: #c3d2f4;
+  --rep-pale: #f2c2c1;
+  --ind-pale: #c9cbd0;
+  --ring: rgb(31 61 97 / 0.15); /* the focus and hover ring around a field */
+  --header-bg: rgb(244 242 238 / 0.88); /* the sticky header, over a blur of the page */
+  --header-line: rgb(26 35 50 / 0.08);
+  --shadow-raise: 0 1px 2px rgb(26 35 50 / 0.14); /* the selected segment */
+  --shadow-menu: 0 12px 32px rgb(26 35 50 / 0.16); /* open menus and the toast */
+  --shadow-dialog: 0 24px 60px rgb(26 35 50 / 0.28);
+  --faint: #8a919c;
+  --navy: #1f3d61;
+  --hl: #fff0a8; /* the new-activity mark: yellow means only "new since you last looked" */
+  --hl-edge: #b89600; /* the new-activity dot's rim, nothing else */
+  --ok: #166534;
+  --bad: #86198f; /* plum, the light partner of dark magenta, so red means only Republican (decision 0130) */
+  --warn: #9a4a06;
+  --dem: #2563eb;
+  --rep: #dc2626;
+  --ind: #6b7280;
+  --yea: #1f3d61;
+  --nay: #a89f91;
+  --nv: #e2ded7;
+  --s1: #c9d5e3;
+  --s2: #93aaca;
+  --s3: #5d7faa;
+  --s4: #1f3d61;
+  --amber: #b45309;
+  /* Text shades of the party and oppose colors: the fills above are under 4.5 to 1 as text on
+     --sunk in the light theme (design spec section 4, Accessibility; decision 0081). */
+  --dem-ink: #1d4ed8;
+  --rep-ink: #b91c1c;
+  --ind-ink: #4b5563;
+  --amber-ink: #a14a0a;
+  /* Graded position shades (K-88, decision 0141): 3 is strong, 2 plain, 1 conditional. */
+  --pos-s3: var(--s4);
+  --pos-s2: var(--s3);
+  --pos-s1: var(--s2);
+  --pos-o3: #8a3a06;
+  --pos-o2: #b45309;
+  --pos-o1: #e8a46a;
+  --pos-n: #b8bec7;
+  --scrim: rgb(26 35 50 / 0.22);
+  /* The dashboards map (decision 0088). Land, water and roads are a muted paper basemap; --map-edge
+     parts adjacent party fills, --map-label is the muted ink, --map-line outlines unshaded shapes and
+     legend swatches (3:1 or more on land and on --surface), and --map-s1 to --map-s4 are the map's
+     ordered scale. */
+  --map-land: #f6f4f0;
+  --map-water: #dcd8d1;
+  --map-road: #d3cec5;
+  --map-building: #e8e3da;
+  --map-building-line: #c9c1b4;
+  --map-edge: #ffffff;
+  --map-line: #847d72;
+  --map-state: #3e4654;
+  --map-label: #5c6573;
+  --map-halo: #faf9f7;
+  --map-vacant: #d9d4cb;
+  --map-s1: #c9d5e3;
+  --map-s2: #93aaca;
+  --map-s3: #5d7faa;
+  --map-s4: #1f3d61;
+  /* Answers that are kinds, not steps (K-1183, decision 0961): five hues apart from each other for every
+     reader, and from party, support and oppose. */
+  --map-k1: #008ca0;
+  --map-k2: #783c8c;
+  --map-k3: #28a028;
+  --map-k4: #a078dc;
+  --map-k5: #286400;
+  --serif: var(--font-serif, "Source Serif 4"), Georgia, serif;
+  --sans: var(--font-sans, "DM Sans"), system-ui, sans-serif;
+  --mono: var(--font-mono, "JetBrains Mono"), ui-monospace, monospace;
+  color-scheme: light;
+}
+/* Dark mode: the device setting, unless the color scheme switch (ThemeToggle) picked one.
+   The two blocks hold the same values. */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #14181e;
+    --surface: #181c23;
+    --raised: #1b2029;
+    --sunk: #272d37;
+    --track: #232933;
+    --line: #313844;
+    --line-strong: #4d5563;
+    --ink: #e7eaef;
+    --ink-2: #c2c8d1;
+    --muted: #9aa3af;
+    --faint: #6e7684;
+    --navy: #93b4dd;
+    --navy-hover: #bcd1ea;
+    --hl: #433710;
+    --hl-edge: #e3c440;
+    --broke-bg: #2b2716;
+    --ok: #4ade80;
+    --bad: #e879f9; /* magenta, so red means only Republican (decision 0047) */
+    --warn: #d6a77a; /* tan, so yellow means only "new" (decision 0047) */
+    --dem: #6e97f2;
+    --rep: #ec7474;
+    --ind: #8d95a1;
+    --dem-pale: #4a6bb0;
+    --rep-pale: #b05256;
+    --ind-pale: #6a717d;
+    --yea: #93b4dd;
+    --nay: #8a8174;
+    --nv: #2a303b;
+    --amber: #eba457; /* orange, so yellow means only "new" (decision 0040) */
+    --dem-ink: #86a8f7;
+    --rep-ink: #f29191;
+    --ind-ink: #a7afba;
+    --amber-ink: #dc9752;
+    /* The ordered scale runs light to dark on paper and dark to light here, so the top step is the
+       one that stands out most from the page; every step is 3:1 or more on --surface (decision 0394).
+       --s1 and --s2 are the mockup's steps lifted to 3:1 in the same hue (decision 0447). */
+    --s1: #456a96;
+    --s2: #4e79a7;
+    --s3: #6286b3;
+    --s4: #93b4dd;
+    --pos-s3: #93b4dd;
+    --pos-s2: #6286b3;
+    --pos-s1: #4e79a7;
+    --pos-o3: #cc8c4c;
+    --pos-o2: #eba457;
+    --pos-o1: #8d5d2c; /* the mockup's #8c5c2c, one step lighter to reach 3:1 */
+    --pos-n: #586170;
+    --scrim: rgb(0 0 0 / 0.58);
+    --ring: rgb(147 180 221 / 0.28);
+    --header-bg: rgb(20 24 30 / 0.86);
+    --header-line: rgb(0 0 0 / 0.28);
+    --shadow-raise: 0 1px 2px rgb(0 0 0 / 0.41);
+    --shadow-menu: 0 12px 32px rgb(0 0 0 / 0.45);
+    --shadow-dialog: 0 24px 60px rgb(0 0 0 / 0.72);
+    --caret: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23E7EAEF' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+    --map-land: #20252d;
+    --map-water: #111419;
+    --map-road: #2e343e;
+    --map-building: #292e37;
+    --map-building-line: #3d444f;
+    --map-edge: #111419;
+    --map-line: #737c8b;
+    --map-state: #c9ced6;
+    --map-label: #9aa3b0;
+    --map-halo: #111419;
+    --map-vacant: #3b414c;
+    --map-s1: #2c4058;
+    --map-s2: #41679a;
+    --map-s3: #6f99cf;
+    --map-s4: #b7d0f0;
+    --map-k1: #008ca0;
+    --map-k2: #8c64dc;
+    --map-k3: #50a000;
+    --map-k4: #f08cf0;
+    --map-k5: #14dca0;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #14181e;
+  --surface: #181c23;
+  --raised: #1b2029;
+  --sunk: #272d37;
+  --track: #232933;
+  --line: #313844;
+  --line-strong: #4d5563;
+  --ink: #e7eaef;
+  --ink-2: #c2c8d1;
+  --muted: #9aa3af;
+  --faint: #6e7684;
+  --navy: #93b4dd;
+  --navy-hover: #bcd1ea;
+  --hl: #433710;
+  --hl-edge: #e3c440;
+  --broke-bg: #2b2716;
+  --ok: #4ade80;
+  --bad: #e879f9; /* magenta, so red means only Republican (decision 0047) */
+  --warn: #d6a77a; /* tan, so yellow means only "new" (decision 0047) */
+  --dem: #6e97f2;
+  --rep: #ec7474;
+  --ind: #8d95a1;
+  --dem-pale: #4a6bb0;
+  --rep-pale: #b05256;
+  --ind-pale: #6a717d;
+  --yea: #93b4dd;
+  --nay: #8a8174;
+  --nv: #2a303b;
+  --amber: #eba457; /* orange, so yellow means only "new" (decision 0040) */
+  --dem-ink: #86a8f7;
+  --rep-ink: #f29191;
+  --ind-ink: #a7afba;
+  --amber-ink: #dc9752;
+  /* The ordered scale runs light to dark on paper and dark to light here, so the top step is the
+     one that stands out most from the page; every step is 3:1 or more on --surface (decision 0394).
+     --s1 and --s2 are the mockup's steps lifted to 3:1 in the same hue (decision 0447). */
+  --s1: #456a96;
+  --s2: #4e79a7;
+  --s3: #6286b3;
+  --s4: #93b4dd;
+  --pos-s3: #93b4dd;
+  --pos-s2: #6286b3;
+  --pos-s1: #4e79a7;
+  --pos-o3: #cc8c4c;
+  --pos-o2: #eba457;
+  --pos-o1: #8d5d2c; /* the mockup's #8c5c2c, one step lighter to reach 3:1 */
+  --pos-n: #586170;
+  --scrim: rgb(0 0 0 / 0.58);
+  --ring: rgb(147 180 221 / 0.28);
+  --header-bg: rgb(20 24 30 / 0.86);
+  --header-line: rgb(0 0 0 / 0.28);
+  --shadow-raise: 0 1px 2px rgb(0 0 0 / 0.41);
+  --shadow-menu: 0 12px 32px rgb(0 0 0 / 0.45);
+  --shadow-dialog: 0 24px 60px rgb(0 0 0 / 0.72);
+  --caret: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23E7EAEF' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+  --map-land: #20252d;
+  --map-water: #111419;
+  --map-road: #2e343e;
+  --map-building: #292e37;
+  --map-building-line: #3d444f;
+  --map-edge: #111419;
+  --map-line: #737c8b;
+  --map-state: #c9ced6;
+  --map-label: #9aa3b0;
+  --map-halo: #111419;
+  --map-vacant: #3b414c;
+  --map-s1: #2c4058;
+  --map-s2: #41679a;
+  --map-s3: #6f99cf;
+  --map-s4: #b7d0f0;
+  --map-k1: #008ca0;
+  --map-k2: #8c64dc;
+  --map-k3: #50a000;
+  --map-k4: #f08cf0;
+  --map-k5: #14dca0;
+  color-scheme: dark;
+}
+/* At 900 px and below (decision 0447): smaller titles, sections, figures, and ledes, 16 px gutters, 48 px
+   between bands, and every small control 44 px tall for a finger. */
+@media (max-width: 900px) {
+  :root { --text-title: 36px; --text-section: 28px; --text-display: 36px; --text-lede: 17px; --gutter: 16px; --section-gap: 48px; --control-h-sm: 44px; }
+}
+
+* { box-sizing: border-box; }
+html { background: var(--bg); color: var(--ink); }
+/* The sticky header never covers a heading the page scrolls to: 16 px clear under it (K-408). */
+html { scroll-padding-top: calc(var(--sticky-top) + 16px); }
+html { scrollbar-color: var(--line-strong) var(--bg); }
+/* Keep room for the scrollbar even when a dialog or the side panel stops the page scrolling, so the
+   page never changes width when one opens (design spec section 10, "Stable layout"). */
+html { scrollbar-gutter: stable; }
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  font: 15px/1.5 var(--sans);
+  font-variant-numeric: tabular-nums;
+  overflow-wrap: break-word;
+  -webkit-font-smoothing: antialiased;
+}
+/* Flex children of body default to min-width: auto, and auto-margined flex items (like .page) size to max-content without width: 100%. */
+body > * { min-width: 0; }
+body > main:not(.invite-card) { width: 100%; }
+/* Links: a 1 px underline set below the descenders, thicker on hover. */
+a { color: var(--navy); text-decoration-thickness: 1px; text-underline-offset: 0.18em; }
+a:hover { text-decoration-thickness: 2px; }
+h1, h2, h3 { font-family: var(--serif); font-weight: 600; text-wrap: balance; margin: 0; overflow-wrap: break-word; }
+h1 { font-size: var(--text-title); line-height: 1.06; letter-spacing: -0.02em; }
+h2 { font-size: var(--text-section); line-height: 1.1; letter-spacing: -0.015em; }
+h3 { font-size: var(--text-sub); line-height: 1.25; }
+/* A fourth level is a small label over a list, like "Committees" on a member card. */
+h4 { font: 600 var(--text-small)/1.4 var(--sans); color: var(--muted); margin: 12px 0 4px; }
+.muted { color: var(--muted); }
+p { text-wrap: pretty; }
+:focus-visible { outline: 2px solid var(--navy); outline-offset: 2px; }
+/* Reduced motion stops every transition and animation, a highlight's ::before included (K-473). */
+@media (prefers-reduced-motion: reduce) { *, ::before, ::after { transition: none !important; animation: none !important; } }
+
+/* Page frame and layout scale (design spec section 4). Three page widths: wide for tables, maps,
+   and dashboards; reading for prose and single-column tools; form for sign-in and account cards.
+   Spacing uses only 4, 8, 12, 16, 24, and 40 px; box padding is 20 px. */
+.page { max-width: 1240px; margin: 0 auto; padding: 24px var(--gutter) var(--section-gap); }
+.page.page-reading { max-width: 820px; }
+.page.page-form { max-width: 480px; }
+/* Back, then the breadcrumbs, on one line (decision 0058). */
+.crumbs-row { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+.back { display: inline-flex; align-items: center; gap: 4px; padding: 0 10px; font-size: var(--text-small); font-weight: 500;
+  color: var(--ink); border: 1px solid var(--line-strong); border-radius: 999px; height: var(--control-h-sm); padding: 0 14px 0 10px; background: transparent; text-decoration: none; }
+.back { transition: border-color 120ms var(--ease), color 120ms var(--ease); }
+.back:hover { border-color: var(--navy); }
+.crumbs { font-size: var(--text-small); color: var(--muted); margin: 0; }
+.crumbs a { color: var(--muted); }
+.meta { font-size: var(--text-small); color: var(--muted); margin: 4px 0; }
+/* The line above a page title (K-211; K-321, decision 0394): plain inline text, the parts split by a
+   comma and a space that are real text (design spec section 2), the bill number in the body face so
+   the line reads as one sentence of facts. */
+.eyebrow { display: block; }
+.eyebrow .bill-no { font-family: inherit; font-size: inherit; font-weight: 600; color: var(--ink); }
+.head { display: flex; align-items: center; justify-content: space-between; gap: 24px; margin: 8px 0 24px; flex-wrap: wrap; }
+.head.top { align-items: flex-start; justify-content: flex-start; }
+.head .actions { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; }
+.section { margin-top: 40px; }
+/* The head holds 24 px above the first section (design spec section 4), not the section's 40 (K-321). */
+.head + .section { margin-top: 0; }
+.section-head h2 { margin: 0; }
+/* A heading sits 12 px above what it heads, in a section-head or not (decision 0083). */
+:is(section, .section) > :is(h2, h3) { margin-bottom: 12px; }
+/* Zero specificity, so a spacing class on the next element (mt-4) still wins. */
+:where(section, .section) > :where(h2, h3) + *, :where(.section-head) + * { margin-top: 0; }
+/* Box padding (design spec section 4, "Containers"): 20 px, and 16 px at 640 px and below. Every padded
+   box uses .pad, .empty, or .filters, so the three move together. */
+.pad { padding: 20px; }
+.view-switch { display: inline-flex; align-items: center; margin-bottom: 12px; }
+/* One line of controls (K-491, decision 0525): a switch beside other controls keeps no margin of its
+   own, so every control on the line shares one height and one center. */
+:is(.head .actions, .row, .menu-form, .makeup-pick, .seat-controls, .seat-bar, .record-controls, .section-head, .k-head) > .view-switch { margin-bottom: 0; }
+/* A one-chamber legislature keeps the switch's line, so the chart below never moves (K-183). */
+.view-switch[data-one-chamber] { min-height: var(--control-h); }
+/* The makeup chart's legislature picker and chamber switch: one line, the same height for every
+   legislature, so the chart under it never moves (K-198). */
+.makeup-pick { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; min-height: var(--control-h); }
+.makeup-pick .menu-form { flex-wrap: nowrap; }
+/* The chart's legislature and session stay on one line beside the heading on a wide screen. */
+@media (min-width: 900px) {
+  .makeup-head { flex-wrap: nowrap; }
+  .makeup-head > .note { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+}
+/* A .stack table at phone width is blocks too; its row groups take no gap (K-321). */
+.stack:not(:where(table)) > * + * { margin-top: 12px; }
+.nowrap { white-space: nowrap; }
+.plain-list { list-style: none; padding: 0; margin: 0; }
+/* relative: absolutely placed children (screen reader text) stay inside the scroller. */
+.scroll-x { overflow-x: auto; position: relative; scrollbar-width: thin; scrollbar-color: var(--line-strong) transparent; overscroll-behavior-inline: contain; }
+.scroll-x::-webkit-scrollbar { height: 8px; }
+.scroll-x::-webkit-scrollbar-track { background: transparent; }
+.scroll-x::-webkit-scrollbar-thumb { background: var(--line-strong); border-radius: 4px; }
+.grow { flex: 1 1 280px; min-width: 0; }
+.pre { white-space: pre-wrap; }
+fieldset { border: 0; padding: 0; margin: 12px 0 0; min-width: 0; }
+legend, .label { font-size: var(--text-small); font-weight: 500; color: var(--ink-2); padding: 0; margin: 12px 0 6px; display: block; }
+fieldset > legend { margin-top: 0; }
+/* The box lines up with the first line of its words, however many lines they take (K-1041): its
+   margins fill out that line's height, and the row stays centered where a touch height is taller. */
+label.check { font-weight: 400; color: var(--ink); display: grid; grid-auto-flow: column; justify-content: start; align-content: center; align-items: baseline; gap: 8px; margin-bottom: 4px; }
+label.check > input { font: inherit; align-self: start; margin-block: calc((1lh - 16px) / 2); }
+
+/* The pager's own rules are in styles/controls.css (K-452). */
+/* A pager link's pending spinner (K-198): its space is always kept, so the line never shifts. */
+.link-pending { display: inline-block; width: 10px; height: 10px; margin-left: 6px; vertical-align: -1px; border-radius: 50%; border: 1.5px solid transparent; box-sizing: border-box; }
+.link-pending[data-pending] { border-color: var(--line-strong); border-top-color: var(--navy); animation: link-spin 700ms linear infinite; }
+@keyframes link-spin { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) { .link-pending[data-pending] { animation: none; border-color: var(--navy); } }
+/* K-1044 (from K-916): the pick column of every table with row boxes (the workspace bill table,
+   the topic comparison's bills). The label fills its cell, so a click beside the 16 px box ticks it
+   and never opens the side panel; the box sits 18 px in from the table's edge, its focus ring clear
+   of the scroll box, and in the same place ticked, focused, and hovered (`.ws-area .t` in the :is()
+   outranks the workspace's own cell padding). At 900 px and below, and on
+   any touch screen, the target is 44 px (design spec section 4). */
+:is(.ws-area .t, .t) :is(th, td).col-pick { width: 48px; padding-left: 4px; padding-right: 0; }
+.t .bulk-pick { display: flex; align-items: center; justify-content: center; width: 36px; min-height: 36px; margin: -8px 0; cursor: pointer; }
+.t .bulk-pick input { width: 16px; height: 16px; margin: 0; }
+@media (max-width: 900px), (pointer: coarse) {
+  :is(.ws-area .t, .t) :is(th, td).col-pick { width: 52px; }
+  .t .bulk-pick { min-width: 44px; min-height: 44px; }
+}
+.t .col-title { min-width: 220px; }
+.t .col-action { min-width: 180px; }
+.t .col-bill { width: 112px; }
+/* The Statutes page's bills sit beside the filters: the title takes the room (K-1232). */
+.rules-browse .statute-bills th:nth-child(n + 3) { width: 21%; }
+.statute-ways { margin-top: 16px; }
+.t .col-position { width: 112px; }
+.t .col-client { width: 160px; }
+
+/* Loading skeleton (decisions 0201 and 0464): blocks in the sunk color with a slow, faint shimmer.
+   The skeleton is built from its page's own layout classes (components/PageSkeleton.tsx), so these
+   rules draw only the blocks: a bar for a run of words, sized to the text it stands for and set in
+   the element that would hold it, so line heights and gaps are the page's; and a block for a
+   control, a photo, or a chart, at the control's own height and radius. The band mixes the sunk
+   color toward the line color, so it darkens a little in the light theme and lightens a little in
+   the dark one. One band sweeps the whole window (background-attachment: fixed), so the blocks
+   shimmer together. Off under reduced motion. */
+.sk, .sk.photo {
+  --sk-glow: color-mix(in srgb, var(--sunk), var(--line) 55%);
+  background: linear-gradient(100deg, var(--sunk) 35%, var(--sk-glow) 50%, var(--sunk) 65%) var(--sunk);
+  background-size: 200% 100%;
+  background-attachment: fixed;
+  animation: sk-shimmer 2.4s ease-in-out infinite;
+}
+@keyframes sk-shimmer { from { background-position: 150% 0; } to { background-position: -50% 0; } }
+@media (prefers-reduced-motion: reduce) { .sk, .sk.photo { animation: none; background: var(--sunk); } }
+.sk { border-radius: 4px; }
+/* PageLoading keeps the old page's height while a page loads; the skeleton stays in view (decision 0068).
+   The height sits on the skeleton's <main>, so the footer stays below the page, and only the blocks
+   inside it stick, so they never cover the footer (K-179). They stick under whatever bar is stuck at
+   the top of the window, --sticky-top (decisions 0447, 0466). */
+html[data-page-loading] main[aria-busy="true"] { min-height: var(--sk-hold, 0px); }
+html[data-page-loading] main[aria-busy="true"] > .sk-pin { position: sticky; top: var(--sticky-top); }
+/* A run of words: a bar 0.72em tall in the middle of its line, as wide as --w. */
+.sk-text { display: inline-block; vertical-align: middle; width: var(--w, 60%); max-width: 100%; height: 0.72em; }
+/* A line of a paragraph: a block bar that keeps the paragraph's line height. */
+.sk-text.sk-line { display: block; height: 0.72em; margin: calc(0.5lh - 0.36em) 0; }
+/* The side panel's lines (components/SidePanel.tsx). */
+.sk-line { height: 14px; margin: 8px 0; }
+/* The page head: the Back pill, and the head's text column, which takes the room the title would. */
+.sk-back { display: block; width: 76px; height: var(--control-h-sm); border-radius: 999px; flex: none; }
+.sk-head-text { flex: 1 1 320px; min-width: 0; }
+.sk.photo { display: block; flex: none; }
+/* Controls: a pill button, a small button, a field or menu, and the bills search. */
+.sk-button, .sk-small, .sk-field { display: inline-block; vertical-align: middle; width: var(--w, 112px); max-width: 100%; flex: none; }
+.sk-button { height: var(--control-h); border-radius: 999px; }
+.sk-small { height: var(--control-h-sm); border-radius: 999px; }
+.sk-field { width: var(--w, 100%); height: var(--control-h); border-radius: 22px; }
+.sk-field.grow { flex: 1 1 280px; }
+.sk-search { display: block; width: var(--w, auto); height: 52px; border-radius: 26px; }
+.sk-search:not(.grow) { flex: none; }
+@media (max-width: 900px) { .sk-search { height: 48px; } }
+/* The bills filter fold's head, as its <summary> draws it (bills.css). */
+.sk-fold-summary { display: flex; align-items: center; min-height: 44px; margin: 0; padding-bottom: 8px; box-sizing: border-box;
+  font: 600 var(--text-lede)/1.3 var(--serif); border-bottom: 1px solid var(--ink); }
+/* A settings tab, as .settings-tabs a draws it. */
+.sk-tab { padding: 8px 0; font-size: var(--text-row); }
+/* Charts and maps: a frame --h tall; the home tile map keeps its 12 by 8 grid's shape. */
+.sk-chart { display: block; height: var(--h, 360px); border-radius: 14px; }
+.sk-tiles { display: block; aspect-ratio: 12 / 8; border-radius: 14px; }
+.sk-vbar { display: block; height: 14px; border-radius: 999px; }
+/* The aside's titled lists, as .aside h3 and its rows draw them. */
+.aside:not(.cards) > .sk-aside-group + .sk-aside-group { margin-top: 40px; }
+.sk-aside-line { margin: 0; padding: 4px 0; font-size: var(--text-row); }
+/* A section head puts the heading and its short source line on one baseline, wrapping flush left
+   when full and always taking its own line on a phone. */
+.section-head, .k-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px 16px; }
+:is(.section-head, .k-head):has(> .head-count) { justify-content: flex-start; gap: 8px 12px; }
+:is(.section-head, .k-head) > :is(.source, .k-src) { margin: 0; }
+:is(.section-head, .k-head) > :has(+ :is(.source, .k-src)) { margin-right: auto; }
+/* A heading with controls on its right centers them on the heading's line; a note keeps the shared
+   baseline (K-491, decision 0525). */
+:is(.section-head, .k-head):has(> :is(.row, .btn, .sel, .seg, .k-seg, .pick, form, .view-switch, .menu-form)) { align-items: center; }
+.section-head { margin-bottom: 12px; }
+.note, .k-src { font-size: var(--text-small); color: var(--muted); }
+.k-src { margin: 0; }
+.source { font-size: var(--text-small); color: var(--muted); margin-top: 8px; }
+/* The source line under a pager sits 16 px below it on every page, public and workspace (K-608). */
+main .pager + .source { margin-top: 16px; }
+/* Under a pager the source line keeps one height whether it names one source (plain text) or
+   several (with its "View all" button), so paging between the two moves nothing below it (K-614). */
+main .pager + .source { display: flex; align-items: center; min-height: 28px; }
+/* A source line sits 8 px under what it describes, whatever that ends with. */
+:where(:is(p, ul, ol, dl):has(+ .source)) { margin-bottom: 0; }
+/* Multi-source provenance disclosure: anchored popover + fixed-width grid label swap so opening
+   or closing never shifts the pill horizontally or vertically under the pointer. */
+.source-list { display: inline-flex; align-items: baseline; }
+.source-disclosure { position: relative; display: inline-block; }
+.source-toggle-row { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; list-style: none; cursor: pointer; }
+.source-toggle-row::-webkit-details-marker { display: none; }
+.source-summary { color: var(--muted); font-weight: 400; }
+.source-toggle { display: inline-grid; grid-template-columns: auto 10px; align-items: center; gap: 6px; padding: 3px 11px; border: 1px solid var(--line); border-radius: 999px; background: var(--raised); color: var(--navy); font-size: var(--text-small); font-weight: 500; line-height: 1.5; white-space: nowrap; transition: border-color 120ms var(--ease), background-color 120ms var(--ease), color 120ms var(--ease); }
+.source-toggle > span { grid-area: 1 / 1; text-align: center; }
+.source-toggle::after { content: ""; grid-area: 1 / 2; width: 10px; height: 10px; background: var(--caret) no-repeat center / 10px 10px; transition: transform 140ms var(--ease); }
+.source-disclosure[open] > .source-toggle-row .source-toggle::after { transform: rotate(180deg); }
+.source-toggle-row:hover .source-toggle { border-color: var(--line-strong); background: var(--surface); color: var(--navy-hover); }
+.source-disclosure > .source-toggle-row .source-toggle-close { visibility: hidden; }
+.source-disclosure[open] > .source-toggle-row .source-toggle-open { visibility: hidden; }
+.source-disclosure[open] > .source-toggle-row .source-toggle-close { visibility: inherit; }
+.source-drawer { list-style: none; margin: 8px 0 0; padding: 10px 14px; max-height: 260px; overflow-y: auto; border: 1px solid var(--line); border-radius: 10px; background: var(--raised); }
+:is(.section-head, .k-head) .source-drawer { position: absolute; right: 0; top: calc(100% + 6px); z-index: 30; margin: 0; min-width: 300px; max-width: min(480px, calc(100vw - 32px)); box-shadow: 0 10px 28px rgba(20, 24, 30, 0.12); }
+/* K-1046: at phone width the drawer hangs from the whole head, not the small toggle, so it starts and
+   ends inside the page frame instead of 21 px past the window's left edge. */
+@media (max-width: 640px) {
+  :is(.section-head, .k-head):has(.source-disclosure) { position: relative; }
+    :is(.section-head, .k-head) .source-disclosure { position: static; }
+    :is(.section-head, .k-head) .source-drawer { left: 0; right: 0; min-width: 0; max-width: none; }
+}
+/* The drawer drops in as a menu does (K-588, decision 0617). It is a native <details>, so it closes
+   at once: no fade on ::details-content (decision 0525). */
+.source-disclosure[open] > .source-drawer { animation: drop 120ms var(--ease); }
+.source-drawer li { padding: 6px 0; font-size: var(--text-small); color: var(--ink-2); border-bottom: 1px solid var(--header-line); }
+.source-drawer li:first-child { padding-top: 0; }
+.source-drawer li:last-child { padding-bottom: 0; border-bottom: 0; }
+.source + .source-list { margin-top: 6px; }
+.error { color: var(--bad); font-size: var(--text-small); }
+.empty { margin: 0; color: var(--muted); }
+/* A box groups content; it is not a card (K-628, decision 0652). Running text, an empty line, a
+   form, a table, and a chart sit on the page or its band, lined up with their heading, so a .box
+   draws no fill, rule, or inset. A white card is only for content that does not sit in the centered
+   column: cards side by side in a row (.rep-card), and the cards of an aside (.aside.cards). */
+.box { min-width: 0; }
+.box.pad, .box .pad, .box.filters { padding: 0; }
+/* Blocks inside a box that each had an inset keep the space between them. */
+.box > .pad:not(:first-child):not(.bill-area *) { margin-top: 16px; }
+pre { max-width: 100%; overflow-x: auto; box-sizing: border-box; }
+details { min-width: 0; max-width: 100%; }
+table.t { width: 100%; border-collapse: collapse; font-size: var(--text-row); }
+.t .when { display: block; color: var(--muted); font-size: var(--text-small); margin-top: 2px; }
+.t th { text-align: left; font-weight: 500; font-size: var(--text-small); color: var(--muted); padding: 8px 12px; }
+/* The header rule and bottom alignment are for column headings; a row heading in the body (/compare,
+   a fiscal total) sits on its row's rule and baseline like the cells beside it (K-321). */
+.t thead th { border-bottom: 1px solid var(--line); vertical-align: bottom; }
+.t tbody th { border-bottom: 1px solid var(--line); vertical-align: baseline; line-height: 1.45; }
+.t tbody tr:last-child th { border-bottom: 0; }
+.t td { padding: 12px; border-bottom: 1px solid var(--line); vertical-align: baseline; line-height: 1.45; }
+/* Cells share the first line's baseline, so a mono bill number, a title, and a button in one row
+   line up (K-55). */
+.t td .btn { vertical-align: baseline; }
+.t tr:last-child td { border-bottom: 0; }
+/* .t th would otherwise outrank .num, leaving number headings left of their right-aligned column. */
+.num, .t th.num, .t td.num { text-align: right; }
+.t .col-bar { width: 180px; }
+
+.bill-no { font-family: var(--mono); font-size: var(--text-small); font-weight: 600; white-space: nowrap; }
+a.bill-no { text-decoration-color: var(--line-strong); }
+a.bill-no:hover { text-decoration-color: currentColor; }
+.dem { color: var(--dem-ink); }
+.rep { color: var(--rep-ink); }
+.ind { color: var(--ind-ink); }
+.warn-text { color: var(--warn); font-weight: 600; }
+
+/* Buttons are pills (decision 0447): the plain one is a ghost with a gray rim that turns navy under the
+   pointer; the primary one is filled navy. */
+.btn {
+  font: 600 var(--text-control)/1.4 var(--sans); padding: 0 18px; border-radius: 999px; cursor: pointer;
+  border: 1px solid var(--line-strong); background: transparent; color: var(--ink);
+  display: inline-block; text-decoration: none; white-space: nowrap;
+  transition: background-color 120ms var(--ease), color 120ms var(--ease), border-color 120ms var(--ease), box-shadow 120ms var(--ease), opacity 160ms var(--ease);
+}
+.btn:hover { border-color: var(--navy); }
+/* Buttons, fields, selects, and segmented controls share one height so a row of them lines up. */
+.btn, .sel > button, input:not([type]), input[type="text"], input[type="email"], input[type="password"], input[type="search"], input[type="url"], input[type="tel"], input[type="number"], input[type="date"], select {
+  box-sizing: border-box; height: var(--control-h); padding-top: 0; padding-bottom: 0; vertical-align: middle;
+}
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 6px; vertical-align: middle; }
+.sel > button { display: inline-flex; align-items: center; vertical-align: middle; }
+/* A segmented control may wrap at phone width, so its segments carry the height, not the frame. */
+.seg { vertical-align: middle; }
+.seg a, .seg button { box-sizing: border-box; display: inline-flex; align-items: center; min-height: calc(var(--control-h) - 6px); padding-top: 0; padding-bottom: 0; }
+@media (max-width: 900px) { .seg a, .seg button { min-height: 44px; } }
+.btn.link { height: auto; display: inline; }
+
+.btn.primary, a.btn.primary { background: var(--navy); border-color: var(--navy); color: var(--raised); }
+.btn.primary:hover { background: var(--navy-hover); border-color: var(--navy-hover); }
+/* Quiet (design spec section 4, "Buttons"): a navy text link, underlined under the pointer. */
+.btn.link { border: 0; background: none; color: var(--navy); padding: 0; font-weight: 500; text-decoration: none; }
+.btn.link:hover { text-decoration: underline; }
+/* Remove and take-away actions (decision 0295) are the plain pill (K-473, decision 0525): the spec's
+   buttons are primary, plain and quiet, and --bad means "failed", not "take away". The confirm step
+   (ConfirmButton) is what guards them. The class stays, so the disabled rule below can name it. */
+/* K-452: one disabled look for every kind: dimmed, the arrow cursor, and no change under the pointer. */
+.btn:is([disabled], [aria-disabled="true"]) { cursor: default; opacity: 0.6; }
+.btn:not(.primary, .danger):is([disabled], [aria-disabled="true"]):hover { border-color: var(--line-strong); }
+.btn.link:is([disabled], [aria-disabled="true"]):hover { text-decoration: none; }
+.btn.primary:is([disabled], [aria-disabled="true"]):hover { background: var(--navy); border-color: var(--navy); }
+.btn.danger:is([disabled], [aria-disabled="true"]):hover { border-color: var(--line-strong); }
+/* A button waiting for its own save dims only once it has waited 150 ms, so a quick one never blinks (K-1228). */
+.btn[aria-busy="true"] { transition-delay: 0s, 0s, 0s, 0s, 150ms; }
+/* Every button keeps the 2 px navy focus outline (decision 0447): a page rule may restyle a button but
+   never drops its outline. Segments draw it inside themselves (outline-offset above). */
+:is(.btn, .seg a, .seg button, .sel > button, .k-btn, .k-ghost, .k-seg button):focus-visible { outline: 2px solid var(--navy); }
+/* Every typed field shares one look (K-198): a search, web address, number, or date field left out
+   of this list drew as the browser's bare default. */
+input:not([type]), input[type="text"], input[type="email"], input[type="password"], input[type="search"], input[type="url"],
+input[type="tel"], input[type="number"], input[type="date"], textarea, select {
+  font: 15px var(--sans); color: var(--ink); background: var(--raised);
+  border: 1px solid var(--line-strong); border-radius: 22px; padding: 7px 16px;
+  box-shadow: inset 0 1px 2px rgb(26 35 50 / 0.04);
+  transition: border-color 120ms var(--ease), box-shadow 120ms var(--ease), background-color 120ms var(--ease);
+}
+textarea { border-radius: 14px; padding: 12px 16px; line-height: 1.5; resize: none; field-sizing: content; min-height: 88px; }
+:is(input:not([type]), input[type="text"], input[type="email"], input[type="password"], input[type="search"], input[type="url"],
+input[type="tel"], input[type="number"], input[type="date"], textarea, select):hover { border-color: var(--muted); }
+/* The focused field: a navy rim with the soft theme ring (matching open selects), keeping a transparent
+   outline so Windows High Contrast Mode still draws a focus ring without doubling the border. */
+:is(input:not([type]), input[type="text"], input[type="email"], input[type="password"], input[type="search"], input[type="url"],
+input[type="tel"], input[type="number"], input[type="date"], textarea, select):focus-visible {
+  border-color: var(--navy); box-shadow: 0 0 0 3px var(--ring); outline-color: transparent;
+}
+/* A native select draws the site's chevron, not the browser's arrow (decision 0447). */
+select:not([multiple], .sel-native) { appearance: none; -webkit-appearance: none; padding-right: 40px; background: var(--raised) var(--caret) no-repeat right 16px center / 12px 12px; }
+input::placeholder, textarea::placeholder { color: var(--muted); opacity: 1; }
+input[type="search"] { appearance: none; }
+/* Check boxes and radio buttons in the site's navy, not the browser's own blue (K-198). */
+input[type="checkbox"], input[type="radio"] { accent-color: var(--navy); width: 16px; height: 16px; }
+input[type="search"]::-webkit-search-decoration { appearance: none; }
+/* The clear button in a search field is the site's own cross, as on the record pickers (K-1031), never
+   the browser's. A field with a Close beside it, or a button of its own, shows none. */
+input[type="search"]:where(:not(.search-field input, .ask-chats-search input))::-webkit-search-cancel-button {
+  appearance: none; width: 16px; height: 16px; margin: 0 0 0 6px; background-color: var(--muted); cursor: pointer;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4 4l8 8M12 4l-8 8' stroke='black' stroke-width='1.6' stroke-linecap='round'/%3E%3C/svg%3E") center / 16px 16px no-repeat;
+}
+input[type="search"]::-webkit-search-cancel-button:hover { background-color: var(--ink); }
+/* A date field's picker follows the root's color-scheme, which the footer switch sets (decision 0394). */
+textarea { width: 100%; max-width: 100%; box-sizing: border-box; }
+label { font-size: var(--text-small); font-weight: 500; color: var(--ink-2); display: block; margin-bottom: 6px; }
+.field { margin-bottom: 16px; }
+.row { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; }
+
+/* Stage bar: 8 pips, filled to the current stage, then the name. */
+.stage { display: inline-flex; align-items: center; gap: 8px; white-space: nowrap; font-size: var(--text-small); }
+.pips { display: inline-flex; gap: 2px; }
+.pip { width: 7px; height: 7px; border: 1px solid var(--navy); }
+.pip.on { background: var(--navy); }
+
+/* Segmented control (decision 0447): a pill track with the selected segment raised on it. Segments grow
+   to fill a row that wraps at phone width (K-321); the focus ring sits inside the segment. */
+.seg { display: inline-grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); max-width: 100%; gap: 2px; padding: 3px; background: var(--track); border: 0; border-radius: 22px; }
+.seg > a, .seg > button { min-width: 0; justify-content: center; text-align: center; white-space: normal; text-wrap: balance; background: transparent; border-radius: 19px; }
+.seg a, .seg button { outline-offset: -2px; }
+.seg a { padding: 4px 14px; font: 500 var(--text-control)/1.2 var(--sans); color: var(--ink-2); text-decoration: none; transition: background-color 120ms var(--ease), color 120ms var(--ease), box-shadow 120ms var(--ease); }
+.seg a[aria-current="page"] { background: var(--raised); color: var(--ink); box-shadow: var(--shadow-raise); }
+/* K-405 (decision 0463): one thumb (SegThumb) slides behind the segments to the chosen one. Until a
+   script places it, and with scripts off, the chosen segment draws its own raised look above; once
+   placed, `data-thumb` on the track hands that look to the thumb. The thumb is out of the grid flow
+   and under the segments' text, so nothing shifts. The ease is a soft iOS-like curve, not a snap. */
+.seg { position: relative; isolation: isolate; }
+.seg > .seg-thumb { position: absolute; top: 0; left: 0; z-index: -1; width: 0; height: 0; border-radius: 19px; background: var(--raised); box-shadow: var(--shadow-raise); pointer-events: none; visibility: hidden; transition: transform 280ms cubic-bezier(0.32, 0.72, 0, 1), width 280ms cubic-bezier(0.32, 0.72, 0, 1), height 280ms cubic-bezier(0.32, 0.72, 0, 1); }
+.seg[data-thumb] > .seg-thumb { visibility: inherit; }
+.seg[data-thumb] > :is(a[aria-current="page"], button[aria-pressed="true"]) { background: transparent; box-shadow: none; }
+@media (prefers-reduced-motion: reduce) { .seg > .seg-thumb { transition: none; } }
+/* At touch widths each segment is 44 px tall (K-377), and so is the whole track, the height of every
+   other control on its line (K-491, decision 0525): the track's 3 px rim moves inside the segments as
+   a clear border, and the thumb draws its raised pill 3 px inside the chosen segment. The toolbars'
+   small switches keep their own size. */
+@media (max-width: 900px) {
+  :is(.seg, .k-seg):not(:is(.md-bar, .gantt-tools) .seg) { padding: 0 2px; gap: 0; }
+  :is(.seg > a, .seg > button, .k-seg button):not(:is(.md-bar, .gantt-tools) button) { box-sizing: border-box; border: solid transparent; border-width: 3px 1px; background-clip: padding-box; }
+  :is(.seg > a[aria-current="page"], .seg > button[aria-pressed="true"], .k-seg button[aria-pressed="true"]):not(:is(.md-bar, .gantt-tools) button) { box-shadow: none; }
+  .seg:not(:is(.md-bar, .gantt-tools) .seg) > .seg-thumb { background: none; box-shadow: none; }
+  .seg:not(:is(.md-bar, .gantt-tools) .seg) > .seg-thumb::before { content: ""; position: absolute; inset: 3px 1px; border-radius: 16px; background: var(--raised); box-shadow: var(--shadow-raise); }
+}
+/* New since you last looked (design spec sections 1 and 7): the only use of yellow, a pale fill with a
+   2 px ring of itself. The text color is fixed to ink, which passes 4.5:1 on --hl in both themes
+   (test/k377-tokens). */
+.hl, .k-new { background: var(--hl); color: var(--ink); box-shadow: 0 0 0 2px var(--hl); border-radius: 2px; }
+a.hl, a.hl:visited { color: var(--ink); }
+/* K-921: the new-activity shade dissolves on the persistent bill-number host, so taking .hl off fades
+   it out instead of snapping it off (the row shade keeps its own K-473 transition). */
+.bill-no { transition: background-color 280ms ease, box-shadow 280ms ease; }
+@media (prefers-reduced-motion: reduce) { .bill-no { transition: none; } }
+/* K-921: an actionable toast keeps its action beside the message; the button is a quiet word. */
+.toast { max-width: min(560px, calc(100vw - 32px)); }
+.toast-action { background: none; border: 0; padding: 0; color: inherit; font: inherit; text-decoration: underline; text-underline-offset: 0.18em; cursor: pointer; }
+.toast-action:disabled { opacity: 0.6; cursor: default; }
+/* The quiet toast action still takes a 44 px touch target at 900 px and below (K-921 review). */
+@media (max-width: 900px) {
+  .toast-action { display: inline-flex; align-items: center; min-height: 44px; }
+}
+/* Enhancement-only controls have no behavior without scripts, so they stay hidden (K-921 review). */
+@media (scripting: none) {
+  .js-only, .hunk-copy, .toast-action, .pdf-guest-toggle, .copy-btn, .ask-about { display: none !important; }
+}
+.hunk-head .hunk-copy { margin-left: 8px; }
+/* K-921: the client-guest report preview says exactly what a guest sees before the PDF is shared. */
+.pdf-guest-preview { margin: 0; padding: 10px 14px; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); font-size: var(--text-row); }
+.pdf-guest-preview p { margin: 0; }
+.pick { position: relative; display: inline-flex; align-items: center; vertical-align: middle; }
+.pick .btn.on { border-color: var(--navy); color: var(--navy); }
+/* Off to on is a fill that drains to an outline, or the reverse: the fill, the rim, and the words move
+   together, slowly enough to be seen, from the frame of the press (K-1228, decision 0996). Each word
+   keeps its own color and only fades: a color crossing the fill's would hide the words halfway. */
+.pick > .btn { transition: background-color 200ms ease-out, border-color 200ms ease-out, box-shadow 120ms var(--ease); }
+.pick .swap > span { color: var(--navy); transition: opacity 160ms ease-out 40ms, translate 220ms var(--ease); }
+.pick .swap > span:first-child { color: var(--raised); }
+.pick.small .swap > span:first-child { color: var(--ink); }
+.pick .swap > [aria-hidden] { translate: 0 4px; transition: opacity 100ms ease-out, translate 0ms 100ms; }
+.btn.small, .pick.small .btn { height: var(--control-h-sm); padding: 0 14px; font-size: var(--text-small); }
+/* Open menus (decision 0447): a rounded raised card with a soft shadow; items are rounded rows. */
+.pick-menu { position: absolute; z-index: 20; isolation: isolate; left: 0; top: 100%; margin-top: 8px; padding: 6px; min-width: min(256px, calc(100vw - 32px)); max-width: min(320px, calc(100vw - 32px)); background: var(--raised); border: 1px solid var(--line); border-radius: 14px; box-shadow: var(--shadow-menu); animation: drop 120ms var(--ease); text-align: left; white-space: normal; }
+.pick > .btn[aria-busy="true"] { cursor: progress; }
+.pick-menu .pick-head { padding: 6px 10px 4px; font-size: var(--text-small); color: var(--muted); }
+/* Rows are choices, and the pages and the way out that go with them. Headings and rows start on one
+   edge, and the check stands at the right, in line with the switch (decision 0993). */
+.pick-menu :is(button, a) { display: block; box-sizing: border-box; width: 100%; text-align: left; text-decoration: none; overflow-wrap: anywhere; font: var(--text-row) var(--sans); color: var(--ink); background: none; border: 0; border-radius: 9px; padding: 8px 32px 8px 10px; cursor: pointer; position: relative; transition: background-color 120ms var(--ease), color 160ms ease-out; }
+/* The check is always there and fades in and out; the row's own state says it to a screen reader. */
+.pick-menu button[aria-checked]:not(.pick-switch)::before { content: "✓"; content: "✓" / ""; position: absolute; right: 10px; opacity: 0; transition: opacity 160ms ease-out; }
+.pick-menu button[aria-checked="true"]:not(.pick-switch)::before { opacity: 1; }
+.pick-menu :is(button, a):hover, .pick-menu :is(button, a):focus-visible { background: var(--sunk); }
+/* The keyboard's place in the menu is the navy ring, drawn inside the item (K-321). */
+.pick-menu :is(button, a):focus-visible { outline: 2px solid var(--navy); outline-offset: -2px; }
+/* A choice the reader cannot change now; its place and size stay. */
+.pick-menu button[aria-disabled="true"] { color: var(--muted); cursor: default; }
+.pick-menu .pick-more { margin-top: 6px; padding-top: 6px; border-top: 1px solid var(--line); }
+.pick-menu > .pick-more:first-child { margin-top: 0; padding-top: 0; border-top: 0; }
+/* The alert's own switch, over the choices it turns on; its state is on the right, not a check. */
+.pick-menu .pick-switch { padding-right: 56px; font-weight: 500; }
+.pick-menu .pick-switch::after { content: ""; position: absolute; right: 10px; top: 50%; box-sizing: border-box; width: 34px; height: 20px; margin-top: -10px; border: 1px solid var(--line-strong); border-radius: 999px; background: var(--sunk); transition: background-color 120ms var(--ease), border-color 120ms var(--ease); }
+.pick-menu .pick-switch::before, .pick-menu .pick-switch[aria-checked="true"]::before { content: ""; position: absolute; right: 27px; top: 50%; z-index: 1; width: 14px; height: 14px; margin-top: -7px; border-radius: 50%; background: var(--muted); transition: transform 160ms var(--ease), background-color 120ms var(--ease); }
+.pick-menu .pick-switch[aria-checked="true"]::after { background: var(--navy); border-color: var(--navy); }
+.pick-menu .pick-switch[aria-checked="true"]::before { transform: translateX(14px); background: var(--raised); }
+.pick-menu .pick-tag { float: right; margin: 0 -22px 0 12px; color: var(--muted); font-size: var(--text-small); line-height: inherit; }
+/* Under a workspace: its alert, on one short line until it is opened, then its choices one step in. */
+.pick-menu .pick-fold { padding-top: 4px; padding-bottom: 8px; font-size: var(--text-small); color: var(--muted); }
+.pick-menu .pick-alert-in { margin-left: 10px; padding-left: 6px; border-left: 1px solid var(--line); }
+.pick-menu .pick-fold::after { content: ""; position: absolute; right: 10px; top: 50%; width: 12px; height: 12px; margin-top: -6px; background: var(--caret) no-repeat center / 12px 12px; transition: transform 200ms var(--ease); }
+.pick-menu .pick-fold[aria-expanded="true"]::after { transform: rotate(180deg); }
+.pick-menu .pick-note { padding: 4px 10px 6px; margin: 0; font-size: var(--text-small); color: var(--muted); }
+/* Inside a scrolling box the menu floats over it (placeMenu), so no row grows; the popover defaults
+   set their own text color. */
+.pick-menu[popover] { color: var(--ink); }
+/* A finger's row (design spec section 10). */
+@media (forced-colors: active) { .pick-menu .pick-switch::before { background: ButtonText; } .pick-menu .pick-switch[aria-checked="true"]::before { background: Highlight; } }
+@media (max-width: 767px), (pointer: coarse) { .pick-menu :is(button, a) { min-height: 44px; padding-top: 11px; padding-bottom: 11px; } }
+/* A menu opens from its button's left edge; placeMenu() sets data-end when that would run off the
+   right edge, and the menu lines up with the button's right edge instead (K-414). */
+.pick-menu[data-end] { left: auto; right: 0; }
+/* Unified Share popover (K-1238, decision 1005): extends .pick-menu with a share-text preview and
+   monochrome icon rows that share the sliding highlight and drop/drop-out motion. */
+.share-menu { min-width: min(272px, calc(100vw - 32px)); max-width: min(336px, calc(100vw - 32px)); }
+.share-preview { padding: 6px 10px 8px; margin-bottom: 4px; border-bottom: 1px solid var(--line); }
+.share-preview-label { margin: 0 0 2px; font-size: var(--text-small); color: var(--muted); }
+.share-preview-text { margin: 0; font-size: var(--text-small); color: var(--ink-2); line-height: 1.4; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; overflow-wrap: anywhere; }
+.pick-menu .share-row { display: flex; align-items: center; gap: 10px; padding-right: 12px; }
+.share-icon { flex: 0 0 auto; width: 15px; height: 15px; color: var(--ink-2); }
+.share-fallback { margin: 4px 10px 6px; padding: 6px 8px; border-radius: 8px; background: var(--sunk); font: var(--text-small)/1.4 var(--mono); color: var(--ink); word-break: break-all; user-select: all; }
+.col-track { width: 1%; white-space: nowrap; text-align: right; }
+
+/* Custom select for positions. */
+.sel { position: relative; display: inline-flex; align-items: center; vertical-align: middle; max-width: 100%; }
+.sel > button { font: 15px var(--sans); background: var(--raised); border: 1px solid var(--line-strong); border-radius: 22px; padding: 4px 40px 4px 16px; color: var(--ink); cursor: pointer; position: relative; max-width: 100%; text-align: left; transition: border-color 120ms var(--ease), box-shadow 120ms var(--ease); }
+.sel > button:hover { border-color: var(--muted); }
+.sel > button[aria-expanded="true"] { border-color: var(--navy); box-shadow: 0 0 0 3px var(--ring); }
+/* Every option sits in one grid cell, hidden but for the chosen one, so the button is always as
+   wide as its longest option and a choice never moves the controls beside it (design spec 10). */
+.sel-sizer { display: inline-grid; grid-template-columns: minmax(0, max-content); max-width: 100%; vertical-align: top; }
+.sel-sizer > span { grid-area: 1 / 1; visibility: hidden; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.sel-sizer > .sel-current { visibility: inherit; }
+/* Two labels in one cell: the control is as wide as the longer one, whichever shows (decision 0081). */
+.label-swap { display: inline-grid; }
+.label-swap > span { grid-area: 1 / 1; }
+.label-swap > span[aria-hidden="true"] { visibility: hidden; }
+.sel > button::after { content: ""; position: absolute; right: 16px; top: 50%; width: 12px; height: 12px; margin-top: -6px; background: var(--caret) no-repeat center / 12px 12px; }
+/* A menu sits inside panels whose own list rules (.aside ul { padding: 0 }, .aside li { padding: 4px 0 })
+   come later and would strip its padding. :not(#_) gives the menu's box rules an id's weight, so no
+   container's list rule can reach into a menu, wherever it is placed. */
+.sel ul:not(#_) { position: absolute; z-index: 20; left: 0; top: 100%; margin: 8px 0 0; padding: 6px; list-style: none; min-width: 220px; width: max-content; max-width: min(360px, calc(100vw - 16px)); font-size: var(--text-row); background: var(--raised); border: 1px solid var(--line); border-radius: 14px; box-shadow: var(--shadow-menu); animation: drop 120ms var(--ease); }
+/* A floated menu in the top layer (K-754): the popover defaults set its own text color. */
+[role="listbox"][popover]:not(#_) { color: var(--ink); }
+.sel li:not(#_) { padding: 8px 28px 8px 10px; margin: 0; white-space: normal; overflow-wrap: anywhere; line-height: 1.35; border-radius: 9px; cursor: pointer; position: relative; transition: background-color 120ms var(--ease); }
+.sel li[aria-selected="true"]::before { content: "✓"; position: absolute; right: 10px; }
+.sel li.active { background: var(--sunk); }
+.sel li:not(#_) small { display: block; margin-top: 2px; color: var(--muted); font-size: var(--text-small); }
+.sel li[aria-disabled="true"] { color: var(--muted); cursor: default; }
+.sel li[role="presentation"] { cursor: default; font-size: var(--text-small); }
+/* One highlight slides from option to option and resizes to each (K-463, decision 0516), as the
+   segmented control's thumb does: the menu's ::before, placed by lib/glide.ts. It sits under the
+   rows (the open menu is its own stacking context) and scrolls with them. Until it is placed the
+   active row keeps its own shade; once it is, `data-glide` hands the shade to it. */
+.sel ul:not(#_)::before, .pick-menu::before, .pub-menu-panel ul::before { content: ""; position: absolute; top: 0; left: 0; z-index: -1; width: var(--glide-w, 0); height: var(--glide-h, 0); transform: translate(var(--glide-x, 0), var(--glide-y, 0)); border-radius: 9px; background: var(--sunk); pointer-events: none; opacity: 0; transition: transform 200ms var(--ease), width 200ms var(--ease), height 200ms var(--ease), opacity 120ms var(--ease); }
+.sel ul[data-glide="on"]:not(#_)::before, .pick-menu[data-glide="on"]::before, .pub-menu-panel ul[data-glide="on"]::before { opacity: 1; }
+.sel ul[data-glide-still]:not(#_)::before, .pick-menu[data-glide-still]::before, .pub-menu-panel ul[data-glide-still]::before { transition: opacity 120ms var(--ease); }
+.sel ul[data-glide] li.active { background: transparent; }
+.pick-menu[data-glide] button:hover, .pick-menu[data-glide] a:hover, .pick-menu[data-glide] button:focus-visible, .pick-menu[data-glide] a:focus-visible { background: transparent; }
+@media (prefers-reduced-motion: reduce) { .sel ul:not(#_)::before, .pick-menu::before, .pub-menu-panel ul::before { transition: none; } .pick-menu .pick-fold::after, .pick-menu .pick-switch::before, .pick-menu .pick-switch::after { transition: none; } }
+/* A closing menu fades out as it faded in (K-473, decision 0525): lib/menuExit.ts leaves an inert copy
+   in its place for the length of the fade. The menu rules above carry an id's weight, so this does. */
+.sel ul[data-closing]:not(#_), .pick-menu[data-closing] { animation: drop-out 120ms var(--ease) forwards; pointer-events: none; }
+/* Before scripts run (or with them off), a native select fills the closed button exactly and
+   draws only its text; the button under it keeps the width, border, and arrow (decision 0067). */
+.sel-static .sel-current { visibility: hidden; }
+.sel-native { position: absolute; inset: 0; width: 100%; height: 100%; box-sizing: border-box; margin: 0; appearance: none; -webkit-appearance: none; font: 15px var(--sans); color: var(--ink); background: transparent; border: 1px solid transparent; border-radius: 22px; padding: 0 40px 0 16px; cursor: pointer; text-overflow: ellipsis; }
+.sel-native option { background: var(--raised); color: var(--ink); }
+
+.aside-layout { display: grid; grid-template-columns: 1fr 320px; gap: 48px; align-items: start; }
+/* A grid column may shrink below its widest table, so the table's .scroll-x wrapper scrolls. */
+.aside-layout > *, .aside > *, .draft-cols > *, .ws > * { min-width: 0; }
+.aside h3 { border-bottom: 2px solid var(--ink); padding-bottom: 6px; margin-bottom: 12px; }
+.aside h3:not(:first-child) { margin-top: 24px; }
+.aside-layout.tight { gap: 24px; }
+.aside ul { list-style: none; padding: 0; margin: 0; font-size: var(--text-row); }
+.aside li { padding: 4px 0; }
+@media (max-width: 900px) {
+  .aside-layout { grid-template-columns: 1fr; }
+}
+
+/* Public site header (design spec section 9; decision 0447): sticky, 56 px, translucent over a blur of
+   the page, with a hairline rule. The serif brand, the section links at 14 px (the current one navy at
+   600, its bold width held by an invisible copy so no link moves), the Search pill with its / hint, and
+   Sign in as a quiet navy link. Below 1240 px the links move behind the Menu. */
+/* --sticky-top (K-408, decision 0466) is the height of the bar stuck at the top of the window: the
+   public header's 56 px and its 1 px rule, or inside a workspace its bar, which sticks only above
+   640 px. Every sticky block under the bar (the compare bar, the versions rail, board column heads,
+   the loading skeleton) sits at this offset, and in-page jumps clear it. */
+:root { --sticky-top: 0px; }
+html:has(.pub-nav) { --sticky-top: 57px; }
+@media (max-width: 900px) { html:has(.pub-nav) { --sticky-top: 61px; } }
+@media (min-width: 641px) { html:has(.ws-bar) { --sticky-top: 56px; } }
+.pub-nav { position: sticky; top: 0; z-index: 30; border-bottom: 1px solid var(--header-line); }
+/* The translucent fill and the blur sit on a layer behind the header's contents, not on the header
+   itself (K-433, decision 0491): a backdrop-filter on the header made Safari draw the open Menu card
+   as see-through, and made the header the box a fixed scrim is sized to. */
+.pub-nav::before {
+  content: ""; position: absolute; inset: 0; z-index: -1; background: var(--header-bg);
+  -webkit-backdrop-filter: saturate(1.4) blur(14px); backdrop-filter: saturate(1.4) blur(14px);
+}
+/* Over a page with the compare bar, the header is solid (K-623, decision 0648): the bar sticks flush
+   under it, and redline text seen through a translucent header read as a gap between the two bars. */
+html:has(.diff-bar) .pub-nav::before { background: var(--bg); -webkit-backdrop-filter: none; backdrop-filter: none; }
+/* Its hairline is translucent and lies outside that layer, so the fill goes under the border too
+   (K-1180): bill text showed through the 1 px line, as a torn strip between the two bars. */
+html:has(.diff-bar) .pub-nav { background: var(--bg); }
+.pub-nav nav { max-width: 1240px; margin: 0 auto; padding: 0 var(--gutter); min-height: 56px; display: flex; align-items: center; gap: 28px; }
+@media (max-width: 900px) { .pub-nav nav { min-height: 60px; } }
+/* The mark alone is the brand in every header (K-1171, decision 0957), in a 44 px target. The word
+   "Kestrel" stays in the link, drawn at no size, as its accessible name. --brand-step is where the
+   first link after the brand starts: the mark and the bar's 28 px gap. */
+.pub-nav .brand, .ws-bar > .ws-bar-brand { display: inline-flex; align-items: center; min-height: 44px; font-size: 0; text-decoration: none; }
+:root { --brand-step: 60px; }
+.brand-mark { flex: none; width: 32px; height: 27px; color: var(--navy); }
+.pub-links { display: flex; align-items: center; gap: 22px; list-style: none; margin: 0; padding: 0; flex: 1; font-size: var(--text-control); }
+.pub-nav ul a { color: var(--ink); text-decoration: none; transition: color 120ms var(--ease), background-color 120ms var(--ease); }
+/* Only the nav row's own links stay on one line. `.pub-nav ul a` also reaches every list the header
+   holds (the alert bell, the Law menu, the account menu), where a long line must wrap (K-639). */
+.pub-links > li > a, .pub-links .law-nav-trigger { white-space: nowrap; }
+.pub-nav ul a:hover { color: var(--navy); }
+.pub-links a { display: inline-flex; flex-direction: column; }
+.pub-links a::after { content: attr(data-label); height: 0; overflow: hidden; visibility: hidden; font-weight: 600; pointer-events: none; user-select: none; }
+.pub-links a[aria-current="page"] { color: var(--navy); font-weight: 600; }
+/* A group without an overview page uses a <details>/<summary> disclosure styled as its link peers,
+   so it opens with scripts off (K-888). The global `details > summary` rule makes it 600; the row
+   keeps the links' weight, so the summary resets it. */
+.pub-links .law-nav { display: block; }
+.pub-links summary.law-nav-trigger {
+  display: inline-flex; flex-direction: row; align-items: center; gap: 5px; margin: 0; padding: 0;
+  border: 0; background: none; color: var(--ink); font: inherit; line-height: inherit; font-weight: 400;
+  cursor: pointer; list-style: none;
+  transition: color 120ms var(--ease);
+}
+.pub-links summary.law-nav-trigger::-webkit-details-marker { display: none; }
+.pub-links summary.law-nav-trigger:hover, .pub-links .law-nav-trigger[aria-current="page"] { color: var(--navy); }
+.pub-nav .search-btn, .pub-menu-btn {
+  height: var(--control-h-sm); padding: 0 14px; border: 1px solid var(--line); border-radius: 999px; background: var(--raised);
+  color: var(--ink-2); font: 400 var(--text-control) var(--sans);
+  transition: border-color 120ms var(--ease), color 120ms var(--ease), background-color 120ms var(--ease);
+}
+.pub-nav .search-btn { margin-left: auto; }
+.pub-nav .btn.link[href="/w"] { margin-left: auto; }
+.pub-nav .btn.link[href="/w"] + .search-btn { margin-left: 0; }
+.pub-nav .search-btn:hover, .pub-menu-btn:hover { border-color: var(--line-strong); color: var(--ink); }
+.pub-nav .search-btn kbd { margin-left: 4px; padding: 0 6px; border-width: 1px; border-color: var(--line); border-radius: 5px; font: 500 11.5px/18px var(--mono); }
+/* Sign in and Workspace are the quiet button (design spec section 4, "Header"), at the links' weight. */
+.pub-nav .btn.link { font: 600 var(--text-control) var(--sans); }
+.pub-nav .btn.link:hover { color: var(--navy-hover); }
+/* The Menu (SiteMenu, decision 0120): a <details> disclosure, so it opens without scripts. Its panel is
+   a rounded card under the header and pushes nothing down; the Close button needs scripts, so without
+   them the Menu button closes it. */
+.pub-menu { display: none; }
+.pub-menu > summary { list-style: none; }
+.pub-menu > summary::-webkit-details-marker { display: none; }
+.pub-menu[open] > summary { background: var(--sunk); }
+.pub-menu-panel {
+  position: absolute; top: calc(100% + 6px); left: var(--gutter); right: var(--gutter); z-index: 31;
+  background: var(--raised); border: 1px solid var(--line); border-radius: 14px; box-shadow: var(--shadow-menu);
+  padding: 8px; animation: drop 120ms var(--ease);
+  /* A short landscape screen still reaches the last link and Close: the panel scrolls itself. */
+  max-height: calc(100dvh - 4rem); overflow-y: auto; overscroll-behavior: contain;
+}
+.pub-menu-panel ul { position: relative; list-style: none; margin: 0 0 8px; padding: 0; font-size: var(--text-body); }
+.pub-menu-panel li a { display: flex; align-items: center; box-sizing: border-box; min-height: 44px; padding: 10px 12px; border-radius: 9px; color: var(--ink); text-decoration: none; transition: background-color 120ms var(--ease), color 120ms var(--ease); }
+.pub-menu-panel li a:hover { background: var(--sunk); }
+/* The same sliding highlight as the dropdown menus (lib/glide.ts, decision 0516): while it shows, a
+   link's own hover shade steps aside. The current page keeps its shade. */
+.pub-menu-panel ul[data-glide] li a:not([aria-current="page"]):hover { background: transparent; }
+/* The current page is a tint of the track, as the open folder in the workspace tree, and two links keep
+   a 4 px gap, so the current link's shade and a hovered link's never touch (K-473). */
+.pub-menu-panel li a[aria-current="page"] { color: var(--navy); background: var(--track); }
+.pub-menu-panel li + li { margin-top: 4px; }
+/* Group headings in the Menu (K-888, decision 0789): small muted labels over the same pages as the row. */
+.pub-menu-panel li.pub-menu-head { margin: 12px 0 0; padding: 0 12px 2px; font-size: var(--text-small); font-weight: 600; line-height: 1.3; color: var(--muted); }
+/* The Close button shows only with scripts (K-433, decision 0491); without them the Menu button closes the panel. */
+.pub-menu-close { display: none; margin: 0 4px 4px; }
+@media (scripting: enabled) {
+  .pub-menu-close { display: inline-flex; }
+}
+/* Open, the menu dims the page below the header and the page stops scrolling (K-433). The page keeps
+   its width: the scrollbar's space is always reserved (html's scrollbar-gutter). */
+.pub-menu-scrim { position: fixed; inset: var(--sticky-top) 0 0; z-index: 29; background: rgb(18 21 26 / 0.4); animation: fade 120ms var(--ease); }
+@media (min-width: 640px) { .pub-menu-panel { left: auto; width: 280px; } }
+/* Below 1240 px the full row would run off the screen, so the links move behind the Menu: the brand,
+   then Search, Sign in, and Menu on one line. At 1240 px the grouped row fits on one line (K-888). */
+@media (max-width: 1239px) {
+  .pub-nav nav { gap: 12px; }
+  .pub-nav .brand { flex: 1; }
+  .pub-links { display: none; }
+  .pub-menu { display: block; }
+  html:has(.pub-menu[open]) { overflow: hidden; }
+}
+@media (max-width: 1023px) { .pub-nav .search-btn kbd { display: none; } }
+@media (max-width: 900px) {
+  .pub-nav .btn.link { display: inline-flex; align-items: center; min-height: 44px; }
+}
+@media (max-width: 640px) {
+  .pub-nav .search-btn { justify-content: center; box-sizing: border-box; width: 44px; height: 44px; padding: 0; }
+  .pub-nav .search-btn span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  /* One row on a phone (K-768): the controls keep their widths, never squeezed under one another,
+     and 8 px gaps leave room for the brand, Search, Menu, the capsule and the avatar. */
+  .pub-nav nav { gap: 8px; }
+  .pub-nav nav > :is(.search-btn, .pub-menu, .ask-capsule, .avatar-menu, .btn.link) { flex: none; }
+}
+/* A 320 px phone: Search and Menu take 40 px each, Menu as a three-line icon (its word stays its
+   accessible name), and 6 px gaps (K-768). */
+@media (max-width: 340px) { .pub-nav nav { gap: 4px; } }
+@media (min-width: 341px) and (max-width: 360px) { .pub-nav nav { gap: 6px; } }
+@media (max-width: 360px) {
+  .pub-nav .search-btn { justify-content: center; width: 40px; padding: 0; }
+  .pub-menu-btn { display: inline-flex; align-items: center; justify-content: center; gap: 0; width: 40px; padding: 0; font-size: 0; }
+  .pub-menu-btn::before {
+    content: ""; width: 18px; height: 18px; background: currentColor;
+    -webkit-mask: var(--icon-menu) center / contain no-repeat; mask: var(--icon-menu) center / contain no-repeat;
+  }
+}
+:root {
+  --icon-menu: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round'%3E%3Cpath d='M4 7h16M4 12h16M4 17h16'/%3E%3C/svg%3E");
+}
+
+/* Public dashboards (K-11, spec section 7). Bars use the navy scale; red and blue mean party only. */
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+.link-list { list-style: none; padding: 0; margin: 0; display: grid; gap: 6px; }
+
+/* K-28 sweep */
+details > summary { cursor: pointer; font-weight: 600; }
+.my-1 { margin-top: 4px; margin-bottom: 4px; }
+.m-0 { margin: 0; }
+.block { display: block; }
+.w-full { width: 100%; }
+.pad-x { padding: 0 12px; }
+.grid-1 { display: grid; gap: 4px; }
+.grid-2 { display: grid; gap: 8px; }
+.row.top { align-items: flex-start; }
+.row.end { justify-content: flex-end; }
+
+.clamp-3 { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+
+/* Frame (K-30): skip link, color scheme switch, workspace account bar. */
+.skip { position: absolute; left: 8px; top: -48px; z-index: 60; background: var(--ink); color: var(--bg); padding: 8px 12px; border-radius: 4px; }
+.skip:focus { top: 8px; }
+/* The site footer (decision 0205, reviewed in K-890/decision 0791): link columns, then the data
+   statement, the owner line, the "Open bills in" switch, and the color scheme switch. Four columns
+   on desktop; at 640 px and below each column is a <details> accordion in one ruled stack. */
+/* A quiet band (decision 0447): a hairline, the surface color, small muted text. */
+.site-foot { margin-top: auto; border-top: 1px solid var(--line); background: var(--surface); }
+.site-foot-in { padding-top: 36px; padding-bottom: calc(44px + var(--pager-hold, 0px)); }
+.foot-cols { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px; }
+.foot-group-head { list-style: none; display: flex; align-items: center; justify-content: space-between; gap: 8px; cursor: default; pointer-events: none; }
+.foot-group-head::-webkit-details-marker { display: none; }
+.foot-group-head::marker { content: ""; }
+.foot-chevron { display: none; flex: none; color: var(--muted); transition: transform 160ms var(--ease); }
+.foot-cols h2 { font: 600 var(--text-small)/1.4 var(--sans); color: var(--muted); margin: 0 0 8px; }
+.foot-cols ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.foot-cols a { font-size: var(--text-small); color: var(--ink-2); text-decoration: none; transition: color 120ms var(--ease); }
+.foot-cols a:hover { color: var(--navy); text-decoration: underline; }
+.foot-row { display: flex; flex-wrap: wrap; gap: 12px 24px; align-items: center; justify-content: space-between; border-top: 1px solid var(--line); padding-top: 16px; margin-top: 24px; }
+.foot-text { display: grid; gap: 4px; max-width: 820px; }
+.foot-text .source { margin: 0; }
+@media (max-width: 640px) {
+  .foot-cols { grid-template-columns: minmax(0, 1fr); gap: 0; }
+  .foot-group { border-bottom: 1px solid var(--line); }
+  .foot-group:first-child { border-top: 1px solid var(--line); }
+  .foot-group-head { pointer-events: auto; cursor: pointer; min-height: 44px; padding: 10px 0; box-sizing: border-box; }
+  .foot-cols h2 { margin: 0; color: var(--ink); font-weight: 500; }
+  .foot-chevron { display: block; }
+  .foot-group[open] .foot-chevron { transform: rotate(180deg); }
+  .foot-group[data-closing] .foot-chevron { transform: none; }
+  .foot-cols ul { padding: 0 0 14px; gap: 10px; }
+  .foot-row { border-top: 0; margin-top: 20px; padding-top: 0; }
+}
+@media (prefers-reduced-motion: reduce) { .foot-chevron { transition: none; } }
+.seg button { font: 500 var(--text-control)/1.2 var(--sans); padding: 4px 14px; color: var(--ink-2); background: transparent; border: 0; border-radius: 19px; cursor: pointer; transition: background-color 120ms var(--ease), color 120ms var(--ease), box-shadow 120ms var(--ease); }
+.seg button[aria-pressed="true"] { background: var(--raised); color: var(--ink); box-shadow: var(--shadow-raise); }
+.foot-prefs { display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; }
+.menu-form { display: inline-flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+.label-inline { display: inline-flex; align-items: center; margin: 0; font-size: var(--text-small); font-weight: 600; line-height: 1.2; }
+
+/* Bill list filters and rows (K-31). The filter tool is a box; the list panel dims while the
+   next list loads; at 640 px and below each bill is a stacked row, not a sideways scroll. */
+.sel ul { max-height: 320px; overflow-y: auto; }
+/* A menu with no room below opens upward (lib/menuPlacement.ts). */
+.sel ul[data-up]:not(#_), .pick-menu[data-up] { top: auto; bottom: 100%; margin: 0 0 4px; }
+/* A menu that would run off the right edge lines up with its button's right edge instead. */
+.sel ul[data-end]:not(#_) { left: auto; right: 0; }
+.pick-menu { overflow-y: auto; }
+.filters { padding: 20px; }
+.filters .label { display: block; margin: 0 0 4px; }
+.filters .row > .label { margin: 0; }
+.search-btn { display: inline-flex; align-items: center; gap: 8px; color: var(--ink-2); font-weight: 500; }
+.search-btn:hover { color: var(--ink); }
+/* A row's shade (K-473, decision 0525): the hovered row of a list that opens in the side panel, and the
+   row J and K moved to. It is the redesign's highlight, as in the menus and the folder tree: --sunk with
+   8 px corners. It covers the whole row, from edge to edge and rule to rule (K-1067, decision 0931),
+   and it fades in and out. A row's cells cannot round a shared box, so each cell paints its part of the
+   shade as background images under its contents: the middle as one band, the first and last cells their
+   rounded ends. --row-shade is a registered color, so it fades. */
+@property --row-shade { syntax: "<color>"; inherits: true; initial-value: transparent; }
+.t tbody tr { --row-shade: transparent; transition: --row-shade 120ms var(--ease); }
+tr[data-panel-row]:hover, .t tbody tr:has(a:focus-visible) { --row-shade: var(--sunk); }
+.t tbody :is(td, th) {
+  background-image: linear-gradient(var(--row-shade), var(--row-shade));
+  background-position: 0 0;
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+}
+.t tbody :is(td, th):first-child {
+  background-image: radial-gradient(circle at 100% 100%, var(--row-shade) 7.5px, transparent 8px), radial-gradient(circle at 100% 0, var(--row-shade) 7.5px, transparent 8px), linear-gradient(var(--row-shade), var(--row-shade)), linear-gradient(var(--row-shade), var(--row-shade));
+  background-position: 0 0, 0 100%, 0 8px, 8px 0;
+  background-size: 8px 8px, 8px 8px, 8px calc(100% - 16px), calc(100% - 8px) 100%;
+}
+.t tbody :is(td, th):last-child {
+  background-image: radial-gradient(circle at 0 100%, var(--row-shade) 7.5px, transparent 8px), radial-gradient(circle at 0 0, var(--row-shade) 7.5px, transparent 8px), linear-gradient(var(--row-shade), var(--row-shade)), linear-gradient(var(--row-shade), var(--row-shade));
+  background-position: 100% 0, 100% 100%, 100% 8px, 0 0;
+  background-size: 8px 8px, 8px 8px, 8px calc(100% - 16px), calc(100% - 8px) 100%;
+}
+.t tbody :is(td, th):only-child {
+  background-image: radial-gradient(circle at 100% 100%, var(--row-shade) 7.5px, transparent 8px), radial-gradient(circle at 100% 0, var(--row-shade) 7.5px, transparent 8px), radial-gradient(circle at 0 100%, var(--row-shade) 7.5px, transparent 8px), radial-gradient(circle at 0 0, var(--row-shade) 7.5px, transparent 8px), linear-gradient(var(--row-shade), var(--row-shade)), linear-gradient(var(--row-shade), var(--row-shade));
+  background-position: 0 0, 0 100%, 100% 0, 100% 100%, 0 8px, 8px 0;
+  background-size: 8px 8px, 8px 8px, 8px 8px, 8px 8px, 100% calc(100% - 16px), calc(100% - 16px) 100%;
+}
+
+/* Tabs with counts (K-35, design spec section 4): a row of tabs over a 1 px rule; the selected tab
+   is ink with a 2 px ink rule that sits on the 1 px one. */
+.tablist { display: flex; gap: 16px; border-bottom: 1px solid var(--line-strong); margin-bottom: 24px; overflow-x: auto; scrollbar-width: none; }
+.tablist::-webkit-scrollbar { display: none; }
+.tablist [role="tab"] { padding: 8px 4px; margin-bottom: -1px; border-bottom: 2px solid transparent; color: var(--muted); font-size: var(--text-row); font-weight: 500; text-decoration: none; white-space: nowrap; transition: color 120ms var(--ease), border-color 120ms var(--ease); }
+.tablist [role="tab"]:hover { color: var(--navy); }
+.tablist [role="tab"][aria-selected="true"] { color: var(--ink); border-bottom-color: var(--ink); }
+.tablist { position: relative; isolation: isolate; }
+.tablist::before { content: ""; position: absolute; top: 0; left: 0; z-index: -1; box-sizing: border-box; width: var(--glide-w, 0); height: var(--glide-h, 0); transform: translate(var(--glide-x, 0), var(--glide-y, 0)); border-bottom: 2px solid var(--line-strong); pointer-events: none; opacity: 0; transition: transform 200ms var(--ease), width 200ms var(--ease), opacity 120ms var(--ease); }
+.tablist[data-glide="on"]::before { opacity: 1; }
+.tablist[data-glide-still]::before { transition: opacity 120ms var(--ease); }
+.tablist .count { color: var(--muted); font-weight: 400; font-variant-numeric: tabular-nums; }
+.tablist [role="tab"]:focus-visible { outline-offset: -2px; }
+.tabpanel:focus-visible { outline-offset: 4px; }
+
+/* Legislator directory and voting record (decision 0039). */
+.filters { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; margin-bottom: 16px; }
+/* At 640 px and below a .stack table drops its header and each row becomes a block: the first
+   cell is the row's title, and each other cell shows its column name from data-label. */
+@media (max-width: 640px) {
+  :is(.section-head, .k-head) > :is(.source, .k-src) { flex-basis: 100%; margin-left: 0; }
+  table.t.stack { display: flow-root; width: 100%; }
+  .t.stack tbody, .t.stack tr { display: block; width: 100%; }
+  .t.stack thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+  /* A stacked row lines up with the page's gutter; inside a box it keeps the box's inset (K-433). */
+  .t.stack tr { padding: 12px 0; border-bottom: 1px solid var(--line); }
+  .box .t.stack tr { padding: 12px 0; }
+  .t.stack tr:last-child { border-bottom: 0; }
+  /* A stacked row is one block, so it takes the shade itself, rounded, and its cells paint none. */
+  .t.stack tbody tr { background-color: var(--row-shade); border-radius: 8px; }
+  .t.stack tbody :is(td, th) { background-image: none; }
+  .t.stack td { display: block; width: auto; min-width: 0; padding: 4px 0; border: 0; white-space: normal; }
+  /* The label and the value are two columns (K-321): the cell lays out as a one-row table, the label
+     its first cell, at least 112 px and as wide as its words on one line ("Party majority" no longer
+     wraps), and everything else in the cell one anonymous second cell, so a value made of a link and
+     text stays one value. */
+  .t.stack td[data-label]:not([data-label=""]) { display: table; width: 100%; }
+  .t.stack td[data-label]:not([data-label=""])::before {
+    content: attr(data-label); display: table-cell; width: 112px; padding-right: 8px; white-space: nowrap;
+    font-size: var(--text-small); font-weight: 600; color: var(--muted);
+  }
+  .t.stack td.num { text-align: left; }
+}
+.t .col-initials { width: 44px; }
+@media (max-width: 640px) {
+  .head { gap: 12px; }
+  /* A .log table (history and other dated lists) drops its header; each row becomes a short line
+     of small cells (date, place, bill) over its main cell, which takes the full width. Its
+     elements carry explicit table roles, so screen readers keep row and column navigation
+     when this layout replaces the table's. */
+  .t.log thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+  table.t.log, .t.log tbody { display: block; width: 100%; }
+  .t.log tr { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; padding: 12px 16px; border-bottom: 1px solid var(--line); }
+  .t.log tr:last-child { border-bottom: 0; }
+  .t.log tbody tr { background-color: var(--row-shade); border-radius: 8px; }
+  .t.log tbody :is(td, th) { background-image: none; }
+  .t.log td { display: block; padding: 0; border: 0; width: auto; min-width: 0; }
+  .t.log td:not(.log-main):not(.log-end) { font-size: var(--text-small); color: var(--muted); }
+  .t.log td.log-main { flex: 1 0 100%; order: 1; }
+  .t.log td.log-end { order: 2; flex: 1 0 100%; }
+  .t.log td:empty { display: none; }
+}
+
+/* Unified expandable/collapsible disclosures across public and workspace views:
+   steady inline-flex summary with rotating chevron and no layout jump. */
+details.more { border-top: 1px solid var(--line); }
+details.more > summary,
+details.box > summary,
+details.cited-es > summary,
+details.kmap-seats-table > summary {
+  display: inline-flex; align-items: center; gap: 8px; padding: 10px 12px;
+  font-size: var(--text-small); font-weight: 500; color: var(--navy);
+  list-style: none; border-radius: 8px; cursor: pointer;
+  transition: background-color 120ms var(--ease), color 120ms var(--ease);
+}
+details.more > summary::-webkit-details-marker,
+details.box > summary::-webkit-details-marker,
+details.cited-es > summary::-webkit-details-marker,
+details.kmap-seats-table > summary::-webkit-details-marker { display: none; }
+details.more > summary::before,
+details.box > summary::before,
+details.cited-es > summary::before,
+details.kmap-seats-table > summary::before {
+  content: ""; flex: none; width: 10px; height: 10px;
+  background: var(--caret) no-repeat center / 10px 10px;
+  transform: rotate(-90deg); transition: transform 140ms var(--ease);
+}
+details.more[open] > summary::before,
+details.box[open] > summary::before,
+details.cited-es[open] > summary::before,
+details.kmap-seats-table[open] > summary::before { transform: rotate(0deg); }
+details.more > summary:hover,
+details.box > summary:hover,
+details.cited-es > summary:hover,
+details.kmap-seats-table > summary:hover { background: var(--sunk); color: var(--navy-hover); }
+/* A boxed or folded-list disclosure keeps its full-width row, padded like the box, at row size
+   (K-321, decision 0058); the K-584 restyle above shrank it to an inline chip (K-588, decision 0617). */
+details.more > summary, details.box > summary { display: flex; padding: 12px 20px; font-size: var(--text-row); }
+.section > details.more, .aside .box details.more { border-top: 0; }
+.aside .box details.more > summary { padding: 8px 0 0; }
+.section > details.more > summary { padding-left: 0; }
+.t.fixed { table-layout: fixed; width: 100%; }
+.t.fixed col.col-date { width: 140px; }
+.t.fixed col.col-where { width: 160px; }
+details.more .t.fixed thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.aside.cards { display: grid; gap: 16px; }
+.aside.cards h3 { margin-top: 0; }
+.aside.cards .box h3:not(:first-child) { margin-top: 0; }
+.box-stack { display: grid; gap: 12px; }
+.row-actions { display: flex; gap: 12px; flex-wrap: wrap; margin: 16px 0 0; }
+@media (max-width: 640px) {
+  .t.fixed col.col-date { width: 104px; }
+  .t.fixed col.col-where { width: 96px; }
+  details.more > summary, details.box > summary { padding: 12px 16px; }
+}
+
+/* The redesign's shared parts (decision 0447, design spec sections 2 to 4), for the page layouts that
+   follow. Existing pages keep their own class names; these are the same looks under the mockup's names. */
+.k-wrap { max-width: 1240px; margin: 0 auto; padding: 0 var(--gutter); }
+.k-sec { padding-top: var(--section-gap); padding-bottom: var(--section-gap); }
+/* A white band: --raised, full-bleed across the viewport so pages alternate beige (--bg)
+   and white (--raised) cleanly in both light and dark themes. */
+.band, .k-band { background: var(--raised); }
+/* A detail page's body: a stack of sections that alternate paper (--bg) and white (--raised) by
+   position, with no borders (design spec section 4, "Bands and spacing"; decision 0636). The band
+   is a border image of one flat color drawn out sideways only, so the page never scrolls sideways
+   and nothing a band holds is clipped (decision 0472). Every child is a section or a column that
+   holds sections and its aside. A section that does not render shifts the colors with :nth-child,
+   so two whites or two papers never touch. */
+.bands > * { margin: 0; padding: var(--section-gap) 0; }
+.bands > :first-child { padding-top: 40px; }
+.bands > :last-child:nth-child(odd) { padding-bottom: 0; }
+/* A label's halo is drawn in its band's own color, so on paper it hides the line under the text
+   instead of leaving a white smear (K-614). */
+.bands > * { --graph-halo: var(--bg); }
+.bands > :nth-child(even) { background: var(--raised); --graph-halo: var(--raised); border-image: linear-gradient(var(--raised) 0 0) fill 0 / 0 / 0 100vmax; }
+/* A section that sat under an aside keeps the main column's width while its band paints the
+   window's full width. */
+.bands > .band-main { max-width: calc(100% - 320px - 48px); }
+.bands > .pp-cols + .band-main { max-width: calc(100% - 300px - 72px); }
+/* No white on white: inside a white band the white cards lose their fill and keep their rule. */
+.bands > :nth-child(even) .rep-card { background: transparent; }
+/* A sticky first table column takes the band's color on a white band, as the dashboards do. */
+.bands > :nth-child(even) .t:is([data-legislatures], [data-districts]) :is(th, td):first-child { background-color: var(--raised); }
+@media (max-width: 900px) {
+  /* Both column layouts stack at this width, so a section under one takes the full width. The
+     .pp-cols rule above is more specific, so it must be reset by name (K-610). */
+  .bands > .band-main, .bands > .pp-cols + .band-main { max-width: none; }
+}
+
+/* Every menu's open and close motion (decisions 0525, 0617). Public pages load this file but not
+   workspace.css, so the keyframes stay here (K-963). */
+@keyframes drop { from { opacity: 0; transform: translateY(-4px); } }
+@keyframes drop-out { to { opacity: 0; transform: translateY(-4px); } }
+/* K-585, K-888: the shared nav popover (Law, Legislators, Explore) and /law hub cards. */
+.law-nav-item { position: relative; }
+/* The nav links stack a hidden bold copy under their label (`.pub-links a`, column). A group does it
+   on the label alone (K-1095), so its caret stays beside the word and the row keeps its height (K-592). */
+.pub-links .law-nav-trigger { flex-direction: row; align-items: center; gap: 5px; }
+.pub-links .law-nav-trigger::after { content: none; }
+.law-nav-label { display: inline-flex; flex-direction: column; }
+.law-nav-label::after { content: attr(data-label); height: 0; overflow: hidden; visibility: hidden; font-weight: 600; pointer-events: none; user-select: none; }
+.law-nav-caret { width: 9px; height: 9px; background: var(--caret) no-repeat center / 9px 9px; transition: transform 150ms var(--ease); }
+.law-nav-item[data-open] .law-nav-caret { transform: rotate(180deg); }
+/* The popover is a standard menu (K-588, decision 0617): rendered only while open, it drops in as
+   every menu does and fades out through lib/menuExit.ts's ghost. It centers with `translate` so the
+   `drop` keyframes' transform plays on top of the centering. Every group centers under its trigger;
+   near a viewport edge NavGroup sets --nav-shift so the card slides just far enough to fit (K-896). */
+.law-nav-popover {
+  position: absolute; left: 50%; top: calc(100% + 10px); z-index: 40;
+  translate: calc(-50% + var(--nav-shift, 0px)) 0;
+  width: 440px; max-width: calc(100vw - 32px); padding: 14px;
+  background: var(--raised); border: 1px solid var(--line); border-radius: 14px;
+  box-shadow: var(--shadow-menu);
+  animation: drop 120ms var(--ease);
+}
+.law-nav-popover[data-closing] { animation: drop-out 120ms var(--ease) forwards; pointer-events: none; }
+/* A bridge over the 10 px gap, so the pointer can cross from "Law" to the cards. */
+.law-nav-popover::after { content: ""; position: absolute; left: 0; right: 0; top: -12px; height: 12px; }
+.law-nav-grid { position: relative; isolation: isolate; list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+/* One highlight glides from card to card (K-463, decision 0516): the grid's ::before, placed by lib/glide.ts. */
+.law-nav-grid::before { content: ""; position: absolute; top: 0; left: 0; z-index: -1; width: var(--glide-w, 0); height: var(--glide-h, 0); transform: translate(var(--glide-x, 0), var(--glide-y, 0)); border-radius: 10px; background: var(--sunk); pointer-events: none; opacity: 0; transition: transform 200ms var(--ease), width 200ms var(--ease), height 200ms var(--ease), opacity 120ms var(--ease); }
+.law-nav-grid[data-glide="on"]::before { opacity: 1; }
+/* An odd last card (five sections since K-858) spans both columns, so no row ends in a gap. */
+.law-nav-grid > li:last-child:nth-child(odd) { grid-column: 1 / -1; }
+/* A row of choices that slides one highlight between them (components/GlideGroup.tsx, K-1031): question
+   and filter chips. The highlight is a pill unless the row sets its own radius. */
+.glide-group { position: relative; isolation: isolate; }
+.glide-group::before { content: ""; position: absolute; top: 0; left: 0; z-index: -1; width: var(--glide-w, 0); height: var(--glide-h, 0); transform: translate(var(--glide-x, 0), var(--glide-y, 0)); border-radius: var(--glide-radius, 999px); background: var(--sunk); pointer-events: none; opacity: 0; transition: transform 200ms var(--ease), width 200ms var(--ease), height 200ms var(--ease), opacity 120ms var(--ease); }
+.glide-group[data-glide="on"]::before { opacity: 1; }
+.glide-group[data-glide-still]::before { transition: opacity 120ms var(--ease); }
+.law-nav-grid[data-glide-still]::before { transition: opacity 120ms var(--ease); }
+.law-nav-card {
+  display: flex; flex-direction: column; gap: 3px; padding: 10px 12px;
+  border-radius: 10px; text-decoration: none; color: inherit;
+  transition: background-color 120ms var(--ease);
+}
+.law-nav-card:hover { background: var(--sunk); }
+/* The nav row keeps its links on one line (`.pub-nav ul a`); the cards wrap inside their column. */
+.law-nav-popover .law-nav-card { white-space: normal; }
+.law-nav-grid[data-glide] .law-nav-card:hover, .law-nav-grid[data-glide] .law-nav-card:focus-visible { background: transparent; }
+@media (prefers-reduced-motion: reduce) {
+  .law-nav-popover, .law-nav-popover[data-closing] { animation: none; }
+  .law-nav-grid::before, .law-nav-caret { transition: none; }
+}
+.law-nav-card-title { font: 600 var(--text-row)/1.25 var(--serif); color: var(--ink); }
+.law-nav-card-desc { font-size: var(--text-small); line-height: 1.35; color: var(--muted); }
+
+.law-hub-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
+.law-hub-card {
+  display: flex; flex-direction: column; gap: 10px; padding: 24px;
+  background: var(--surface); border: 1px solid var(--line); border-radius: 14px;
+  text-decoration: none; color: inherit;
+  transition: border-color 140ms var(--ease), transform 140ms var(--ease), box-shadow 140ms var(--ease);
+}
+.law-hub-card:hover { border-color: var(--line-strong); transform: translateY(-2px); box-shadow: 0 8px 20px rgba(20, 24, 30, 0.06); }
+.law-hub-kicker { font-size: var(--text-small); font-weight: 500; color: var(--muted); text-transform: uppercase; letter-spacing: 0.04em; }
+.law-hub-title { margin: 0; font: 600 var(--text-sub)/1.2 var(--serif); color: var(--ink); }
+.law-hub-desc { margin: 0; font-size: var(--text-body); line-height: 1.45; color: var(--ink-2); }
+.law-hub-stats { display: flex; flex-wrap: wrap; gap: 16px 28px; margin: 8px 0 0; padding-top: 14px; border-top: 1px solid var(--line); }
+.law-hub-stats dt { font-size: var(--text-small); color: var(--muted); }
+.law-hub-stats dd { margin: 2px 0 0; font: 600 var(--text-row)/1.2 var(--serif); font-variant-numeric: tabular-nums; color: var(--navy); }
+@media (max-width: 720px) {
+  .law-hub-grid { grid-template-columns: minmax(0, 1fr); }
+}
+.k-h1 { margin: 0; font: 600 var(--text-title)/1.06 var(--serif); letter-spacing: -0.02em; text-wrap: balance; }
+.k-h2 { margin: 0; font: 600 var(--text-section)/1.1 var(--serif); letter-spacing: -0.015em; }
+.k-h3 { margin: 0; font: 600 var(--text-sub)/1.25 var(--serif); }
+.k-lede { margin: 18px 0 0; font-size: var(--text-lede); line-height: 1.5; color: var(--ink-2); max-width: 40em; }
+.k-mono { font: 600 0.93em var(--mono); letter-spacing: -0.03em; }
+.k-btn, .k-ghost {
+  display: inline-flex; align-items: center; justify-content: center; min-height: var(--control-h); padding: 0 20px;
+  border-radius: 22px; font: 600 var(--text-body) var(--sans); text-decoration: none; cursor: pointer; white-space: nowrap;
+  transition: background-color 120ms var(--ease), border-color 120ms var(--ease), color 120ms var(--ease);
+}
+.k-btn { background: var(--navy); color: var(--raised); border: 0; }
+.k-btn:hover { background: var(--navy-hover); color: var(--raised); }
+.k-ghost { background: transparent; color: var(--navy); border: 1px solid var(--line-strong); }
+.k-ghost:hover { border-color: var(--navy); }
+.k-quiet { color: var(--navy); font-weight: 500; text-decoration: none; }
+.k-quiet:hover { text-decoration: underline; }
+/* A table with no outer box: 1 px rules between rows, muted 13.5 px heads, figures right-aligned. */
+.k-tbl { width: 100%; border-collapse: collapse; font-size: var(--text-body); }
+.k-tbl th { text-align: left; font-weight: 500; font-size: var(--text-small); color: var(--muted); padding: 0 20px 10px 0; white-space: nowrap; }
+.k-tbl td { padding: 14px 20px 14px 0; border-top: 1px solid var(--line); vertical-align: baseline; }
+.k-tbl tr:last-child td { border-bottom: 1px solid var(--line); }
+.k-tbl :is(th, td):last-child { padding-right: 0; }
+.k-tbl .k-r { text-align: right; }
+.k-seg { display: inline-grid; grid-auto-flow: column; grid-auto-columns: 1fr; max-width: 100%; gap: 2px; padding: 3px; border-radius: 22px; background: var(--track); }
+.k-seg button { border: 0; background: transparent; min-height: calc(var(--control-h) - 6px); padding: 4px 14px; border-radius: 19px; font: 500 var(--text-control)/1.2 var(--sans); text-align: center; text-wrap: balance; color: var(--ink-2); cursor: pointer; outline-offset: -2px; transition: background-color 120ms var(--ease), color 120ms var(--ease), box-shadow 120ms var(--ease); }
+.k-seg button[aria-pressed="true"] { background: var(--raised); color: var(--ink); box-shadow: var(--shadow-raise); }
+.k-label { display: block; margin: 0 0 6px; font-size: var(--text-small); font-weight: 500; color: var(--ink-2); }
+.k-input, .k-select, .k-mbtn {
+  box-sizing: border-box; height: var(--control-h); padding: 0 16px; border: 1px solid var(--line-strong); border-radius: 22px;
+  background-color: var(--raised); font: var(--text-body) var(--sans); color: var(--ink); transition: border-color 120ms var(--ease), box-shadow 120ms var(--ease);
+}
+.k-input, .k-select { width: 100%; }
+.k-select { appearance: none; -webkit-appearance: none; padding-right: 40px; background: var(--raised) var(--caret) no-repeat right 16px center / 12px 12px; cursor: pointer; }
+.k-mbtn { display: inline-flex; align-items: center; justify-content: space-between; gap: 12px; cursor: pointer; }
+:is(.k-input, .k-select, .k-mbtn):hover { border-color: var(--muted); }
+:is(.k-input, .k-select):focus-visible, .k-mbtn[aria-expanded="true"] { border-color: var(--navy); box-shadow: 0 0 0 3px var(--ring); }
+.kc-menu { list-style: none; margin: 8px 0 0; padding: 6px; background: var(--raised); border: 1px solid var(--line); border-radius: 14px; box-shadow: var(--shadow-menu); box-sizing: border-box; }
+.k-mi { display: flex; gap: 10px; align-items: flex-start; padding: 8px 10px; border-radius: 9px; font-size: var(--text-row); color: var(--ink); cursor: pointer; transition: background-color 120ms var(--ease); }
+.k-mi.k-act, .k-mi:hover { background: var(--sunk); }
+.k-mi-ck { flex: 0 0 14px; padding-top: 2px; color: var(--navy); }
+.k-mi small { display: block; margin-top: 2px; font-size: var(--text-small); color: var(--muted); }
+.k-check { display: flex; flex-wrap: wrap; gap: 4px 10px; align-items: baseline; font-size: var(--text-body); }
+.k-check input { accent-color: var(--navy); width: 16px; height: 16px; transform: translateY(2px); }
+.k-check span { font-size: var(--text-small); color: var(--muted); }
+.k-stat { display: block; text-decoration: none; color: var(--ink); }
+.k-stat b { display: block; font: 600 var(--text-display)/1 var(--serif); letter-spacing: -0.01em; }
+.k-stat span { display: block; margin-top: 10px; font-size: var(--text-body); color: var(--ink-2); }
+.k-stat:hover b { color: var(--navy); }
+.k-toast { padding: 12px 18px; border-radius: 12px; background: var(--ink); color: var(--raised); font-size: var(--text-row); box-shadow: var(--shadow-menu); }
+/* Standard Kestrel hover/focus tooltips for compact header controls (no JS, type-scale tokens). */
+[data-tip] { position: relative; }
+[data-tip]::after {
+  content: attr(data-tip); position: absolute; top: calc(100% + 7px); left: 50%; z-index: 50;
+  padding: 4px 8px; border-radius: 6px; background: var(--ink); color: var(--raised);
+  font: 500 var(--text-small)/1.3 var(--sans); white-space: nowrap; pointer-events: none;
+  opacity: 0; transform: translateX(-50%) translateY(-2px);
+  transition: opacity 120ms var(--ease), transform 120ms var(--ease);
+}
+.avatar-trigger[data-tip]::after { left: auto; right: 0; transform: translateY(-2px); }
+@media (hover: hover) {
+  [data-tip]:not([aria-expanded="true"]):hover::after, [data-tip]:not([aria-expanded="true"]):focus-visible::after { opacity: 1; transform: translateX(-50%) translateY(0); }
+  .avatar-trigger[data-tip]:hover::after, .avatar-trigger[data-tip]:focus-visible::after { opacity: 1; transform: translateY(0); }
+  details[open] > [data-tip]::after { opacity: 0; }
+}
+@keyframes search-spin { to { transform: rotate(360deg); } }
+.search-spinner { display: inline-block; width: 14px; height: 14px; flex-shrink: 0; border: 2px solid var(--line-strong); border-top-color: var(--navy); border-radius: 999px; animation: search-spin 700ms linear infinite; }
+.search-loading { display: flex; align-items: center; gap: 10px; }
+.search-error-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; }
+/* User avatar + unified top-bar account dropdown + /account photo cropper. */
+.u-avatar { display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; border-radius: 999px; overflow: hidden; background: var(--sunk); border: 1px solid var(--line); color: var(--ink); font-weight: 600; line-height: 1; user-select: none; }
+.u-avatar img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.avatar-menu { position: relative; display: inline-flex; align-items: center; }
+.avatar-trigger { display: inline-flex; align-items: center; justify-content: center; padding: 2px; border-radius: 999px; list-style: none; cursor: pointer; transition: box-shadow 120ms var(--ease); }
+.avatar-trigger::-webkit-details-marker { display: none; }
+.avatar-trigger:hover .u-avatar, .avatar-menu[open] > .avatar-trigger .u-avatar { border-color: var(--navy); box-shadow: 0 0 0 2px var(--ring); }
+/* K-1046: never wider than the window less 8 px a side; AvatarMenu moves it in from the left edge
+   when the avatar sits short of the window's right edge (320 px). */
+.avatar-drop { position: absolute; right: 0; top: calc(100% + 8px); z-index: 46; min-width: min(228px, calc(100vw - 16px)); max-width: calc(100vw - 16px); box-sizing: border-box; padding: 6px; background: var(--raised); border: 1px solid var(--line); border-radius: 14px; box-shadow: var(--shadow-menu); text-align: left; }
+/* The list drops in as the menu opens and fades out before it closes (K-607, decisions 0525 and 0617).
+   Keyed to [open], so the animation starts when the menu opens, never at page load. */
+.avatar-menu[open] > .avatar-drop { animation: drop 120ms var(--ease); }
+.avatar-menu[open] > .avatar-drop[data-closing] { animation: drop-out 120ms var(--ease) forwards; pointer-events: none; }
+.avatar-drop-head { display: flex; align-items: center; gap: 10px; padding: 8px 10px 10px; border-bottom: 1px solid var(--header-line); margin-bottom: 4px; }
+.avatar-drop-id { min-width: 0; }
+.avatar-drop-name { font-size: var(--text-row); font-weight: 600; color: var(--ink); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.avatar-drop-email { font-size: var(--text-small); color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.avatar-drop-items { position: relative; isolation: isolate; }
+/* One highlight glides between the rows (K-607, decision 0516), as in every other menu. */
+.avatar-drop-items::before { content: ""; position: absolute; top: 0; left: 0; z-index: 0; width: var(--glide-w, 0); height: var(--glide-h, 0); transform: translate(var(--glide-x, 0), var(--glide-y, 0)); border-radius: 9px; background: var(--sunk); pointer-events: none; opacity: 0; transition: transform 200ms var(--ease), width 200ms var(--ease), height 200ms var(--ease), opacity 120ms var(--ease); }
+.avatar-drop-items[data-glide="on"]::before { opacity: 1; }
+.avatar-drop-items[data-glide-still]::before { transition: opacity 120ms var(--ease); }
+.avatar-drop-items a, .avatar-drop-items .avatar-sign-out { position: relative; z-index: 1; display: flex; align-items: center; justify-content: flex-start; width: 100%; box-sizing: border-box; padding: 8px 10px; border-radius: 9px; font: 500 var(--text-control)/1.3 var(--sans); color: var(--ink); text-decoration: none; text-align: left; cursor: pointer; transition: color 120ms var(--ease); }
+.avatar-drop-items a:hover, .avatar-drop-items .avatar-sign-out:hover { color: var(--navy); }
+.avatar-drop-items hr { border: 0; border-top: 1px solid var(--header-line); margin: 4px 0; }
+.avatar-drop-items form { display: block; width: 100%; margin: 0; }
+.ac-avatar-row { display: flex; align-items: center; gap: 16px; margin-bottom: 18px; }
+.ac-avatar-body { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.ac-avatar-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.ac-avatar-note { margin: 0; }
+.ac-avatar-err { margin: 0; font-size: var(--text-small); color: var(--bad); }
+.ac-crop-backdrop { position: fixed; inset: 0; z-index: 60; display: flex; align-items: center; justify-content: center; padding: 20px; background: var(--scrim); }
+.ac-crop-card { width: min(340px, 100%); padding: 20px; border-radius: 14px; background: var(--raised); border: 1px solid var(--line); box-shadow: var(--shadow-menu); display: flex; flex-direction: column; align-items: center; gap: 12px; }
+.ac-crop-card h3 { margin: 0; font: 600 var(--text-sub)/1.25 var(--serif); align-self: flex-start; }
+.ac-crop-card > .note { margin: 0; align-self: flex-start; }
+.ac-crop-stage { position: relative; overflow: hidden; border-radius: 999px; background: var(--sunk); border: 1px solid var(--line); cursor: grab; touch-action: none; display: flex; align-items: center; justify-content: center; user-select: none; }
+.ac-crop-stage:active { cursor: grabbing; }
+.ac-crop-stage img { pointer-events: none; max-width: none; max-height: none; flex-shrink: 0; }
+.ac-crop-ring { position: absolute; inset: 0; border-radius: 999px; box-shadow: inset 0 0 0 2px color-mix(in srgb, var(--raised) 70%, transparent); pointer-events: none; }
+.ac-crop-zoom { display: flex; align-items: center; gap: 10px; width: 100%; font-size: var(--text-small); color: var(--ink-2); }
+.ac-crop-zoom input { flex: 1; accent-color: var(--navy); }
+.ac-crop-foot { display: flex; justify-content: flex-end; gap: 8px; width: 100%; margin-top: 4px; }
+@media (max-width: 900px) {
+  .k-seg { display: grid; width: 100%; }
+  .k-seg button { min-height: 44px; padding: 4px 10px; }
+}
+/* Motion (design spec section 10): CSS only, a section rising into view as it scrolls in, only where the
+   browser ties animation to scrolling. Under prefers-reduced-motion: reduce the rule near the top of
+   this file (animation: none !important on every element) stops it, so it runs only under
+   no-preference. The two conditions are not nested because make check refuses nested conditional
+   blocks (scripts/checks/css_braces.py). */
+@supports (animation-timeline: view()) {
+  .k-rise { animation: k-rise linear both; animation-timeline: view(); animation-range: entry 0% entry 30%; }
+}
+@keyframes k-rise { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: none; } }
+
+.jump-links, .civic-picks { display: flex; flex-wrap: wrap; gap: 8px 24px; margin-bottom: 24px; }
+.jump-links { border-block: 1px solid var(--line); padding-block: 12px; }
+.civic-picks { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); }
+.jump-links a, .civic-picks a { display: flex; align-items: center; min-height: var(--control-h-sm); }
+.civic-picks a { border-bottom: 1px solid var(--line); }
+.pp-stats.triage, .pp-stats.profile-summary { margin-block: 16px 24px; gap: 24px; }
+.pp-stats.profile-summary { grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr)); }
+.pp-stats.profile-summary:empty { display: none; }
+#adapters { flex-wrap: wrap; margin-bottom: 16px; }
+#adapters input { max-width: 100%; }
+[data-status="ok"] > td:nth-child(3) { color: var(--ok); }
+[data-status="stale"] > td:nth-child(3) { color: var(--warn); }
+[data-status="failing"] > td:nth-child(3) { color: var(--bad); }
+:is([data-status="out_of_session"], [data-status="no_target"]) > td:nth-child(3) { color: var(--muted); }
+
+/* Content that exists only on paper (K-949): the plain read of a control that is hidden in print. */
+.print-only { display: none; }
+/* The public lobbying pages and the bill pages' Lobbying section (K-939, decision 0840). They live
+   in the site stylesheet because app/styles takes no new files (k795-css.test.ts, decision 0816).
+   Tokens only, so dark mode follows the site's own values. */
+.lobby-figures { display: flex; flex-wrap: wrap; gap: 24px 56px; margin: 0 0 16px; }
+.lobby-figures p { margin: 0; }
+.lobby-figures b { display: block; font: 600 var(--text-display)/1 var(--serif); letter-spacing: -0.01em; font-variant-numeric: tabular-nums; }
+.lobby-figures b a { color: var(--ink); text-decoration-color: var(--line-strong); text-underline-offset: 4px; }
+.lobby-figures b a:hover { color: var(--navy); }
+.lobby-figures span { display: block; margin-top: 8px; font-size: var(--text-body); color: var(--ink-2); }
+.lobby-table { width: 100%; font-variant-numeric: tabular-nums; }
+/* In the list panel the table is fixed-width (bills.css); the organization gets the room, the figures a set share. */
+.lobby-browse .list-panel table.lobby-table th:first-child { width: 44%; }
+.lobby-browse .list-panel table.lobby-table td:first-child { overflow-wrap: break-word; }
+/* Congress's table has a basis column: it gets a share wide enough for one or two lines. */
+.lobby-browse .list-panel table.lobby-fed th:first-child { width: 32%; }
+.lobby-browse .list-panel table.lobby-fed th.lobby-basis { width: 26%; }
+/* The quick links are followed by the first section at the same distance as the sections are apart. */
+.lobby-browse .list-panel > .section:first-child { margin-top: 0; }
+.lobby-table td, .lobby-table th { vertical-align: baseline; }
+/* "Lobbyists or firms" is the widest label: every row keeps one value edge on a phone. */
+@media (max-width: 640px) { .lobby-table.t.stack td[data-label]:not([data-label=""])::before { width: 120px; } }
+/* "Organizations or firms" is wider (California, K-995). */
+@media (max-width: 640px) { .lobby-table.lobby-wide.t.stack td[data-label]:not([data-label=""])::before { width: 148px; } }
+.lobby-rank { display: inline-block; width: 2.8em; text-indent: 0; color: var(--muted); font-variant-numeric: tabular-nums; }
+/* A long name's second line lines up with the name, not with the rank number (K-972). */
+.lobby-browse .list-panel table.lobby-table td.lobby-org { padding-left: 2.8em; text-indent: -2.8em; }
+.lobby-place + .lobby-place { margin-top: 40px; }
+.lobby-place h3, .lobby-two h3, .lobby-h3 { margin: 0 0 12px; font: 600 var(--text-sub)/1.25 var(--serif); }
+.lobby-two { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 48px; }
+.lobby-list { margin: 0 0 16px; padding: 0; list-style: none; }
+.lobby-list li { padding: 8px 0; border-top: 1px solid var(--line); font-size: var(--text-row); }
+.lobby-list li:last-child { border-bottom: 1px solid var(--line); }
+.lobby-cols { columns: 2 22em; column-gap: 48px; }
+.lobby-cols li { break-inside: avoid; }
+.lobby-issues { margin: 0 0 16px; padding-left: 1.6em; columns: 2 22em; column-gap: 48px; }
+.lobby-issues li { padding: 6px 0; break-inside: avoid; font-size: var(--text-row); }
+.lobby-clients .lobby-period { text-align: left; font-weight: 600; white-space: nowrap; }
+.lobby-clients .lobby-period .note { display: block; font-weight: 400; white-space: normal; }
+.lobby-clients tr.lobby-group > * { border-top: 1px solid var(--line-strong); }
+/* Stacked on a phone, the period heads its first client (K-1021). */
+@media (max-width: 640px) {
+  .lobby-clients.t.stack .lobby-period { display: block; width: auto; padding: 0 0 4px; border: 0; white-space: normal; }
+  .lobby-clients.t.stack tr.lobby-group > td, .dash .lobby-clients.t.stack tr:last-child > td { border: 0; }
+}
+/* A fold inside a lobbying table's cell: the cell's own lines are enough (K-978). */
+.lobby-table details.more { border-top: 0; }
+.lobby-table details.more > summary { padding-inline: 0; }
+.lobby-lda-note { max-width: 60em; margin-top: 8px; }
+/* The bill section's place while its rows load: one fixed height, so the page under it never jumps. */
+.lobby-wait { height: 96px; border-radius: 8px; background: var(--sunk); }
+/* Spending by period: one bar per row, the figure in ink beside it. */
+.lobby-bars { margin: 0 0 16px; padding: 0; list-style: none; display: grid; gap: 6px; }
+.lobby-bars li { display: grid; grid-template-columns: 6.5em minmax(0, 1fr) 8.5em; align-items: center; gap: 0 12px; font-size: var(--text-row); font-variant-numeric: tabular-nums; }
+.lobby-bar-track { display: block; height: 14px; }
+.lobby-bar { display: block; height: 100%; border-radius: 0 4px 4px 0; background: var(--s3); }
+.lobby-bar-value { text-align: right; color: var(--ink); }
+.lobby-bar-label { color: var(--ink-2); }
+.lobby-bars li > .lobby-bar-note { grid-column: 2 / -1; text-align: right; }
+.lobby-bars li:has(> .lobby-bar-note):not(:last-child) { margin-bottom: 10px; }
+@media (max-width: 640px) {
+  .lobby-two { grid-template-columns: minmax(0, 1fr); }
+  .lobby-bars li { grid-template-columns: 4.5em minmax(0, 1fr) 7em; gap: 0 8px; }
+}
+
+/* Executive print styles (K-915; T16 item 5). Residents bringing a bill to a hearing and
+   reporters printing a roll call get a clean document on white paper: the sticky header, site
+   navigation, footer switches, and every interactive control stay off the page, while the serif
+   title, bill text and diffs, vote tallies, seat chart, and source/as-of lines print whole. */
+@page { margin: 0.6in; }
+
+@media print {
+  html, body { background: #ffffff !important; color: #000000 !important; }
+  html { color-scheme: light; }
+  body { font-size: 10.5pt; }
+  body * { box-shadow: none !important; text-shadow: none !important; }
+  a { color: #000000 !important; text-decoration: none !important; }
+  .pub-nav, body .ws-bar, .tree, .tree-open, .tree-scrim, .skip, .toast, .no-print,
+  .site-foot .foot-cols, .site-foot .foot-prefs, .back, .pager,
+  .actions, .ask-ai, .ask-capsule, .view-switch, .seg, .seat-controls, .diff-bar, .diff-tools,
+  .search-dialog, .side-panel, .keys-help, button, input, select, textarea, .btn, .source-toggle,
+  .pdf-toolbar, .pdf-phone, .pdf-bar .row-forms, .pdf-guest-preview, .pdf-view > p.note {
+    display: none !important;
+  }
+  /* A refused Track card and any other offer is not part of the printed record. */
+  [data-upgrade] { display: none !important; }
+  .print-only { display: inline !important; }
+  .page { max-width: none !important; margin: 0 !important; padding: 0 !important; }
+  .head { display: block; margin: 0 0 12pt; }
+  h1, h2, h3, .bill-title-clamp, .bill-body, .diffview, .summary, .lede, .tally {
+    color: #000000 !important;
+    font-family: var(--serif);
+  }
+  h1 { font-size: 22pt; line-height: 1.1; }
+  h2 { font-size: 15pt; }
+  .meta, .note, .crumbs, .foot-text .source, .source { color: #333333 !important; }
+  .bands > :nth-child(even), .band, .band-main, .box, .box.pad, .site-foot {
+    background: #ffffff !important;
+    border-image: none !important;
+    border-color: #cccccc !important;
+  }
+  .bill-body, .bill-body p, .diffview, .diffview p, .tally, .seat-svg, .vbar, .seat-bar,
+  .key, .legend, .seat-chart {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  .vbar { background: #e2ded7 !important; }
+  .vbar .a { background: #1f3d61 !important; }
+  .vbar .n { background: #a89f91 !important; }
+  .vbar .tick { background: #000000 !important; }
+  tr, .seat-chart, .seat-svg, .bill-body section, .diffview [data-hunk], .box.pad, .source {
+    break-inside: avoid;
+  }
+  .scroll-x, .grid-scroll { overflow: visible !important; }
+  /* A long official title prints whole: reset the screen's two-line clamp and hidden overflow. */
+  .bill-title-clamp {
+    display: block !important;
+    -webkit-box-orient: initial !important;
+    -webkit-line-clamp: unset !important;
+    line-clamp: unset !important;
+    overflow: visible !important;
+  }
+  /* K-949: a report's pages print whole, one after another, scaled to the paper. */
+  .pdf-viewer { border: 0 !important; border-radius: 0 !important; background: #ffffff !important; overflow: visible !important; }
+  .pdf-stage { display: block !important; overflow: visible !important; max-height: none !important; min-height: 0 !important; padding: 0 !important; }
+  .pdf-page { width: 100% !important; max-width: 100% !important; height: auto !important; border-radius: 0 !important; break-inside: avoid; }
+  .site-foot { border-top: 1px solid #cccccc !important; }
+  .site-foot-in { padding-top: 16pt !important; padding-bottom: 0 !important; }
+}
+
+/* A dark, full-width section on the home page or the organization page, and the public header while it
+   sits over one (decision 0857). The same colors in both themes, so a page has one dark surface. The
+   header reads the page's data-head, which the server sets and HeaderTone keeps true on scroll. */
+.dark-band, html:has([data-head="dark"]) .pub-nav {
+  --bg: #0e1c2f;
+  --surface: #122338;
+  --raised: #16283f;
+  --sunk: #1d3350;
+  --line: #2c415c;
+  --line-strong: #5f7694;
+  --ink: #f4f2ee;
+  --ink-2: #cdd6e2;
+  --muted: #a3b2c5;
+  --navy: #a9c4e6;
+  --navy-hover: #cfe0f4;
+  --dem: #6e97f2;
+  --rep: #ec7474;
+  --ind: #8d95a1;
+  --link-bill: #4e79a7; /* the connection graph's bill and statute marks */
+  --link-law: #6286b3;
+  --header-bg: rgb(14 28 47 / 0.9);
+  --header-line: #2c415c;
+  --shadow-menu: 0 12px 32px rgb(0 0 0 / 0.45);
+  --ring: rgb(169 196 230 / 0.3);
+  --caret: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23F4F2EE' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+  color-scheme: dark;
+}
+.dark-band { background: var(--bg); color: var(--ink); }
+.home-pad { padding: var(--section-gap) 0; }
+.sk-opening { display: grid; align-items: center; height: calc(100svh - var(--sticky-top)); min-height: 620px; box-sizing: border-box; }
+html:has([data-head]) .pub-nav::before { transition: background-color 160ms var(--ease); }
+/* With no script to follow the scroll, a header that starts dark scrolls away with its band. */
+/* Solid over a dark section: at the top of the page the light page color behind the header would grey it. */
+html:has([data-head="dark"]) .pub-nav::before { background: var(--bg); -webkit-backdrop-filter: none; backdrop-filter: none; }
+@media (scripting: none) { html:has([data-head="dark"]) .pub-nav { position: relative; } }
+
+/* K-1063 (decision 0927): filters closed until asked for, in a workspace folder and on the topic
+   comparison. The menus take one row, or two even pairs where four do not fit. */
+.more-filters { min-width: 0; }
+.more-filters > summary { list-style: none; width: fit-content; }
+.more-filters > summary::-webkit-details-marker { display: none; }
+.more-filters > :not(summary) { margin-top: var(--space-4); }
+.more-filters-row { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--space-4) var(--space-5); }
+@media (max-width: 1100px) {
+  .more-filters-row { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .more-filters-row:has(> :nth-child(4)) { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 640px) { .more-filters-row, .more-filters-row:has(> :nth-child(4)) { grid-template-columns: minmax(0, 1fr); } }
+/* A grouped sponsor row's names, in the feed and on the bill's page (K-1063). */
+.sponsor-names { margin-top: 4px; font-size: var(--text-small); }
+.sponsor-names > summary { width: fit-content; padding: 4px 0; color: var(--navy); cursor: pointer; }
+.sponsor-names > p { margin: 4px 0 0; overflow-wrap: anywhere; }

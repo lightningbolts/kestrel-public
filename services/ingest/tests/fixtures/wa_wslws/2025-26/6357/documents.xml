@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfLegislativeDocument xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://WSLWebServices.leg.wa.gov/">
+  <LegislativeDocument>
+    <Name>6357</Name>
+    <ShortFriendlyName>Original Bill</ShortFriendlyName>
+    <Biennium>2025-26</Biennium>
+    <LongFriendlyName>Senate Bill 6357</LongFriendlyName>
+    <Description />
+    <Type>Senate Bills</Type>
+    <Class>Bills</Class>
+    <HtmUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bills/Senate Bills/6357.htm</HtmUrl>
+    <HtmCreateDate>2026-03-02T12:35:15.463</HtmCreateDate>
+    <HtmLastModifiedDate>2026-03-02T12:35:15.463</HtmLastModifiedDate>
+    <PdfUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/Senate Bills/6357.pdf</PdfUrl>
+    <PdfCreateDate>2026-03-02T12:35:15.637</PdfCreateDate>
+    <PdfLastModifiedDate>2026-03-02T12:35:15.637</PdfLastModifiedDate>
+    <BillId>SB 6357</BillId>
+  </LegislativeDocument>
+</ArrayOfLegislativeDocument>

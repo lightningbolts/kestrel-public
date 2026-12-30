@@ -1,0 +1,346 @@
+{
+  "actions": [
+    {
+      "acted_on": "2026-02-19",
+      "actor": "chamber",
+      "chamber_id": "mn-lower",
+      "classification": [
+        "introduction",
+        "reading-1",
+        "referral-committee"
+      ],
+      "committee_ref": "Health Finance and Policy",
+      "committee_source_key": null,
+      "description": "Introduction and first reading, referred to Health Finance and Policy"
+    },
+    {
+      "acted_on": "2026-02-25",
+      "actor": "chamber",
+      "chamber_id": "mn-lower",
+      "classification": [],
+      "committee_source_key": null,
+      "description": "Author added Johnson, W."
+    },
+    {
+      "acted_on": "2026-03-18",
+      "actor": "chamber",
+      "chamber_id": "mn-lower",
+      "classification": [
+        "committee-passage-favorable"
+      ],
+      "committee_source_key": null,
+      "description": "Committee report, to adopt as amended"
+    },
+    {
+      "acted_on": "2026-03-18",
+      "actor": "chamber",
+      "chamber_id": "mn-lower",
+      "classification": [
+        "reading-2"
+      ],
+      "committee_source_key": null,
+      "description": "Second reading"
+    },
+    {
+      "acted_on": "2026-04-30",
+      "actor": "chamber",
+      "chamber_id": "mn-lower",
+      "classification": [],
+      "committee_source_key": null,
+      "description": "House rule 1.21, placed on Calendar for the Day Monday, May 4, 2026"
+    },
+    {
+      "acted_on": "2026-05-04",
+      "actor": "chamber",
+      "chamber_id": "mn-lower",
+      "classification": [
+        "amendment-passage"
+      ],
+      "committee_source_key": null,
+      "description": "Amended"
+    },
+    {
+      "acted_on": "2026-05-04",
+      "actor": "chamber",
+      "chamber_id": "mn-lower",
+      "classification": [
+        "reading-3"
+      ],
+      "committee_source_key": null,
+      "description": "Third reading as amended"
+    },
+    {
+      "acted_on": "2026-05-04",
+      "actor": "chamber",
+      "chamber_id": "mn-lower",
+      "classification": [
+        "passage"
+      ],
+      "committee_source_key": null,
+      "description": "Bill was passed as amended"
+    },
+    {
+      "acted_on": "2026-05-05",
+      "actor": "chamber",
+      "chamber_id": "mn-upper",
+      "classification": [
+        "receipt"
+      ],
+      "committee_source_key": null,
+      "description": "Received from House"
+    },
+    {
+      "acted_on": "2026-05-05",
+      "actor": "chamber",
+      "chamber_id": "mn-upper",
+      "classification": [
+        "introduction",
+        "reading-1"
+      ],
+      "committee_source_key": null,
+      "description": "Introduction and first reading"
+    },
+    {
+      "acted_on": "2026-05-05",
+      "actor": "chamber",
+      "chamber_id": "mn-upper",
+      "classification": [
+        "referral-committee"
+      ],
+      "committee_ref": "Rules and Administration",
+      "committee_source_key": null,
+      "description": "Referred to Rules and Administration for comparison with SF3587, now on General Orders"
+    },
+    {
+      "acted_on": "2026-05-06",
+      "actor": "chamber",
+      "chamber_id": "mn-upper",
+      "classification": [
+        "committee-passage-favorable",
+        "substitution"
+      ],
+      "committee_source_key": null,
+      "description": "Comm report: Subst. for SF on General Orders SF3587"
+    },
+    {
+      "acted_on": "2026-05-06",
+      "actor": "chamber",
+      "chamber_id": "mn-upper",
+      "classification": [
+        "reading-2"
+      ],
+      "committee_source_key": null,
+      "description": "Second reading"
+    },
+    {
+      "acted_on": "2026-05-07",
+      "actor": "chamber",
+      "chamber_id": "mn-lower",
+      "classification": [],
+      "committee_source_key": null,
+      "description": "Returned from Senate"
+    },
+    {
+      "acted_on": "2026-05-07",
+      "actor": "chamber",
+      "chamber_id": "mn-upper",
+      "classification": [],
+      "committee_source_key": null,
+      "description": "Special Order"
+    },
+    {
+      "acted_on": "2026-05-07",
+      "actor": "chamber",
+      "chamber_id": "mn-upper",
+      "classification": [
+        "reading-3",
+        "passage"
+      ],
+      "committee_source_key": null,
+      "description": "Third reading Passed"
+    },
+    {
+      "acted_on": "2026-05-11",
+      "actor": "executive",
+      "chamber_id": null,
+      "classification": [
+        "executive-receipt"
+      ],
+      "committee_source_key": null,
+      "description": "Presented to Governor 05/11/26"
+    },
+    {
+      "acted_on": "2026-05-11",
+      "actor": "executive",
+      "chamber_id": null,
+      "classification": [
+        "executive-receipt"
+      ],
+      "committee_source_key": null,
+      "description": "Presentment date 05/11/26"
+    },
+    {
+      "acted_on": "2026-05-12",
+      "actor": "executive",
+      "chamber_id": null,
+      "classification": [
+        "executive-signature"
+      ],
+      "committee_source_key": null,
+      "description": "Governor approval 05/12/2026"
+    },
+    {
+      "acted_on": "2026-05-12",
+      "actor": "chamber",
+      "chamber_id": "mn-lower",
+      "classification": [],
+      "committee_source_key": null,
+      "description": "Secretary of State, Filed 05/12/2026"
+    },
+    {
+      "acted_on": "2026-05-12",
+      "actor": "executive",
+      "chamber_id": null,
+      "classification": [
+        "executive-signature"
+      ],
+      "committee_source_key": null,
+      "description": "Governor's action Approval 05/12/26"
+    },
+    {
+      "acted_on": "2026-05-12",
+      "actor": "chamber",
+      "chamber_id": "mn-upper",
+      "classification": [],
+      "committee_source_key": null,
+      "description": "Secretary of State Chapter 91 05/12/26"
+    },
+    {
+      "acted_on": "2026-08-01",
+      "actor": "chamber",
+      "chamber_id": "mn-upper",
+      "classification": [],
+      "committee_source_key": null,
+      "description": "Effective date 08/01/2026"
+    }
+  ],
+  "base_number": 3521,
+  "bill_type": "HF",
+  "classification": [
+    "bill"
+  ],
+  "committees": [],
+  "description": null,
+  "effective_on": "2026-08-01",
+  "hearings": [],
+  "identifier": "HF 3521",
+  "introduced_on": "2026-02-19",
+  "jurisdiction_id": "ocd-jurisdiction/country:us/state:mn/government",
+  "origin_chamber_id": "mn-lower",
+  "other_source_keys": [],
+  "session_ended": false,
+  "session_identifier": "2025-2026",
+  "session_law_cite": "Laws 2026, chapter 91",
+  "short_title": null,
+  "simple_resolution": false,
+  "source": "mn-revisor",
+  "source_key": "2025-2026/HF 3521",
+  "sponsors": [
+    {
+      "added_on": null,
+      "chamber_id": "mn-lower",
+      "kind": "primary",
+      "name_raw": "Backer",
+      "ocd_person_id": null,
+      "ordinal": 1,
+      "person_id": null,
+      "removed_on": null,
+      "source_member_id": "15428"
+    },
+    {
+      "added_on": null,
+      "chamber_id": "mn-lower",
+      "kind": "cosponsor",
+      "name_raw": "Huot",
+      "ocd_person_id": null,
+      "ordinal": 2,
+      "person_id": null,
+      "removed_on": null,
+      "source_member_id": "15527"
+    },
+    {
+      "added_on": null,
+      "chamber_id": "mn-lower",
+      "kind": "cosponsor",
+      "name_raw": "Nadeau",
+      "ocd_person_id": null,
+      "ordinal": 3,
+      "person_id": null,
+      "removed_on": null,
+      "source_member_id": "15612"
+    },
+    {
+      "added_on": null,
+      "chamber_id": "mn-lower",
+      "kind": "cosponsor",
+      "name_raw": "Carroll",
+      "ocd_person_id": null,
+      "ordinal": 4,
+      "person_id": null,
+      "removed_on": null,
+      "source_member_id": "15617"
+    },
+    {
+      "added_on": null,
+      "chamber_id": "mn-lower",
+      "kind": "cosponsor",
+      "name_raw": "Johnson, W.",
+      "ocd_person_id": null,
+      "ordinal": 5,
+      "person_id": null,
+      "removed_on": null,
+      "source_member_id": "15637"
+    },
+    {
+      "added_on": null,
+      "chamber_id": "mn-upper",
+      "kind": "primary",
+      "name_raw": "Pappas",
+      "ocd_person_id": null,
+      "ordinal": 6,
+      "person_id": null,
+      "removed_on": null,
+      "source_member_id": "10503"
+    }
+  ],
+  "subjects": [],
+  "title": "Exception to the hospital construction moratorium provided.",
+  "unicameral": false,
+  "versions": [
+    {
+      "media_type": "text/html",
+      "note": null,
+      "source_version_key": "2026.0-HF3521-0",
+      "url": "https://www.revisor.mn.gov/bills/94/2026/0/HF/3521/versions/0/",
+      "version_date": "2026-02-19",
+      "version_label": "Introduction"
+    },
+    {
+      "media_type": "text/html",
+      "note": null,
+      "source_version_key": "2026.0-HF3521-1",
+      "url": "https://www.revisor.mn.gov/bills/94/2026/0/HF/3521/versions/1/",
+      "version_date": "2026-03-18",
+      "version_label": "1st Engrossment"
+    },
+    {
+      "media_type": "text/html",
+      "note": null,
+      "source_version_key": "2026.0-HF3521-2",
+      "url": "https://www.revisor.mn.gov/bills/94/2026/0/HF/3521/versions/2/",
+      "version_date": "2026-05-05",
+      "version_label": "2nd Engrossment"
+    }
+  ],
+  "votes": []
+}

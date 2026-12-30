@@ -1,0 +1,59 @@
+- id:
+    bioguide: S000709
+    thomas: '01437'
+    lis: S161
+    govtrack: 300092
+    opensecrets: N00001604
+    votesmart: 53340
+    icpsr: 14910
+    fec:
+    - S6PA00100
+    wikipedia: Arlen Specter
+    wikidata: Q363055
+    google_entity_id: kg:/m/0204ym
+  name:
+    first: Arlen
+    last: Specter
+  bio:
+    birthday: '1930-02-12'
+    gender: M
+  terms:
+  - type: sen
+    start: '1981-01-05'
+    end: '1987-01-03'
+    state: PA
+    class: 3
+    party: Republican
+  - type: sen
+    start: '1987-01-06'
+    end: '1993-01-03'
+    state: PA
+    class: 3
+    party: Republican
+  - type: sen
+    start: '1993-01-05'
+    end: '1999-01-03'
+    state: PA
+    class: 3
+    party: Republican
+  - type: sen
+    start: '1999-01-06'
+    end: '2005-01-03'
+    state: PA
+    class: 3
+    party: Republican
+    url: http://specter.senate.gov/
+  - type: sen
+    start: '2005-01-04'
+    end: '2011-01-03'
+    state: PA
+    class: 3
+    party: Democrat
+    url: http://specter.senate.gov/
+    party_affiliations:
+    - start: '2005-01-04'
+      end: '2009-04-30'
+      party: Republican
+    - start: '2009-04-30'
+      end: '2011-01-03'
+      party: Democrat

@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfLegislativeDocument xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://WSLWebServices.leg.wa.gov/">
+  <LegislativeDocument>
+    <Name>1903</Name>
+    <ShortFriendlyName>Original Bill</ShortFriendlyName>
+    <Biennium>2025-26</Biennium>
+    <LongFriendlyName>House Bill 1903</LongFriendlyName>
+    <Description />
+    <Type>House Bills</Type>
+    <Class>Bills</Class>
+    <HtmUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bills/House Bills/1903.htm</HtmUrl>
+    <HtmCreateDate>2025-02-06T11:00:23.023</HtmCreateDate>
+    <HtmLastModifiedDate>2025-02-06T11:00:23.023</HtmLastModifiedDate>
+    <PdfUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/House Bills/1903.pdf</PdfUrl>
+    <PdfCreateDate>2025-02-06T11:00:23.28</PdfCreateDate>
+    <PdfLastModifiedDate>2025-02-06T11:00:23.28</PdfLastModifiedDate>
+    <BillId>HB 1903</BillId>
+  </LegislativeDocument>
+  <LegislativeDocument>
+    <Name>1903-S</Name>
+    <ShortFriendlyName>Substitute Bill</ShortFriendlyName>
+    <Biennium>2025-26</Biennium>
+    <LongFriendlyName>Substitute House Bill 1903 as Recommended by Environment &amp; Energy</LongFriendlyName>
+    <Description />
+    <Type>House Bills</Type>
+    <Class>Bills</Class>
+    <HtmUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bills/House Bills/1903-S.htm</HtmUrl>
+    <HtmCreateDate>2025-02-20T16:18:00.357</HtmCreateDate>
+    <HtmLastModifiedDate>2025-02-20T16:18:00.357</HtmLastModifiedDate>
+    <PdfUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/House Bills/1903-S.pdf</PdfUrl>
+    <PdfCreateDate>2025-02-20T16:18:00.603</PdfCreateDate>
+    <PdfLastModifiedDate>2025-02-20T16:18:00.603</PdfLastModifiedDate>
+    <BillId>SHB 1903</BillId>
+  </LegislativeDocument>
+  <LegislativeDocument>
+    <Name>1903-S2</Name>
+    <ShortFriendlyName>Second Substitute</ShortFriendlyName>
+    <Biennium>2025-26</Biennium>
+    <LongFriendlyName>Second Substitute House Bill 1903 as Recommended by Appropriations</LongFriendlyName>
+    <Description />
+    <Type>House Bills</Type>
+    <Class>Bills</Class>
+    <HtmUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bills/House Bills/1903-S2.htm</HtmUrl>
+    <HtmCreateDate>2026-02-09T15:05:01.487</HtmCreateDate>
+    <HtmLastModifiedDate>2026-02-09T15:05:01.487</HtmLastModifiedDate>
+    <PdfUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/House Bills/1903-S2.pdf</PdfUrl>
+    <PdfCreateDate>2026-02-09T15:05:01.69</PdfCreateDate>
+    <PdfLastModifiedDate>2026-02-09T15:05:01.69</PdfLastModifiedDate>
+    <BillId>E2SHB 1903</BillId>
+  </LegislativeDocument>
+  <LegislativeDocument>
+    <Name>1903-S2.E</Name>
+    <ShortFriendlyName>Engrossed Second Substitute</ShortFriendlyName>
+    <Biennium>2025-26</Biennium>
+    <LongFriendlyName>Engrossed Second Substitute House Bill 1903 as Recommended by Appropriations</LongFriendlyName>
+    <Description />
+    <Type>House Bills</Type>
+    <Class>Bills</Class>
+    <HtmUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bills/House Bills/1903-S2.E.htm</HtmUrl>
+    <HtmCreateDate>2026-02-14T16:46:01.633</HtmCreateDate>
+    <HtmLastModifiedDate>2026-02-14T16:46:01.633</HtmLastModifiedDate>
+    <PdfUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/House Bills/1903-S2.E.pdf</PdfUrl>
+    <PdfCreateDate>2026-02-14T16:46:01.827</PdfCreateDate>
+    <PdfLastModifiedDate>2026-02-14T16:46:01.827</PdfLastModifiedDate>
+    <BillId>E2SHB 1903</BillId>
+  </LegislativeDocument>
+  <LegislativeDocument>
+    <Name>1903-S2.PL</Name>
+    <ShortFriendlyName>Bill as Passed Legislature</ShortFriendlyName>
+    <Biennium>2025-26</Biennium>
+    <LongFriendlyName>Engrossed Second Substitute House Bill 1903 as Recommended by Appropriations - as passed by the Legislature</LongFriendlyName>
+    <Description />
+    <Type>House Passed Legislature</Type>
+    <Class>Bills</Class>
+    <HtmUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bills/House Passed Legislature/1903-S2.PL.htm</HtmUrl>
+    <HtmCreateDate>2026-03-11T18:11:03.99</HtmCreateDate>
+    <HtmLastModifiedDate>2026-03-11T18:11:03.99</HtmLastModifiedDate>
+    <PdfUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/House Passed Legislature/1903-S2.PL.pdf</PdfUrl>
+    <PdfCreateDate>2026-03-11T18:11:04.147</PdfCreateDate>
+    <PdfLastModifiedDate>2026-03-11T18:11:04.147</PdfLastModifiedDate>
+    <BillId>E2SHB 1903</BillId>
+  </LegislativeDocument>
+  <LegislativeDocument>
+    <Name>1903-S2.SL</Name>
+    <ShortFriendlyName>Session Law</ShortFriendlyName>
+    <Biennium>2025-26</Biennium>
+    <LongFriendlyName>Engrossed Second Substitute House Bill 1903 - Session Law Chapter 252 Year 2026 as Recommended by Appropriations</LongFriendlyName>
+    <Description>C 252 L 26</Description>
+    <Type>Session Laws</Type>
+    <Class>Bills</Class>
+    <HtmUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bills/Session Laws/House/1903-S2.SL.htm</HtmUrl>
+    <HtmCreateDate>2026-04-01T13:43:46.77</HtmCreateDate>
+    <HtmLastModifiedDate>2026-04-01T13:43:46.77</HtmLastModifiedDate>
+    <PdfUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/Session Laws/House/1903-S2.SL.pdf</PdfUrl>
+    <PdfCreateDate>2026-04-01T13:43:46.957</PdfCreateDate>
+    <PdfLastModifiedDate>2026-04-01T13:43:46.957</PdfLastModifiedDate>
+    <BillId>E2SHB 1903</BillId>
+  </LegislativeDocument>
+</ArrayOfLegislativeDocument>

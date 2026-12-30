@@ -1,0 +1,393 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfLegislativeStatus xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://WSLWebServices.leg.wa.gov/">
+  <LegislativeStatus>
+    <BillId>SSB 5185</BillId>
+    <HistoryLine>Governor signed.</HistoryLine>
+    <ActionDate>2026-03-23T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 154 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>SSB 5185</BillId>
+    <HistoryLine>Chapter 154, 2026 Laws.</HistoryLine>
+    <ActionDate>2026-03-23T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 154 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>SSB 5185</BillId>
+    <HistoryLine>Effective date 6/11/2026.</HistoryLine>
+    <ActionDate>2026-03-23T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 154 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>ESB 5272</BillId>
+    <HistoryLine>Governor signed.</HistoryLine>
+    <ActionDate>2026-03-23T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 155 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>ESB 5272</BillId>
+    <HistoryLine>Chapter 155, 2026 Laws.</HistoryLine>
+    <ActionDate>2026-03-23T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 155 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>ESB 5272</BillId>
+    <HistoryLine>Effective date 6/11/2026.</HistoryLine>
+    <ActionDate>2026-03-23T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 155 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>E2SSB 5395</BillId>
+    <HistoryLine>Governor signed.</HistoryLine>
+    <ActionDate>2026-03-23T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 157 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>E2SSB 5395</BillId>
+    <HistoryLine>Chapter 157, 2026 Laws.</HistoryLine>
+    <ActionDate>2026-03-23T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 157 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>E2SSB 5395</BillId>
+    <HistoryLine>Effective date 6/11/2026*.</HistoryLine>
+    <ActionDate>2026-03-23T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 157 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>ESSB 5845</BillId>
+    <HistoryLine>Governor signed.</HistoryLine>
+    <ActionDate>2026-03-23T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 158 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>ESSB 5845</BillId>
+    <HistoryLine>Chapter 158, 2026 Laws.</HistoryLine>
+    <ActionDate>2026-03-23T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 158 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>ESSB 5845</BillId>
+    <HistoryLine>Effective date 6/11/2026*.</HistoryLine>
+    <ActionDate>2026-03-23T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 158 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>SSB 5938</BillId>
+    <HistoryLine>Governor signed.</HistoryLine>
+    <ActionDate>2026-03-23T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 156 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>SSB 5938</BillId>
+    <HistoryLine>Chapter 156, 2026 Laws.</HistoryLine>
+    <ActionDate>2026-03-23T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 156 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>SSB 5938</BillId>
+    <HistoryLine>Effective date 6/11/2026.</HistoryLine>
+    <ActionDate>2026-03-23T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 156 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>ESSB 6110</BillId>
+    <HistoryLine>Governor signed.</HistoryLine>
+    <ActionDate>2026-03-23T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 159 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>ESSB 6110</BillId>
+    <HistoryLine>Chapter 159, 2026 Laws.</HistoryLine>
+    <ActionDate>2026-03-23T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 159 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>ESSB 6110</BillId>
+    <HistoryLine>Effective date 6/11/2026*.</HistoryLine>
+    <ActionDate>2026-03-23T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 159 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>SB 6134</BillId>
+    <HistoryLine>Governor signed.</HistoryLine>
+    <ActionDate>2026-03-23T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>C 161 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>SB 6134</BillId>
+    <HistoryLine>Chapter 161, 2026 Laws.</HistoryLine>
+    <ActionDate>2026-03-23T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>C 161 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>SB 6134</BillId>
+    <HistoryLine>Effective date 6/11/2026.</HistoryLine>
+    <ActionDate>2026-03-23T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>C 161 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>SB 6136</BillId>
+    <HistoryLine>Governor signed.</HistoryLine>
+    <ActionDate>2026-03-23T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>C 162 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>SB 6136</BillId>
+    <HistoryLine>Chapter 162, 2026 Laws.</HistoryLine>
+    <ActionDate>2026-03-23T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>C 162 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>SB 6136</BillId>
+    <HistoryLine>Effective date 6/11/2026.</HistoryLine>
+    <ActionDate>2026-03-23T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>C 162 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>ESSB 6162</BillId>
+    <HistoryLine>Governor signed.</HistoryLine>
+    <ActionDate>2026-03-23T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 163 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>ESSB 6162</BillId>
+    <HistoryLine>Chapter 163, 2026 Laws.</HistoryLine>
+    <ActionDate>2026-03-23T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 163 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>ESSB 6162</BillId>
+    <HistoryLine>Effective date 6/11/2026.</HistoryLine>
+    <ActionDate>2026-03-23T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 163 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>SB 6244</BillId>
+    <HistoryLine>Governor signed.</HistoryLine>
+    <ActionDate>2026-03-23T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>C 164 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>SB 6244</BillId>
+    <HistoryLine>Chapter 164, 2026 Laws.</HistoryLine>
+    <ActionDate>2026-03-23T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>C 164 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>SB 6244</BillId>
+    <HistoryLine>Effective date 6/11/2026.</HistoryLine>
+    <ActionDate>2026-03-23T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>C 164 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>SSB 6248</BillId>
+    <HistoryLine>Governor signed.</HistoryLine>
+    <ActionDate>2026-03-23T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 165 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>SSB 6248</BillId>
+    <HistoryLine>Chapter 165, 2026 Laws.</HistoryLine>
+    <ActionDate>2026-03-23T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 165 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>SSB 6248</BillId>
+    <HistoryLine>Effective date 6/11/2026*.</HistoryLine>
+    <ActionDate>2026-03-23T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 165 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>SSB 6269</BillId>
+    <HistoryLine>Governor signed.</HistoryLine>
+    <ActionDate>2026-03-23T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 160 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>SSB 6269</BillId>
+    <HistoryLine>Chapter 160, 2026 Laws.</HistoryLine>
+    <ActionDate>2026-03-23T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 160 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>SSB 6269</BillId>
+    <HistoryLine>Effective date 6/11/2026.</HistoryLine>
+    <ActionDate>2026-03-23T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 160 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>SSB 6309</BillId>
+    <HistoryLine>Governor signed.</HistoryLine>
+    <ActionDate>2026-03-23T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 166 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>SSB 6309</BillId>
+    <HistoryLine>Chapter 166, 2026 Laws.</HistoryLine>
+    <ActionDate>2026-03-23T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 166 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>SSB 6309</BillId>
+    <HistoryLine>Effective date 6/11/2026*.</HistoryLine>
+    <ActionDate>2026-03-23T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 166 L 26     </Status>
+  </LegislativeStatus>
+</ArrayOfLegislativeStatus>

@@ -1,0 +1,789 @@
+<PRORULE>
+            <PREAMB>
+                <AGENCY TYPE="N">FEDERAL MEDIATION AND CONCILIATION SERVICE</AGENCY>
+                <CFR>29 CFR PART 1404</CFR>
+                <RIN>RIN 3076-AA32</RIN>
+                <SUBJECT>Federal Sector Labor Arbitration</SUBJECT>
+                <AGY>
+                    <HD SOURCE="HED">AGENCY:</HD>
+                    <P>Federal Mediation and Conciliation Service.</P>
+                </AGY>
+                <ACT>
+                    <PRTPAGE P="79563"/>
+                    <HD SOURCE="HED">ACTION:</HD>
+                    <P>Proposed rule.</P>
+                </ACT>
+                <SUM>
+                    <HD SOURCE="HED">SUMMARY:</HD>
+                    <P>The Federal Mediation and Conciliation Service (FMCS) proposes to amend its arbitration services regulations to establish and administer a Roster of Federal Arbitrators for Federal sector labor disputes; create a Federal Arbitrator Review Board; revise qualification, listing, fee, suspension, and removal standards; and update procedures for requesting panels, selecting arbitrators, conducting hearings, reporting awards, and handling fee disputes in matters involving Federal agencies and labor organizations representing Federal employees. There are three information collection requests accompanying this rule.</P>
+                </SUM>
+                <EFFDATE>
+                    <HD SOURCE="HED">DATES:</HD>
+                    <P>Comments must be received on or before January 4, 2027.</P>
+                </EFFDATE>
+                <ADD>
+                    <HD SOURCE="HED">ADDRESSES:</HD>
+                    <P>You may submit comments electronically by the following methods:</P>
+                    <P>
+                        <E T="03">Federal eRulemaking Portal: https://www.regulations.gov.</E>
+                         Follow the instructions on the website for submitting comments. Background documents and the plain-language summary of the proposed rule of not more than 100 words in length required by the Providing Accountability Through Transparency Act of 2023 is also available on that website.
+                    </P>
+                    <P>
+                        <E T="03">Email:</E>
+                         You may submit comments for this proposed rule and accompanying information collection requests via email to 
+                        <E T="03">register@fmcs.gov</E>
+                         and include “Federal Sector Labor Arbitration, RIN 3076-AA32” in the subject line. Please also include a citation to the applicable heading within the proposed rule to which your comment pertains.
+                    </P>
+                    <P>
+                        <E T="03">Mail:</E>
+                         You may submit comments for this proposed rule and accompanying information collection requests via mail to Office of General Counsel, Federal Mediation and Conciliation Service, One Independence Square, 250 E St. SW, Washington, DC 20427. Please also include a citation to the applicable heading within the proposed rule to which your comment pertains.
+                    </P>
+                    <P>
+                        Comments should be confined to issues pertinent to the NPRM, identify the agency's name and public docket number, FMCS-XXXX-XXXX, explain the reasons for any recommended changes, and reference the specific section and wording being addressed, where possible. All comments received will be posted without change to 
+                        <E T="03">https://www.regulations.gov,</E>
+                         including any personal information provided. To ensure that your comments will be considered, you must submit them within the specified open comment period. FMCS will consider all comments received on or before the closing date for comments. FMCS may make changes to this rule after considering the comments received.
+                    </P>
+                </ADD>
+                <FURINF>
+                    <HD SOURCE="HED">FOR FURTHER INFORMATION CONTACT:</HD>
+                    <P>
+                        Anna Davis, General Counsel, Federal Mediation and Conciliation Service, (202) 606-3737, 
+                        <E T="03">adavis@fmcs.gov.</E>
+                    </P>
+                </FURINF>
+            </PREAMB>
+            <SUPLINF>
+                <HD SOURCE="HED">SUPPLEMENTARY INFORMATION:</HD>
+                <HD SOURCE="HD1">I. Background and Purpose</HD>
+                <P>Under the Federal Service Labor-Management Relations Statute (the Statute), chapter 71 of Title 5, United States Code, Federal sector collective bargaining agreements (CBAs) must include negotiated grievance procedures that provide for binding arbitration of unresolved grievances. 5 U.S.C. 7121. Federal CBAs typically provide for the parties to request a panel of potential arbitrators from FMCS, with the parties selecting their arbitrator from the panel. Where no CBA is in effect, there is no negotiated grievance procedure under 5 U.S.C. 7121 and no occasion for a request for FMCS arbitration services, and the proposed rule would have no application. Where an agency or subdivision has been excepted from chapter 71 under 5 U.S.C. 7103(b), proposed § 1404.13(b), discussed below, would apply. FMCS also recognizes that existing CBAs vary in how they describe the selection of arbitrators. Where a CBA provides for a panel from FMCS without specifying a roster, FMCS would furnish a panel from the Federal Roster under proposed § 1404.9(h). Where a CBA specifies a different method of selection, the parties' negotiated procedure continues to govern under 5 U.S.C. 7121, and nothing in this rule would alter the parties' obligations under their agreement.</P>
+                <P>Federal sector arbitration differs materially from private-sector labor arbitration. Private arbitrators typically adjudicate disputes over contractual language. Federal arbitrators, by contrast, adjudicate grievances over both alleged contractual violations and violations of any law, rule, or regulation affecting working conditions. 5 U.S.C. 7103(a)(9). Consequently, Federal arbitrators may be required to apply not only the parties' collective bargaining agreement but also the provisions of Title 5, Government-wide rules and regulations, agency regulations and policies, management-rights limitations, statutory remedial limits, and other legal requirements unique to the Federal civil service. Federal sector arbitration awards may also affect agency operations and the implementation of public policy across the Executive Branch.</P>
+                <P>FMCS is concerned that its existing roster structure does not adequately account for these Federal sector requirements. The Statute was meant to address the unique Federal sector labor context and “to establish procedures which are designed to meet the special requirements and needs of the Government.” 5 U.S.C. 7101(b). Nonetheless, under existing regulations at 29 CFR part 1404, FMCS maintains single Roster of Arbitrators (the Roster) for both private-sector and Federal sector arbitrations, and the criteria for admission focus on general labor-relations dispute-resolution experience, collective-bargaining experience, hearing management, and award-writing ability. The current regulations do not establish a separate Federal sector roster or require applicants who will hear Federal sector cases to demonstrate substantive experience in Federal agency operations, Title 5 (and, for certain agencies, other titles such as title 38, 21, etc.), Federal Labor Relations Authority (FLRA) precedent, Federal personnel systems, or the laws, rules, and regulations that govern Federal working conditions. Under existing screening criteria, arbitrators listed on the Roster primarily have experience adjudicating private sector labor disputes arising under the National Labor Relations Act, 29 U.S.C. 151-69. Consequently, there are Federal grievances being decided by adjudicators with limited experience in agency operations or Federal employment policies.</P>
+                <P>
+                    FLRA review of arbitration awards, while important, is not a substitute for ensuring Federal sector competence before an arbitrator is selected. Under 5 U.S.C. 7122, either party may file exceptions to an arbitration award, other than awards involving adverse actions, but the FLRA may find an award deficient only if it is contrary to law, rule, or regulation, or on grounds similar to those applied by Federal courts in private-sector labor-management relations. If no exception is timely filed, the award becomes final and binding, and the agency must take the actions required by the award. Those limits mean that FLRA review is appellate, case-specific, and dependent on a party's timely invocation of exceptions. FLRA review is not a de novo reconsideration of every Federal sector award, it is unavailable in cases involving adverse actions, and it provides no general oversight of arbitrator qualifications. Courts have also emphasized the “highly deferential” nature of FLRA review of 
+                    <PRTPAGE P="79564"/>
+                    arbitral contract interpretation, holding that the FLRA may not set aside an award merely because it disagrees with an arbitrator's interpretation so long as the arbitrator was “arguably” construing or applying the CBA and acting within the scope of authority.
+                    <SU>i</SU>
+                </P>
+                <P>
+                    FMCS has heard concerns from both agencies and unions about receiving panels with arbitrators who lack substantive Federal sector experience. Individuals unfamiliar with Federal labor and employment law and policies are not well positioned to effectively apply them. FMCS is also aware of a cited study reporting a substantial reversal rate among appealed arbitration awards in a seven-agency sample.
+                    <SU>ii</SU>
+                     That study drew on a dataset of 986 FLRA adjudications involving immigration, tax, and environmental agencies over approximately forty years. The study found that more than a fifth of the awards in that sample were reversed.
+                    <SU>iii</SU>
+                     This reversal rate within the cited sample is high, especially considering the narrow grounds on which those awards can be set aside. In the most recent years in the sample, the reversal rate climbed to more than half.
+                    <SU>iv</SU>
+                </P>
+                <P>
+                    Current practices administering Federal sector arbitration are in significant tension with modern constitutional jurisprudence. Article II of the Constitution vests the executive power in the President. The Supreme Court has repeatedly explained that this vesting gives the President “general administrative control of those executing the laws.” 
+                    <E T="03">Seila Law LLC</E>
+                     v. 
+                    <E T="03">Consumer Fin. Prot. Bureau,</E>
+                     591 U.S. 197, 213 (2020) (quoting 
+                    <E T="03">Myers</E>
+                     v. 
+                    <E T="03">United States,</E>
+                     272 U.S. 52, 163-164 (1926)).
+                </P>
+                <P>
+                    However, binding arbitration can significantly constrain the President's administrative authority over bargaining-unit employees. Where a negotiated grievance procedure covers an adverse action (
+                    <E T="03">e.g.,</E>
+                     a removal) and the employee elects that procedure under 5 U.S.C. 7121(e), a labor organization may pursue the matter to binding arbitration as provided by the applicable CBA not reviewable through FLRA exceptions, nor can agencies generally appeal them to federal courts.
+                    <SU>v</SU>
+                     Arbitral awards concerning other matters are subject to the highly deferential review framework in 5 U.S.C. 7122. This scheme gives arbitrators substantial decisional authority over changes to bargaining-unit employees' working conditions, subject to either limited or no statutory and judicial review, depending on the subject matter. For example, within the statutory framework, an agency cannot appeal an arbitrator's order directing reinstatement of an employee for serious misconduct or underperformance.
+                </P>
+                <P>
+                    This limitation on reviewability is constitutionally significant insofar as arbitrators are private citizens who are not subject to Presidential supervision. The Supreme Court has held that the Constitution makes the “President responsible for the actions of the Executive Branch” and that the President cannot divest himself of “ultimate responsibility or the obligation to supervise that goes with it.” 
+                    <E T="03">Free Enter. Fund</E>
+                     v. 
+                    <E T="03">Pub. Co. Acct. Oversight Bd.,</E>
+                     561 U.S. 477, 496-97 (2010). Implementing the Statute in a manner that deprives the President of ultimate responsibility for the conduct and performance of a significant portion of the Federal workforce raises weighty constitutional issues. It is not clear that arbitrators can constitutionally exercise significant administrative authority over the executive branch without Presidential supervision.
+                </P>
+                <P>
+                    This rulemaking is intended to address both these administrative and constitutional concerns by establishing a separate FMCS Roster of Federal Arbitrators (the Federal Roster) for disputes involving Federal agencies and labor organizations representing Federal employees; creating a Federal Arbitrator Review Board; adopting qualification and retention criteria (including removal from the Federal Roster by Presidential directive); requiring training focused on federal sector labor arbitration for all those appearing on the Federal Roster; requiring panel requests to be served primarily from the Federal Roster unless the parties jointly request otherwise; and requiring reporting of final FLRA or judicial decisions setting aside, vacating, or remanding Federal sector awards. These changes are designed to improve the quality, consistency, and efficiency of Federal sector arbitration while preserving party choice, the independence of arbitrators, and the statutory role of the FLRA and the courts. The changes will also situate binding arbitration in the context of Presidential supervision of the executive branch, prophylactically addressing potential constitutional concerns.
+                    <SU>vi</SU>
+                </P>
+                <HD SOURCE="HD1">II. Section-by-Section Analysis</HD>
+                <P>FMCS proposes to amend 29 CFR part 1404 to establish a separate FMCS Roster of Federal Arbitrators for Federal sector labor arbitration matters, create administrative procedures for admission to and retention on that roster, and conform related arbitration-service procedures to the use of the Federal Roster. The amendments preserve FMCS's existing Roster of Arbitrators while adding Federal sector-specific qualifications, review procedures, conflict-management experience, and familiarity with agency operations and labor management relations. FMCS intends that the amendments would apply to requests for arbitration services received on or after the effective date of the amendments to Section 1404.9(h).</P>
+                <HD SOURCE="HD2">Authority Citation</HD>
+                <P>
+                    FMCS proposes to revise the authority citation for part 1404 to include 5 U.S.C. 7121-22. The existing authority citation includes 29 U.S.C. 172 and 173 
+                    <E T="03">et seq.,</E>
+                     including 29 U.S.C. 173(f). These statutory provisions authorize FMCS to make its services available to Federal agencies to aid in the resolution of disputes under the provisions of subchapter IV of chapter 5 of Title 5.
+                </P>
+                <P>
+                    FMCS believes that authorization to refer arbitrators to agencies to decide grievances arising under the Statute is implicit in 5 U.S.C. 7121(b), which requires agencies to negotiate CBAs that provide that any grievance the parties cannot mutually resolve shall be subject to binding arbitration. 5 U.S.C. 7122 makes arbitration awards binding upon agencies unless the FLRA overturns them on narrow grounds. Statutory grants may carry authority reasonably necessary to implement the granted function. 
+                    <E T="03">F.T.C.</E>
+                     v. 
+                    <E T="03">Dean Foods Co.,</E>
+                     384 U.S. 597, 608 (1966); 
+                    <E T="03">China Unicom (Ams.) Operations Ltd.</E>
+                     v. 
+                    <E T="03">F.C.C.,</E>
+                     124 F.4th 1128, 1134 (9th Cir. 2024) (citing 
+                    <E T="03">Motion Picture Ass'n of Am., Inc.</E>
+                     v. 
+                    <E T="03">F.C.C.,</E>
+                     309 F.3d 796, 806 (D.C. Cir. 2002)).
+                </P>
+                <P>FMCS reads the binding-arbitration requirement in 5 U.S.C. 7121(b) to permit referral mechanisms reasonably necessary to effectuate the statute. Congress has required agencies to engage in binding arbitration. This requirement necessarily implies that agencies may obtain referrals of potential arbitrators, and FMCS, which maintains a roster used to provide arbitrator referrals for chapter 71 Federal sector disputes, may provide such referrals. Accordingly, 5 U.S.C. 7121(b) generally authorizes FMCS to refer arbitrators to agencies in Federal sector labor disputes. FMCS proposes amending the authority citation to reflect this fact. This revision clarifies the statutory bases for FMCS's arbitration services in Federal sector grievance-arbitration matters.</P>
+                <HD SOURCE="HD2">Subpart A Heading and § 1404.1—Scope and Authority</HD>
+                <P>
+                    FMCS proposes to revise the heading of subpart A from “Arbitration Policy; Administration of Roster” to “Arbitration Policy; Administration of 
+                    <PRTPAGE P="79565"/>
+                    Rosters.” This change reflects that FMCS would administer both the existing FMCS Roster of Arbitrators (the Roster) and the new FMCS Roster of Federal Arbitrators (the Federal Roster).
+                </P>
+                <P>FMCS also proposes to revise § 1404.1 to define the scope of part 1404 as applying to arbitrators listed on either the Roster or the Federal Roster, applicants for listing on any roster, and parties seeking names or panels of arbitrators from any roster. The revised section would also state the statutory authority for part 1404 and identify that, for Federal sector grievance arbitration matters, FMCS is acting under 5 U.S.C. 7121-22 in addition to its general statutory authorities.</P>
+                <HD SOURCE="HD2">§ 1404.3—Administrative Responsibilities</HD>
+                <P>FMCS proposes to revise § 1404.3(a) to specify that the Director of FMCS is the final agency authority on all questions concerning the Roster and the Federal Roster, and FMCS arbitration procedures.</P>
+                <P>
+                    FMCS also proposes to revise § 1404.3(a) to define the term “Director” for purposes of part 1404. As proposed, “Director” would mean the Director of FMCS; any individual serving as Acting Director of FMCS pursuant to the Federal Vacancies Reform Act of 1998, 5 U.S.C. 3345 
+                    <E T="03">et seq.;</E>
+                     or any official lawfully performing the duties and functions of the Director pursuant to a delegation of authority. Part 1404 assigns the Director significant responsibilities, including final decisions on the listing, suspension, removal, and reinstatement of arbitrators. These functions must continue without interruption when the office of the Director is vacant or when the Director is absent or unable to act, and FMCS, like other agencies, routinely delegates duties and functions to subordinate officials in the ordinary course of administration. The proposed definition would make explicit that actions this part assigns to the Director may be taken by an Acting Director lawfully serving under the Vacancies Act or by an official lawfully exercising the Director's delegated authority. This change would ensure continuity in the administration of the Roster and the Federal Roster and avoid uncertainty regarding the validity of listing, suspension, removal, and other actions taken under this part during a vacancy in the office of the Director or pursuant to a lawful delegation.
+                </P>
+                <P>FMCS proposes to revise § 1404.3(b) to specify that the Office of Arbitration maintains both the Roster and the Federal Roster. The Office of Arbitration would continue to administer subpart C, assist in training and developing arbitrators, and provide names or panels of names of listed arbitrators to requesting parties.</P>
+                <P>FMCS further proposes to add § 1404.3(d), establishing a Federal Arbitrator Review Board (“Federal Board”). The Federal Board would consist of a chair and members appointed by the Director, who would serve at the Director's pleasure, and would be composed entirely of full-time officers or employees of the Federal Government. FMCS would establish procedures for carrying out the Federal Board's duties. Limiting membership to full-time Federal officers or employees mirrors the composition of the existing Board under § 1404.3(c), ensures that decisions affecting the Federal Roster are made by persons accountable within the Executive Branch, and avoids creating an advisory committee subject to the Federal Advisory Committee Act. Officers or employees would be permitted to serve on both the existing Arbitrator Review Board and the Federal Board.</P>
+                <P>The Federal Board would review the qualifications of applicants for listing on the Federal Roster; review the continued eligibility of persons whose Federal Roster status has been questioned; recommend acceptance, rejection, or withdrawal of Federal Roster listing; and review arbitration policies, procedures, regulations, and written guidance concerning use of Federal Roster arbitrators.</P>
+                <P>FMCS also proposes adding a recusal requirement for Federal Board members when a matter involves an applicant or arbitrator with whom the member has a personal, financial, professional, supervisory, or representational relationship that would create an actual conflict of interest or an appearance of partiality.</P>
+                <HD SOURCE="HD2">Subpart B Heading and § 1404.4—Roster, Federal Roster, and Status of Members</HD>
+                <P>FMCS proposes to revise the heading of subpart B to read “Roster of Arbitrators and Roster of Federal Arbitrators; Admission and Retention.” This change conforms the subpart heading to the creation of the Federal Roster.</P>
+                <P>FMCS proposes to revise § 1404.4 to state that FMCS shall maintain two rosters: a roster of labor arbitrators who meet the criteria for listing and remain in good standing, and a roster of Federal labor arbitrators who meet the criteria for listing, remain in good standing, and are qualified to hear disputes between Federal agencies and labor organizations that represent Federal employees.</P>
+                <P>The revised section would require persons listed on any roster to comply with FMCS rules and regulations, Office of Arbitration (OA) guidelines and procedures, and the Code of Professional Responsibility for Arbitrators of Labor-Management Disputes. Arbitrators listed on the Federal Roster would also be required to comply with the prohibitions on misuse of position in 5 CFR part 2635, subpart G, and Federal employees listed on the Federal Roster would remain subject to all Federal ethics statutes and regulations while performing arbitral duties. The revised section would also preserve the existing principle that arbitrators selected or appointed through FMCS do not become Federal employees by virtue of that selection or appointment. Following selection or appointment, the arbitrator's relationship remains solely with the parties to the dispute, subject to reporting and conduct obligations under part 1404.</P>
+                <P>
+                    FMCS acknowledges that it is required to maintain an additional arbitrator roster under the Federal Insecticide, Fungicide, and Rodenticide Act (FIFRA) (7 U.S.C. 136 
+                    <E T="03">et seq.</E>
+                    ), a requirement which is regulatorily codified at 29 CFR 1440.1. Because that roster serves a unique statutory purpose and is governed by a different regulatory section, FMCS is not proposing to add a reference to the FIFRA roster in this rulemaking.
+                </P>
+                <P>FMCS proposes to clarify that the various codes of conduct to which arbitrators listed on the Rosters are subject cannot supersede FMCS policy. FMCS also proposes to clarify that no person has a right to be listed or to remain listed on either the Roster or the Federal Roster. The revised section would preserve FMCS's authority to establish procedures for preparing panels or appointing arbitrators or factfinders based on factors such as background, experience, availability, acceptability, geography, and the expressed preferences of the parties to the arbitration.</P>
+                <HD SOURCE="HD2">§ 1404.5—Listing on the Roster and Federal Roster; Criteria for Listing and Removal; Procedure for Removal</HD>
+                <P>
+                    FMCS proposes to revise § 1404.5 comprehensively to address applications for both the existing Roster and the new Federal Roster. Applicants for any roster would be required to complete and submit the pertinent FMCS application. The Office of Arbitration would review each application for completeness, make necessary inquiries, and submit the application to the Board, the Federal 
+                    <PRTPAGE P="79566"/>
+                    Board, or both, as applicable. The applicable Board would review the application and forward a recommendation to the Director or the Director's designee. The Director would make the final decision whether an applicant may be listed on the applicable roster, and each applicant would be notified in writing of the Director's decision and the reasons for that decision.
+                </P>
+                <P>For the existing Roster, FMCS proposes to retain general admission criteria focused on labor-relations decision-making experience, collective-bargaining experience, hearing-management ability, ability to analyze testimony and exhibits, and ability to prepare clear and concise findings and awards within reasonable time limits. The proposed rule would clarify that an applicant may qualify based on either decision-making experience in the resolution of labor-relations disputes or extensive and recent collective-bargaining experience and that, in either case, the applicant must be capable of conducting an orderly hearing, analyzing testimony and exhibits, and preparing clear and concise findings and awards within reasonable time limits. The rule would also retain requirements for governmental employees to provide written permission from their employers to work as arbitrators. Federal employees listed on the Roster would not be assigned to panels involving their employing agencies or departments, while governmental employees other than Federal employees would need to provide a statement of the jurisdictions in which they are permitted to perform arbitration work.</P>
+                <HD SOURCE="HD2">Criteria for the Federal Roster</HD>
+                <P>
+                    FMCS proposes separate Federal sector qualification criteria for the Federal Roster. As discussed above, a significant proportion of the appealed awards in the cited seven-agency sample were overturned despite the fact that the FLRA generally cannot set aside lawful arbitration decisions. FMCS believes this occurs in part because the criteria it screens for on the Roster are not reflective of the skills necessary to effectively arbitrate Federal sector grievances. The Roster's selection criteria focus heavily on experience in collective bargaining or resolving labor-relations disputes. However, the vast majority of collective bargaining and labor relations disputes occur outside the Federal government.
+                    <SU>vii</SU>
+                     As a result, selecting for general collective bargaining experience produces arbitrators who typically do not have experience with the Statute, which differs markedly from private sector collective bargaining.
+                    <SU>viii</SU>
+                     The Roster's selection criteria also do not consider experience with Federal employment policies more generally, which Federal sector arbitrators must often apply. The Roster's selection criteria are well targeted to select individuals who can effectively arbitrate private-sector labor disputes, but these are not generally the skills necessary to effectively arbitrate Federal sector grievances.
+                </P>
+                <P>Accordingly, FMCS proposes establishing alternate selection criteria for the Federal Roster to promote selection of individuals with the skills and experience necessary to effectively arbitrate Federal sector grievances. The alternative criteria both narrow and expand eligibility vis-à-vis the Roster.</P>
+                <P>FMCS proposes that applicants may be listed on the Federal Roster only if they have substantive experience in Federal agency operations and in the laws, rules, and regulations that govern Federal working conditions and are not described in disqualifications stated in proposed § 1404.5. Since experience with Federal sector operations is not currently a criterion for listing on the Roster, this change would restrict eligibility for inclusion on the Federal Roster. Former Federal union representatives and agency employees would generally continue to qualify for inclusion, but individuals with purely private-sector (or state or local government) experience would not. This change is intended to ensure that arbitrators adjudicating Federal sector cases have a substantive understanding of agency operations, familiarity with the federal workplace, and applicable legal requirements.</P>
+                <P>At the same time, the proposed Federal sector qualification criteria would not carry over requirements that individuals have extensive and recent experience in collective bargaining and have experience in resolving labor-relations disputes. The vast majority of collective bargaining occurs outside the Federal government. Given the significant differences between Federal and non-Federal bargaining, an applicant's experience with collective bargaining does not generally signal they possess skills relevant to adjudicating Federal sector grievances. FMCS is also concerned that there may be relatively few individuals interested in serving as Federal sector arbitrators who have substantive experience in Federal operations and also have extensive and recent collective bargaining experience or experience in resolving labor relations disputes. Removing these requirements allows individuals with substantive Federal experience to serve as arbitrators even if they had not served in a collective bargaining capacity. The Federal Roster criteria are minimum requirements; where an applicant also has collective bargaining or labor-relations dispute-resolution experience, the Director and the Federal Board would weigh that experience as a favorable factor in deciding whether to list the applicant. Further, grievance arbitration sweeps more broadly in the Federal sector than in the private sector and includes disputes over the misapplication of any law, rule, or regulation. 5 U.S.C. 7103(a)(9)(C)(ii). Limiting eligibility for the Federal Roster to only individuals with collective bargaining experience would exclude from consideration individuals with highly relevant experience in Federal employment law, rules, and regulations other than the Statute.</P>
+                <P>The Federal Roster would also not carry over the Roster's requirement that applicants demonstrate their ability to conduct an orderly hearing, analyze testimony and exhibits, and prepare clear and concise findings and awards within reasonable time limits as a separate listing criterion; instead, applicants would demonstrate these skills through the proof-of-qualification requirements in proposed § 1404.5(c)(2). These criteria generally require an applicant to have previously worked as an arbitrator or adjudicator. Retaining this requirement would sharply limit the number of potential applicants for the Federal Roster. While these are skills necessary for arbitrators to possess, FMCS believes they can be demonstrated through prior adjudicatory experience or by successfully completing the FMCS labor-arbitrator training course and any prescribed apprenticeship in accordance with FMCS policy and as described below. The contents of any prescribed apprenticeship would be defined by FMCS and may include, for example, observing hearings conducted by experienced Federal Roster arbitrators and preparing practice awards for review. FMCS accordingly proposes not to carry over these requirements to the Federal Roster.</P>
+                <P>
+                    FMCS acknowledges that the Federal Roster could include some current Federal employees. Agencies have many career human resources and labor-management relations staff with experience applying Title 5 requirements. Federal employee applicants for the Federal Roster would need written permission from their employing agencies to work as arbitrators and would not be listed on panels involving their employing 
+                    <PRTPAGE P="79567"/>
+                    agencies or departments. The rule would also permit an arbitrator to be listed on both rosters simultaneously, provided the arbitrator separately qualifies for each roster. The proposed rule would also permit FMCS to identify certain positions relating to collective bargaining that will substitute for the general criteria for listing and to identify periodic educational requirements for remaining on the Roster or Federal Roster.
+                </P>
+                <P>
+                    FMCS anticipates that Federal employees listed on the Federal Roster would perform arbitral duties in their official capacity as a voluntary collateral assignment under a written agreement between FMCS and the employing agency. The Administrative Dispute Resolution Act contemplates this arrangement: 5 U.S.C. 573(a) provides that a neutral may be a permanent or temporary officer or employee of the Federal Government, and 5 U.S.C. 573(d) authorizes an agency to use the services of employees of other agencies as neutrals and to enter into interagency agreements providing for reimbursement of the cost of those services. FMCS has previously administered the interagency Shared Neutrals program on this model. Nothing in this part would prohibit the employing agency from seeking reimbursement for the arbitrator's time and expenses from the agency that is a party to the arbitration through a reimbursable agreement between those two agencies. FMCS would not be a party to those reimbursement arrangements. Because a Federal employee serving in an official capacity may not receive compensation from a non-Federal source for the same services, 
+                    <E T="03">see</E>
+                     18 U.S.C. 209; 5 U.S.C. 5536, Federal employee arbitrators would not receive arbitrator fees personally and would not be required to take leave to hear cases; they would sign awards as arbitrators without reference to their employing agencies. Each agreement would address the expected time commitment, how arbitral duties are treated for performance-management purposes, and the employing agency's written permission. Removal from the Federal Roster would end the collateral assignment but would not itself be a personnel action; any action concerning the employee's position of record would be for the employing agency under Title 5. FMCS would notify the employing agency of a removal and would refer any ethics or inspector general complaint concerning a Federal employee arbitrator to the employing agency. FMCS requests comment on the allocation of arbitrator fees between the parties where the arbitrator is a Federal employee serving in an official capacity. FMCS also proposes separate proof-of-qualification requirements for the Roster and Federal Roster. The proposed rule retains the requirement that applicants for the Roster generally need to either (1) submit five recent final and binding labor arbitration awards issued while serving as an impartial arbitrator of record; (2) or successfully complete the FMCS labor arbitrator training course and either submit one qualifying award or complete any required FMCS-specified apprenticeship, together with information demonstrating extensive and recent collective-bargaining experience. Applicants for the Federal Roster would need to either (1) submit five decisions issued while serving as an impartial adjudicator in an official capacity, including service as an arbitrator, administrative adjudicator, or judicial officer; or (2) successfully complete the FMCS labor-arbitrator training course and any prescribed apprenticeship before being listed on the Federal Roster.
+                </P>
+                <P>These revisions allow individuals to qualify for the Federal Roster by having served in many types of adjudicative roles and not just as arbitrators. This change would permit, for example, current and former agency administrative judges and administrative law judges to apply for the Federal Roster, even if they had not been arbitrators. FMCS believes such individuals would generally be well qualified to arbitrate grievances and have demonstrated their capacity to conduct hearings and issue timely decisions. The alternative of taking a labor arbitrator training course allows individuals with Federal experience to qualify for the Federal Roster through training. This mirrors the alternative grounds for qualification for the Roster.</P>
+                <P>FMCS recognizes that the proposed rules have different requirements for inclusion on the Federal Roster vis-à-vis the Roster related to experience in conducting hearings and experience with collective bargaining. Not every individual with substantive agency experience who meets the proposed broader criteria may be appropriate for inclusion on the Federal Roster. Accordingly, FMCS proposes that the Director “may” list individuals on the Federal Roster upon a determination that they meet the relevant criteria, rather than the “will be listed” language used for inclusion on the Roster. This will give the Director discretion to decline to list individuals who may meet the minimum qualifications but may nonetheless be unsuitable for arbitral duties. Circumstances that could render an applicant unsuitable include, for example, prior removal for cause from another arbitration roster, a documented history of misconduct or dishonesty, or a pattern of conduct inconsistent with the Code.</P>
+                <P>
+                    FMCS proposes to clarify the advocacy provisions that apply to both rosters. The rule would continue to require an advocate to cease advocacy before being recommended for listing on the Roster or the Federal Roster by the applicable Board or being listed on the Federal Roster by the Director. The definition of advocate would continue to include persons who represent employers, labor organizations, or individuals in labor-relations or employment-relations matters. However, this regulatory text does not clearly encompass individuals who represent agencies in such matters because it is not clear that an agency is considered an “employer.” Title 29 of the United States Code does not contain a universal definition of the term “employer.” In many important statutory contexts, title 29 definitions of employer expressly exclude Federal agencies.
+                    <SU>ix</SU>
+                     Similarly, the Statute, which regulates Federal labor-management relations, applies to “employees” and “agencies”—not “employers.” Consequently, individuals who advocate for Federal agencies in labor-relations contexts could be considered not to be advocates covered by these regulations.
+                </P>
+                <P>
+                    FMCS proposes to clarify that, for purposes of the Federal Roster, the definition of advocate would also include a person who represents an agency as an employee, attorney, or consultant in adversarial proceedings relating to labor relations or employment relations. This definition would ensure that anyone responsible for representing agencies in adversarial proceedings is appropriately defined as an advocate while allowing agency employees who do not perform such functions to be considered for inclusion. The practical effect is that agency attorneys and labor-relations representatives who represent agencies in adversarial proceedings, like union representatives, would need to cease that representational work before listing. For example, an agency attorney who formerly represented the agency in grievance arbitrations, and who has ceased that representational work, could be listed on the Federal Roster upon satisfying the proof-of-qualification requirements in proposed § 1404.5(c)(2). Federal employees whose duties do not include representing a party in adversarial proceedings—for example, human resources specialists, 
+                    <PRTPAGE P="79568"/>
+                    administrative law judges and administrative judges, equal employment opportunity investigators, and agency attorneys who do not litigate labor or employment matters—would not be advocates on that basis.
+                </P>
+                <HD SOURCE="HD2">Removal From the Federal Roster</HD>
+                <P>FMCS proposes retaining the existing procedures for the Director to remove an arbitrator from the Roster based on recommendations of the Board or on the Director's own initiative. Removal from the Federal Roster would similarly occur by decision of the Director based on recommendations of the Federal Board, the Director's own initiative, as well as pursuant to a directive from the President.</P>
+                <P>The rule would preserve general removal grounds, including no longer meeting admission criteria, becoming an advocate, repeated or flagrant violations of part 1404 or FMCS policies, refusal to make required reports, repeated failure to render timely awards, conduct giving rise to a complaint, or otherwise showing cause for removal, or remaining inactive for more than two years without paying the annual listing fee. These grounds would apply to all rosters.</P>
+                <P>FMCS proposes to establish review and removal provisions specific to the Federal Roster. FMCS proposes an additional Federal Roster review trigger for arbitrators whose awards have been overturned, set aside, or vacated by the FLRA or a court. Under the proposed provision, if three or more awards issued by an arbitrator are overturned, set aside, or vacated in whole, or five or more awards are overturned, set aside, or vacated as to a material issue or remedy, within any five-year period on grounds specified in proposed § 1404.5(e)(2), the Federal Board must review the arbitrator's listing on the Federal Roster and recommend that the Director determine whether the arbitrator possesses the appropriate knowledge, skills, and ability for continued listing on the Federal Roster. This addition would require FMCS to regularly review the performance of arbitrators whose rulings are repeatedly overturned by a higher authority. Such rulings could—but do not necessarily—indicate that the arbitrator lacks the skills or ability necessary to effectively perform their role. This requirement provides a mechanism for reviewing and, in appropriate cases, removing arbitrators based upon failure to apply relevant legal standards in the performance of their duties. In conducting the review, the Federal Board would consider the nature and significance of the identified errors, the arbitrator's overall record, the complexity of the matters involved, corrective actions taken by the arbitrator, and any information submitted by the arbitrator.</P>
+                <P>
+                    FMCS also proposes to provide that the President may direct the FMCS Director to remove an individual from the Federal Roster when the President determines that continued inclusion on the Federal Roster would be inconsistent with the efficient administration of the Federal civil service, the implementation of merit system principles, the effective administration of Federal labor-management relations, or the interests of the United States.
+                    <SU>x</SU>
+                     Upon receipt of such a directive, the Director would ministerially remove the individual from the Federal Roster.
+                </P>
+                <P>This proposal recognizes the President's unique constitutional responsibility for supervising the executive branch and ensuring the faithful execution of the law. It would also reduce the constitutional tension, discussed above, created by giving private arbitrators final or nearly final decisional authority over Federal workforce decisions. Under this proposal, arbitrators would maintain decisional independence in the resolution of individual grievances. At the same time, if the President determined an arbitrator's continued listing undermined merit system principles (including the effective and efficient administration of the Federal workforce), the President could direct that such an arbitrator cease adjudicating Federal cases going forward. Federal grievance arbitration would thus operate in the context of Presidential supervision of the Executive Branch. Arbitrators in whom the President has lost confidence would no longer be eligible for future listing on FMCS Federal Roster panels. This proposal would both strengthen the application of merit system principles within the Federal workforce and prevent grievance arbitrators from functionally displacing the President's supervisory authority over the Federal workforce.</P>
+                <P>This proposal would recognize by regulation authority that Title 5 and the Constitution vest in the President. Title 5 provides that the President shall, “pursuant to the authority otherwise available under this title,” take any action with respect to covered agencies (which include FMCS), including issuing rules, regulations, or directives, that the President determines necessary to ensure that personnel management is based on and embodies the merit system principles. 5 U.S.C. 2301(c)(1). Thus, FMCS interprets these provisions to authorize the President, using otherwise available authority, to direct FMCS to remove arbitrators from Federal grievance assignments when the President determines that doing so advances merit system principles.</P>
+                <P>
+                    Such authority is otherwise available under Title 5. The Supreme Court has held that the President has responsibility for the efficient operations of the Executive Branch. 
+                    <E T="03">Old Dominion Branch No. 496, Nat'l. Ass'n. of Letter Carriers, AFL-CIO</E>
+                     v. 
+                    <E T="03">Austin,</E>
+                     418 U.S. 264, 273 n.5 (1974). The Court has further held that this responsibility, as well as longstanding authority under 5 U.S.C. 7301 to regulate the conduct of executive branch employees, authorized the President to unilaterally create a Federal collective bargaining regime. 
+                    <E T="03">Id.</E>
+                     Prior to the Statute's enactment, Presidential executive orders governed the Federal collective bargaining process, including grievance arbitration. 
+                    <E T="03">See, e.g.,</E>
+                     Exec. Order No. 11491, § 14 (1969). Under the executive-order bargaining regime, the President had authority available to prescribe how arbitrators were selected for, or removed from consideration for, adjudicating grievances. 
+                    <E T="03">See id. at</E>
+                     § 4.
+                </P>
+                <P>
+                    The Statute, enacted as part of the Civil Service Reform Act of 1978 (CSRA), established a comprehensive framework for Federal sector labor-management relations and mandated negotiated grievance procedures and binding arbitration. 5 U.S.C. 7121(b)(1)(C)(iii). However, the Statute is silent on how arbitrators are to be selected. Section 904 of the CSRA (codified as a note to 5 U.S.C. 1101) provides that, “[e]xcept as otherwise expressly provided in this Act . . ., no provision of [the CSRA] shall be construed to limit, curtail, abolish, or terminate any function of, or authority available to, the President which the President had immediately before” the Act's effective date. Accordingly, the CSRA does not displace preexisting Presidential authority under Title 5 and Article II to regulate the selection of arbitrators for Federal sector grievances. Taken together, section 904 of the CSRA and 5 U.S.C. 2301(c) and 7301 authorize Presidential directives to FMCS concerning the continued listing of arbitrators for Federal sector cases where the President determines that such directives are necessary to protect merit system principles, including the effective and efficient operation of the Federal workforce.
+                    <SU>xi</SU>
+                     The proposed rule distinguishes between removal from both rosters and removal from only the Federal Roster. If an arbitrator is listed on both rosters and is removed based on 
+                    <PRTPAGE P="79569"/>
+                    the general removal criteria, the arbitrator would be removed from both rosters. If an arbitrator is removed from the Federal Roster based on the Federal Roster-specific FLRA or judicial review provision, or based on a Presidential directive, that removal would not impair the arbitrator's listing on the general Roster. This formulation is because the general criteria relate to an arbitrator's general qualifications and capacity to arbitrate disputes, while the remaining Federal Roster-specific criteria relate to an arbitrator's ability to apply requirements specific to the Federal sector. FMCS does not believe an arbitrator's errors in applying Federal sector workforce requirements necessarily bear on their ability to arbitrate disputes outside the Federal sector.
+                </P>
+                <P>FMCS proposes to retain the existing procedures for removal from the Roster and generally extend them to the Federal Roster. Complaints about arbitrators listed on either roster could be submitted to the FMCS Office of Arbitration (OA) in writing and would be processed in accordance with FMCS policy. Before recommending an arbitrator's removal from either roster, the applicable board would conduct an inquiry. If the applicable board recommends removal, it would send the arbitrator written notice thereof and the basis for the recommendation in accordance with FMCS policy. The President would not be required to provide arbitrators with notice and an opportunity to respond before directing a removal from the Federal Roster. Title 5 does not provide a basis for FMCS to require the President to engage in such procedures prior to directing the delisting of an arbitrator. The Director would notify an arbitrator in writing of removal from either roster (including Presidentially directed removals), the effective date, and the duration of removal if not indefinite. Removed arbitrators generally could seek reinstatement no earlier than two years after the effective date of removal. An arbitrator removed from the Federal Roster pursuant to a Presidential directive could not be reinstated to the Federal Roster unless the President authorizes reinstatement. Any sitting President could authorize such reinstatement. The Director or designee may authorize an arbitrator's suspension in accordance with Agency policy and procedures.</P>
+                <P>FMCS further proposes to authorize the Director, designee, or OA to suspend, for up to 180 days, any arbitrator listed on the Roster or Federal Roster based on the general removal criteria in proposed § 1404.5(e)(1). Arbitrators would be promptly notified of a suspension and could appeal a suspension enacted by OA to the Board or Federal Board, as applicable, which would make a recommendation to the Director. The Director's decision would constitute final agency action. This scheme extends the existing suspension procedures for the Roster to the Federal Roster.</P>
+                <HD SOURCE="HD2">§ 1404.6—Inactive Status</HD>
+                <P>FMCS proposes to revise § 1404.6(a) to provide that an arbitrator on either the Roster or Federal Roster who continues to meet the criteria for listing on the applicable roster may request temporary inactive status. FMCS also proposes to revise § 1404.6(c) to provide that an arbitrator may remain on inactive status without paying an annual listing fee for two years but will be removed from the Roster or Federal Roster if the arbitrator remains inactive for longer than two years without paying the annual listing fee.</P>
+                <HD SOURCE="HD2">§ 1404.7—Listing Fee</HD>
+                <P>FMCS proposes to revise § 1404.7 to retain the annual listing fee for arbitrators listed on the Roster, as set forth in the appendix to part 1404. The Director would be authorized to require an annual fee for listing on the Federal Roster. However, any Federal Roster listing fee would be waived for Federal agency employees serving as arbitrators in accordance with FMCS policy. Federal agencies that submit names of employees to serve on the Federal Roster would have access to the Federal Roster without charge.</P>
+                <HD SOURCE="HD2">Subpart C—Procedures for Arbitration Services</HD>
+                <P>FMCS proposes conforming amendments to subpart C to reflect the creation and use of the Federal Roster in Federal sector arbitration matters. These amendments address panel requests, selection and appointment, hearing conduct, award reporting, fee disputes, and arbitrator reporting obligations.</P>
+                <HD SOURCE="HD2">§ 1404.9—Procedures for Requesting Arbitration Lists and Panels</HD>
+                <P>FMCS proposes to revise the first sentence of § 1404.9(b)(1) to make the general panel-referral procedure subject to the new Federal sector procedures in § 1404.9(h). OA would continue, upon request, to refer a randomly selected panel of seven arbitrators to parties to an arbitration or fact-finding agreement, or where labor arbitration or fact-finding is provided by statute. OA would continue to provide a biographical sketch for each panel member. FMCS also proposes a conforming amendment to § 1404.9(c)(4) to reflect that FMCS has no power to influence, alter, or set aside decisions of arbitrators listed on the Roster or the Federal Roster.</P>
+                <P>FMCS proposes to add § 1404.9(h), establishing special procedures for requests involving a Federal agency and a labor organization that represents Federal employees. For such requests, arbitration panels would be randomly selected from individuals listed on the Federal Roster unless both parties affirmatively request, at the time the panel request is made, that the panel be drawn from the Roster or affirmatively request a different method of selection. Either party could decline to make such a request or terminate such a request before a panel has been selected.</P>
+                <P>These changes would establish a default rule that arbitrators for Federal sector grievances are drawn from the Federal Roster, which is selected based upon sector-specific knowledge and experience. FMCS expects that this change will produce higher-quality arbitration awards that are less likely to misapply the laws, rules, and regulations that govern Federal sector working conditions and necessitate the filing of FLRA exceptions or appeals to the U.S. Court of Appeals for the Federal Circuit, as applicable. At the same time, the regulations allow parties that are mutually satisfied with the current arbitral selection procedures to continue to use them. Similarly, the regulations would allow the parties to mutually request another method of arbitral selection that they jointly believe would be preferable. For example, the parties could jointly request a panel drawn from both the Roster and the Federal Roster.</P>
+                <P>
+                    The proposed rule would also establish a Federal sector panel exclusion rule. Unless both parties jointly waive the exclusion after disclosure, OA would exclude from a Federal sector panel any individual who, within the preceding two years, was employed by, served as an officer of, was a member of or represented by, or acted as a representative in, labor- or employment-relations matters for either party to the grievance or any local, council, or affiliate of the same labor organization. For this purpose, an officer includes an officer of a labor organization or of an agency, and a representative includes agency attorneys and labor-relations specialists who represent an agency, and union officials and stewards who represent a labor organization in labor- or employment-relations matters. OA will apply the conflict-of-interest and appearance-of-partiality standards stated in proposed § 1404.9(h)(2) and the Code when 
+                    <PRTPAGE P="79570"/>
+                    making Federal sector panel selections. The membership and representation clause would apply equally to Federal employees and non-employees listed on the Federal Roster. Membership in, or representation by, a party labor organization is not by itself a covered relationship under 5 CFR 2635.502(b), but it presents the appearance of partiality that 5 CFR 2635.502(a)(2) and the Code are designed to address, particularly where the labor organization's national office directs the litigation of grievances across its locals. These standards are intended to avoid the appearance of a conflict of interest in cases where an arbitrator previously had a professional relationship with either party to the dispute, or an entity affiliated with either party.
+                </P>
+                <HD SOURCE="HD2">§ 1404.12—Selection by Parties and Appointment of Arbitrators</HD>
+                <P>FMCS proposes a conforming amendment to § 1404.12(a) by inserting “or Federal Roster” after “Roster.” This amendment would make clear that a pattern of failure by an arbitrator to notify FMCS of selection in an FMCS case may result in suspension or removal from either the Roster or the Federal Roster, as applicable.</P>
+                <HD SOURCE="HD2">§ 1404.13—Conduct of Hearings</HD>
+                <P>FMCS proposes to revise § 1404.13 to designate the existing text as paragraph (a), make conforming changes to that paragraph, and add a Federal sector limitation in new paragraph (b). In cases involving a Federal agency or agency subcomponent that has been excepted from collective bargaining under 5 U.S.C. 7103(b), and a labor organization that represents employees of that agency or subcomponent, an arbitrator may not proceed without the agency or agency subcomponent's consent to arbitrate. This provision is intended to address matters involving agencies or agency subcomponents excepted from collective bargaining coverage and to prevent FMCS-appointed arbitrators from proceeding in such matters without agency participation. 29 U.S.C § 173(f); 5 U.S.C. 572(a). This provision is primarily relevant in cases where the applicability of a 5 U.S.C. 7103(b) exception is being litigated and the agency declines to participate on the grounds that the Statute is no longer applicable to its operations. Proposed § 1404.13(b) would apply only where the agency or subcomponent that is a party to the grievance has been excepted from chapter 71 coverage. It would not affect grievances involving employees of the same agency who remain covered by the Statute, such as employees in positions excluded from an executive order's exception, and it would apply prospectively as described in Part III.E.</P>
+                <HD SOURCE="HD2">§ 1404.14—Decision and Award</HD>
+                <P>FMCS proposes to add § 1404.14(e), requiring arbitrators in Federal sector grievances subject to 5 U.S.C. 7122 to notify OA within fourteen (14) calendar days after a final FLRA or judicial decision setting aside, vacating, or remanding the arbitrator's award in whole or as to a material issue or remedy. This reporting requirement is designed to provide FMCS with information relevant to Federal Roster administration, including the Federal Board's review of continued eligibility under § 1404.5. FMCS also proposes a conforming amendment to § 1404.14(a) to provide that a failure to render timely awards may lead to removal from the Roster or the Federal Roster as applicable.</P>
+                <HD SOURCE="HD2">§ 1404.15—Fees and Charges of Arbitrators</HD>
+                <P>
+                    FMCS proposes to revise § 1404.15(a), concerning fees to parties, to specify that federal employee arbitrators listed on the Federal Roster may not charge arbitrator's fees. This language ensures that the regulation is consistent throughout in allowing federal agencies to access the Federal Roster without being charged arbitrator's fees. FMCS reiterates that nothing in this part would prohibit the employing agency from seeking reimbursement for the arbitrator's time and expenses from the agency that is a party to the arbitration through a reimbursable agreement between those two agencies. Still, this subsection provides that federal agencies which provide at least one employee to list on the Federal Roster may seek reimbursement of expenses (
+                    <E T="03">e.g.,</E>
+                     time and travel) from party agencies.
+                </P>
+                <P>FMCS also proposes to revise § 1404.15(d), concerning fee disputes, to conform that provision to the complaint procedures of § 1404.5. Under the proposed rule, when a party believes an arbitrator has not followed the requirements of part 1404 as they pertain to fees assessed by an arbitrator, the party may file a formal complaint against the arbitrator under the processes of § 1404.5. The rule would also provide that nonpayment of fees to an arbitrator may lead OA to delay or deny services to the party. FMCS also proposes a conforming amendment to § 1404.15(a) to extend arbitrators listed on the Federal Roster the existing procedures for establishing and changing the bases for arbitrator fees and expenses.</P>
+                <HD SOURCE="HD2">§ 1404.16—Reports and Biographical Sketches</HD>
+                <P>FMCS proposes to revise § 1404.16(a) to extend reporting and biographical sketch obligations to arbitrators listed on the Federal Roster. Arbitrators listed on the Roster and Federal Roster would be required to execute and return documents, forms, and reports required by OA; update account and biographical information online; provide current contact and availability information; furnish emergency contact information; and contact OA directly when they engage, or are accused of engaging, in a business or other connection or relationship involving labor or employment relations that creates or gives the appearance of advocacy.</P>
+                <P>FMCS also proposes to add § 1404.16(c), establishing additional Federal Roster reporting obligations. Arbitrators listed on the Federal Roster would be required to promptly update OA regarding Federal employment, agency ethics approvals, Federal sector representational activity, final FLRA or judicial decisions setting aside, vacating, or remanding their awards in whole or as to a material issue or remedy, and any relationship with a Federal agency, labor organization, or affiliated organization that could affect panel eligibility. These reporting obligations are intended to support Federal Roster integrity, panel eligibility screening, and conflict-of-interest administration.</P>
+                <HD SOURCE="HD1">III. Expected Impact</HD>
+                <HD SOURCE="HD2">A. Statement of Need</HD>
+                <P>
+                    FMCS proposes these amendments to improve the administration of arbitration services in Federal sector labor-management disputes while preserving the parties' ability to select arbitration procedures mutually acceptable to them. Under the Statute, negotiated grievance procedures must be fair, simple, and expeditious, and must provide that unresolved grievances are subject to binding arbitration that may be invoked by either the exclusive representative or the agency. 5 U.S.C. 7121(a), (b)(1)(C)(iii). The FLRA may set aside or otherwise act on deficient arbitration awards, including awards that are contrary to law, rule, or regulation, or deficient on grounds similar to those applied by federal courts in private-sector labor-management relations. 5 U.S.C. 7122(a). Congress also directed that chapter 71 be interpreted consistent with the special requirements and needs of the Government, and consistent with the requirement of an effective and efficient government. 5 U.S.C. 7101(b).
+                    <PRTPAGE P="79571"/>
+                </P>
+                <P>FMCS currently maintains a single Roster of Arbitrators and provides panels and lists of arbitrators to parties requesting arbitration services. FMCS provided between approximately 8,700 and 9,800 arbitration panels in each fiscal year from 2021 through 2026. Of the awards reported to FMCS in those years, Federal sector awards accounted for approximately 20 percent in fiscal years 2021 and 2022 (241 of 1,203 and 221 of 1,103, respectively), declining to approximately 15 percent in fiscal year 2025 (141 of 919) and approximately 7 percent in fiscal year 2026 (50 of 715). The current Roster does not distinguish between individuals with experience specific to Federal sector operations and those without such expertise. Existing 29 CFR part 1404 gives the FMCS Director responsibility for all aspects of FMCS arbitration activities and recognizes that no person has a right to be listed or remain listed on the Roster. The existing rule also preserves party freedom of choice by providing that nothing in part 1404 limits the parties' ability to choose the arbitrator or arbitration procedure acceptable to them. 29 CFR 1404.8.</P>
+                <P>Federal sector grievance arbitration often requires familiarity with agency operations, Federal personnel statutes and regulations, appropriations and remedial limitations, management rights doctrine, prohibited personnel practices, merit system principles, and FLRA review standards. Because Federal sector awards may directly affect the operation of Federal agencies, the expenditure of public funds, and the administration of the Federal civil service, FMCS has preliminarily determined that its current undifferentiated roster structure does not provide sufficient assurance that Federal sector panels will be drawn from arbitrators with appropriate Federal sector qualifications and without actual or apparent conflicts of interest. The proposed rule addresses that need by creating a separate FMCS Roster of Federal Arbitrators, establishing a Federal Arbitrator Review Board, adding Federal sector listing and removal criteria, requiring disclosure of certain Federal sector relationships and FLRA or judicial decisions affecting awards, and providing that Federal sector panels will ordinarily be drawn from the Federal Roster unless the parties affirmatively request a different method of selection.</P>
+                <P>This proposal is also intended to ensure the Statute is administered in a manner that avoids weighty constitutional concerns. Under current FMCS practices, binding arbitration functionally removes significant Federal workforce decisions from Presidential supervision. Final or nearly final decisions are regularly made by private arbitrators whose individual awards are not reviewed by the President or Presidential appointees, and FMCS's existing roster rules provide only limited oversight of roster status; for example, the Director currently cannot remove an arbitrator from the Roster based on a lack of confidence in the reasoning of the arbitrator's awards. This scheme is in significant tension with modern separation of powers doctrine on Presidential supervision of the Executive Branch. Review of Federal workforce decisions by Article III courts does not raise a similar concern: the courts are a coordinate branch exercising the judicial power that the Constitution vests in them, whereas private arbitrators hold no constitutional office and derive their authority over Federal personnel matters solely from the parties' agreement and the Statute. Courts have not yet examined whether binding arbitration under the Statute, as currently practiced, is compatible with the President's constitutional responsibility to supervise the Executive Branch. Referring prospective arbitrators in a manner that avoids unnecessarily engendering serious constitutional concerns is prudentially appropriate.</P>
+                <P>
+                    The proposed rule is also consistent with FMCS's statutory authority to provide dispute-resolution services and adopt necessary procedures for rosters of neutrals and arbitrators. 
+                    <E T="03">See</E>
+                     29 U.S.C. 172, 173(f); 5 U.S.C. 7121(b)(1)(C)(iii) (implicit authorization to refer arbitrators).
+                </P>
+                <HD SOURCE="HD2">B. Costs</HD>
+                <P>
+                    FMCS preliminarily estimates that the proposed rule would impose modest one-time transition costs and limited recurring costs on FMCS, arbitrators and applicants, and Federal sector parties. The proposed rule would create a separate Federal Roster, require Federal Roster applicants to provide qualification and disclosure information, require certain ongoing updates from Federal Roster arbitrators, and establish Federal Board review procedures for continued eligibility in specified circumstances. 
+                    <E T="03">See</E>
+                     proposed 29 CFR 1404.3(d), 1404.5, 1404.7, 1404.9(h), 1404.14(e), and 1404.16(c).
+                </P>
+                <P>FMCS anticipates one-time costs associated with establishing the Federal Roster, developing application and review procedures, updating electronic systems and forms, training OA staff, and convening the Federal Arbitrator Review Board. FMCS also expects recurring administrative costs associated with reviewing Federal Roster applications, maintaining Federal sector biographical and disclosure information, monitoring notices of FLRA or judicial decisions affecting Federal sector awards, and conducting Federal Board reviews where continued eligibility is questioned. FMCS expects to absorb these costs using existing personnel and systems.</P>
+                <P>
+                    To monetize time costs, FMCS uses two hourly labor-rate assumptions. For FMCS staff time and Federal sector party review time, FMCS uses the 2026 Washington-Baltimore-Arlington GS-14, step 5 hourly rate of $78.15, doubled to $156.30 to account for benefits, overhead, and related support costs. For arbitrator and applicant time, FMCS uses the July 1, 2026, FMCS data on average nationwide arbitrator per diem rates of $1,934.74, divided by eight to produce an hourly rate for an eight-hour day, resulting in an estimated arbitrator hourly rate of approximately $241.84.
+                    <SU>xii</SU>
+                     FMCS recognizes that individual arbitrator opportunity costs may be higher or lower than this estimate and requests comment on whether a different wage proxy should be used.
+                </P>
+                <P>FMCS expects to incur one-time costs to establish the Federal Roster, revise application and disclosure forms, configure electronic systems, prepare internal procedures, train Office of Arbitration staff, and convene the Federal Board. FMCS estimates one-time systems, forms, and implementation costs of approximately $38,606, reflecting approximately 247 hours of staff time at the fully loaded GS-14 rate. FMCS also estimates approximately 56 hours of Federal Board organization, staff training, and initial procedure-development time, resulting in approximately $8,753 in additional one-time staff costs at the fully loaded GS-14 rate.</P>
+                <P>
+                    The principal one-time agency cost would be review of applications from existing Roster arbitrators who seek Federal Roster listing as well as new applicants for the Federal Roster. For purposes of this preliminary analysis, FMCS assumes that about 8 percent of the arbitrators on the Roster would be eligible to apply for the Federal Roster and would do so—about 50 individuals; FMCS requests comment and roster-based data on this assumption.
+                    <SU>xiii</SU>
+                     FMCS estimates that another 50 individuals with Federal experience who are not currently on the Roster would apply for the Federal Roster, resulting in 100 applications in total.
+                    <SU>xiv</SU>
+                     FMCS estimates an agency processing time of 2 hours per Federal Roster application, resulting in total costs of $31,260 to review applications for the Federal Roster. This 
+                    <PRTPAGE P="79572"/>
+                    reflects a fully loaded GS-14 hourly rate of $156.30, multiplied by 100 applications and two hours per application. Under this approach, and including initial transition review, system, form, and Federal Board start-up costs, FMCS estimates total one-time agency costs of approximately $78,619.
+                </P>
+                <P>
+                    FMCS also expects recurring agency costs. These include reviewing new Federal Roster applications, maintaining Federal Roster disclosures and biographical information, reviewing notices of FLRA or judicial decisions affecting Federal sector awards, and conducting Federal Board reviews when continued eligibility is questioned. Assuming 10 Federal Roster applications per year, 100 listed Federal Roster arbitrators, and 4 Federal Board eligibility reviews per year, and using 49 annual notices only as a conservative upper-bound proxy for the narrower class of final FLRA or judicial decisions setting aside, vacating, or remanding covered awards, FMCS estimates recurring agency costs of approximately $20,866 annually; the actual number of reportable adverse final decisions is expected to be lower than total exception intakes.
+                    <SU>xv</SU>
+                </P>
+                <P>Applicants for Federal Roster listing would incur time costs to assemble and submit qualifying decisions, provide Federal sector qualification information, disclose relevant Federal employment or representational activity, and provide other required information. FMCS estimates these costs using the existing R-22 burden estimate of 2 hours per response, plus 0.5 hours for locating and maintaining supporting records, for a total of 2.5 hours per applicant. At approximately $241.84 per hour, the estimated applicant time cost is approximately $604.61 per application. If 100 arbitrators apply during the initial transition, the aggregate one-time applicant time cost would be approximately $60,461.</P>
+                <P>Some applicants may be able to qualify for the Federal Roster by submitting five decisions issued while serving as an impartial adjudicator. Others who have not served in an adjudicatory capacity may instead need or choose to complete FMCS labor-arbitrator training before listing. The proposed rule does not require training for applicants who otherwise satisfy the proof-of-qualification requirement. However, for applicants who elect or need training, FMCS uses $3,000 as a proxy for direct course costs, based on recent FMCS labor-arbitrator training pricing, and estimates at least 32 hours of participant time for live instruction and orientation. At approximately $241.84 per hour, this equals approximately $10,738.96 per trainee, including tuition and monetized time. If 35 of the assumed 50 applicants for the Federal Roster lacked previous adjudicatory experience and required or elected training, the one-time training-related cost would be approximately $375,864. If no initial applicants required training, this cost would be zero.</P>
+                <P>Federal Roster arbitrators would also incur limited recurring costs to maintain current disclosures and to notify FMCS of final FLRA or judicial decisions setting aside, vacating, or remanding covered Federal sector awards. FMCS estimates annual disclosure updates at 0.25 hours per Federal Roster arbitrator, and notices of final FLRA or judicial decisions at approximately 10 minutes per notice. Assuming 100 Federal Roster arbitrators, 10 new applications per year, 49 annual notices, and 5 annual trainees, FMCS estimates recurring applicant and arbitrator costs of approximately $67,762 annually. For this upper-bound estimate, FMCS uses 49 annual notices as a conservative proxy for the narrower class of reportable final adverse FLRA or judicial decisions. This estimate includes an annual training cost for five new applicants; excluding training, the recurring arbitrator/applicant cost would be approximately $14,067 annually.</P>
+                <P>The proposed rule would permit, but not require, the Director to impose an annual Federal Roster listing fee, while waiving that fee for current Federal employees serving as arbitrators and for arbitrators who have already paid the annual fee for listing on the Roster. If FMCS imposed a Federal Roster fee comparable to the current $300 annual Roster fee for arbitrators with five or more years on the Roster, and if 75 non-waived arbitrators were listed on the Federal Roster, annual payments would be approximately $22,500. FMCS preliminarily treats such payments as transfer payments from listed arbitrators to FMCS rather than social costs, except for any negligible time cost associated with payment. FMCS requests comment on whether a Federal Roster listing fee should be imposed, whether it should be lower than the general Roster fee, and how many Federal Roster arbitrators would be eligible for waiver.</P>
+                <P>
+                    Federal agencies and labor organizations may incur one-time costs to review the final rule, update internal guidance, and determine whether collective-bargaining-agreement references to FMCS panels require clarification. If 200 affected agencies, agency components, unions, or local representatives each spend 2 hours reviewing and updating internal guidance, and local representative time is estimated at the fully loaded GS-14 rate, one-time transition costs would be approximately $62,520.
+                    <SU>xvi</SU>
+                </P>
+                <P>Some current Roster arbitrators may receive fewer Federal sector panel referrals if they do not seek Federal Roster listing, do not qualify for the Federal Roster, are excluded from particular Federal sector panels because of conflict-screening provisions, or are removed from the Federal Roster. FMCS preliminarily characterizes these effects as primarily distributional rather than aggregate social costs, because Federal sector appointments that one arbitrator does not receive may be received by another qualified arbitrator. FMCS also notes that existing FMCS policy does not guarantee any arbitrator placement on any particular panel or any minimum number of referrals. Nevertheless, FMCS requests comment and data on the extent to which the proposed rule would increase arbitrator fees, increase travel costs, lengthen panel-processing time, or otherwise impose costs on Federal agencies, labor organizations, employees, or arbitrators.</P>
+                <P>Including both one-time transition costs and first-year recurring costs, FMCS estimates first-year monetized costs of approximately $612,397. Excluding optional training costs for applicants who cannot otherwise satisfy the proof-of-qualification requirement, FMCS estimates first-year monetized costs of approximately $236,533. These estimates exclude any Federal Roster listing fee because such a fee, if imposed, would be a transfer payment rather than a social cost. Recurring costs in the second and following years would be approximately $88,628 annually ($20,866 in agency costs and $67,762 in applicant and arbitrator costs), or $34,933 annually if no prospective arbitrators were required to complete or elected to take training. Over a ten-year period, FMCS estimates total costs, including both initial transition and recurring costs, of approximately $1,410,049.</P>
+                <HD SOURCE="HD2">C. Benefits</HD>
+                <P>
+                    FMCS expects the rule to produce benefits by improving the reliability and Federal sector competence of FMCS arbitration panels. FMCS seeks input from commenters on any of our assumptions below that would allow us to quantify and monetize these effects; we describe their effects quantitatively below. A Federal Roster would help ensure that arbitrators referred for Federal sector grievances have substantive familiarity with Federal agency operations and the laws, rules, 
+                    <PRTPAGE P="79573"/>
+                    and regulations governing Federal working conditions. The proposed conflict-screening provisions would reduce the likelihood that Federal sector panels include arbitrators whose recent employment, representational, or organizational relationships could create actual conflicts or appearances of partiality. 
+                    <E T="03">See</E>
+                     proposed 29 CFR 1404.5, 1404.9, 1404.16.
+                </P>
+                <P>The proposed rule may also reduce costs associated with legally deficient awards. By requiring Federal sector expertise, disclosure of FLRA or judicial decisions affecting awards, and Federal Board review when three or more awards are overturned, set aside, or vacated in whole, or five or more as to a material issue or remedy, within a five-year period on the grounds specified in proposed § 1404.5(e)(2), the proposed rule is intended to reduce the likelihood of recurring legal error while avoiding automatic removal based solely on adverse review outcomes. A more reliable Federal sector panel process may reduce the need for exceptions, remands, renewed arbitration proceedings, and related litigation costs for agencies, labor organizations, and employees. This benefit is consistent with 5 U.S.C. 7121(b)(1)'s emphasis on fair, simple, and expeditious grievance procedures and with 5 U.S.C. 7101(b)'s purpose of establishing procedures that meet the special needs of the Government and its directive to construe the Statute in a manner consistent with the requirement of effective and efficient government. See 5 U.S.C. 7121(a)(1), 7122(a); proposed 29 CFR 1404.5(e), 1404.14(e).</P>
+                <P>
+                    These benefits could be substantial. For example, the FLRA's 2026 budget justification reports that it expects to receive exceptions concerning 49 arbitral awards in FY 2026.
+                    <SU>xvii</SU>
+                     If the greater Federal sector expertise of arbitrators on the Federal Roster resulted in a 20 percent reduction of arbitration awards that necessitate filing exceptions, that would result in approximately 10 fewer appeals of arbitration awards annually. Assuming agencies spend 40 hours of attorney staff time reviewing legal arguments, and drafting and filing motions per case, and union attorneys do the same, this would save 800 hours of attorney time each year. Assuming counsel for each of the three FLRA members spends 4 hours reviewing filings, making recommendations, and drafting position statements or opinions for each case, and each FLRA member spends 2 hours on each case, this further saves 180 hours of FLRA officer and staff time. Estimating this legal work at the hourly rate of $94.49, which is the hourly equivalent of the rate of basic pay for level IV of the Executive Schedule applicable to FLRA Members ($197,200 in 2026, divided by 2,087 hours) and also the capped rate for a GS-15 attorney in Washington, DC, without fringe benefits, for purposes of this preliminary estimate, and estimating benefits and administrative overhead at 100 percent of the hourly rate, this results in recurring annual savings to agencies, unions, and the FLRA of $185,200 a year or $1.85 million over a decade. This is approximately 31 percent greater than the estimated ten-year transition and recurring costs of the rule.
+                </P>
+                <P>FMCS also expects that, by improving the quality of initial arbitration decisions and reducing the need to file FLRA exceptions, the rule will produce faster resolution of Federal labor grievances. FMCS expects that this improvement will qualitatively benefit agencies, employees, and labor organizations above and beyond the cost savings from reduced litigation over appeals but does not have a basis to quantify these benefits.</P>
+                <P>FMCS also expects the rule to promote confidence in Federal sector arbitration by making the qualifications and accountability framework for Federal sector arbitrators more transparent. A separate Federal Roster, administered with the assistance of a Federal Arbitrator Review Board composed of full-time Federal officers or employees, would provide a structured mechanism for reviewing Federal sector qualifications, conflicts, continued eligibility, and policy issues affecting Federal arbitration services. See proposed 29 CFR 1404.3(d), 1404.4(a), 1404.5.</P>
+                <GPOTABLE COLS="6" OPTS="L2,nj,i1" CDEF="s100,15,15,15,15,15">
+                    <TTITLE>Table 1—Summary of the Analysis of the Costs and Benefits of the Proposed Rule</TTITLE>
+                    <BOXHD>
+                        <CHED H="1">Item</CHED>
+                        <CHED H="1">Year 1</CHED>
+                        <CHED H="1">Year 3</CHED>
+                        <CHED H="1">Year 5</CHED>
+                        <CHED H="1">Year 7</CHED>
+                        <CHED H="1">Year 10</CHED>
+                    </BOXHD>
+                    <ROW>
+                        <ENT I="01">One-Time Transition Costs</ENT>
+                        <ENT>$523,769</ENT>
+                        <ENT/>
+                        <ENT/>
+                        <ENT/>
+                        <ENT/>
+                    </ROW>
+                    <ROW>
+                        <ENT I="01">New Applications, Reviewing Notices, Conducting Federal Board Reviews</ENT>
+                        <ENT>20,866</ENT>
+                        <ENT>$62,598</ENT>
+                        <ENT>$104,330</ENT>
+                        <ENT>$146,062</ENT>
+                        <ENT>$208,660</ENT>
+                    </ROW>
+                    <ROW>
+                        <ENT I="01">Disclosures and Notifications (49 Annually)</ENT>
+                        <ENT>67,762</ENT>
+                        <ENT>203,286</ENT>
+                        <ENT>338,810</ENT>
+                        <ENT>474,334</ENT>
+                        <ENT>677,620</ENT>
+                    </ROW>
+                    <ROW>
+                        <ENT I="01">Cumulative Total Cost</ENT>
+                        <ENT>612,397</ENT>
+                        <ENT>789,653</ENT>
+                        <ENT>966,909</ENT>
+                        <ENT>1,144,165</ENT>
+                        <ENT>1,410,049</ENT>
+                    </ROW>
+                    <ROW>
+                        <ENT I="01">Legal Work Cost Savings</ENT>
+                        <ENT>185,200</ENT>
+                        <ENT>555,600</ENT>
+                        <ENT>926,000</ENT>
+                        <ENT>1,296,400</ENT>
+                        <ENT>1,852,000</ENT>
+                    </ROW>
+                    <ROW>
+                        <ENT I="01">Net Cost (Benefit) of Rule</ENT>
+                        <ENT>427,197</ENT>
+                        <ENT>234,053</ENT>
+                        <ENT>40,909</ENT>
+                        <ENT>(152,235)</ENT>
+                        <ENT>(441,951)</ENT>
+                    </ROW>
+                </GPOTABLE>
+                <HD SOURCE="HD2">D. Alternatives Considered</HD>
+                <P>FMCS considered retaining the current single-roster framework. FMCS rejected that alternative because the existing structure does not expressly distinguish between private-sector and Federal sector arbitration qualifications, does not establish Federal sector-specific review criteria, does not provide a structured mechanism for considering repeated FLRA or judicial reversals of Federal sector awards, and does not address the constitutional concerns discussed in Part I of this preamble.</P>
+                <P>FMCS considered retaining the single-roster framework with modifications and selecting only arbitrators on the Roster with Federal sector experience for Federal cases. FMCS determined that this would be less transparent and effective than creating a parallel Federal Roster, with its own specialized application and removal criteria focused on the needs and circumstances of the Federal sector.</P>
+                <P>FMCS also considered addressing Federal sector concerns through nonbinding guidance rather than regulation. FMCS rejected that alternative because guidance would not provide the same level of transparency, durability, or uniformity as regulatory criteria for Federal Roster listing, panel selection, conflict screening, and continued eligibility review. Regulation also provides the public with notice and an opportunity to comment on the standards that will govern FMCS Federal sector arbitration services.</P>
+                <P>
+                    FMCS considered requiring all Federal sector panels to be drawn exclusively from the Federal Roster without exception. FMCS rejected that alternative as unnecessarily restrictive. The proposed rule instead establishes the Federal Roster as the default source 
+                    <PRTPAGE P="79574"/>
+                    for Federal sector panels while allowing both parties to request that a panel be drawn from the general Roster or to request another method of selection. FMCS preliminarily concludes that this approach better balances Federal sector expertise with the parties' contractual autonomy and freedom of choice.
+                </P>
+                <P>FMCS considered automatic removal from the Federal Roster whenever an arbitrator's award is overturned or whenever multiple awards are overturned within a specified period. FMCS rejected automatic removal because Federal sector arbitration can involve complex legal and factual issues, and an adverse FLRA or judicial decision may not by itself demonstrate lack of competence, impartiality, or fitness to remain listed. The proposed rule instead uses repeated specified adverse decisions within a five-year period as a trigger for Federal Board review, while requiring consideration of the nature and significance of the errors, the arbitrator's overall record, the complexity of the matters involved, corrective actions, and information submitted by the arbitrator.</P>
+                <P>
+                    FMCS considered grandfathering all current Roster members automatically onto the Federal Roster. FMCS rejected full grandfathering because it would not adequately address the need for Federal sector qualifications and conflict review. FMCS also considered requiring all Federal Roster applicants to complete new FMCS training regardless of prior experience. FMCS rejected that alternative as potentially overinclusive and burdensome because experienced adjudicators may demonstrate Federal sector competence through prior decisions and other qualifications. The proposed rule therefore permits listing based on qualifying adjudicatory decisions or successful completion of training and any required apprenticeship. 
+                    <E T="03">See</E>
+                     proposed 29 CFR 1404.5(b), (c).
+                </P>
+                <HD SOURCE="HD2">E. Reliance Interests</HD>
+                <P>FMCS recognizes that arbitrators, Federal agencies, labor organizations, and employees may have relied on the current FMCS Roster and panel-selection procedures. Arbitrators may have invested time and resources in obtaining Roster listing, maintaining biographical information, participating in FMCS training, and developing Federal sector arbitration practices. Agencies and labor organizations may have collective-bargaining agreements or internal practices that refer to FMCS panels, FMCS appointment procedures, or the current general Roster. Parties to pending grievances may also have relied on existing procedures in requesting panels, ranking arbitrators, or selecting arbitrators.</P>
+                <P>FMCS has considered these reliance interests and preliminarily concludes that the proposed rule reasonably accommodates them. First, the proposed rule does not eliminate the general Roster or affect an arbitrator's eligibility for private-sector panels solely because the arbitrator is not listed on the Federal Roster. Second, arbitrators may be listed on both the general Roster and the Federal Roster if they independently qualify for both. Third, the proposed rule preserves party choice by allowing both Federal sector parties to request use of the general Roster or another selection method. Fourth, the proposed rule does not automatically remove an arbitrator from the Federal Roster merely because an award is set aside; rather, repeated specified adverse decisions trigger review that accounts for context and permits consideration of information submitted by the arbitrator. Fifth, removals initiated through the Federal Board process include notice and an opportunity to submit a written response before the Director makes a final decision.</P>
+                <P>FMCS also recognizes possible reliance interests in pending matters. FMCS intends to apply the Federal Roster panel-selection procedures prospectively to requests submitted on or after the effective date of the amended § 1404.9 and does not intend to disturb arbitrators already selected or appointed before the effective date.</P>
+                <P>Finally, FMCS recognizes that reliance interests must be weighed against the public interest in competent, impartial, and legally reliable arbitration of Federal sector grievances. The proposed rule seeks to strike that balance by improving Federal sector qualifications and accountability while preserving party autonomy, avoiding automatic disqualification in most circumstances, and limiting Federal Roster-specific consequences so they do not unnecessarily impair an arbitrator's continued participation on the general Roster. Reliance interests must also be weighed against the public interest in avoiding serious constitutional concerns with the administration of Federal law. The executive branch has a constitutional responsibility to faithfully execute the law, and the proposed regulation situates Federal sector arbitration in the context of, rather than in tension with, constitutionally mandated Presidential supervision of the executive branch.</P>
+                <P>FMCS specifically requests comment on any reliance interests that commenters believe are not adequately identified or accommodated in this proposal.</P>
+                <HD SOURCE="HD2">F. Severability</HD>
+                <P>FMCS intends the provisions of this proposed rule to be severable. If any provision of this rule, or the application of any provision to any person or circumstance, is held invalid, FMCS intends that the remainder of the rule and its application to other persons or circumstances remain in effect to the fullest extent permitted by law.</P>
+                <HD SOURCE="HD1">IV. Regulatory Compliance</HD>
+                <HD SOURCE="HD2">A. Regulatory Review</HD>
+                <P>Executive Orders 12866 and 13563 direct agencies to assess costs and benefits of available regulatory alternatives and, if regulation is necessary, to select regulatory approaches that maximize net benefits (including potential economic, environmental, public health and safety effects, distributive impacts, and equity). Executive Order 13563 emphasizes the importance of quantifying both costs and benefits, reducing costs, harmonizing rules, and promoting flexibility. OIRA has reviewed this rule and designated it a significant action under E.O. 12866.</P>
+                <P>Executive Order 14192, titled “Unleashing Prosperity Through Deregulation,” was issued on January 31, 2025. FMCS has separately evaluated the rule under Executive Order 14192 and will state the applicable accounting treatment in the final rule.</P>
+                <HD SOURCE="HD2">B. Regulatory Flexibility Act</HD>
+                <P>FMCS has not yet completed the factual analysis required to support a certification under 5 U.S.C. 605(b). Before issuing a final rule, FMCS will publish the factual basis for any certification regarding significant economic impact on a substantial number of small entities or will prepare the analysis required by the Regulatory Flexibility Act.</P>
+                <HD SOURCE="HD2">C. Federalism</HD>
+                <P>FMCS has analyzed this rule under Executive Order 13132 and has determined that it will not have substantial direct effects on the States, the relationship between the National Government and the States, or on the distribution of power and responsibilities among the various levels of government.</P>
+                <HD SOURCE="HD2">D. Civil Justice Reform</HD>
+                <P>
+                    This rulemaking meets the applicable standards set forth in section 3(a) and (b)(2) of Executive Order 12988.
+                    <PRTPAGE P="79575"/>
+                </P>
+                <HD SOURCE="HD2">E. Unfunded Mandates Reform Act</HD>
+                <P>This rule will not result in expenditures by State, local, or tribal governments, in the aggregate, or by the private sector, of $100 million or more in any one year, adjusted for inflation. Accordingly, FMCS has not prepared a written statement under the Unfunded Mandates Reform Act.</P>
+                <HD SOURCE="HD2">F. Congressional Review Act</HD>
+                <P>FMCS will submit the final rule to Congress and the Comptroller General in accordance with 5 U.S.C. 801. OIRA has found that, if finalized, the proposed rule is unlikely to be a “major rule” within the meaning of 5 U.S.C. 804(2).</P>
+                <HD SOURCE="HD2">G. Paperwork Reduction Act</HD>
+                <P>This rule would modify collections of information, including applications, supporting qualification materials, permissions, reports, disclosures, and ongoing updates from non-Federal persons. FMCS identified the affected information collections requests and those are submitted along with this proposed rule. FMCS has submitted the information collection requests to OMB for review under 5 CFR 1320.11 concurrently with publication of this proposed rule.</P>
+                <P>
+                    Comments on the information collections, including on the accuracy of FMCS's burden estimates and ways to minimize burden, may be submitted as described in the 
+                    <E T="02">ADDRESSES</E>
+                     section and must also be sent to the OMB Desk Officer for FMCS through 
+                    <E T="03">www.reginfo.gov/public/do/PRAMain.</E>
+                </P>
+                <HD SOURCE="HD1">Endnotes</HD>
+                <EXTRACT>
+                    <P>
+                        <SU>i</SU>
+                         
+                        <E T="03">Nat'l Weather Serv. Emps. Org.</E>
+                         v. 
+                        <E T="03">F.L.R.A.,</E>
+                         966 F.3d 875, 881 (D.C. Cir. 2020) (“As long as the arbitrator is even arguably construing or applying the contract and acting within the scope of his authority, the Authority may not reverse the arbitrator's award even if it is convinced he committed serious error.”) (quoting 
+                        <E T="03">United Paperworkers Int'l Union</E>
+                         v. 
+                        <E T="03">Misco, Inc.,</E>
+                         484 U.S. 29, 38 (1987)); 
+                        <E T="03">see also Oxford Health Plans LLC</E>
+                         v. 
+                        <E T="03">Sutter,</E>
+                         569 U.S. 564, 573 (2013) (Under this highly deferential standard of review, when an arbitrator interprets a CBA,  “[t]he arbitrator's construction holds, however good, bad, or ugly.”).
+                    </P>
+                    <P>
+                        <SU>ii</SU>
+                         Nicholas Handler, 
+                        <E T="03">Separation of Powers by Contract,</E>
+                         99 N.Y.U. L. Rev. 45, 91-92 (2024), 
+                        <E T="03">https://nyulawreview.org/wp-content/uploads/2024/04/99-NYU-L-Rev-45.pdf</E>
+                        .  
+                    </P>
+                    <P>
+                        <SU>iii</SU>
+                         
+                        <E T="03">Id.</E>
+                          
+                    </P>
+                    <P>
+                        <SU>iv</SU>
+                         
+                        <E T="03">Id.</E>
+                    </P>
+                    <P>
+                        <SU>v</SU>
+                         Under 5 U.S.C. 7121(f) and 7122(a), judicial review of arbitral awards involving adverse actions follows the procedures for judicial review of Merit Systems Protection Board decisions under 5 U.S.C. 7703. That provision allows an employee, but not an agency, to seek judicial review of the underlying decision in the Federal Circuit Court of Appeals. Consequently, agencies generally cannot seek judicial review of arbitral awards that overturn an adverse action.
+                    </P>
+                    <P>
+                        <SU>vi</SU>
+                         29 CFR 1404.5(a)(1) requires FMCS to include on the Roster any arbitrator with the requisite qualifications while providing very limited ability to remove arbitrators who fail to exercise their responsibilities appropriately.
+                    </P>
+                    <P>
+                        <SU>vii</SU>
+                         Bureau of Labor Statistics, Union Members—2025, February 18, 2026. 
+                        <E T="03">https://www.bls.gov/news.release/pdf/union2.pdf.</E>
+                    </P>
+                    <P>
+                        <SU>viii</SU>
+                         For example, 5 U.S.C. 7106 establishes non-negotiable management rights and exceptions to those management rights that have no analogue in private-sector labor law. A considerable portion of arbitral work involves applying management rights and determining if an exception applies.
+                    </P>
+                    <P>
+                        <SU>ix</SU>
+                         
+                        <E T="03">See, e.g.,</E>
+                         29 U.S.C. 152(2) (the National Labor Relations Act), 402(e) (Labor-Management Reporting and Disclosure Act), 652(5) (Occupational Safety and Health Act).
+                    </P>
+                    <P>
+                        <SU>x</SU>
+                         Merit system principle No. 5 is that the  “Federal work force should be used efficiently and effectively.” 5 U.S.C. 2301(b)(5). Consequently, Presidential determinations based upon the efficient administration of the Federal service or effective administration of Federal labor-management relations are determinations relating to merit system principles. FMCS proposes listing these as separate grounds for a Presidential directive for the sake of clarity.
+                    </P>
+                    <P>
+                        <SU>xi</SU>
+                         Construing the 5 U.S.C. 7121(b)(1)(C)(iii) requirement for binding arbitration as not displacing the President's authority to remove arbitrators whose continued listing would undermine effective or efficient government operations also comports with Congress's express directive for interpreting the Statute. 5 U.S.C.  7101(b) provides that  “the provisions of this chapter should be interpreted in a manner consistent with the requirement of an effective and efficient Government.”
+                    </P>
+                    <P>
+                        <SU>xii</SU>
+                         
+                        <E T="03">See</E>
+                         FMCS, Average Arbitrator Per Diem Rates (July 1, 2026), 
+                        <E T="03">https://www.fmcs.gov/wp-content/uploads/2026/07/PerDiemRatesJuly2026.pdf.</E>
+                    </P>
+                    <P>
+                        <SU>xiii</SU>
+                         The 8-percent assumption uses the pre-Executive Order 14251 share of union-represented employees who worked in the Federal Government as a rough proxy; it is not a direct estimate of the share of current Roster arbitrators with qualifying Federal experience.
+                    </P>
+                    <P>
+                        <SU>xiv</SU>
+                         FMCS projects that interest in the Federal Roster would be mitigated by the relatively low volume of Federal sector arbitration cases relative to the private sector, and it is unlikely prospective arbitrators would apply in numbers such that the average number of cases per arbitrator fell below two per year. In a separate rulemaking, FMCS revised its regulations to make clear that it could decline to honor panel requests where doing so would be inconsistent with applicable law, a court order, or FMCS's statutory or regulatory authority. Requests for Arbitration Panels, 91 FR 55473 (Aug. 28, 2026) (codified at 29 CFR 404.9-12). That rule allows FMCS to hold in abeyance requests for panels from agencies and agency subcomponents covered by Executive Order 14251, 14343, and similar previous executive orders.
+                    </P>
+                    <P>
+                        <SU>xv</SU>
+                         These estimates reflect an estimated 2 hours of staff time for reviewing new applications, 16 hours for Federal Board eligibility reviews, 15 minutes per arbitrator for maintaining biographical information, and 30 minutes per decision reviewing FLRA or judicial decisions, all at the fully loaded GS-14 rate.
+                    </P>
+                    <P>
+                        <SU>xvi</SU>
+                         FMCS notes that, pursuant to 5 U.S.C. 7131, union representatives participating in grievance and FLRA proceedings are often agency employees performing union business on official time. FMCS therefore believes the fully loaded GS-14 rate is also an appropriate estimate for the time of union representatives.
+                    </P>
+                    <P>
+                        <SU>xvii</SU>
+                         
+                        <E T="03">See</E>
+                         Federal Labor Relations Authority, FY 2026 Congressional Budget Justification 20, Authority-Arbitration Cases table (2026 estimated "Exceptions filed (Intake)" of 49), 
+                        <E T="03">https://www.flra.gov/system/files/webfm/FLRA%20Agency-wide/Public%20Affairs/CBJ/FLRA%20FY26%20CBJ%20-%20Final.pdf.</E>
+                         This number is lower than the historical average because Executive Order 14251 excepted many agencies and agency subcomponents from collective bargaining under 5 U.S.C. 7103(b).
+                    </P>
+                </EXTRACT>
+                <LSTSUB>
+                    <HD SOURCE="HED">List of Subjects in 29 CFR Part 1404</HD>
+                    <P>Administrative practice and procedure; Arbitration; Labor management relations.</P>
+                </LSTSUB>
+                <P>For the reasons stated in the preamble, the Federal Mediation and Conciliation Service proposes to amend 29 CFR part 1404 as follows:</P>
+                <PART>
+                    <HD SOURCE="HED">PART 1404—ARBITRATION SERVICES</HD>
+                </PART>
+                <AMDPAR>1. The authority citation for part 1404 is revised to read as follows:</AMDPAR>
+                <AUTH>
+                    <HD SOURCE="HED">Authority:</HD>
+                    <P> 5 U.S.C. 7121, 7122; 29 U.S.C. 172, 173, including 29 U.S.C. 173(f).</P>
+                </AUTH>
+                <AMDPAR>2. Revise subpart A heading and § 1404.1 to read as follows:</AMDPAR>
+                <SUBPART>
+                    <HD SOURCE="HED">Subpart A—Arbitration Policy; Administration of Rosters</HD>
+                    <SECTION>
+                        <SECTNO>§ 1404.1 </SECTNO>
+                        <SUBJECT>Scope and authority.</SUBJECT>
+                        <P>
+                            This part is issued by the Federal Mediation and Conciliation Service (FMCS) under 29 U.S.C. 172-73, including 29 U.S.C. 173(f), and, for Federal sector grievance arbitration matters, 5 U.S.C. 7121-22. It applies to all arbitrators listed on the FMCS Roster of Arbitrators (Roster) or the FMCS Roster of Federal Arbitrators (Federal Roster), to all applicants for listing on the Roster or the Federal Roster, and to all persons or parties seeking to obtain from FMCS either names or panels of names of arbitrators listed on the Roster or the Federal Roster in connection with disputes that are to be submitted to arbitration or fact-finding.
+                            <PRTPAGE P="79576"/>
+                        </P>
+                    </SECTION>
+                </SUBPART>
+                <AMDPAR>3. Amend § 1404.3 by revising paragraphs (a), (b), and (c) and adding paragraph (d) to read as follows:</AMDPAR>
+                <SECTION>
+                    <SECTNO>§ 1404.3 </SECTNO>
+                    <SUBJECT>Administrative responsibilities.</SUBJECT>
+                    <P>
+                        (a) Director. The Director of FMCS has responsibility for all aspects of FMCS arbitration activities and is the final agency authority on all questions concerning the Roster, the Federal Roster, and FMCS arbitration procedures. For purposes of this part, the term “Director” means the Director of FMCS; any individual serving as Acting Director of FMCS pursuant to the Federal Vacancies Reform Act of 1998, 5 U.S.C. 3345 
+                        <E T="03">et seq.;</E>
+                         or any official lawfully performing the duties and functions of the Director pursuant to a delegation of authority.
+                    </P>
+                    <P>(b) Office of Arbitration. The Office of Arbitration (OA) maintains the Roster and the Federal Roster; administers subpart C of this part (Procedures for Arbitration Services); assists, promotes, and cooperates in the establishment of programs for training and developing new arbitrators; and provides names or panels of names of listed arbitrators to parties requesting them.</P>
+                    <P>(c) Arbitrator Review Board. The Arbitrator Review Board (Board) shall consist of a chair and members, each appointed by the Director and serving at the Director's pleasure. The Board shall be composed entirely of full-time officers or employees of the Federal Government and shall establish procedures for carrying out its duties.</P>
+                    <P>(1) Duties of the Board. The Board shall:</P>
+                    <P>(i) Review the qualifications of all applicants for listing on the Roster, interpreting and applying the criteria set forth in § 1404.5;</P>
+                    <P>(ii) Review the status of all persons whose continued eligibility for listing on the Roster has been questioned under § 1404.5;</P>
+                    <P>(iii) Recommend to the Director the acceptance or rejection of applicants for listing on the Roster, or the withdrawal of listing on the Roster for any of the reasons set forth in this part;</P>
+                    <P>(iv) At the request of the Director, or on its own initiative, review arbitration policies and procedures, including all regulations and written guidance regarding the use of Roster arbitrators, and make recommendations regarding such policies and procedures to the Director.</P>
+                    <P>(2) [Reserved]</P>
+                    <P>(d) Federal Arbitrator Review Board. The Federal Arbitrator Review Board (Federal Board) shall consist of a chair and members, each appointed by the Director and serving at the Director's pleasure. The Federal Board shall be composed entirely of full-time officers or employees of the Federal Government. FMCS shall establish procedures for carrying out the Federal Board's duties. Officers or employees may serve on the Board and the Federal Board concurrently.</P>
+                    <P>(1) Duties of the Federal Board. The Federal Board shall:</P>
+                    <P>(i) Review the qualifications of all applicants for listing on the Federal Roster, interpreting and applying the criteria set forth in § 1404.5;</P>
+                    <P>(ii) Review the status of all persons whose continued eligibility for listing on the Federal Roster has been questioned under § 1404.5;</P>
+                    <P>(iii) Recommend to the Director the acceptance or rejection of applicants for listing on the Federal Roster, or the withdrawal of listing on the Federal Roster for any of the reasons set forth in this part; and</P>
+                    <P>(iv) At the request of the Director, or on its own initiative, review arbitration policies and procedures, including all regulations and written guidance regarding the use of Federal Roster arbitrators, and make recommendations regarding such policies and procedures to the Director.</P>
+                    <P>(2) Recusal. Members of the Federal Board shall recuse themselves from any matter involving an applicant or arbitrator with whom the member has a personal, financial, professional, supervisory, or representational relationship that would create an actual conflict of interest or an appearance of partiality.</P>
+                </SECTION>
+                <AMDPAR>4. Revise subpart B heading and § 1404.4 to read as follows:</AMDPAR>
+                <SUBPART>
+                    <HD SOURCE="HED">Subpart B—Roster of Arbitrators and Roster of Federal Arbitrators; Admission and Retention</HD>
+                    <SECTION>
+                        <SECTNO>§ 1404.4 </SECTNO>
+                        <SUBJECT>Roster, Federal Roster, and status of members.</SUBJECT>
+                        <P>(a) The Rosters. FMCS shall maintain:</P>
+                        <P>(1) A roster of labor arbitrators consisting of persons who meet the criteria for listing contained in § 1404.5 and who remain in good standing; and</P>
+                        <P>(2) A roster of Federal labor arbitrators consisting of persons who meet the criteria for listing contained in § 1404.5 and who remain in good standing, and who are qualified to hear disputes between Federal agencies and labor organizations that represent Federal employees (the Federal Roster).</P>
+                        <P>(b) Adherence to standards and requirements. Persons listed on the Roster or Federal Roster shall comply with FMCS rules and regulations pertaining to arbitration and with such guidelines and procedures as may be issued by OA pursuant to subpart C of this part. Arbitrators listed on the Federal Roster shall comply with prohibitions on the misuse of position in 5 CFR part 2635, subpart G. Such incorporation does not make nonemployee arbitrators Federal employees. Federal employees listed on the Federal Roster remain subject to all Federal ethics statutes and regulations, including 18 U.S.C. chapter 11, 5 CFR parts 2634 and 2635, and any supplemental agency standards of conduct, while performing arbitral duties. Arbitrators shall conform to the ethical standards and procedures set forth in the Code of Professional Responsibility for Arbitrators of Labor-Management Disputes, as approved by the National Academy of Arbitrators, FMCS, and the American Arbitration Association (“the Code”). To the extent any of the aforementioned codes of conduct conflict with FMCS policies, FMCS policies will control to the extent of the conflict.</P>
+                        <P>(c) Status of arbitrators. Persons who are listed on the Roster or Federal Roster and who are selected or appointed to hear arbitration matters or to serve as factfinders do not become employees of the Federal Government by virtue of their selection or appointment. Following selection or appointment, the arbitrator's relationship is solely with the parties to the dispute, except that arbitrators are subject to certain reporting requirements and to standards of conduct as set forth in this part.</P>
+                        <P>(d) Rights of persons listed on the Roster or Federal Roster. No person shall have any right to be listed or to remain listed on the Roster or Federal Roster.</P>
+                        <P>(e) Assignments. FMCS retains its authority and responsibility to assure that the needs of the parties using its services are served. To accomplish this purpose, FMCS may establish procedures for the preparation of panels or the appointment of arbitrators or factfinders that include consideration of such factors as background and experience, availability, acceptability, conflicts of interest, geographical location, and the expressed preferences of the parties.</P>
+                    </SECTION>
+                </SUBPART>
+                <AMDPAR>5. Revise § 1404.5 to read as follows:</AMDPAR>
+                <SECTION>
+                    <SECTNO>§ 1404.5 </SECTNO>
+                    <SUBJECT>Listing on the Roster and Federal Roster, criteria for listing and removal, procedure for removal.</SUBJECT>
+                    <P>
+                        (a) Application. Persons seeking to be listed on the Roster, the Federal Roster, or both rosters must complete and submit an application available online at 
+                        <E T="03">https://www.fmcs.gov/services/arbitration/information-joining-arbitrator-roster/.</E>
+                         Upon receipt of an executed application, OA will review 
+                        <PRTPAGE P="79577"/>
+                        the application, ensure that it is complete, make such inquiries as are necessary, and submit the application to the Board, Federal Board, or both, as applicable. The applicable Board will review the completed application under the criteria in paragraphs (b) through (d) of this section, and will forward to the FMCS Director, or Director's designee, its recommendation as to whether the applicant meets the criteria for listing on the applicable roster. The Director shall make all final decisions as to whether an applicant may be listed on the applicable roster. Each applicant shall be notified in writing of the Director's decision and the reasons therefor. Applicants denied for listing may reapply.
+                    </P>
+                    <P>(b) General criteria.</P>
+                    <P>(1) Applicants will be listed on the Roster upon a determination that the applicant:</P>
+                    <P>(i) is experienced, competent, and acceptable in decision-making roles in the resolution of labor relations disputes; or</P>
+                    <P>(ii) has extensive and recent experience in relevant positions in collective bargaining; and</P>
+                    <P>(iii) in either case, is capable of conducting an orderly hearing, can analyze testimony and exhibits and can prepare clear and concise findings and awards within reasonable time limits.</P>
+                    <P>(iv) For applicants who are governmental employees, the following criteria shall also apply:</P>
+                    <P>(A) Federal employees. These applicants must provide OA with written permission from their employer to work as an arbitrator. If a Federal employee listed on the Roster becomes employed at a different Federal agency, the employee must provide written permission from the new employing agency to work as an arbitrator. Federal employees will not be assigned to panels involving their employing agencies or departments.</P>
+                    <P>(B) Governmental employees other than Federal. These applicants must provide OA with written permission from their employer to work as an arbitrator as well as a statement of the jurisdiction(s) in which the applicant is permitted to do this work.</P>
+                    <P>(2) Applicants may be listed on the Federal Roster upon a determination that the applicant:</P>
+                    <P>(i) Has substantive experience in Federal agency operations and the laws, rules, and regulations that govern Federal working conditions; and</P>
+                    <P>(ii) Is not an advocate as defined in paragraph (d) of this section and is otherwise eligible for listing under this part.</P>
+                    <P>(iii) For applicants who are Federal employees, the applicant must provide OA with written permission from their employing agency to work as an arbitrator. If a Federal employee listed on the Federal Roster becomes employed at a different Federal agency, such a Federal employee must provide written permission from their new employing agency to work as an arbitrator and must notify OA immediately of the change in employment. Federal employees will not be assigned to panels involving their employing agencies, departments, or components as defined by 5 CFR 2641, Appendix B.</P>
+                    <P>(3) FMCS may identify certain positions relating to collective bargaining that will substitute for the general criteria set forth in paragraph (b)(1) of this section. FMCS may also identify periodic educational requirements for remaining on the Roster or Federal Roster.</P>
+                    <P>(4) An arbitrator may be listed on both the Roster and the Federal Roster simultaneously, if the arbitrator separately qualifies for both rosters.</P>
+                    <P>(c) Proof of qualification. Unless waived under exceptional circumstances wholly in the discretion of the Director:</P>
+                    <P>(1) applicants for the Roster must:</P>
+                    <P>(i) submit five recent labor arbitration awards that are final and binding, and prepared by the applicant while serving as an impartial arbitrator of record selected by mutual agreement of the parties to labor relations disputes arising under collective bargaining agreements, or by direct designation by an administrative agency; or</P>
+                    <P>(ii) successfully complete the FMCS labor arbitrator training course and either submit one award as described above or complete an apprenticeship that meets specifications that FMCS may, in its discretion, provide. Apprenticeships are determined by FMCS and may include observing arbitrators and drafting decisions based on case observations.</P>
+                    <P>(iii) Applicants qualifying under either paragraph (c)(1)(i) or (ii) must also submit information demonstrating extensive and recent experience in collective bargaining, including at least the position or title held, duties or responsibilities, the name and location of the company or organization, and the dates of employment.</P>
+                    <P>(2) applicants for the Federal Roster must:</P>
+                    <P>(i) submit five decisions the applicant issued while serving as an impartial adjudicator in an official capacity (including service as an arbitrator, administrative adjudicator, or judicial officer); or</P>
+                    <P>(ii) successfully complete the FMCS labor arbitrator training course (including any prescribed apprenticeships) prior to listing on the Federal Roster.</P>
+                    <P>(d) Advocacy. Any person who at the time of application is an advocate, as defined in paragraph (d)(1) of this section, must cease such activity before being recommended for listing on the Roster by the Board or being recommended for listing on the Federal Roster by the Federal Board. Except in the case of persons listed on the Roster as advocates before November 17, 1976, any person who did not divulge the fact of advocacy at the time of listing or who becomes an advocate while listed on the Roster or Federal Roster and who did not request to be placed on inactive status pursuant to § 1404.6 prior to becoming an advocate, shall be recommended for removal by the Board or Federal Board, as applicable, after the fact of advocacy is revealed.</P>
+                    <P>(1) Definition of advocacy.</P>
+                    <P>(i) For applicants to and arbitrators listed on the Roster, an advocate is a person who represents employers, labor organizations, or individuals as an employee, attorney, or consultant in matters of labor relations or employment relations, including but not limited to the subjects of union representation and recognition matters, collective bargaining, arbitration, unfair labor practices, equal employment opportunity, and other areas generally recognized as constituting labor or employment relations. The definition includes representatives of employers or employees in individual cases or controversies involving workers' compensation, occupational health or safety, minimum wage, or other labor standards matters. This definition of advocate also includes a person who is directly or indirectly associated with an advocate in a business or professional relationship, for example, as a partner or employee of a law firm. Individuals engaged only in joint education or training or other non-adversarial activities will not be deemed to be advocates.</P>
+                    <P>(ii) For applicants to and arbitrators listed on the Federal Roster, an advocate includes only federal agency attorneys who have represented an agency in matters involving unions or attorneys representing unions in matters involving federal agencies.</P>
+                    <P>(2) [Reserved]</P>
+                    <P>
+                        (e) Removal from the Roster or Federal Roster. Removal from the Roster shall be by decision of the Director of FMCS based upon the recommendations 
+                        <PRTPAGE P="79578"/>
+                        of the Board or upon the Director's own initiative. Removal from the Federal Roster shall be by decision of the Director based upon the recommendations of the Federal Board, the Director's own initiative, or upon a directive from the President. The Board or Federal Board may recommend for removal, and the Director may remove, any arbitrator listed on the Roster or Federal Roster, as applicable, for violation of this part or of the Code or based upon any of the criteria set forth in paragraph (e)(1) of this section. The Federal Board may also recommend removal pursuant to paragraph (e)(2) of this section. FMCS will provide the affected arbitrator written notice of removal from the Roster or Federal Roster.
+                    </P>
+                    <P>(1) The following criteria shall be a basis for the Board or Federal Board to recommend or for the Director to initiate an arbitrator's removal from the Roster or Federal Roster, as applicable:</P>
+                    <P>(i) No longer meets the criteria for admission;</P>
+                    <P>(ii) Has become an advocate as defined in paragraph (d) of this section;</P>
+                    <P>(iii) Has violated one or more provisions of this part or of FMCS policies;</P>
+                    <P>(iv) Has refused to make reasonable and periodic reports in a timely manner to FMCS, as required in subpart C of this part, concerning activities pertaining to arbitration or has repeatedly failed to render awards in a timely manner as described in § 1404.14(a);</P>
+                    <P>(v) Has been the subject of a complaint by a party who uses FMCS services, or has engaged in conduct that is inappropriate for an arbitrator and otherwise comes to FMCS's attention, and the Board or Federal Board, after appropriate inquiry, concludes that cause for removal has been shown; or</P>
+                    <P>(vi) Has been in an inactive status pursuant to § 1404.6 for longer than two years and has not paid the annual listing fee.</P>
+                    <P>(2) If, within any five-year period, three or more awards issued by an arbitrator are overturned, set aside, or vacated in whole, or five or more awards issued by an arbitrator are overturned, set aside, or vacated as to a material issue or remedy, by the Federal Labor Relations Authority (FLRA) or a court of competent jurisdiction, on the ground that the award was contrary to law, bias, ambiguous, contrary to public policy, was based on a nonfact, failed to draw its essence from the collective bargaining agreement, or exceeded the arbitrator's authority, the Federal Board shall review the arbitrator's continued listing on the Federal Roster. In conducting such review, the Federal Board shall consider the nature and significance of the errors identified, the arbitrator's overall record, the complexity of the matters involved, any corrective actions taken by the arbitrator, and any information submitted by the arbitrator. The Federal Board shall make a recommendation to the Director as to whether the arbitrator possesses the appropriate knowledge, skills, and abilities for continued listing on the Federal Roster.</P>
+                    <P>(3) The President may direct the FMCS Director to remove an individual from the Federal Roster whenever the President determines that continued inclusion of that individual on the Federal Roster would be inconsistent with the efficient administration of the Federal civil service, the implementation of merit system principles under 5 U.S.C. 2301, the effective administration of Federal labor-management relations, or the interests of the United States. Upon receipt of such a directive, the FMCS Director shall remove the individual from the Federal Roster.</P>
+                    <P>(4) If an arbitrator is listed on both the Roster and the Federal Roster, and the arbitrator is removed upon the basis of criteria set forth in paragraph (e)(1) of this section, the arbitrator shall be removed from both Rosters. If such an arbitrator is removed from the Federal Roster upon the basis of criteria set forth in paragraph (e)(2) or (e)(3) of this section, such removal shall not impair the arbitrator's listing on the Roster.</P>
+                    <P>(f) Complaints. A party using FMCS services may submit a written complaint to OA identifying the arbitrator, the conduct at issue, and the factual basis for the complaint. OA will process the complaint in accordance with FMCS policy and the procedures in paragraph (g) of this section when removal is considered. </P>
+                    <P>(g) Procedure for removal. Before the applicable Board recommends removal of an arbitrator from the Roster or Federal Roster, the Board shall conduct an inquiry under FMCS policy into the facts supporting the proposed removal. The Board shall provide the arbitrator written notice of the proposed grounds for removal and at least 30 days to submit a written response, and shall consider any timely response before making its recommendation to the Director. When the Director removes an arbitrator from the applicable roster, the Director shall inform the arbitrator in writing of the effective date and, if the removal is not indefinite, the duration of the removal. An arbitrator so removed may seek reinstatement by making written application to the Director no earlier than two years after the effective date of removal. An arbitrator removed from the Federal Roster pursuant to a Presidential directive under paragraph (e)(3) of this section may not be reinstated to the Federal Roster unless the President authorizes such reinstatement.</P>
+                    <P>(h) Suspension. OA, the Director, or designee may suspend, for a period not to exceed 180 days, any arbitrator listed on the Roster or Federal Roster based on any of the criteria in paragraph (e)(1) of this section. Arbitrators shall be promptly notified of a suspension. The arbitrator may appeal a suspension instituted by the Director or designee to the Board or Federal Board, as applicable, which shall make a recommendation to the Director of FMCS. The decision of the Director of FMCS shall constitute the final action of the agency.</P>
+                </SECTION>
+                <AMDPAR>6. Amend § 1404.6 by revising paragraphs (a) and (c) to read as follows:</AMDPAR>
+                <SECTION>
+                    <SECTNO>§ 1404.6 </SECTNO>
+                    <SUBJECT>Inactive status.</SUBJECT>
+                    <P>(a) An arbitrator on the Roster or Federal Roster who continues to meet the criteria for listing on the applicable roster may request to be placed in an inactive status on a temporary basis.</P>
+                    <P>(b) * * *</P>
+                    <P>(c) An arbitrator may remain on inactive status without paying any annual listing fee for a period of two years. If an arbitrator is on inactive status for longer than two years, the arbitrator will be removed from the Roster or Federal Roster unless the arbitrator pays the annual listing fee.</P>
+                </SECTION>
+                <AMDPAR>7. Revise § 1404.7 to read as follows:</AMDPAR>
+                <SECTION>
+                    <SECTNO>§ 1404.7 </SECTNO>
+                    <SUBJECT>Listing fee.</SUBJECT>
+                    <P>All arbitrators listed on the Roster shall pay an annual fee for listing on the Roster, as set forth on the FMCS's public facing website. The Director may require arbitrators listed on the Federal Roster to pay an annual Federal Roster listing fee, but such fee shall be waived for any Federal agency employee serving as an arbitrator and any arbitrator who has already paid the annual fee for listing on the Roster.</P>
+                    <HD SOURCE="HD2">Subpart C—Procedures for Arbitration Services</HD>
+                </SECTION>
+                <AMDPAR>8. Amend § 1404.9 by revising the first sentence of paragraph (b)(1); adding “or Federal Roster” after “Roster” in paragraph (c)(4); adding a sentence at the end of paragraph (g); and adding paragraph (h) to read as follows:</AMDPAR>
+                <SECTION>
+                    <SECTNO>§ 1404.9 </SECTNO>
+                    <SUBJECT>Procedures for requesting arbitration lists and panels.</SUBJECT>
+                    <STARS/>
+                    <P>
+                        (b)(1) Upon request, and subject to paragraph (h) of this section, OA will 
+                        <PRTPAGE P="79579"/>
+                        refer a randomly selected panel of seven arbitrators to parties to an agreement to arbitrate or engage in fact-finding, or where labor arbitration or fact-finding may be provided by statute.
+                    </P>
+                    <STARS/>
+                    <P>(g) * * * Federal agencies that maintain at least one employee serving on the Federal Roster shall not be charged any panel request fee.</P>
+                    <P>(h) For requests involving a Federal agency and a labor organization that represents Federal employees, the following procedures shall apply:</P>
+                    <P>(1) Arbitration panels shall be randomly selected from among individuals listed on the Federal Roster, unless both parties affirmatively request at the time the panel request is made that a panel be drawn from individuals listed on the Roster or affirmatively request a different method of selection. Either party, in its sole discretion, may decline to make such a request, or may terminate such a request before a panel has been selected.</P>
+                    <P>(2) Unless both parties jointly waive the exclusion after disclosure, OA will exclude from a Federal sector panel any individual who, within the preceding two years, was employed by, served as an officer of, was a member of or represented by, or acted as a representative in matters of labor relations or employment relations for either party to the grievance or any local, council, or affiliate of the same labor organization. For purposes of case assignment, OA will not assign federal employees of the requesting agency or its subcomponents, as outlined in 5 CFR 2641, Appendix B. OA may also exclude an individual whose prior relationship with an affiliated labor organization, parent organization, agency component, or successor entity would create an actual conflict of interest or an appearance of partiality under the Code.</P>
+                </SECTION>
+                <AMDPAR>9. Amend § 1404.12 by adding “or Federal Roster” after “Roster” in paragraph (a).</AMDPAR>
+                <AMDPAR>10. Revise § 1404.13 to read as follows:</AMDPAR>
+                <SECTION>
+                    <SECTNO>§ 1404.13 </SECTNO>
+                    <SUBJECT>Conduct of hearings.</SUBJECT>
+                    <P>(a) All proceedings conducted by the arbitrators shall conform to the contractual obligations of the parties, and to the Code. The arbitrator shall comply with § 1404.4(b). The conduct of the arbitration proceeding is under the arbitrator's jurisdiction and control, and the arbitrator's decision shall be based upon the evidence and testimony presented at the hearing or otherwise incorporated in the record of the proceeding. The arbitrator may, unless prohibited by law and subject to paragraph (b) of this section, proceed in the absence of any party who, after due notice, fails to be present or to obtain a postponement. An award rendered in an ex parte proceeding of this nature must be based upon evidence presented to the arbitrator.</P>
+                    <P>(b) In cases involving a Federal agency or agency subcomponent that has been excepted from collective bargaining under 5 U.S.C. 7103(b) and a labor organization that represents employees of such agency or agency subcomponent, an arbitrator may not proceed without such agency or agency subcomponent's renewed consent to arbitration not derived from any collective bargaining agreement.</P>
+                </SECTION>
+                <AMDPAR>11. Amend § 1404.14 by adding “or Federal Roster” after “FMCS Roster” in paragraph (a) and adding paragraph (e) to read as follows:</AMDPAR>
+                <SECTION>
+                    <SECTNO>§ 1404.14 </SECTNO>
+                    <SUBJECT>Decision and award.</SUBJECT>
+                    <STARS/>
+                    <P>(e) For awards involving Federal sector grievances subject to 5 U.S.C. 7122, the arbitrator shall notify OA within fourteen calendar days of the FLRA decision after a final FLRA or judicial decision setting aside, vacating, or remanding the arbitrator's award in whole or as to a material issue or remedy.</P>
+                </SECTION>
+                <AMDPAR>12. Amend § 1404.15 by revising paragraphs (a) and (d) to read as follows:</AMDPAR>
+                <SECTION>
+                    <SECTNO>§ 1404.15 </SECTNO>
+                    <SUBJECT>Fees and charges of arbitrators.</SUBJECT>
+                    <P>
+                        (a) Fees to parties. Prior to appointment, the parties should be aware of all significant aspects of the bases for an arbitrator's fees and expenses. Each arbitrator's biographical sketch shall include a statement of the bases for the arbitrator's fees and expenses, which shall conform to this part and the Code. The parties and the arbitrator shall be bound by the arbitrator's statement of the bases for fees and expenses in the biographical sketch for two years from the date of appointment unless they mutually agree otherwise in writing. Arbitrators listed on the Roster or Federal Roster may change the bases for their fees and expenses for future appointments if they provide them in writing to OA at least 30 days in advance. Federal employee arbitrators listed on the Federal Roster may not charge arbitrator's fees for federal sector cases. Federal agencies with at least one employee listed on the Federal Roster may seek reimbursement of expenses (
+                        <E T="03">e.g.,</E>
+                         time and travel) from party agencies. Nothing in this regulation shall be interpreted to prohibit agencies from entering into separate reimbursable agreements for Federal employee arbitrators.
+                    </P>
+                    <STARS/>
+                    <P>(d) Fee disputes.</P>
+                    <P>(1) When a party believes the arbitrator has not followed the requirements of this part as it pertains to fees assessed by an arbitrator, that party may file a written complaint under § 1404.5(f).</P>
+                    <P>(2) Non-payment of fees to an arbitrator may lead OA to delay or deny services to the party.</P>
+                </SECTION>
+                <AMDPAR>13. Amend § 1404.16 by revising paragraph (a) and adding paragraph (c) to read as follows:</AMDPAR>
+                <SECTION>
+                    <SECTNO>§ 1404.16 </SECTNO>
+                    <SUBJECT>Reports and biographical sketches.</SUBJECT>
+                    <P>(a) Arbitrators listed on the Roster or the Federal Roster shall execute and return all documents, forms, and reports required by OA and be responsible for updating their account and biographical information online, including changes of address, telephone number, and availability. They must also furnish to OA the contact information for a person they know well whom OA may contact if OA is unable to reach the arbitrator, and who has agreed to contact OA if the arbitrator has become incapacitated or deceased. Arbitrators must contact OA directly when they engage, or are accused of engaging, in any business or other connection or relationship involving labor or employment relations, or any relationship that creates or gives the appearance of advocacy as defined in § 1404.5(d)(1).</P>
+                    <P>(b) * * *</P>
+                    <P>(c) Arbitrators listed on the Federal Roster shall, as the issues arise, update OA regarding changes in Federal employment, agency ethics approvals, and Federal sector representational activity; final FLRA or judicial decisions setting aside, vacating, or remanding their awards in whole or as to a material issue or remedy; and any relationship with a Federal agency, labor organization, or affiliated organization that could affect panel eligibility.</P>
+                </SECTION>
+                <SIG>
+                    <DATED> Dated: December 2, 2026.</DATED>
+                    <NAME>Anna Davis,</NAME>
+                    <TITLE>General Counsel.</TITLE>
+                </SIG>
+                <BILCOD>BILLING CODE 6732-01-P</BILCOD>
+                <GPH SPAN="3" DEEP="640">
+                    <PRTPAGE P="79580"/>
+                    <GID>EP04DE26.000</GID>
+                </GPH>
+                <GPH SPAN="3" DEEP="640">
+                    <PRTPAGE P="79581"/>
+                    <GID>EP04DE26.001</GID>
+                </GPH>
+                <GPH SPAN="3" DEEP="640">
+                    <PRTPAGE P="79582"/>
+                    <GID>EP04DE26.002</GID>
+                </GPH>
+                <GPH SPAN="3" DEEP="640">
+                    <PRTPAGE P="79583"/>
+                    <GID>EP04DE26.003</GID>
+                </GPH>
+                <GPH SPAN="3" DEEP="640">
+                    <PRTPAGE P="79584"/>
+                    <GID>EP04DE26.004</GID>
+                </GPH>
+                <GPH SPAN="3" DEEP="640">
+                    <PRTPAGE P="79585"/>
+                    <GID>EP04DE26.005</GID>
+                </GPH>
+                <GPH SPAN="3" DEEP="640">
+                    <PRTPAGE P="79586"/>
+                    <GID>EP04DE26.006</GID>
+                </GPH>
+                <GPH SPAN="3" DEEP="349">
+                    <PRTPAGE P="79587"/>
+                    <GID>EP04DE26.007</GID>
+                </GPH>
+                <GPH SPAN="3" DEEP="640">
+                    <PRTPAGE P="79588"/>
+                    <GID>EP04DE26.008</GID>
+                </GPH>
+                <GPH SPAN="3" DEEP="421">
+                    <PRTPAGE P="79589"/>
+                    <GID>EP04DE26.009</GID>
+                </GPH>
+                <GPH SPAN="3" DEEP="640">
+                    <PRTPAGE P="79590"/>
+                    <GID>EP04DE26.010</GID>
+                </GPH>
+                <GPH SPAN="3" DEEP="348">
+                    <PRTPAGE P="79591"/>
+                    <GID>EP04DE26.011</GID>
+                </GPH>
+                <GPH SPAN="3" DEEP="640">
+                    <PRTPAGE P="79592"/>
+                    <GID>EP04DE26.012</GID>
+                </GPH>
+                <GPH SPAN="3" DEEP="640">
+                    <PRTPAGE P="79593"/>
+                    <GID>EP04DE26.013</GID>
+                </GPH>
+            </SUPLINF>
+            <FRDOC>[FR Doc. 2026-24660 Filed 12-3-26; 8:45 am]</FRDOC>
+            <BILCOD>BILLING CODE 6732-01-C</BILCOD>
+        </PRORULE>

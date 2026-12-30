@@ -1,0 +1,1402 @@
+{
+ "GET https://legis.delaware.gov/AllLegislation": {
+  "file": "legis-delaware-gov-AllLegislation-389c276e.gz",
+  "media_type": "text/html",
+  "status": 200
+ },
+ "GET https://legis.delaware.gov/BillDetail?LegislationId=141739": {
+  "file": "legis-delaware-gov-BillDetail-LegislationId-141739-6802c1ad.gz",
+  "media_type": "text/html",
+  "status": 200
+ },
+ "GET https://legis.delaware.gov/BillDetail?LegislationId=141740": {
+  "file": "legis-delaware-gov-BillDetail-LegislationId-141740-68fcfb56.gz",
+  "media_type": "text/html",
+  "status": 200
+ },
+ "GET https://legis.delaware.gov/BillDetail?LegislationId=142100": {
+  "file": "legis-delaware-gov-BillDetail-LegislationId-142100-814f66bb.gz",
+  "media_type": "text/html",
+  "status": 200
+ },
+ "GET https://legis.delaware.gov/BillDetail?LegislationId=142172": {
+  "file": "legis-delaware-gov-BillDetail-LegislationId-142172-ee79424c.gz",
+  "media_type": "text/html",
+  "status": 200
+ },
+ "GET https://legis.delaware.gov/BillDetail?LegislationId=142209": {
+  "file": "legis-delaware-gov-BillDetail-LegislationId-142209-c1e1c673.gz",
+  "media_type": "text/html",
+  "status": 200
+ },
+ "GET https://legis.delaware.gov/BillDetail?LegislationId=142372": {
+  "file": "legis-delaware-gov-BillDetail-LegislationId-142372-147b1304.gz",
+  "media_type": "text/html",
+  "status": 200
+ },
+ "GET https://legis.delaware.gov/BillDetail?LegislationId=142423": {
+  "file": "legis-delaware-gov-BillDetail-LegislationId-142423-3320d27f.gz",
+  "media_type": "text/html",
+  "status": 200
+ },
+ "GET https://legis.delaware.gov/BillDetail?LegislationId=142445": {
+  "file": "legis-delaware-gov-BillDetail-LegislationId-142445-b37c4122.gz",
+  "media_type": "text/html",
+  "status": 200
+ },
+ "GET https://legis.delaware.gov/BillDetail?LegislationId=142460": {
+  "file": "legis-delaware-gov-BillDetail-LegislationId-142460-632a6d4c.gz",
+  "media_type": "text/html",
+  "status": 200
+ },
+ "GET https://legis.delaware.gov/BillDetail?LegislationId=142583": {
+  "file": "legis-delaware-gov-BillDetail-LegislationId-142583-21cb3da5.gz",
+  "media_type": "text/html",
+  "status": 200
+ },
+ "GET https://legis.delaware.gov/BillDetail?LegislationId=142607": {
+  "file": "legis-delaware-gov-BillDetail-LegislationId-142607-cb94070b.gz",
+  "media_type": "text/html",
+  "status": 200
+ },
+ "GET https://legis.delaware.gov/BillDetail?LegislationId=142617": {
+  "file": "legis-delaware-gov-BillDetail-LegislationId-142617-948af568.gz",
+  "media_type": "text/html",
+  "status": 200
+ },
+ "GET https://legis.delaware.gov/BillDetail?LegislationId=142647": {
+  "file": "legis-delaware-gov-BillDetail-LegislationId-142647-5ef01ce4.gz",
+  "media_type": "text/html",
+  "status": 200
+ },
+ "GET https://legis.delaware.gov/BillDetail?LegislationId=142715": {
+  "file": "legis-delaware-gov-BillDetail-LegislationId-142715-1c76add6.gz",
+  "media_type": "text/html",
+  "status": 200
+ },
+ "GET https://legis.delaware.gov/BillDetail?LegislationId=142724": {
+  "file": "legis-delaware-gov-BillDetail-LegislationId-142724-bd6f5286.gz",
+  "media_type": "text/html",
+  "status": 200
+ },
+ "GET https://legis.delaware.gov/BillDetail?LegislationId=142726": {
+  "file": "legis-delaware-gov-BillDetail-LegislationId-142726-069871c3.gz",
+  "media_type": "text/html",
+  "status": 200
+ },
+ "GET https://legis.delaware.gov/BillDetail?LegislationId=142727": {
+  "file": "legis-delaware-gov-BillDetail-LegislationId-142727-ed6e50f0.gz",
+  "media_type": "text/html",
+  "status": 200
+ },
+ "GET https://legis.delaware.gov/BillDetail?LegislationId=142730": {
+  "file": "legis-delaware-gov-BillDetail-LegislationId-142730-fbfcb962.gz",
+  "media_type": "text/html",
+  "status": 200
+ },
+ "GET https://legis.delaware.gov/BillDetail?LegislationId=142737": {
+  "file": "legis-delaware-gov-BillDetail-LegislationId-142737-a3752f21.gz",
+  "media_type": "text/html",
+  "status": 200
+ },
+ "GET https://legis.delaware.gov/BillDetail?LegislationId=142741": {
+  "file": "legis-delaware-gov-BillDetail-LegislationId-142741-de92b293.gz",
+  "media_type": "text/html",
+  "status": 200
+ },
+ "GET https://legis.delaware.gov/BillDetail?LegislationId=142752": {
+  "file": "legis-delaware-gov-BillDetail-LegislationId-142752-50527740.gz",
+  "media_type": "text/html",
+  "status": 200
+ },
+ "GET https://legis.delaware.gov/BillDetail?LegislationId=142754": {
+  "file": "legis-delaware-gov-BillDetail-LegislationId-142754-a163bce9.gz",
+  "media_type": "text/html",
+  "status": 200
+ },
+ "GET https://legis.delaware.gov/BillDetail?LegislationId=142756": {
+  "file": "legis-delaware-gov-BillDetail-LegislationId-142756-ad5094c3.gz",
+  "media_type": "text/html",
+  "status": 200
+ },
+ "GET https://legis.delaware.gov/BillDetail?LegislationId=142757": {
+  "file": "legis-delaware-gov-BillDetail-LegislationId-142757-189f843a.gz",
+  "media_type": "text/html",
+  "status": 200
+ },
+ "GET https://legis.delaware.gov/BillDetail?LegislationId=142758": {
+  "file": "legis-delaware-gov-BillDetail-LegislationId-142758-6d75c873.gz",
+  "media_type": "text/html",
+  "status": 200
+ },
+ "GET https://legis.delaware.gov/BillDetail?LegislationId=142759": {
+  "file": "legis-delaware-gov-BillDetail-LegislationId-142759-eede9144.gz",
+  "media_type": "text/html",
+  "status": 200
+ },
+ "GET https://legis.delaware.gov/BillDetail?LegislationId=142760": {
+  "file": "legis-delaware-gov-BillDetail-LegislationId-142760-55748474.gz",
+  "media_type": "text/html",
+  "status": 200
+ },
+ "GET https://legis.delaware.gov/BillDetail?LegislationId=142761": {
+  "file": "legis-delaware-gov-BillDetail-LegislationId-142761-71d8be0b.gz",
+  "media_type": "text/html",
+  "status": 200
+ },
+ "GET https://legis.delaware.gov/BillDetail?LegislationId=142762": {
+  "file": "legis-delaware-gov-BillDetail-LegislationId-142762-e530f20a.gz",
+  "media_type": "text/html",
+  "status": 200
+ },
+ "GET https://legis.delaware.gov/BillDetail?LegislationId=142763": {
+  "file": "legis-delaware-gov-BillDetail-LegislationId-142763-79a12e3d.gz",
+  "media_type": "text/html",
+  "status": 200
+ },
+ "GET https://legis.delaware.gov/BillDetail?LegislationId=142765": {
+  "file": "legis-delaware-gov-BillDetail-LegislationId-142765-15e52f81.gz",
+  "media_type": "text/html",
+  "status": 200
+ },
+ "GET https://legis.delaware.gov/BillDetail?LegislationId=142766": {
+  "file": "legis-delaware-gov-BillDetail-LegislationId-142766-f28daf63.gz",
+  "media_type": "text/html",
+  "status": 200
+ },
+ "GET https://legis.delaware.gov/BillDetail?LegislationId=142767": {
+  "file": "legis-delaware-gov-BillDetail-LegislationId-142767-2954405f.gz",
+  "media_type": "text/html",
+  "status": 200
+ },
+ "GET https://legis.delaware.gov/BillDetail?LegislationId=142768": {
+  "file": "legis-delaware-gov-BillDetail-LegislationId-142768-7df58e42.gz",
+  "media_type": "text/html",
+  "status": 200
+ },
+ "GET https://legis.delaware.gov/BillDetail?LegislationId=142769": {
+  "file": "legis-delaware-gov-BillDetail-LegislationId-142769-6f0f5b94.gz",
+  "media_type": "text/html",
+  "status": 200
+ },
+ "GET https://legis.delaware.gov/BillDetail?LegislationId=142771": {
+  "file": "legis-delaware-gov-BillDetail-LegislationId-142771-ec44853a.gz",
+  "media_type": "text/html",
+  "status": 200
+ },
+ "GET https://legis.delaware.gov/BillDetail?LegislationId=142774": {
+  "file": "legis-delaware-gov-BillDetail-LegislationId-142774-d51120cb.gz",
+  "media_type": "text/html",
+  "status": 200
+ },
+ "GET https://legis.delaware.gov/BillDetail?LegislationId=143001": {
+  "file": "legis-delaware-gov-BillDetail-LegislationId-143001-eea0e040.gz",
+  "media_type": "text/html",
+  "status": 200
+ },
+ "GET https://legis.delaware.gov/BillDetail?LegislationId=143093": {
+  "file": "legis-delaware-gov-BillDetail-LegislationId-143093-f81dc3bc.gz",
+  "media_type": "text/html",
+  "status": 200
+ },
+ "GET https://legis.delaware.gov/BillDetail?LegislationId=143432": {
+  "file": "legis-delaware-gov-BillDetail-LegislationId-143432-06e6761c.gz",
+  "media_type": "text/html",
+  "status": 200
+ },
+ "GET https://legis.delaware.gov/BillDetail?LegislationId=143436": {
+  "file": "legis-delaware-gov-BillDetail-LegislationId-143436-3b542207.gz",
+  "media_type": "text/html",
+  "status": 200
+ },
+ "GET https://legis.delaware.gov/BillDetail?LegislationId=143440": {
+  "file": "legis-delaware-gov-BillDetail-LegislationId-143440-15611f8e.gz",
+  "media_type": "text/html",
+  "status": 200
+ },
+ "GET https://legis.delaware.gov/BillDetail?LegislationId=143448": {
+  "file": "legis-delaware-gov-BillDetail-LegislationId-143448-cdbf8236.gz",
+  "media_type": "text/html",
+  "status": 200
+ },
+ "GET https://legis.delaware.gov/BillDetail?LegislationId=143449": {
+  "file": "legis-delaware-gov-BillDetail-LegislationId-143449-8f31777c.gz",
+  "media_type": "text/html",
+  "status": 200
+ },
+ "GET https://legis.delaware.gov/BillDetail?LegislationId=143453": {
+  "file": "legis-delaware-gov-BillDetail-LegislationId-143453-9edf2ecb.gz",
+  "media_type": "text/html",
+  "status": 200
+ },
+ "GET https://legis.delaware.gov/BillDetail?LegislationId=143464": {
+  "file": "legis-delaware-gov-BillDetail-LegislationId-143464-d21ea897.gz",
+  "media_type": "text/html",
+  "status": 200
+ },
+ "GET https://legis.delaware.gov/BillDetail?LegislationId=143477": {
+  "file": "legis-delaware-gov-BillDetail-LegislationId-143477-58daacb9.gz",
+  "media_type": "text/html",
+  "status": 200
+ },
+ "GET https://legis.delaware.gov/BillDetail?LegislationId=143499": {
+  "file": "legis-delaware-gov-BillDetail-LegislationId-143499-d45531f4.gz",
+  "media_type": "text/html",
+  "status": 200
+ },
+ "GET https://legis.delaware.gov/BillDetail?LegislationId=143503": {
+  "file": "legis-delaware-gov-BillDetail-LegislationId-143503-f690d97b.gz",
+  "media_type": "text/html",
+  "status": 200
+ },
+ "GET https://legis.delaware.gov/BillDetail?LegislationId=143504": {
+  "file": "legis-delaware-gov-BillDetail-LegislationId-143504-f6a9e945.gz",
+  "media_type": "text/html",
+  "status": 200
+ },
+ "GET https://legis.delaware.gov/BillDetail?LegislationId=143508": {
+  "file": "legis-delaware-gov-BillDetail-LegislationId-143508-19e81ffb.gz",
+  "media_type": "text/html",
+  "status": 200
+ },
+ "GET https://legis.delaware.gov/BillDetail?LegislationId=143534": {
+  "file": "legis-delaware-gov-BillDetail-LegislationId-143534-76da2944.gz",
+  "media_type": "text/html",
+  "status": 200
+ },
+ "GET https://legis.delaware.gov/BillDetail?LegislationId=143566": {
+  "file": "legis-delaware-gov-BillDetail-LegislationId-143566-4533d803.gz",
+  "media_type": "text/html",
+  "status": 200
+ },
+ "GET https://legis.delaware.gov/BillDetail?LegislationId=143572": {
+  "file": "legis-delaware-gov-BillDetail-LegislationId-143572-d137bc7a.gz",
+  "media_type": "text/html",
+  "status": 200
+ },
+ "GET https://legis.delaware.gov/BillDetail?LegislationId=143609": {
+  "file": "legis-delaware-gov-BillDetail-LegislationId-143609-76ffc067.gz",
+  "media_type": "text/html",
+  "status": 200
+ },
+ "GET https://legis.delaware.gov/BillDetail?LegislationId=143658": {
+  "file": "legis-delaware-gov-BillDetail-LegislationId-143658-9affd2b7.gz",
+  "media_type": "text/html",
+  "status": 200
+ },
+ "GET https://legis.delaware.gov/BillDetail?LegislationId=143667": {
+  "file": "legis-delaware-gov-BillDetail-LegislationId-143667-98e7cd2c.gz",
+  "media_type": "text/html",
+  "status": 200
+ },
+ "GET https://legis.delaware.gov/BillDetail?LegislationId=143675": {
+  "file": "legis-delaware-gov-BillDetail-LegislationId-143675-4e898af3.gz",
+  "media_type": "text/html",
+  "status": 200
+ },
+ "GET https://legis.delaware.gov/BillDetail?LegislationId=143678": {
+  "file": "legis-delaware-gov-BillDetail-LegislationId-143678-8729d908.gz",
+  "media_type": "text/html",
+  "status": 200
+ },
+ "GET https://legis.delaware.gov/DailyRecords/Detail?date=20260112": {
+  "file": "legis-delaware-gov-DailyRecords-Detail-date-20260112-b4368c69.gz",
+  "media_type": "text/html",
+  "status": 200
+ },
+ "GET https://legis.delaware.gov/DailyRecords/Detail?date=20260113": {
+  "file": "legis-delaware-gov-DailyRecords-Detail-date-20260113-52835f1f.gz",
+  "media_type": "text/html",
+  "status": 200
+ },
+ "GET https://legis.delaware.gov/DailyRecords/Detail?date=20260114": {
+  "file": "legis-delaware-gov-DailyRecords-Detail-date-20260114-7f7b7bb8.gz",
+  "media_type": "text/html",
+  "status": 200
+ },
+ "GET https://legis.delaware.gov/DailyRecords/Detail?date=20261127": {
+  "file": "legis-delaware-gov-DailyRecords-Detail-date-20261127-71d1ff40.gz",
+  "media_type": "text/html",
+  "status": 200
+ },
+ "GET https://legis.delaware.gov/RSSFeeds": {
+  "file": "legis-delaware-gov-RSSFeeds-58d2e6c4.gz",
+  "media_type": "text/html",
+  "status": 200
+ },
+ "GET https://legis.delaware.gov/RSSFeeds/CommitteeLegislation": {
+  "file": "legis-delaware-gov-RSSFeeds-CommitteeLegislation-8f568653.gz",
+  "media_type": "application/xml",
+  "status": 200
+ },
+ "GET https://legis.delaware.gov/RSSFeeds/GovernorSignedLegislation": {
+  "file": "legis-delaware-gov-RSSFeeds-GovernorSignedLegislation-2aa3f2fd.gz",
+  "media_type": "application/xml",
+  "status": 200
+ },
+ "GET https://legis.delaware.gov/RSSFeeds/HousePassedLegislation": {
+  "file": "legis-delaware-gov-RSSFeeds-HousePassedLegislation-50e0fa4a.gz",
+  "media_type": "application/xml",
+  "status": 200
+ },
+ "GET https://legis.delaware.gov/RSSFeeds/InLieuLegislation": {
+  "file": "legis-delaware-gov-RSSFeeds-InLieuLegislation-e2376440.gz",
+  "media_type": "application/xml",
+  "status": 200
+ },
+ "GET https://legis.delaware.gov/RSSFeeds/IntroducedLegislation": {
+  "file": "legis-delaware-gov-RSSFeeds-IntroducedLegislation-6b42900d.gz",
+  "media_type": "text/html",
+  "status": 200
+ },
+ "GET https://legis.delaware.gov/RSSFeeds/OutofCommitteeLegislation": {
+  "file": "legis-delaware-gov-RSSFeeds-OutofCommitteeLegislation-a6e71665.gz",
+  "media_type": "application/xml",
+  "status": 200
+ },
+ "GET https://legis.delaware.gov/RSSFeeds/SenatePassedLegislation": {
+  "file": "legis-delaware-gov-RSSFeeds-SenatePassedLegislation-c233a54c.gz",
+  "media_type": "application/xml",
+  "status": 200
+ },
+ "GET https://legis.delaware.gov/RSSFeeds/StrickenLegislation": {
+  "file": "legis-delaware-gov-RSSFeeds-StrickenLegislation-d1899b6f.gz",
+  "media_type": "application/xml",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/AllLegislation/GetAllLegislation?page=1&pageSize=20&selectedGA%5B0%5D=153&coSponsorCheck=false": {
+  "file": "legis-delaware-gov-json-AllLegislation-GetAllLegislation-page-1-pageSize-20-selectedGA-5B0-71894d2a.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/AllLegislation/GetAllLegislation?page=1&pageSize=20&selectedGA%5B0%5D=154&coSponsorCheck=false": {
+  "file": "legis-delaware-gov-json-AllLegislation-GetAllLegislation-page-1-pageSize-20-selectedGA-5B0-01f39c5a.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/BillDetail/GetRecentReportsByLegislationId?legislationId=141739": {
+  "file": "legis-delaware-gov-json-BillDetail-GetRecentReportsByLegislationId-legislationId-141739-7fd34662.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/BillDetail/GetRecentReportsByLegislationId?legislationId=141740": {
+  "file": "legis-delaware-gov-json-BillDetail-GetRecentReportsByLegislationId-legislationId-141740-59740d8a.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/BillDetail/GetRecentReportsByLegislationId?legislationId=142100": {
+  "file": "legis-delaware-gov-json-BillDetail-GetRecentReportsByLegislationId-legislationId-142100-4c9d9cbc.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/BillDetail/GetRecentReportsByLegislationId?legislationId=142172": {
+  "file": "legis-delaware-gov-json-BillDetail-GetRecentReportsByLegislationId-legislationId-142172-f8776a7a.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/BillDetail/GetRecentReportsByLegislationId?legislationId=142209": {
+  "file": "legis-delaware-gov-json-BillDetail-GetRecentReportsByLegislationId-legislationId-142209-cae1d3f3.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/BillDetail/GetRecentReportsByLegislationId?legislationId=142372": {
+  "file": "legis-delaware-gov-json-BillDetail-GetRecentReportsByLegislationId-legislationId-142372-1acdd0dd.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/BillDetail/GetRecentReportsByLegislationId?legislationId=142423": {
+  "file": "legis-delaware-gov-json-BillDetail-GetRecentReportsByLegislationId-legislationId-142423-40024dcb.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/BillDetail/GetRecentReportsByLegislationId?legislationId=142445": {
+  "file": "legis-delaware-gov-json-BillDetail-GetRecentReportsByLegislationId-legislationId-142445-ca47292e.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/BillDetail/GetRecentReportsByLegislationId?legislationId=142460": {
+  "file": "legis-delaware-gov-json-BillDetail-GetRecentReportsByLegislationId-legislationId-142460-93ce0044.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/BillDetail/GetRecentReportsByLegislationId?legislationId=142583": {
+  "file": "legis-delaware-gov-json-BillDetail-GetRecentReportsByLegislationId-legislationId-142583-146328a7.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/BillDetail/GetRecentReportsByLegislationId?legislationId=142607": {
+  "file": "legis-delaware-gov-json-BillDetail-GetRecentReportsByLegislationId-legislationId-142607-b62da6cd.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/BillDetail/GetRecentReportsByLegislationId?legislationId=142617": {
+  "file": "legis-delaware-gov-json-BillDetail-GetRecentReportsByLegislationId-legislationId-142617-daa5d565.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/BillDetail/GetRecentReportsByLegislationId?legislationId=142647": {
+  "file": "legis-delaware-gov-json-BillDetail-GetRecentReportsByLegislationId-legislationId-142647-90c3bcb6.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/BillDetail/GetRecentReportsByLegislationId?legislationId=142715": {
+  "file": "legis-delaware-gov-json-BillDetail-GetRecentReportsByLegislationId-legislationId-142715-07ea7a00.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/BillDetail/GetRecentReportsByLegislationId?legislationId=142724": {
+  "file": "legis-delaware-gov-json-BillDetail-GetRecentReportsByLegislationId-legislationId-142724-d13cd5e7.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/BillDetail/GetRecentReportsByLegislationId?legislationId=142726": {
+  "file": "legis-delaware-gov-json-BillDetail-GetRecentReportsByLegislationId-legislationId-142726-33832f9a.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/BillDetail/GetRecentReportsByLegislationId?legislationId=142727": {
+  "file": "legis-delaware-gov-json-BillDetail-GetRecentReportsByLegislationId-legislationId-142727-8f2c6a04.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/BillDetail/GetRecentReportsByLegislationId?legislationId=142730": {
+  "file": "legis-delaware-gov-json-BillDetail-GetRecentReportsByLegislationId-legislationId-142730-fccddbc4.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/BillDetail/GetRecentReportsByLegislationId?legislationId=142737": {
+  "file": "legis-delaware-gov-json-BillDetail-GetRecentReportsByLegislationId-legislationId-142737-ffe6f905.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/BillDetail/GetRecentReportsByLegislationId?legislationId=142741": {
+  "file": "legis-delaware-gov-json-BillDetail-GetRecentReportsByLegislationId-legislationId-142741-0dea1d07.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/BillDetail/GetRecentReportsByLegislationId?legislationId=142752": {
+  "file": "legis-delaware-gov-json-BillDetail-GetRecentReportsByLegislationId-legislationId-142752-42023bf7.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/BillDetail/GetRecentReportsByLegislationId?legislationId=142754": {
+  "file": "legis-delaware-gov-json-BillDetail-GetRecentReportsByLegislationId-legislationId-142754-c8c33ae4.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/BillDetail/GetRecentReportsByLegislationId?legislationId=142756": {
+  "file": "legis-delaware-gov-json-BillDetail-GetRecentReportsByLegislationId-legislationId-142756-1d8d48bf.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/BillDetail/GetRecentReportsByLegislationId?legislationId=142758": {
+  "file": "legis-delaware-gov-json-BillDetail-GetRecentReportsByLegislationId-legislationId-142758-ea3d2eb8.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/BillDetail/GetRecentReportsByLegislationId?legislationId=142760": {
+  "file": "legis-delaware-gov-json-BillDetail-GetRecentReportsByLegislationId-legislationId-142760-492f4bd5.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/BillDetail/GetRecentReportsByLegislationId?legislationId=142761": {
+  "file": "legis-delaware-gov-json-BillDetail-GetRecentReportsByLegislationId-legislationId-142761-ee238861.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/BillDetail/GetRecentReportsByLegislationId?legislationId=142762": {
+  "file": "legis-delaware-gov-json-BillDetail-GetRecentReportsByLegislationId-legislationId-142762-8bfa5cc8.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/BillDetail/GetRecentReportsByLegislationId?legislationId=142763": {
+  "file": "legis-delaware-gov-json-BillDetail-GetRecentReportsByLegislationId-legislationId-142763-643c2f63.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/BillDetail/GetRecentReportsByLegislationId?legislationId=142765": {
+  "file": "legis-delaware-gov-json-BillDetail-GetRecentReportsByLegislationId-legislationId-142765-be42d385.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/BillDetail/GetRecentReportsByLegislationId?legislationId=142766": {
+  "file": "legis-delaware-gov-json-BillDetail-GetRecentReportsByLegislationId-legislationId-142766-30976e85.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/BillDetail/GetRecentReportsByLegislationId?legislationId=142767": {
+  "file": "legis-delaware-gov-json-BillDetail-GetRecentReportsByLegislationId-legislationId-142767-b1f170fa.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/BillDetail/GetRecentReportsByLegislationId?legislationId=142768": {
+  "file": "legis-delaware-gov-json-BillDetail-GetRecentReportsByLegislationId-legislationId-142768-91a18c35.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/BillDetail/GetRecentReportsByLegislationId?legislationId=142769": {
+  "file": "legis-delaware-gov-json-BillDetail-GetRecentReportsByLegislationId-legislationId-142769-2e023eaf.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/BillDetail/GetRecentReportsByLegislationId?legislationId=143001": {
+  "file": "legis-delaware-gov-json-BillDetail-GetRecentReportsByLegislationId-legislationId-143001-c356dc60.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/BillDetail/GetRecentReportsByLegislationId?legislationId=143093": {
+  "file": "legis-delaware-gov-json-BillDetail-GetRecentReportsByLegislationId-legislationId-143093-b55e791c.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/BillDetail/GetRecentReportsByLegislationId?legislationId=143432": {
+  "file": "legis-delaware-gov-json-BillDetail-GetRecentReportsByLegislationId-legislationId-143432-a07f1bb5.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/BillDetail/GetRecentReportsByLegislationId?legislationId=143436": {
+  "file": "legis-delaware-gov-json-BillDetail-GetRecentReportsByLegislationId-legislationId-143436-cb643ff6.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/BillDetail/GetRecentReportsByLegislationId?legislationId=143440": {
+  "file": "legis-delaware-gov-json-BillDetail-GetRecentReportsByLegislationId-legislationId-143440-d06a9021.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/BillDetail/GetRecentReportsByLegislationId?legislationId=143448": {
+  "file": "legis-delaware-gov-json-BillDetail-GetRecentReportsByLegislationId-legislationId-143448-a4797c31.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/BillDetail/GetRecentReportsByLegislationId?legislationId=143449": {
+  "file": "legis-delaware-gov-json-BillDetail-GetRecentReportsByLegislationId-legislationId-143449-3e62fc00.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/BillDetail/GetRecentReportsByLegislationId?legislationId=143453": {
+  "file": "legis-delaware-gov-json-BillDetail-GetRecentReportsByLegislationId-legislationId-143453-7caef492.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/BillDetail/GetRecentReportsByLegislationId?legislationId=143464": {
+  "file": "legis-delaware-gov-json-BillDetail-GetRecentReportsByLegislationId-legislationId-143464-11633f75.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/BillDetail/GetRecentReportsByLegislationId?legislationId=143477": {
+  "file": "legis-delaware-gov-json-BillDetail-GetRecentReportsByLegislationId-legislationId-143477-8fe5cdc4.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/BillDetail/GetRecentReportsByLegislationId?legislationId=143499": {
+  "file": "legis-delaware-gov-json-BillDetail-GetRecentReportsByLegislationId-legislationId-143499-69562570.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/BillDetail/GetRecentReportsByLegislationId?legislationId=143503": {
+  "file": "legis-delaware-gov-json-BillDetail-GetRecentReportsByLegislationId-legislationId-143503-68df8fb6.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/BillDetail/GetRecentReportsByLegislationId?legislationId=143504": {
+  "file": "legis-delaware-gov-json-BillDetail-GetRecentReportsByLegislationId-legislationId-143504-81df4216.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/BillDetail/GetRecentReportsByLegislationId?legislationId=143508": {
+  "file": "legis-delaware-gov-json-BillDetail-GetRecentReportsByLegislationId-legislationId-143508-f9830420.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/BillDetail/GetRecentReportsByLegislationId?legislationId=143534": {
+  "file": "legis-delaware-gov-json-BillDetail-GetRecentReportsByLegislationId-legislationId-143534-2795d28a.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/BillDetail/GetRecentReportsByLegislationId?legislationId=143566": {
+  "file": "legis-delaware-gov-json-BillDetail-GetRecentReportsByLegislationId-legislationId-143566-b7cb9d5c.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/BillDetail/GetRecentReportsByLegislationId?legislationId=143572": {
+  "file": "legis-delaware-gov-json-BillDetail-GetRecentReportsByLegislationId-legislationId-143572-8c20b314.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/BillDetail/GetRecentReportsByLegislationId?legislationId=143609": {
+  "file": "legis-delaware-gov-json-BillDetail-GetRecentReportsByLegislationId-legislationId-143609-3e3ce40b.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/BillDetail/GetRecentReportsByLegislationId?legislationId=143658": {
+  "file": "legis-delaware-gov-json-BillDetail-GetRecentReportsByLegislationId-legislationId-143658-afc3aa14.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/BillDetail/GetRecentReportsByLegislationId?legislationId=143667": {
+  "file": "legis-delaware-gov-json-BillDetail-GetRecentReportsByLegislationId-legislationId-143667-ecda1e0e.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/BillDetail/GetRecentReportsByLegislationId?legislationId=143675": {
+  "file": "legis-delaware-gov-json-BillDetail-GetRecentReportsByLegislationId-legislationId-143675-bace915b.gz",
+  "media_type": "text/html",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/BillDetail/GetRecentReportsByLegislationId?legislationId=143678": {
+  "file": "legis-delaware-gov-json-BillDetail-GetRecentReportsByLegislationId-legislationId-143678-1a2e1e19.gz",
+  "media_type": "text/html",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/BillDetail/GetVotingReportsByLegislationId?legislationId=141739": {
+  "file": "legis-delaware-gov-json-BillDetail-GetVotingReportsByLegislationId-legislationId-141739-8ef22cef.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/BillDetail/GetVotingReportsByLegislationId?legislationId=141740": {
+  "file": "legis-delaware-gov-json-BillDetail-GetVotingReportsByLegislationId-legislationId-141740-37544cab.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/BillDetail/GetVotingReportsByLegislationId?legislationId=142100": {
+  "file": "legis-delaware-gov-json-BillDetail-GetVotingReportsByLegislationId-legislationId-142100-92477510.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/BillDetail/GetVotingReportsByLegislationId?legislationId=142172": {
+  "file": "legis-delaware-gov-json-BillDetail-GetVotingReportsByLegislationId-legislationId-142172-31ce0114.gz",
+  "media_type": "text/html",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/BillDetail/GetVotingReportsByLegislationId?legislationId=142209": {
+  "file": "legis-delaware-gov-json-BillDetail-GetVotingReportsByLegislationId-legislationId-142209-ad958dd5.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/BillDetail/GetVotingReportsByLegislationId?legislationId=142372": {
+  "file": "legis-delaware-gov-json-BillDetail-GetVotingReportsByLegislationId-legislationId-142372-3dde9d95.gz",
+  "media_type": "text/html",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/BillDetail/GetVotingReportsByLegislationId?legislationId=142423": {
+  "file": "legis-delaware-gov-json-BillDetail-GetVotingReportsByLegislationId-legislationId-142423-6383684f.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/BillDetail/GetVotingReportsByLegislationId?legislationId=142445": {
+  "file": "legis-delaware-gov-json-BillDetail-GetVotingReportsByLegislationId-legislationId-142445-a192bbe4.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/BillDetail/GetVotingReportsByLegislationId?legislationId=142460": {
+  "file": "legis-delaware-gov-json-BillDetail-GetVotingReportsByLegislationId-legislationId-142460-6100ffb8.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/BillDetail/GetVotingReportsByLegislationId?legislationId=142583": {
+  "file": "legis-delaware-gov-json-BillDetail-GetVotingReportsByLegislationId-legislationId-142583-9d3c5f7c.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/BillDetail/GetVotingReportsByLegislationId?legislationId=142607": {
+  "file": "legis-delaware-gov-json-BillDetail-GetVotingReportsByLegislationId-legislationId-142607-7c6c7d93.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/BillDetail/GetVotingReportsByLegislationId?legislationId=142617": {
+  "file": "legis-delaware-gov-json-BillDetail-GetVotingReportsByLegislationId-legislationId-142617-b9cebc67.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/BillDetail/GetVotingReportsByLegislationId?legislationId=142647": {
+  "file": "legis-delaware-gov-json-BillDetail-GetVotingReportsByLegislationId-legislationId-142647-db2cef44.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/BillDetail/GetVotingReportsByLegislationId?legislationId=142715": {
+  "file": "legis-delaware-gov-json-BillDetail-GetVotingReportsByLegislationId-legislationId-142715-d8c3d94a.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/BillDetail/GetVotingReportsByLegislationId?legislationId=142724": {
+  "file": "legis-delaware-gov-json-BillDetail-GetVotingReportsByLegislationId-legislationId-142724-65831188.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/BillDetail/GetVotingReportsByLegislationId?legislationId=142726": {
+  "file": "legis-delaware-gov-json-BillDetail-GetVotingReportsByLegislationId-legislationId-142726-eb7afff2.gz",
+  "media_type": "text/html",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/BillDetail/GetVotingReportsByLegislationId?legislationId=142727": {
+  "file": "legis-delaware-gov-json-BillDetail-GetVotingReportsByLegislationId-legislationId-142727-93316299.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/BillDetail/GetVotingReportsByLegislationId?legislationId=142730": {
+  "file": "legis-delaware-gov-json-BillDetail-GetVotingReportsByLegislationId-legislationId-142730-5c175d91.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/BillDetail/GetVotingReportsByLegislationId?legislationId=142737": {
+  "file": "legis-delaware-gov-json-BillDetail-GetVotingReportsByLegislationId-legislationId-142737-b15b407d.gz",
+  "media_type": "text/html",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/BillDetail/GetVotingReportsByLegislationId?legislationId=142741": {
+  "file": "legis-delaware-gov-json-BillDetail-GetVotingReportsByLegislationId-legislationId-142741-bd1a3849.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/BillDetail/GetVotingReportsByLegislationId?legislationId=142752": {
+  "file": "legis-delaware-gov-json-BillDetail-GetVotingReportsByLegislationId-legislationId-142752-c5f3ccf1.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/BillDetail/GetVotingReportsByLegislationId?legislationId=142754": {
+  "file": "legis-delaware-gov-json-BillDetail-GetVotingReportsByLegislationId-legislationId-142754-6e231717.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/BillDetail/GetVotingReportsByLegislationId?legislationId=142756": {
+  "file": "legis-delaware-gov-json-BillDetail-GetVotingReportsByLegislationId-legislationId-142756-76d0126e.gz",
+  "media_type": "text/html",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/BillDetail/GetVotingReportsByLegislationId?legislationId=142758": {
+  "file": "legis-delaware-gov-json-BillDetail-GetVotingReportsByLegislationId-legislationId-142758-94af6c52.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/BillDetail/GetVotingReportsByLegislationId?legislationId=142760": {
+  "file": "legis-delaware-gov-json-BillDetail-GetVotingReportsByLegislationId-legislationId-142760-d7de0955.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/BillDetail/GetVotingReportsByLegislationId?legislationId=142761": {
+  "file": "legis-delaware-gov-json-BillDetail-GetVotingReportsByLegislationId-legislationId-142761-8b8eb730.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/BillDetail/GetVotingReportsByLegislationId?legislationId=142762": {
+  "file": "legis-delaware-gov-json-BillDetail-GetVotingReportsByLegislationId-legislationId-142762-212cf832.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/BillDetail/GetVotingReportsByLegislationId?legislationId=142763": {
+  "file": "legis-delaware-gov-json-BillDetail-GetVotingReportsByLegislationId-legislationId-142763-0a3d9eaf.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/BillDetail/GetVotingReportsByLegislationId?legislationId=142765": {
+  "file": "legis-delaware-gov-json-BillDetail-GetVotingReportsByLegislationId-legislationId-142765-446d120c.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/BillDetail/GetVotingReportsByLegislationId?legislationId=142766": {
+  "file": "legis-delaware-gov-json-BillDetail-GetVotingReportsByLegislationId-legislationId-142766-dfc2e0de.gz",
+  "media_type": "text/html",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/BillDetail/GetVotingReportsByLegislationId?legislationId=142767": {
+  "file": "legis-delaware-gov-json-BillDetail-GetVotingReportsByLegislationId-legislationId-142767-ea64332a.gz",
+  "media_type": "text/html",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/BillDetail/GetVotingReportsByLegislationId?legislationId=142768": {
+  "file": "legis-delaware-gov-json-BillDetail-GetVotingReportsByLegislationId-legislationId-142768-1a9c2c61.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/BillDetail/GetVotingReportsByLegislationId?legislationId=142769": {
+  "file": "legis-delaware-gov-json-BillDetail-GetVotingReportsByLegislationId-legislationId-142769-f15fbd09.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/BillDetail/GetVotingReportsByLegislationId?legislationId=143001": {
+  "file": "legis-delaware-gov-json-BillDetail-GetVotingReportsByLegislationId-legislationId-143001-d051110a.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/BillDetail/GetVotingReportsByLegislationId?legislationId=143093": {
+  "file": "legis-delaware-gov-json-BillDetail-GetVotingReportsByLegislationId-legislationId-143093-c572d226.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/BillDetail/GetVotingReportsByLegislationId?legislationId=143432": {
+  "file": "legis-delaware-gov-json-BillDetail-GetVotingReportsByLegislationId-legislationId-143432-d9fc293e.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/BillDetail/GetVotingReportsByLegislationId?legislationId=143436": {
+  "file": "legis-delaware-gov-json-BillDetail-GetVotingReportsByLegislationId-legislationId-143436-aab1de98.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/BillDetail/GetVotingReportsByLegislationId?legislationId=143440": {
+  "file": "legis-delaware-gov-json-BillDetail-GetVotingReportsByLegislationId-legislationId-143440-ea038ed1.gz",
+  "media_type": "text/html",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/BillDetail/GetVotingReportsByLegislationId?legislationId=143448": {
+  "file": "legis-delaware-gov-json-BillDetail-GetVotingReportsByLegislationId-legislationId-143448-73eb53d4.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/BillDetail/GetVotingReportsByLegislationId?legislationId=143449": {
+  "file": "legis-delaware-gov-json-BillDetail-GetVotingReportsByLegislationId-legislationId-143449-045d9b00.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/BillDetail/GetVotingReportsByLegislationId?legislationId=143453": {
+  "file": "legis-delaware-gov-json-BillDetail-GetVotingReportsByLegislationId-legislationId-143453-3f952e09.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/BillDetail/GetVotingReportsByLegislationId?legislationId=143464": {
+  "file": "legis-delaware-gov-json-BillDetail-GetVotingReportsByLegislationId-legislationId-143464-1c8cd7dd.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/BillDetail/GetVotingReportsByLegislationId?legislationId=143477": {
+  "file": "legis-delaware-gov-json-BillDetail-GetVotingReportsByLegislationId-legislationId-143477-feae742f.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/BillDetail/GetVotingReportsByLegislationId?legislationId=143499": {
+  "file": "legis-delaware-gov-json-BillDetail-GetVotingReportsByLegislationId-legislationId-143499-fe3e01c4.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/BillDetail/GetVotingReportsByLegislationId?legislationId=143503": {
+  "file": "legis-delaware-gov-json-BillDetail-GetVotingReportsByLegislationId-legislationId-143503-71e43384.gz",
+  "media_type": "text/html",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/BillDetail/GetVotingReportsByLegislationId?legislationId=143504": {
+  "file": "legis-delaware-gov-json-BillDetail-GetVotingReportsByLegislationId-legislationId-143504-ac9c9e51.gz",
+  "media_type": "text/html",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/BillDetail/GetVotingReportsByLegislationId?legislationId=143508": {
+  "file": "legis-delaware-gov-json-BillDetail-GetVotingReportsByLegislationId-legislationId-143508-936b94fb.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/BillDetail/GetVotingReportsByLegislationId?legislationId=143534": {
+  "file": "legis-delaware-gov-json-BillDetail-GetVotingReportsByLegislationId-legislationId-143534-0b30cddf.gz",
+  "media_type": "text/html",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/BillDetail/GetVotingReportsByLegislationId?legislationId=143566": {
+  "file": "legis-delaware-gov-json-BillDetail-GetVotingReportsByLegislationId-legislationId-143566-169b4122.gz",
+  "media_type": "text/html",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/BillDetail/GetVotingReportsByLegislationId?legislationId=143572": {
+  "file": "legis-delaware-gov-json-BillDetail-GetVotingReportsByLegislationId-legislationId-143572-c7dfd5cc.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/BillDetail/GetVotingReportsByLegislationId?legislationId=143609": {
+  "file": "legis-delaware-gov-json-BillDetail-GetVotingReportsByLegislationId-legislationId-143609-c0a5bbf2.gz",
+  "media_type": "text/html",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/BillDetail/GetVotingReportsByLegislationId?legislationId=143658": {
+  "file": "legis-delaware-gov-json-BillDetail-GetVotingReportsByLegislationId-legislationId-143658-a1fd96d6.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/BillDetail/GetVotingReportsByLegislationId?legislationId=143667": {
+  "file": "legis-delaware-gov-json-BillDetail-GetVotingReportsByLegislationId-legislationId-143667-706c2525.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/BillDetail/GetVotingReportsByLegislationId?legislationId=143675": {
+  "file": "legis-delaware-gov-json-BillDetail-GetVotingReportsByLegislationId-legislationId-143675-4e7c0584.gz",
+  "media_type": "text/html",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/BillDetail/GetVotingReportsByLegislationId?legislationId=143678": {
+  "file": "legis-delaware-gov-json-BillDetail-GetVotingReportsByLegislationId-legislationId-143678-4f89c2bd.gz",
+  "media_type": "text/html",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/DailyRecords/GetCommitteeAssignmentWorkflow?committeeId=629&reportDate=1/13/2026%2012%3A00%3A00%20AM": {
+  "file": "legis-delaware-gov-json-DailyRecords-GetCommitteeAssignmentWorkflow-committeeId-629-report-314ba00f.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/DailyRecords/GetCommitteeAssignmentWorkflow?committeeId=633&reportDate=1/13/2026%2012%3A00%3A00%20AM": {
+  "file": "legis-delaware-gov-json-DailyRecords-GetCommitteeAssignmentWorkflow-committeeId-633-report-c68018c6.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/DailyRecords/GetCommitteeAssignmentWorkflow?committeeId=636&reportDate=1/14/2026%2012%3A00%3A00%20AM": {
+  "file": "legis-delaware-gov-json-DailyRecords-GetCommitteeAssignmentWorkflow-committeeId-636-report-5ee27835.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/DailyRecords/GetCommitteeAssignmentWorkflow?committeeId=638&reportDate=1/13/2026%2012%3A00%3A00%20AM": {
+  "file": "legis-delaware-gov-json-DailyRecords-GetCommitteeAssignmentWorkflow-committeeId-638-report-c2d16560.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/DailyRecords/GetCommitteeAssignmentWorkflow?committeeId=638&reportDate=1/14/2026%2012%3A00%3A00%20AM": {
+  "file": "legis-delaware-gov-json-DailyRecords-GetCommitteeAssignmentWorkflow-committeeId-638-report-1100c1f8.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/DailyRecords/GetCommitteeAssignmentWorkflow?committeeId=644&reportDate=1/13/2026%2012%3A00%3A00%20AM": {
+  "file": "legis-delaware-gov-json-DailyRecords-GetCommitteeAssignmentWorkflow-committeeId-644-report-15d9ea03.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/DailyRecords/GetCommitteeAssignmentWorkflow?committeeId=646&reportDate=1/13/2026%2012%3A00%3A00%20AM": {
+  "file": "legis-delaware-gov-json-DailyRecords-GetCommitteeAssignmentWorkflow-committeeId-646-report-57fea38f.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/DailyRecords/GetDailyCommitteeReports?committeeId=632&reportDate=1/14/2026%2012%3A00%3A00%20AM": {
+  "file": "legis-delaware-gov-json-DailyRecords-GetDailyCommitteeReports-committeeId-632-reportDate-1-93d0f519.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/DailyRecords/GetDailyCommitteeReports?committeeId=635&reportDate=1/14/2026%2012%3A00%3A00%20AM": {
+  "file": "legis-delaware-gov-json-DailyRecords-GetDailyCommitteeReports-committeeId-635-reportDate-1-3cb0cdac.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/DailyRecords/GetDailyCommitteeReports?committeeId=640&reportDate=1/13/2026%2012%3A00%3A00%20AM": {
+  "file": "legis-delaware-gov-json-DailyRecords-GetDailyCommitteeReports-committeeId-640-reportDate-1-0a038d09.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/DailyRecords/GetDailyCommitteeReports?committeeId=644&reportDate=1/14/2026%2012%3A00%3A00%20AM": {
+  "file": "legis-delaware-gov-json-DailyRecords-GetDailyCommitteeReports-committeeId-644-reportDate-1-2f073485.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/DailyRecords/GetDailyCommitteeReports?committeeId=647&reportDate=1/13/2026%2012%3A00%3A00%20AM": {
+  "file": "legis-delaware-gov-json-DailyRecords-GetDailyCommitteeReports-committeeId-647-reportDate-1-8260513f.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/DailyRecords/GetDailyCommitteeReports?committeeId=647&reportDate=1/14/2026%2012%3A00%3A00%20AM": {
+  "file": "legis-delaware-gov-json-DailyRecords-GetDailyCommitteeReports-committeeId-647-reportDate-1-4f9dc55e.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/DailyRecords/GetDailyCommitteeReports?committeeId=648&reportDate=1/14/2026%2012%3A00%3A00%20AM": {
+  "file": "legis-delaware-gov-json-DailyRecords-GetDailyCommitteeReports-committeeId-648-reportDate-1-543803b6.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/DailyRecords/GetDailyCommitteeReports?committeeId=652&reportDate=1/14/2026%2012%3A00%3A00%20AM": {
+  "file": "legis-delaware-gov-json-DailyRecords-GetDailyCommitteeReports-committeeId-652-reportDate-1-bc3347e0.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/DailyRecords/GetDailyCommitteeReports?committeeId=661&reportDate=1/14/2026%2012%3A00%3A00%20AM": {
+  "file": "legis-delaware-gov-json-DailyRecords-GetDailyCommitteeReports-committeeId-661-reportDate-1-c9fbceb8.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/RollCall/GetRollCallVoteByRollCallId?rollCallId=56980": {
+  "file": "legis-delaware-gov-json-RollCall-GetRollCallVoteByRollCallId-rollCallId-56980-3a2aa2de.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/RollCall/GetRollCallVoteByRollCallId?rollCallId=57665": {
+  "file": "legis-delaware-gov-json-RollCall-GetRollCallVoteByRollCallId-rollCallId-57665-71bab31c.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/RollCall/GetRollCallVoteByRollCallId?rollCallId=57666": {
+  "file": "legis-delaware-gov-json-RollCall-GetRollCallVoteByRollCallId-rollCallId-57666-3b4c6a55.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/RollCall/GetRollCallVoteByRollCallId?rollCallId=57667": {
+  "file": "legis-delaware-gov-json-RollCall-GetRollCallVoteByRollCallId-rollCallId-57667-8dfe6ee6.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/RollCall/GetRollCallVoteByRollCallId?rollCallId=57668": {
+  "file": "legis-delaware-gov-json-RollCall-GetRollCallVoteByRollCallId-rollCallId-57668-9f4ef3d9.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/RollCall/GetRollCallVoteByRollCallId?rollCallId=57669": {
+  "file": "legis-delaware-gov-json-RollCall-GetRollCallVoteByRollCallId-rollCallId-57669-482acf3e.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/RollCall/GetRollCallVoteByRollCallId?rollCallId=57670": {
+  "file": "legis-delaware-gov-json-RollCall-GetRollCallVoteByRollCallId-rollCallId-57670-104bd0f3.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/RollCall/GetRollCallVoteByRollCallId?rollCallId=57672": {
+  "file": "legis-delaware-gov-json-RollCall-GetRollCallVoteByRollCallId-rollCallId-57672-f02672d9.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/RollCall/GetRollCallVoteByRollCallId?rollCallId=57673": {
+  "file": "legis-delaware-gov-json-RollCall-GetRollCallVoteByRollCallId-rollCallId-57673-635825f0.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/RollCall/GetRollCallVoteByRollCallId?rollCallId=57674": {
+  "file": "legis-delaware-gov-json-RollCall-GetRollCallVoteByRollCallId-rollCallId-57674-c0302bc3.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/RollCall/GetRollCallVoteByRollCallId?rollCallId=57676": {
+  "file": "legis-delaware-gov-json-RollCall-GetRollCallVoteByRollCallId-rollCallId-57676-ba16d519.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/RollCall/GetRollCallVoteByRollCallId?rollCallId=57691": {
+  "file": "legis-delaware-gov-json-RollCall-GetRollCallVoteByRollCallId-rollCallId-57691-19780d90.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/RollCall/GetRollCallVoteByRollCallId?rollCallId=57692": {
+  "file": "legis-delaware-gov-json-RollCall-GetRollCallVoteByRollCallId-rollCallId-57692-717e2526.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/RollCall/GetRollCallVoteByRollCallId?rollCallId=57693": {
+  "file": "legis-delaware-gov-json-RollCall-GetRollCallVoteByRollCallId-rollCallId-57693-07571374.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/RollCall/GetRollCallVoteByRollCallId?rollCallId=57694": {
+  "file": "legis-delaware-gov-json-RollCall-GetRollCallVoteByRollCallId-rollCallId-57694-065a78a7.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/RollCall/GetRollCallVoteByRollCallId?rollCallId=57702": {
+  "file": "legis-delaware-gov-json-RollCall-GetRollCallVoteByRollCallId-rollCallId-57702-65a3845a.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/RollCall/GetRollCallVoteByRollCallId?rollCallId=57705": {
+  "file": "legis-delaware-gov-json-RollCall-GetRollCallVoteByRollCallId-rollCallId-57705-cc1d39b4.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/RollCall/GetRollCallVoteByRollCallId?rollCallId=57707": {
+  "file": "legis-delaware-gov-json-RollCall-GetRollCallVoteByRollCallId-rollCallId-57707-48f2a501.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/RollCall/GetRollCallVoteByRollCallId?rollCallId=57715": {
+  "file": "legis-delaware-gov-json-RollCall-GetRollCallVoteByRollCallId-rollCallId-57715-787ecc77.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/RollCall/GetRollCallVoteByRollCallId?rollCallId=57735": {
+  "file": "legis-delaware-gov-json-RollCall-GetRollCallVoteByRollCallId-rollCallId-57735-6c063d9f.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/RollCall/GetRollCallVoteByRollCallId?rollCallId=57736": {
+  "file": "legis-delaware-gov-json-RollCall-GetRollCallVoteByRollCallId-rollCallId-57736-5a67937b.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/RollCall/GetRollCallVoteByRollCallId?rollCallId=57737": {
+  "file": "legis-delaware-gov-json-RollCall-GetRollCallVoteByRollCallId-rollCallId-57737-1a27e10f.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/RollCall/GetRollCallVoteByRollCallId?rollCallId=57768": {
+  "file": "legis-delaware-gov-json-RollCall-GetRollCallVoteByRollCallId-rollCallId-57768-c6f1ea9a.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/RollCall/GetRollCallVoteByRollCallId?rollCallId=57771": {
+  "file": "legis-delaware-gov-json-RollCall-GetRollCallVoteByRollCallId-rollCallId-57771-aca2e335.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/RollCall/GetRollCallVoteByRollCallId?rollCallId=57775": {
+  "file": "legis-delaware-gov-json-RollCall-GetRollCallVoteByRollCallId-rollCallId-57775-f96398d7.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/RollCall/GetRollCallVoteByRollCallId?rollCallId=57781": {
+  "file": "legis-delaware-gov-json-RollCall-GetRollCallVoteByRollCallId-rollCallId-57781-be31621d.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/RollCall/GetRollCallVoteByRollCallId?rollCallId=57782": {
+  "file": "legis-delaware-gov-json-RollCall-GetRollCallVoteByRollCallId-rollCallId-57782-f5b22157.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/RollCall/GetRollCallVoteByRollCallId?rollCallId=57815": {
+  "file": "legis-delaware-gov-json-RollCall-GetRollCallVoteByRollCallId-rollCallId-57815-f09544b4.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/RollCall/GetRollCallVoteByRollCallId?rollCallId=57824": {
+  "file": "legis-delaware-gov-json-RollCall-GetRollCallVoteByRollCallId-rollCallId-57824-885f4ad2.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/RollCall/GetRollCallVoteByRollCallId?rollCallId=57825": {
+  "file": "legis-delaware-gov-json-RollCall-GetRollCallVoteByRollCallId-rollCallId-57825-ee58f065.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/RollCall/GetRollCallVoteByRollCallId?rollCallId=57833": {
+  "file": "legis-delaware-gov-json-RollCall-GetRollCallVoteByRollCallId-rollCallId-57833-88b80821.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/RollCall/GetRollCallVoteByRollCallId?rollCallId=57852": {
+  "file": "legis-delaware-gov-json-RollCall-GetRollCallVoteByRollCallId-rollCallId-57852-7b48f67d.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/RollCall/GetRollCallVoteByRollCallId?rollCallId=57887": {
+  "file": "legis-delaware-gov-json-RollCall-GetRollCallVoteByRollCallId-rollCallId-57887-d2536306.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/RollCall/GetRollCallVoteByRollCallId?rollCallId=57888": {
+  "file": "legis-delaware-gov-json-RollCall-GetRollCallVoteByRollCallId-rollCallId-57888-58652dd4.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/RollCall/GetRollCallVoteByRollCallId?rollCallId=57923": {
+  "file": "legis-delaware-gov-json-RollCall-GetRollCallVoteByRollCallId-rollCallId-57923-1b04ef08.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/RollCall/GetRollCallVoteByRollCallId?rollCallId=57938": {
+  "file": "legis-delaware-gov-json-RollCall-GetRollCallVoteByRollCallId-rollCallId-57938-aca2ba93.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/RollCall/GetRollCallVoteByRollCallId?rollCallId=57970": {
+  "file": "legis-delaware-gov-json-RollCall-GetRollCallVoteByRollCallId-rollCallId-57970-4f65d17a.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/RollCall/GetRollCallVoteByRollCallId?rollCallId=57971": {
+  "file": "legis-delaware-gov-json-RollCall-GetRollCallVoteByRollCallId-rollCallId-57971-c42a5a6a.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/RollCall/GetRollCallVoteByRollCallId?rollCallId=58004": {
+  "file": "legis-delaware-gov-json-RollCall-GetRollCallVoteByRollCallId-rollCallId-58004-7b4fdf09.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/RollCall/GetRollCallVoteByRollCallId?rollCallId=58010": {
+  "file": "legis-delaware-gov-json-RollCall-GetRollCallVoteByRollCallId-rollCallId-58010-e43043ff.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/RollCall/GetRollCallVoteByRollCallId?rollCallId=58011": {
+  "file": "legis-delaware-gov-json-RollCall-GetRollCallVoteByRollCallId-rollCallId-58011-4f91feaf.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/RollCall/GetRollCallVoteByRollCallId?rollCallId=58108": {
+  "file": "legis-delaware-gov-json-RollCall-GetRollCallVoteByRollCallId-rollCallId-58108-6c67b942.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/RollCall/GetRollCallVoteByRollCallId?rollCallId=58118": {
+  "file": "legis-delaware-gov-json-RollCall-GetRollCallVoteByRollCallId-rollCallId-58118-6de561d1.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/RollCall/GetRollCallVoteByRollCallId?rollCallId=58123": {
+  "file": "legis-delaware-gov-json-RollCall-GetRollCallVoteByRollCallId-rollCallId-58123-f04d7c3f.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/RollCall/GetRollCallVoteByRollCallId?rollCallId=58139": {
+  "file": "legis-delaware-gov-json-RollCall-GetRollCallVoteByRollCallId-rollCallId-58139-96323e76.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/RollCall/GetRollCallVoteByRollCallId?rollCallId=58222": {
+  "file": "legis-delaware-gov-json-RollCall-GetRollCallVoteByRollCallId-rollCallId-58222-1ef8b11a.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/RollCall/GetRollCallVoteByRollCallId?rollCallId=58441": {
+  "file": "legis-delaware-gov-json-RollCall-GetRollCallVoteByRollCallId-rollCallId-58441-74af6cc8.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/RollCall/GetRollCallVoteByRollCallId?rollCallId=58442": {
+  "file": "legis-delaware-gov-json-RollCall-GetRollCallVoteByRollCallId-rollCallId-58442-d1a32158.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/RollCall/GetRollCallVoteByRollCallId?rollCallId=58443": {
+  "file": "legis-delaware-gov-json-RollCall-GetRollCallVoteByRollCallId-rollCallId-58443-0ba3dac7.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/RollCall/GetRollCallVoteByRollCallId?rollCallId=58527": {
+  "file": "legis-delaware-gov-json-RollCall-GetRollCallVoteByRollCallId-rollCallId-58527-e03b14ac.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/RollCall/GetRollCallVoteByRollCallId?rollCallId=58533": {
+  "file": "legis-delaware-gov-json-RollCall-GetRollCallVoteByRollCallId-rollCallId-58533-d37edbab.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/RollCall/GetRollCallVoteByRollCallId?rollCallId=58545": {
+  "file": "legis-delaware-gov-json-RollCall-GetRollCallVoteByRollCallId-rollCallId-58545-568ce601.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/RollCall/GetRollCallVoteByRollCallId?rollCallId=58682": {
+  "file": "legis-delaware-gov-json-RollCall-GetRollCallVoteByRollCallId-rollCallId-58682-6d3433a7.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/RollCall/GetRollCallVoteByRollCallId?rollCallId=58684": {
+  "file": "legis-delaware-gov-json-RollCall-GetRollCallVoteByRollCallId-rollCallId-58684-41d23bbe.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/RollCall/GetRollCallVoteByRollCallId?rollCallId=58695": {
+  "file": "legis-delaware-gov-json-RollCall-GetRollCallVoteByRollCallId-rollCallId-58695-556f7d2b.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/RollCall/GetRollCallVoteByRollCallId?rollCallId=58697": {
+  "file": "legis-delaware-gov-json-RollCall-GetRollCallVoteByRollCallId-rollCallId-58697-cb91cdb2.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/RollCall/GetRollCallVoteByRollCallId?rollCallId=58699": {
+  "file": "legis-delaware-gov-json-RollCall-GetRollCallVoteByRollCallId-rollCallId-58699-18061ff1.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/RollCall/GetRollCallVoteByRollCallId?rollCallId=58701": {
+  "file": "legis-delaware-gov-json-RollCall-GetRollCallVoteByRollCallId-rollCallId-58701-e9827453.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/RollCall/GetRollCallVoteByRollCallId?rollCallId=58729": {
+  "file": "legis-delaware-gov-json-RollCall-GetRollCallVoteByRollCallId-rollCallId-58729-b69e0049.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/RollCall/GetRollCallVoteByRollCallId?rollCallId=58733": {
+  "file": "legis-delaware-gov-json-RollCall-GetRollCallVoteByRollCallId-rollCallId-58733-54521a33.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/RollCall/GetRollCallVoteByRollCallId?rollCallId=58744": {
+  "file": "legis-delaware-gov-json-RollCall-GetRollCallVoteByRollCallId-rollCallId-58744-36fa1fc0.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/RollCall/GetRollCallVoteByRollCallId?rollCallId=58762": {
+  "file": "legis-delaware-gov-json-RollCall-GetRollCallVoteByRollCallId-rollCallId-58762-28857e21.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/RollCall/GetRollCallVoteByRollCallId?rollCallId=58770": {
+  "file": "legis-delaware-gov-json-RollCall-GetRollCallVoteByRollCallId-rollCallId-58770-e70248d2.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/RollCall/GetRollCallVoteByRollCallId?rollCallId=58829": {
+  "file": "legis-delaware-gov-json-RollCall-GetRollCallVoteByRollCallId-rollCallId-58829-13114b81.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/RollCall/GetRollCallVoteByRollCallId?rollCallId=58830": {
+  "file": "legis-delaware-gov-json-RollCall-GetRollCallVoteByRollCallId-rollCallId-58830-719a8a26.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/RollCall/GetRollCallVoteByRollCallId?rollCallId=58832": {
+  "file": "legis-delaware-gov-json-RollCall-GetRollCallVoteByRollCallId-rollCallId-58832-b4ea09d5.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/RollCall/GetRollCallVoteByRollCallId?rollCallId=58835": {
+  "file": "legis-delaware-gov-json-RollCall-GetRollCallVoteByRollCallId-rollCallId-58835-6b5d0dbf.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/RollCall/GetRollCallVoteByRollCallId?rollCallId=58847": {
+  "file": "legis-delaware-gov-json-RollCall-GetRollCallVoteByRollCallId-rollCallId-58847-12b1b69b.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/RollCall/GetRollCallVoteByRollCallId?rollCallId=58867": {
+  "file": "legis-delaware-gov-json-RollCall-GetRollCallVoteByRollCallId-rollCallId-58867-5d9dadac.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/RollCall/GetRollCallVoteByRollCallId?rollCallId=58892": {
+  "file": "legis-delaware-gov-json-RollCall-GetRollCallVoteByRollCallId-rollCallId-58892-5df4c80d.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/RollCall/GetRollCallVoteByRollCallId?rollCallId=58896": {
+  "file": "legis-delaware-gov-json-RollCall-GetRollCallVoteByRollCallId-rollCallId-58896-59435a9c.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/RollCall/GetRollCallVoteByRollCallId?rollCallId=58939": {
+  "file": "legis-delaware-gov-json-RollCall-GetRollCallVoteByRollCallId-rollCallId-58939-867162c5.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/RollCall/GetRollCallVoteByRollCallId?rollCallId=58940": {
+  "file": "legis-delaware-gov-json-RollCall-GetRollCallVoteByRollCallId-rollCallId-58940-2acdec8f.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/RollCall/GetRollCallVoteByRollCallId?rollCallId=58941": {
+  "file": "legis-delaware-gov-json-RollCall-GetRollCallVoteByRollCallId-rollCallId-58941-3475e825.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/RollCall/GetRollCallVoteByRollCallId?rollCallId=58968": {
+  "file": "legis-delaware-gov-json-RollCall-GetRollCallVoteByRollCallId-rollCallId-58968-274fe8df.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/RollCall/GetRollCallVoteByRollCallId?rollCallId=59005": {
+  "file": "legis-delaware-gov-json-RollCall-GetRollCallVoteByRollCallId-rollCallId-59005-f57e1fd3.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/RollCall/GetRollCallVoteByRollCallId?rollCallId=59014": {
+  "file": "legis-delaware-gov-json-RollCall-GetRollCallVoteByRollCallId-rollCallId-59014-b9412491.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/RollCall/GetRollCallVoteByRollCallId?rollCallId=59025": {
+  "file": "legis-delaware-gov-json-RollCall-GetRollCallVoteByRollCallId-rollCallId-59025-4e8679b0.gz",
+  "media_type": "application/json",
+  "status": 200
+ },
+ "POST https://legis.delaware.gov/json/RollCall/GetRollCallVoteByRollCallId?rollCallId=59026": {
+  "file": "legis-delaware-gov-json-RollCall-GetRollCallVoteByRollCallId-rollCallId-59026-84ae17c7.gz",
+  "media_type": "application/json",
+  "status": 200
+ }
+}

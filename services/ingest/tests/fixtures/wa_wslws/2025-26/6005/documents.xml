@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfLegislativeDocument xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://WSLWebServices.leg.wa.gov/">
+  <LegislativeDocument>
+    <Name>6005</Name>
+    <ShortFriendlyName>Original Bill</ShortFriendlyName>
+    <Biennium>2025-26</Biennium>
+    <LongFriendlyName>Senate Bill 6005</LongFriendlyName>
+    <Description />
+    <Type>Senate Bills</Type>
+    <Class>Bills</Class>
+    <HtmUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bills/Senate Bills/6005.htm</HtmUrl>
+    <HtmCreateDate>2026-01-07T14:01:54.627</HtmCreateDate>
+    <HtmLastModifiedDate>2026-01-07T14:01:54.627</HtmLastModifiedDate>
+    <PdfUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/Senate Bills/6005.pdf</PdfUrl>
+    <PdfCreateDate>2026-01-07T14:01:54.877</PdfCreateDate>
+    <PdfLastModifiedDate>2026-01-07T14:01:54.877</PdfLastModifiedDate>
+    <BillId>SB 6005</BillId>
+  </LegislativeDocument>
+  <LegislativeDocument>
+    <Name>6005-S</Name>
+    <ShortFriendlyName>Substitute Bill</ShortFriendlyName>
+    <Biennium>2025-26</Biennium>
+    <LongFriendlyName>Substitute Senate Bill 6005 as Recommended by Transportation</LongFriendlyName>
+    <Description />
+    <Type>Senate Bills</Type>
+    <Class>Bills</Class>
+    <HtmUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bills/Senate Bills/6005-S.htm</HtmUrl>
+    <HtmCreateDate>2026-02-26T10:31:29.227</HtmCreateDate>
+    <HtmLastModifiedDate>2026-02-26T10:31:29.227</HtmLastModifiedDate>
+    <PdfUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/Senate Bills/6005-S.pdf</PdfUrl>
+    <PdfCreateDate>2026-02-26T10:31:29.897</PdfCreateDate>
+    <PdfLastModifiedDate>2026-02-26T10:31:29.897</PdfLastModifiedDate>
+    <BillId>ESSB 6005</BillId>
+  </LegislativeDocument>
+  <LegislativeDocument>
+    <Name>6005-S.E</Name>
+    <ShortFriendlyName>Engrossed Substitute</ShortFriendlyName>
+    <Biennium>2025-26</Biennium>
+    <LongFriendlyName>Engrossed Substitute Senate Bill 6005 as Recommended by Transportation</LongFriendlyName>
+    <Description />
+    <Type>Senate Bills</Type>
+    <Class>Bills</Class>
+    <HtmUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bills/Senate Bills/6005-S.E.htm</HtmUrl>
+    <HtmCreateDate>2026-02-27T16:18:13.397</HtmCreateDate>
+    <HtmLastModifiedDate>2026-02-27T16:18:13.397</HtmLastModifiedDate>
+    <PdfUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/Senate Bills/6005-S.E.pdf</PdfUrl>
+    <PdfCreateDate>2026-02-27T16:18:13.673</PdfCreateDate>
+    <PdfLastModifiedDate>2026-02-27T16:18:13.673</PdfLastModifiedDate>
+    <BillId>ESSB 6005</BillId>
+  </LegislativeDocument>
+  <LegislativeDocument>
+    <Name>6005-S.PL</Name>
+    <ShortFriendlyName>Bill as Passed Legislature</ShortFriendlyName>
+    <Biennium>2025-26</Biennium>
+    <LongFriendlyName>Engrossed Substitute Senate Bill 6005 as Recommended by Transportation - as passed by the Legislature</LongFriendlyName>
+    <Description />
+    <Type>Senate Passed Legislature</Type>
+    <Class>Bills</Class>
+    <HtmUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bills/Senate Passed Legislature/6005-S.PL.htm</HtmUrl>
+    <HtmCreateDate>2026-03-12T17:12:01.51</HtmCreateDate>
+    <HtmLastModifiedDate>2026-03-12T17:12:01.51</HtmLastModifiedDate>
+    <PdfUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/Senate Passed Legislature/6005-S.PL.pdf</PdfUrl>
+    <PdfCreateDate>2026-03-12T17:12:01.803</PdfCreateDate>
+    <PdfLastModifiedDate>2026-03-12T17:12:01.803</PdfLastModifiedDate>
+    <BillId>ESSB 6005</BillId>
+  </LegislativeDocument>
+  <LegislativeDocument>
+    <Name>6005-S.SL</Name>
+    <ShortFriendlyName>Session Law</ShortFriendlyName>
+    <Biennium>2025-26</Biennium>
+    <LongFriendlyName>Engrossed Substitute Senate Bill 6005 - Session Law Chapter 257 Year 2026 as Recommended by Transportation</LongFriendlyName>
+    <Description>C 257 L 26</Description>
+    <Type>Session Laws</Type>
+    <Class>Bills</Class>
+    <HtmUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bills/Session Laws/Senate/6005-S.SL.htm</HtmUrl>
+    <HtmCreateDate>2026-04-02T15:56:15.74</HtmCreateDate>
+    <HtmLastModifiedDate>2026-04-02T15:56:15.74</HtmLastModifiedDate>
+    <PdfUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/Session Laws/Senate/6005-S.SL.pdf</PdfUrl>
+    <PdfCreateDate>2026-04-02T15:56:16</PdfCreateDate>
+    <PdfLastModifiedDate>2026-04-02T15:56:16</PdfLastModifiedDate>
+    <BillId>ESSB 6005</BillId>
+  </LegislativeDocument>
+</ArrayOfLegislativeDocument>

@@ -1,0 +1,15 @@
+{
+  "bill-HB1.json.gz": "https://www.akleg.gov/publicservice/basis/bills?session=34&json=true#Bills;bill=HB1,Actions,Votes,Sponsors,Versions;fulltext=urlonly",
+  "bill-HB10.json.gz": "https://www.akleg.gov/publicservice/basis/bills?session=34&json=true#Bills;bill=HB10,Actions,Votes,Sponsors,Versions;fulltext=urlonly",
+  "bill-HB1001.json.gz": "https://www.akleg.gov/publicservice/basis/bills?session=34&json=true#Bills;bill=HB1001,Actions,Votes,Sponsors,Versions;fulltext=urlonly",
+  "bill-HB110.json.gz": "https://www.akleg.gov/publicservice/basis/bills?session=34&json=true#Bills;bill=HB110,Actions,Votes,Sponsors,Versions;fulltext=urlonly",
+  "bill-HB57.json.gz": "https://www.akleg.gov/publicservice/basis/bills?session=34&json=true#Bills;bill=HB57,Actions,Votes,Sponsors,Versions;fulltext=urlonly",
+  "bill-HCR7.json.gz": "https://www.akleg.gov/publicservice/basis/bills?session=34&json=true#Bills;bill=HCR7,Actions,Votes,Sponsors,Versions;fulltext=urlonly",
+  "bill-HR1.json.gz": "https://www.akleg.gov/publicservice/basis/bills?session=34&json=true#Bills;bill=HR1,Actions,Votes,Sponsors,Versions;fulltext=urlonly",
+  "bill-HSCR1.json.gz": "https://www.akleg.gov/publicservice/basis/bills?session=34&json=true#Bills;bill=HSCR1,Actions,Votes,Sponsors,Versions;fulltext=urlonly",
+  "bill-SB183.json.gz": "https://www.akleg.gov/publicservice/basis/bills?session=34&json=true#Bills;bill=SB183,Actions,Votes,Sponsors,Versions;fulltext=urlonly",
+  "bill-SB201.json.gz": "https://www.akleg.gov/publicservice/basis/bills?session=34&json=true#Bills;bill=SB201,Actions,Votes,Sponsors,Versions;fulltext=urlonly",
+  "changes-2026-08-01.json.gz": "https://www.akleg.gov/publicservice/basis/bills?session=34&json=true#Actions;startdate=2026-08-01",
+  "listing-34.json.gz": "https://www.akleg.gov/publicservice/basis/bills?session=34&json=true",
+  "sessions-34.json.gz": "https://www.akleg.gov/publicservice/basis/sessions?session=34&json=true"
+}

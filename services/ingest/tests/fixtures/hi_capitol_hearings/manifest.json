@@ -1,0 +1,10 @@
+{
+  "https://data.capitol.hawaii.gov/session/upcominghearingsfiltered.aspx": "upcoming.gz",
+  "https://data.capitol.hawaii.gov/sessions/session2025/hearingnotices/": "directory-2025.gz",
+  "https://data.capitol.hawaii.gov/sessions/session2025/hearingnotices/HEARING_HRE_02-04-25_.HTM": "notice-HEARING_HRE_02-04-25_.gz",
+  "https://data.capitol.hawaii.gov/sessions/session2025/hearingnotices/HEARING_HRE_02-04-25_DEFER_.HTM": "notice-HEARING_HRE_02-04-25_DEFER_.gz",
+  "https://data.capitol.hawaii.gov/sessions/session2025/hearingnotices/HEARING_JHA_01-28-25_.HTM": "notice-HEARING_JHA_01-28-25_.gz",
+  "https://data.capitol.hawaii.gov/sessions/session2026/hearingnotices/": "directory-2026.gz",
+  "https://data.capitol.hawaii.gov/sessions/session2026/hearingnotices/HEARING_CPC-EEP_12-10-26_INFO_.HTM": "notice-HEARING_CPC-EEP_12-10-26_INFO_.gz",
+  "https://data.capitol.hawaii.gov/sessions/session2026/hearingnotices/HEARING_STF_12-09-26_INFO_.HTM": "notice-HEARING_STF_12-09-26_INFO_.gz"
+}

@@ -1,0 +1,84 @@
+{
+ "actions": [
+  {
+   "acted_on": "2025-01-13",
+   "actor": "chamber",
+   "chamber_id": "wa-upper",
+   "classification": [
+    "introduction",
+    "reading-1",
+    "referral-committee"
+   ],
+   "committee_ref": "Law & Justice",
+   "committee_source_key": null,
+   "description": "First reading, referred to Law & Justice."
+  },
+  {
+   "acted_on": "2026-01-12",
+   "actor": "chamber",
+   "chamber_id": "wa-upper",
+   "classification": [],
+   "committee_source_key": null,
+   "description": "By resolution, reintroduced and retained in present status."
+  }
+ ],
+ "base_number": 5002,
+ "bill_type": "SB",
+ "classification": [
+  "bill"
+ ],
+ "committees": [],
+ "description": "AN ACT Relating to federal immigration enforcement;",
+ "effective_on": null,
+ "hearings": [],
+ "identifier": "SB 5002",
+ "introduced_on": "2025-01-13",
+ "jurisdiction_id": "ocd-jurisdiction/country:us/state:wa/government",
+ "origin_chamber_id": "wa-upper",
+ "other_source_keys": [],
+ "session_ended": false,
+ "session_identifier": "2025-2026",
+ "session_law_cite": null,
+ "short_title": "Immigration enforcement",
+ "simple_resolution": false,
+ "source": "wa-wslws",
+ "source_key": "2025-26/SB 5002",
+ "sponsors": [
+  {
+   "added_on": null,
+   "chamber_id": "wa-upper",
+   "kind": "primary",
+   "name_raw": "Fortunato",
+   "ocd_person_id": null,
+   "ordinal": 0,
+   "person_id": null,
+   "removed_on": null,
+   "source_member_id": "3474"
+  },
+  {
+   "added_on": null,
+   "chamber_id": "wa-upper",
+   "kind": "cosponsor",
+   "name_raw": "McCune",
+   "ocd_person_id": null,
+   "ordinal": 1,
+   "person_id": null,
+   "removed_on": null,
+   "source_member_id": "2584"
+  }
+ ],
+ "subjects": [],
+ "title": "Concerning federal immigration enforcement.",
+ "unicameral": false,
+ "versions": [
+  {
+   "media_type": "application/pdf",
+   "note": "Senate Bill 5002",
+   "source_version_key": "5002",
+   "url": "http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/Senate Bills/5002.pdf",
+   "version_date": "2024-12-02",
+   "version_label": "Original Bill"
+  }
+ ],
+ "votes": []
+}

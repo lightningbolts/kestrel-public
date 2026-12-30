@@ -1,0 +1,23 @@
+{
+  "leg.colorado.gov.txt": {
+    "urls": ["https://leg.colorado.gov/robots.txt"],
+    "fetched": "2026-11-28",
+    "status": 200,
+    "sha256": "4193e9db31147814f2979ce79125b9386e0febb6bbe39fb7901aad9d84afd5b3"
+  },
+  "oklegislature.gov.txt": {
+    "urls": [
+      "https://www.oklegislature.gov/robots.txt",
+      "http://webserver1.lsb.state.ok.us/robots.txt"
+    ],
+    "fetched": "2026-11-28",
+    "status": 200,
+    "sha256": "a676c21fd1960ed2b3b586d43e258958c02b1173e13d5f24968aa9d65554884a"
+  },
+  "sutra.oslpr.org.txt": {
+    "urls": ["https://sutra.oslpr.org/robots.txt"],
+    "fetched": "2026-11-28",
+    "status": 200,
+    "sha256": "0b9f154bbe4312280bc98bd2d8d364ccbcc99a65cba63f9d739ccf92ef574330"
+  }
+}

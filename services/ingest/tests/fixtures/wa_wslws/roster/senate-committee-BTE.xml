@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfMember xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://WSLWebServices.leg.wa.gov/">
+  <Member>
+    <Id>12073</Id>
+    <Name>Claudia Kauffman</Name>
+    <LongName>Senator Kauffman</LongName>
+    <Agency>Senate</Agency>
+    <Acronym>KAUF</Acronym>
+    <Party>Democrat</Party>
+    <District>47</District>
+    <Phone>(360) 786-7692</Phone>
+    <Email>claudia.kauffman@leg.wa.gov</Email>
+    <FirstName>Claudia</FirstName>
+    <LastName>Kauffman</LastName>
+  </Member>
+  <Member>
+    <Id>35473</Id>
+    <Name>Adrian Cortes</Name>
+    <LongName>Senator Cortes</LongName>
+    <Agency>Senate</Agency>
+    <Acronym>CORA</Acronym>
+    <Party>Democrat</Party>
+    <District>18</District>
+    <Phone>(360) 786-7634</Phone>
+    <Email>Adrian.Cortes@leg.wa.gov</Email>
+    <FirstName>Adrian</FirstName>
+    <LastName>Cortes</LastName>
+  </Member>
+  <Member>
+    <Id>31535</Id>
+    <Name>Perry Dozier</Name>
+    <LongName>Senator Dozier</LongName>
+    <Agency>Senate</Agency>
+    <Acronym>DOZI</Acronym>
+    <Party>Republican</Party>
+    <District>16</District>
+    <Phone>(360) 786-7630</Phone>
+    <Email>Perry.Dozier@leg.wa.gov</Email>
+    <FirstName>Perry</FirstName>
+    <LastName>Dozier</LastName>
+  </Member>
+  <Member>
+    <Id>3474</Id>
+    <Name>Phil Fortunato</Name>
+    <LongName>Senator Fortunato</LongName>
+    <Agency>Senate</Agency>
+    <Acronym>FORT</Acronym>
+    <Party>Republican</Party>
+    <District>31</District>
+    <Phone>(360) 786-7660</Phone>
+    <Email>phil.fortunato@leg.wa.gov</Email>
+    <FirstName>Phil</FirstName>
+    <LastName>Fortunato</LastName>
+  </Member>
+  <Member>
+    <Id>10030</Id>
+    <Name>Bob Hasegawa</Name>
+    <LongName>Senator Hasegawa</LongName>
+    <Agency>Senate</Agency>
+    <Acronym>HASE</Acronym>
+    <Party>Democrat</Party>
+    <District>11</District>
+    <Phone>(360) 786-7616</Phone>
+    <Email>bob.hasegawa@leg.wa.gov</Email>
+    <FirstName>Bob</FirstName>
+    <LastName>Hasegawa</LastName>
+  </Member>
+  <Member>
+    <Id>3476</Id>
+    <Name>John Lovick</Name>
+    <LongName>Senator Lovick</LongName>
+    <Agency>Senate</Agency>
+    <Acronym>LOVI</Acronym>
+    <Party>Democrat</Party>
+    <District>44</District>
+    <Phone>(360) 786-7686</Phone>
+    <Email>john.lovick@leg.wa.gov</Email>
+    <FirstName>John</FirstName>
+    <LastName>Lovick</LastName>
+  </Member>
+  <Member>
+    <Id>2584</Id>
+    <Name>Jim McCune</Name>
+    <LongName>Senator McCune</LongName>
+    <Agency>Senate</Agency>
+    <Acronym>MCCU</Acronym>
+    <Party>Republican</Party>
+    <District>2</District>
+    <Phone>(360) 786-7602</Phone>
+    <Email>jim.mccune@leg.wa.gov</Email>
+    <FirstName>Jim</FirstName>
+    <LastName>McCune</LastName>
+  </Member>
+  <Member>
+    <Id>15809</Id>
+    <Name>Derek Stanford</Name>
+    <LongName>Senator Stanford</LongName>
+    <Agency>Senate</Agency>
+    <Acronym>STAN</Acronym>
+    <Party>Democrat</Party>
+    <District>1</District>
+    <Phone>(360) 786-7600</Phone>
+    <Email>derek.stanford@leg.wa.gov</Email>
+    <FirstName>Derek</FirstName>
+    <LastName>Stanford</LastName>
+  </Member>
+  <Member>
+    <Id>31537</Id>
+    <Name>Jeff Wilson</Name>
+    <LongName>Senator Wilson</LongName>
+    <Agency>Senate</Agency>
+    <Acronym>WILJ</Acronym>
+    <Party>Republican</Party>
+    <District>19</District>
+    <Phone>(360) 786-7636</Phone>
+    <Email>Jeff.Wilson@leg.wa.gov</Email>
+    <FirstName>Jeff</FirstName>
+    <LastName>Wilson</LastName>
+  </Member>
+</ArrayOfMember>

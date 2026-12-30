@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfLegislation xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://WSLWebServices.leg.wa.gov/">
+  <Legislation>
+    <Biennium>2025-26</Biennium>
+    <BillId>HB 1128</BillId>
+    <BillNumber>1128</BillNumber>
+    <SubstituteVersion>0</SubstituteVersion>
+    <EngrossedVersion>0</EngrossedVersion>
+    <ShortLegislationType>
+      <ShortLegislationType>B</ShortLegislationType>
+      <LongLegislationType>Bill</LongLegislationType>
+    </ShortLegislationType>
+    <OriginalAgency>House</OriginalAgency>
+    <Active>false</Active>
+    <StateFiscalNote>true</StateFiscalNote>
+    <LocalFiscalNote>false</LocalFiscalNote>
+    <Appropriations>false</Appropriations>
+    <RequestedByGovernor>false</RequestedByGovernor>
+    <RequestedByBudgetCommittee>false</RequestedByBudgetCommittee>
+    <RequestedByDepartment>false</RequestedByDepartment>
+    <RequestedByOther>false</RequestedByOther>
+    <ShortDescription>Child care workforce board</ShortDescription>
+    <Request>H-0170.1</Request>
+    <IntroducedDate>2025-01-13T00:00:00</IntroducedDate>
+    <CurrentStatus>
+      <BillId>HB 1128</BillId>
+      <HistoryLine>2nd substitute bill substituted.</HistoryLine>
+      <ActionDate>2026-02-13T00:00:00</ActionDate>
+      <AmendedByOppositeBody>false</AmendedByOppositeBody>
+      <PartialVeto>false</PartialVeto>
+      <Veto>false</Veto>
+      <AmendmentsExist>false</AmendmentsExist>
+      <Status>H subst for</Status>
+    </CurrentStatus>
+    <Sponsor>(Fosse)</Sponsor>
+    <PrimeSponsorID>31542</PrimeSponsorID>
+    <LongDescription>Establishing a child care workforce standards board.</LongDescription>
+    <LegalTitle>AN ACT Relating to establishing a child care workforce standards board;</LegalTitle>
+    <Companions>
+      <Companion>
+        <Biennium>2025-26</Biennium>
+        <BillId>SB 5062</BillId>
+        <Status>SWays &amp; Means</Status>
+      </Companion>
+    </Companions>
+  </Legislation>
+  <Legislation>
+    <Biennium>2025-26</Biennium>
+    <BillId>SHB 1128</BillId>
+    <BillNumber>1128</BillNumber>
+    <SubstituteVersion>1</SubstituteVersion>
+    <EngrossedVersion>0</EngrossedVersion>
+    <ShortLegislationType>
+      <ShortLegislationType>B</ShortLegislationType>
+      <LongLegislationType>Bill</LongLegislationType>
+    </ShortLegislationType>
+    <OriginalAgency>House</OriginalAgency>
+    <Active>false</Active>
+    <StateFiscalNote>true</StateFiscalNote>
+    <LocalFiscalNote>false</LocalFiscalNote>
+    <Appropriations>false</Appropriations>
+    <RequestedByGovernor>false</RequestedByGovernor>
+    <RequestedByBudgetCommittee>false</RequestedByBudgetCommittee>
+    <RequestedByDepartment>false</RequestedByDepartment>
+    <RequestedByOther>false</RequestedByOther>
+    <ShortDescription>Child care workforce board</ShortDescription>
+    <Request>H-1193.1</Request>
+    <IntroducedDate>2025-02-07T00:00:00</IntroducedDate>
+    <CurrentStatus>
+      <BillId>SHB 1128</BillId>
+      <HistoryLine>2nd substitute bill substituted.</HistoryLine>
+      <ActionDate>2026-02-13T00:00:00</ActionDate>
+      <AmendedByOppositeBody>false</AmendedByOppositeBody>
+      <PartialVeto>false</PartialVeto>
+      <Veto>false</Veto>
+      <AmendmentsExist>false</AmendmentsExist>
+      <Status>H subst for</Status>
+    </CurrentStatus>
+    <Sponsor>LAWS(Fosse)</Sponsor>
+    <PrimeSponsorID>31542</PrimeSponsorID>
+    <LongDescription>Establishing a child care workforce standards board.</LongDescription>
+    <LegalTitle>AN ACT Relating to establishing a child care workforce standards board;</LegalTitle>
+    <Companions />
+  </Legislation>
+  <Legislation>
+    <Biennium>2025-26</Biennium>
+    <BillId>2SHB 1128</BillId>
+    <BillNumber>1128</BillNumber>
+    <SubstituteVersion>2</SubstituteVersion>
+    <EngrossedVersion>0</EngrossedVersion>
+    <ShortLegislationType>
+      <ShortLegislationType>B</ShortLegislationType>
+      <LongLegislationType>Bill</LongLegislationType>
+    </ShortLegislationType>
+    <OriginalAgency>House</OriginalAgency>
+    <Active>true</Active>
+    <StateFiscalNote>true</StateFiscalNote>
+    <LocalFiscalNote>false</LocalFiscalNote>
+    <Appropriations>false</Appropriations>
+    <RequestedByGovernor>false</RequestedByGovernor>
+    <RequestedByBudgetCommittee>false</RequestedByBudgetCommittee>
+    <RequestedByDepartment>false</RequestedByDepartment>
+    <RequestedByOther>false</RequestedByOther>
+    <ShortDescription>Child care workforce board</ShortDescription>
+    <Request>H-3517.1</Request>
+    <IntroducedDate>2026-02-09T00:00:00</IntroducedDate>
+    <CurrentStatus>
+      <BillId>2SHB 1128</BillId>
+      <HistoryLine>Effective date 6/11/2026.</HistoryLine>
+      <ActionDate>2026-03-23T00:00:00</ActionDate>
+      <AmendedByOppositeBody>true</AmendedByOppositeBody>
+      <PartialVeto>false</PartialVeto>
+      <Veto>false</Veto>
+      <AmendmentsExist>true</AmendmentsExist>
+      <Status>C 148 L 26</Status>
+    </CurrentStatus>
+    <Sponsor>APP(Fosse)</Sponsor>
+    <PrimeSponsorID>31542</PrimeSponsorID>
+    <LongDescription>Establishing a child care workforce standards board.</LongDescription>
+    <LegalTitle>AN ACT Relating to establishing a child care workforce standards board;</LegalTitle>
+    <Companions />
+  </Legislation>
+</ArrayOfLegislation>

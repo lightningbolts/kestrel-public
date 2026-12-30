@@ -1,0 +1,315 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfMember xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://WSLWebServices.leg.wa.gov/">
+  <Member>
+    <Id>15817</Id>
+    <Name>Laurie Jinkins</Name>
+    <LongName>Representative Jinkins</LongName>
+    <Agency>House</Agency>
+    <Acronym>JINK</Acronym>
+    <Party>Democrat</Party>
+    <District>27</District>
+    <Phone>(360) 786-7930</Phone>
+    <Email>laurie.jinkins@leg.wa.gov</Email>
+    <FirstName>Laurie</FirstName>
+    <LastName>Jinkins</LastName>
+  </Member>
+  <Member>
+    <Id>31526</Id>
+    <Name>Peter Abbarno</Name>
+    <LongName>Representative Abbarno</LongName>
+    <Agency>House</Agency>
+    <Acronym>ABBA</Acronym>
+    <Party>Republican</Party>
+    <District>20</District>
+    <Phone>(360) 786-7896</Phone>
+    <Email>Peter.Abbarno@leg.wa.gov</Email>
+    <FirstName>Peter</FirstName>
+    <LastName>Abbarno</LastName>
+  </Member>
+  <Member>
+    <Id>35407</Id>
+    <Name>Hunter Abell</Name>
+    <LongName>Representative Abell</LongName>
+    <Agency>House</Agency>
+    <Acronym>ABEL</Acronym>
+    <Party>Republican</Party>
+    <District>7</District>
+    <Phone>(360) 786-7988</Phone>
+    <Email>Hunter.Abell@leg.wa.gov</Email>
+    <FirstName>Hunter</FirstName>
+    <LastName>Abell</LastName>
+  </Member>
+  <Member>
+    <Id>34025</Id>
+    <Name>Stephanie Barnard</Name>
+    <LongName>Representative Barnard</LongName>
+    <Agency>House</Agency>
+    <Acronym>BARN</Acronym>
+    <Party>Republican</Party>
+    <District>8</District>
+    <Phone>(360) 786-7986</Phone>
+    <Email>Stephanie.Barnard@leg.wa.gov</Email>
+    <FirstName>Stephanie</FirstName>
+    <LastName>Barnard</LastName>
+  </Member>
+  <Member>
+    <Id>34027</Id>
+    <Name>April Connors</Name>
+    <LongName>Representative Connors</LongName>
+    <Agency>House</Agency>
+    <Acronym>CONN</Acronym>
+    <Party>Republican</Party>
+    <District>8</District>
+    <Phone>(360) 786-7882</Phone>
+    <Email>April.Connors@leg.wa.gov</Email>
+    <FirstName>April</FirstName>
+    <LastName>Connors</LastName>
+  </Member>
+  <Member>
+    <Id>29097</Id>
+    <Name>Chris Corry</Name>
+    <LongName>Representative Corry</LongName>
+    <Agency>House</Agency>
+    <Acronym>CORR</Acronym>
+    <Party>Republican</Party>
+    <District>15</District>
+    <Phone>(360) 786-7810</Phone>
+    <Email>chris.corry@leg.wa.gov</Email>
+    <FirstName>Chris</FirstName>
+    <LastName>Corry</LastName>
+  </Member>
+  <Member>
+    <Id>29104</Id>
+    <Name>Lauren Davis</Name>
+    <LongName>Representative Davis</LongName>
+    <Agency>House</Agency>
+    <Acronym>DAVI</Acronym>
+    <Party>Democrat</Party>
+    <District>32</District>
+    <Phone>(360) 786-7910</Phone>
+    <Email>Lauren.Davis@leg.wa.gov</Email>
+    <FirstName>Lauren</FirstName>
+    <LastName>Davis</LastName>
+  </Member>
+  <Member>
+    <Id>29098</Id>
+    <Name>Jeremie Dufault</Name>
+    <LongName>Representative Dufault</LongName>
+    <Agency>House</Agency>
+    <Acronym>DUFA</Acronym>
+    <Party>Republican</Party>
+    <District>15</District>
+    <Phone>(360) 786-7874</Phone>
+    <Email>DUFAULT_JE@leg.wa.gov</Email>
+    <FirstName>Jeremie</FirstName>
+    <LastName>Dufault</LastName>
+  </Member>
+  <Member>
+    <Id>34030</Id>
+    <Name>Darya Farivar</Name>
+    <LongName>Representative Farivar</LongName>
+    <Agency>House</Agency>
+    <Acronym>FARI</Acronym>
+    <Party>Democrat</Party>
+    <District>46</District>
+    <Phone>(360) 786-7818</Phone>
+    <Email>Darya.Farivar@leg.wa.gov</Email>
+    <FirstName>Darya</FirstName>
+    <LastName>Farivar</LastName>
+  </Member>
+  <Member>
+    <Id>13198</Id>
+    <Name>Joe Fitzgibbon</Name>
+    <LongName>Representative Fitzgibbon</LongName>
+    <Agency>House</Agency>
+    <Acronym>FITZ</Acronym>
+    <Party>Democrat</Party>
+    <District>34</District>
+    <Phone>(360) 786-7952</Phone>
+    <Email>joe.fitzgibbon@leg.wa.gov</Email>
+    <FirstName>Joe</FirstName>
+    <LastName>Fitzgibbon</LastName>
+  </Member>
+  <Member>
+    <Id>31524</Id>
+    <Name>Mark Klicker</Name>
+    <LongName>Representative Klicker</LongName>
+    <Agency>House</Agency>
+    <Acronym>KLIC</Acronym>
+    <Party>Republican</Party>
+    <District>16</District>
+    <Phone>(360) 786-7836</Phone>
+    <Email>Mark.Klicker@leg.wa.gov</Email>
+    <FirstName>Mark</FirstName>
+    <LastName>Klicker</LastName>
+  </Member>
+  <Member>
+    <Id>29102</Id>
+    <Name>Mari Leavitt</Name>
+    <LongName>Representative Leavitt</LongName>
+    <Agency>House</Agency>
+    <Acronym>LEAV</Acronym>
+    <Party>Democrat</Party>
+    <District>28</District>
+    <Phone>(360) 786-7890</Phone>
+    <Email>mari.leavitt@leg.wa.gov</Email>
+    <FirstName>Mari</FirstName>
+    <LastName>Leavitt</LastName>
+  </Member>
+  <Member>
+    <Id>29106</Id>
+    <Name>Debra Lekanoff</Name>
+    <LongName>Representative Lekanoff</LongName>
+    <Agency>House</Agency>
+    <Acronym>LEKA</Acronym>
+    <Party>Democrat</Party>
+    <District>40</District>
+    <Phone>(360) 786-7800</Phone>
+    <Email>debra.lekanoff@leg.wa.gov</Email>
+    <FirstName>Debra</FirstName>
+    <LastName>Lekanoff</LastName>
+  </Member>
+  <Member>
+    <Id>29103</Id>
+    <Name>Melanie Morgan</Name>
+    <LongName>Representative Morgan</LongName>
+    <Agency>House</Agency>
+    <Acronym>MORG</Acronym>
+    <Party>Democrat</Party>
+    <District>29</District>
+    <Phone>(360) 786-7906</Phone>
+    <Email>melanie.morgan@leg.wa.gov</Email>
+    <FirstName>Melanie</FirstName>
+    <LastName>Morgan</LastName>
+  </Member>
+  <Member>
+    <Id>18546</Id>
+    <Name>Lillian Ortiz-Self</Name>
+    <LongName>Representative Ortiz-Self</LongName>
+    <Agency>House</Agency>
+    <Acronym>ORTI</Acronym>
+    <Party>Democrat</Party>
+    <District>21</District>
+    <Phone>(360) 786-7972</Phone>
+    <Email>lillian.ortiz-self@leg.wa.gov</Email>
+    <FirstName>Lillian</FirstName>
+    <LastName>Ortiz-Self</LastName>
+  </Member>
+  <Member>
+    <Id>30127</Id>
+    <Name>Alex Ramel</Name>
+    <LongName>Representative Ramel</LongName>
+    <Agency>House</Agency>
+    <Acronym>RAME</Acronym>
+    <Party>Democrat</Party>
+    <District>40</District>
+    <Phone>(360) 786-7970</Phone>
+    <Email>alex.ramel@leg.wa.gov</Email>
+    <FirstName>Alex</FirstName>
+    <LastName>Ramel</LastName>
+  </Member>
+  <Member>
+    <Id>31527</Id>
+    <Name>Tarra Simmons</Name>
+    <LongName>Representative Simmons</LongName>
+    <Agency>House</Agency>
+    <Acronym>SIMM</Acronym>
+    <Party>Democrat</Party>
+    <District>23</District>
+    <Phone>(360) 786-7934</Phone>
+    <Email>Tarra.Simmons@leg.wa.gov</Email>
+    <FirstName>Tarra</FirstName>
+    <LastName>Simmons</LastName>
+  </Member>
+  <Member>
+    <Id>10039</Id>
+    <Name>Larry Springer</Name>
+    <LongName>Representative Springer</LongName>
+    <Agency>House</Agency>
+    <Acronym>SPRI</Acronym>
+    <Party>Democrat</Party>
+    <District>45</District>
+    <Phone>(360) 786-7822</Phone>
+    <Email>larry.springer@leg.wa.gov</Email>
+    <FirstName>Larry</FirstName>
+    <LastName>Springer</LastName>
+  </Member>
+  <Member>
+    <Id>34023</Id>
+    <Name>Chris Stearns</Name>
+    <LongName>Representative Stearns</LongName>
+    <Agency>House</Agency>
+    <Acronym>STEA</Acronym>
+    <Party>Democrat</Party>
+    <District>47</District>
+    <Phone>(360) 786-7858</Phone>
+    <Email>Chris.Stearns@leg.wa.gov</Email>
+    <FirstName>Chris</FirstName>
+    <LastName>Stearns</LastName>
+  </Member>
+  <Member>
+    <Id>20756</Id>
+    <Name>Drew Stokesbary</Name>
+    <LongName>Representative Stokesbary</LongName>
+    <Agency>House</Agency>
+    <Acronym>STOK</Acronym>
+    <Party>Republican</Party>
+    <District>31</District>
+    <Phone>(360) 786-7846</Phone>
+    <Email>drew.stokesbary@leg.wa.gov</Email>
+    <FirstName>Drew</FirstName>
+    <LastName>Stokesbary</LastName>
+  </Member>
+  <Member>
+    <Id>17279</Id>
+    <Name>Monica Jurado Stonier</Name>
+    <LongName>Representative Stonier</LongName>
+    <Agency>House</Agency>
+    <Acronym>STON</Acronym>
+    <Party>Democrat</Party>
+    <District>49</District>
+    <Phone>(360) 786-7872</Phone>
+    <Email>monica.stonier@leg.wa.gov</Email>
+    <FirstName>Monica Jurado</FirstName>
+    <LastName>Stonier</LastName>
+  </Member>
+  <Member>
+    <Id>29107</Id>
+    <Name>My-Linh Thai</Name>
+    <LongName>Representative Thai</LongName>
+    <Agency>House</Agency>
+    <Acronym>THAI</Acronym>
+    <Party>Democrat</Party>
+    <District>41</District>
+    <Phone>(360) 786-7926</Phone>
+    <Email>my-linh.thai@leg.wa.gov</Email>
+    <FirstName>My-Linh</FirstName>
+    <LastName>Thai</LastName>
+  </Member>
+  <Member>
+    <Id>34037</Id>
+    <Name>Joe Timmons</Name>
+    <LongName>Representative Timmons</LongName>
+    <Agency>House</Agency>
+    <Acronym>TIMM</Acronym>
+    <Party>Democrat</Party>
+    <District>42</District>
+    <Phone>(360) 786-7854</Phone>
+    <Email>Joe.Timmons@leg.wa.gov</Email>
+    <FirstName>Joe</FirstName>
+    <LastName>Timmons</LastName>
+  </Member>
+  <Member>
+    <Id>34038</Id>
+    <Name>Kevin Waters</Name>
+    <LongName>Representative Waters</LongName>
+    <Agency>House</Agency>
+    <Acronym>WATE</Acronym>
+    <Party>Republican</Party>
+    <District>17</District>
+    <Phone>(360) 786-7994</Phone>
+    <Email>Kevin.Waters@leg.wa.gov</Email>
+    <FirstName>Kevin</FirstName>
+    <LastName>Waters</LastName>
+  </Member>
+</ArrayOfMember>

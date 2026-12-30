@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfLegislativeDocument xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://WSLWebServices.leg.wa.gov/">
+  <LegislativeDocument>
+    <Name>6024 SBA HS 26</Name>
+    <ShortFriendlyName>Senate Bill Report (Orig.)</ShortFriendlyName>
+    <Biennium>2025-26</Biennium>
+    <LongFriendlyName>Senate Bill Report on Senate Bill 6024</LongFriendlyName>
+    <Description>Initial Bill Report 01-19-26</Description>
+    <Type>Senate Bill Reports</Type>
+    <Class>Bill Reports</Class>
+    <HtmUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill Reports/Senate/6024 SBA HS 26.htm</HtmUrl>
+    <HtmCreateDate>2026-01-19T00:00:00</HtmCreateDate>
+    <HtmLastModifiedDate>2026-01-19T00:00:00</HtmLastModifiedDate>
+    <PdfUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bill Reports/Senate/6024 SBA HS 26.pdf</PdfUrl>
+    <PdfCreateDate>2026-01-19T00:00:00</PdfCreateDate>
+    <PdfLastModifiedDate>2026-01-19T00:00:00</PdfLastModifiedDate>
+    <BillId>ESB 6024</BillId>
+  </LegislativeDocument>
+  <LegislativeDocument>
+    <Name>6024 SBR HS OC 26</Name>
+    <ShortFriendlyName>Senate Bill Report</ShortFriendlyName>
+    <Biennium>2025-26</Biennium>
+    <LongFriendlyName>Senate Bill Report on Senate Bill 6024 as Reported by Human Services on 01-27-2026</LongFriendlyName>
+    <Description>Reported by HS 01-27-26</Description>
+    <Type>Senate Bill Reports</Type>
+    <Class>Bill Reports</Class>
+    <HtmUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill Reports/Senate/6024 SBR HS OC 26.htm</HtmUrl>
+    <HtmCreateDate>2026-01-27T00:00:00</HtmCreateDate>
+    <HtmLastModifiedDate>2026-01-27T00:00:00</HtmLastModifiedDate>
+    <PdfUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bill Reports/Senate/6024 SBR HS OC 26.pdf</PdfUrl>
+    <PdfCreateDate>2026-01-27T00:00:00</PdfCreateDate>
+    <PdfLastModifiedDate>2026-01-27T00:00:00</PdfLastModifiedDate>
+    <BillId>ESB 6024</BillId>
+  </LegislativeDocument>
+  <LegislativeDocument>
+    <Name>6024 SBR HS TA 26</Name>
+    <ShortFriendlyName>Senate Bill Report</ShortFriendlyName>
+    <Biennium>2025-26</Biennium>
+    <LongFriendlyName>Senate Bill Report on Senate Bill 6024 with Testimony Added on 01-19-2026</LongFriendlyName>
+    <Description>Testimony Added 01-19-26</Description>
+    <Type>Senate Bill Reports</Type>
+    <Class>Bill Reports</Class>
+    <HtmUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill Reports/Senate/6024 SBR HS TA 26.htm</HtmUrl>
+    <HtmCreateDate>2026-01-19T00:00:00</HtmCreateDate>
+    <HtmLastModifiedDate>2026-01-19T00:00:00</HtmLastModifiedDate>
+    <PdfUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bill Reports/Senate/6024 SBR HS TA 26.pdf</PdfUrl>
+    <PdfCreateDate>2026-01-19T00:00:00</PdfCreateDate>
+    <PdfLastModifiedDate>2026-01-19T00:00:00</PdfLastModifiedDate>
+    <BillId>ESB 6024</BillId>
+  </LegislativeDocument>
+  <LegislativeDocument>
+    <Name>6024.E HBA ELHS 26</Name>
+    <ShortFriendlyName>Engrossed House Bill Analysis 2026</ShortFriendlyName>
+    <Biennium>2025-26</Biennium>
+    <LongFriendlyName>Initial House Analysis of Engrossed Senate Bill 6024</LongFriendlyName>
+    <Description>Initial House Analysis 02-18-26</Description>
+    <Type>House Bill Reports</Type>
+    <Class>Bill Reports</Class>
+    <HtmUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill Reports/House/6024.E HBA ELHS 26.htm</HtmUrl>
+    <HtmCreateDate>2026-02-18T00:00:00</HtmCreateDate>
+    <HtmLastModifiedDate>2026-02-18T00:00:00</HtmLastModifiedDate>
+    <PdfUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bill Reports/House/6024.E HBA ELHS 26.pdf</PdfUrl>
+    <PdfCreateDate>2026-02-18T00:00:00</PdfCreateDate>
+    <PdfLastModifiedDate>2026-02-18T00:00:00</PdfLastModifiedDate>
+    <BillId>ESB 6024</BillId>
+  </LegislativeDocument>
+  <LegislativeDocument>
+    <Name>6024.E SBR APS 26</Name>
+    <ShortFriendlyName>Engrossed Senate Bill Report</ShortFriendlyName>
+    <Biennium>2025-26</Biennium>
+    <LongFriendlyName>Senate Bill Report on Engrossed Senate Bill 6024 as Passed Senate on 02-10-2026</LongFriendlyName>
+    <Description>Passed Senate 02-10-26</Description>
+    <Type>Senate Bill Reports</Type>
+    <Class>Bill Reports</Class>
+    <HtmUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill Reports/Senate/6024.E SBR APS 26.htm</HtmUrl>
+    <HtmCreateDate>2026-02-10T00:00:00</HtmCreateDate>
+    <HtmLastModifiedDate>2026-02-10T00:00:00</HtmLastModifiedDate>
+    <PdfUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bill Reports/Senate/6024.E SBR APS 26.pdf</PdfUrl>
+    <PdfCreateDate>2026-02-10T00:00:00</PdfCreateDate>
+    <PdfLastModifiedDate>2026-02-10T00:00:00</PdfLastModifiedDate>
+    <BillId>ESB 6024</BillId>
+  </LegislativeDocument>
+</ArrayOfLegislativeDocument>

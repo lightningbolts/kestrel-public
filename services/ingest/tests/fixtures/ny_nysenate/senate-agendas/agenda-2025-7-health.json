@@ -1,0 +1,4174 @@
+{
+  "success" : true,
+  "message" : "",
+  "responseType" : "agenda-committee",
+  "result" : {
+    "agenda" : {
+      "id" : {
+        "number" : 7,
+        "year" : 2025
+      },
+      "weekOf" : "2025-03-03",
+      "publishedDateTime" : "2025-02-27T17:00:12.576867",
+      "totalAddendum" : 5,
+      "totalBillsConsidered" : 124,
+      "totalBillsVotedOn" : 74,
+      "totalCommittees" : 14
+    },
+    "committee" : {
+      "committeeId" : {
+        "chamber" : "SENATE",
+        "name" : "Health"
+      },
+      "addenda" : {
+        "items" : [ {
+          "agendaId" : {
+            "number" : 7,
+            "year" : 2025
+          },
+          "addendumId" : "",
+          "committeeId" : {
+            "chamber" : "SENATE",
+            "name" : "Health"
+          },
+          "modifiedDateTime" : "2025-02-27T17:00:11",
+          "hasVotes" : true,
+          "meeting" : {
+            "chair" : "Gustavo Rivera",
+            "location" : "Room 124 CAP",
+            "meetingDateTime" : "2025-03-04T12:00:00",
+            "notes" : "\n"
+          },
+          "bills" : {
+            "items" : [ {
+              "billId" : {
+                "basePrintNo" : "S707",
+                "session" : 2025,
+                "basePrintNoStr" : "S707-2025",
+                "printNo" : "S707",
+                "version" : ""
+              },
+              "billInfo" : {
+                "basePrintNo" : "S707",
+                "session" : 2025,
+                "basePrintNoStr" : "S707-2025",
+                "printNo" : "S707A",
+                "billType" : {
+                  "chamber" : "SENATE",
+                  "desc" : "Senate",
+                  "resolution" : false
+                },
+                "title" : "Relates to certain data required in an annual report on the administration of managed long term care plans",
+                "activeVersion" : "A",
+                "year" : 2026,
+                "publishedDateTime" : "2025-01-03T14:50:42.739758",
+                "substitutedBy" : null,
+                "sponsor" : {
+                  "member" : {
+                    "memberId" : 1237,
+                    "chamber" : "SENATE",
+                    "incumbent" : true,
+                    "fullName" : "Rachel May",
+                    "shortName" : "MAY",
+                    "imgName" : "1057_Rachel_May.jpg",
+                    "sessionMemberId" : 2365,
+                    "sessionYear" : 2025,
+                    "districtCode" : 48,
+                    "alternate" : false
+                  },
+                  "budget" : false,
+                  "rules" : false,
+                  "redistricting" : false
+                },
+                "reprintOf" : null,
+                "summary" : "Requires certain data to be included in reports on the administration of managed long term care plans; changes reporting period to annually.",
+                "signed" : false,
+                "adopted" : false,
+                "vetoed" : false,
+                "status" : {
+                  "statusType" : "IN_ASSEMBLY_COMM",
+                  "statusDesc" : "In Assembly Committee",
+                  "actionDate" : "2026-03-30",
+                  "committeeName" : "Health",
+                  "billCalNo" : null
+                },
+                "milestones" : {
+                  "items" : [ {
+                    "statusType" : "IN_SENATE_COMM",
+                    "statusDesc" : "In Senate Committee",
+                    "actionDate" : "2026-02-18",
+                    "committeeName" : "Health",
+                    "billCalNo" : null
+                  }, {
+                    "statusType" : "SENATE_FLOOR",
+                    "statusDesc" : "Senate Floor Calendar",
+                    "actionDate" : "2026-02-26",
+                    "committeeName" : null,
+                    "billCalNo" : 383
+                  }, {
+                    "statusType" : "PASSED_SENATE",
+                    "statusDesc" : "Passed Senate",
+                    "actionDate" : "2026-03-30",
+                    "committeeName" : null,
+                    "billCalNo" : null
+                  }, {
+                    "statusType" : "IN_ASSEMBLY_COMM",
+                    "statusDesc" : "In Assembly Committee",
+                    "actionDate" : "2026-03-30",
+                    "committeeName" : "Health",
+                    "billCalNo" : null
+                  } ],
+                  "size" : 4
+                },
+                "actions" : {
+                  "items" : [ {
+                    "billId" : {
+                      "basePrintNo" : "S707",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S707-2025",
+                      "printNo" : "S707",
+                      "version" : ""
+                    },
+                    "date" : "2025-01-08",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 1,
+                    "text" : "REFERRED TO HEALTH"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S707",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S707-2025",
+                      "printNo" : "S707",
+                      "version" : ""
+                    },
+                    "date" : "2025-03-04",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 2,
+                    "text" : "1ST REPORT CAL.484"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S707",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S707-2025",
+                      "printNo" : "S707",
+                      "version" : ""
+                    },
+                    "date" : "2025-03-05",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 3,
+                    "text" : "2ND REPORT CAL."
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S707",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S707-2025",
+                      "printNo" : "S707",
+                      "version" : ""
+                    },
+                    "date" : "2025-03-10",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 4,
+                    "text" : "ADVANCED TO THIRD READING"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S707",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S707-2025",
+                      "printNo" : "S707",
+                      "version" : ""
+                    },
+                    "date" : "2025-05-28",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 5,
+                    "text" : "PASSED SENATE"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S707",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S707-2025",
+                      "printNo" : "S707",
+                      "version" : ""
+                    },
+                    "date" : "2025-05-28",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 6,
+                    "text" : "DELIVERED TO ASSEMBLY"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S707",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S707-2025",
+                      "printNo" : "S707",
+                      "version" : ""
+                    },
+                    "date" : "2025-05-28",
+                    "chamber" : "ASSEMBLY",
+                    "sequenceNo" : 7,
+                    "text" : "REFERRED TO WAYS AND MEANS"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S707",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S707-2025",
+                      "printNo" : "S707",
+                      "version" : ""
+                    },
+                    "date" : "2026-01-07",
+                    "chamber" : "ASSEMBLY",
+                    "sequenceNo" : 8,
+                    "text" : "DIED IN ASSEMBLY"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S707",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S707-2025",
+                      "printNo" : "S707",
+                      "version" : ""
+                    },
+                    "date" : "2026-01-07",
+                    "chamber" : "ASSEMBLY",
+                    "sequenceNo" : 9,
+                    "text" : "RETURNED TO SENATE"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S707",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S707-2025",
+                      "printNo" : "S707",
+                      "version" : ""
+                    },
+                    "date" : "2026-01-07",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 10,
+                    "text" : "REFERRED TO HEALTH"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S707",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S707-2025",
+                      "printNo" : "S707",
+                      "version" : ""
+                    },
+                    "date" : "2026-02-18",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 11,
+                    "text" : "AMEND AND RECOMMIT TO HEALTH"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S707",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S707-2025",
+                      "printNo" : "S707A",
+                      "version" : "A"
+                    },
+                    "date" : "2026-02-18",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 12,
+                    "text" : "PRINT NUMBER 707A"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S707",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S707-2025",
+                      "printNo" : "S707A",
+                      "version" : "A"
+                    },
+                    "date" : "2026-02-24",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 13,
+                    "text" : "1ST REPORT CAL.383"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S707",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S707-2025",
+                      "printNo" : "S707A",
+                      "version" : "A"
+                    },
+                    "date" : "2026-02-25",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 14,
+                    "text" : "2ND REPORT CAL."
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S707",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S707-2025",
+                      "printNo" : "S707A",
+                      "version" : "A"
+                    },
+                    "date" : "2026-02-26",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 15,
+                    "text" : "ADVANCED TO THIRD READING"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S707",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S707-2025",
+                      "printNo" : "S707A",
+                      "version" : "A"
+                    },
+                    "date" : "2026-03-30",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 16,
+                    "text" : "PASSED SENATE"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S707",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S707-2025",
+                      "printNo" : "S707A",
+                      "version" : "A"
+                    },
+                    "date" : "2026-03-30",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 17,
+                    "text" : "DELIVERED TO ASSEMBLY"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S707",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S707-2025",
+                      "printNo" : "S707A",
+                      "version" : "A"
+                    },
+                    "date" : "2026-03-30",
+                    "chamber" : "ASSEMBLY",
+                    "sequenceNo" : 18,
+                    "text" : "REFERRED TO HEALTH"
+                  } ],
+                  "size" : 18
+                },
+                "publishStatusMap" : {
+                  "items" : { },
+                  "size" : 0
+                },
+                "programInfo" : null
+              },
+              "message" : ""
+            }, {
+              "billId" : {
+                "basePrintNo" : "S893",
+                "session" : 2025,
+                "basePrintNoStr" : "S893-2025",
+                "printNo" : "S893",
+                "version" : ""
+              },
+              "billInfo" : {
+                "basePrintNo" : "S893",
+                "session" : 2025,
+                "basePrintNoStr" : "S893-2025",
+                "printNo" : "S893A",
+                "billType" : {
+                  "chamber" : "SENATE",
+                  "desc" : "Senate",
+                  "resolution" : false
+                },
+                "title" : "Relates to the use of psychotropic medications in nursing homes and adult care facilities",
+                "activeVersion" : "A",
+                "year" : 2026,
+                "publishedDateTime" : "2025-01-06T15:02:46.704339",
+                "substitutedBy" : null,
+                "sponsor" : {
+                  "member" : {
+                    "memberId" : 1142,
+                    "chamber" : "SENATE",
+                    "incumbent" : true,
+                    "fullName" : "Luis R. Sepúlveda",
+                    "shortName" : "SEPULVEDA",
+                    "imgName" : "493_Luis_Sepulveda.jpg",
+                    "sessionMemberId" : 2349,
+                    "sessionYear" : 2025,
+                    "districtCode" : 32,
+                    "alternate" : false
+                  },
+                  "budget" : false,
+                  "rules" : false,
+                  "redistricting" : false
+                },
+                "reprintOf" : null,
+                "summary" : "Relates to the use of antipsychotic medications in nursing homes; imposes limits as to time and documentation; requires informed consent under certain circumstances.",
+                "signed" : false,
+                "adopted" : false,
+                "vetoed" : false,
+                "status" : {
+                  "statusType" : "IN_SENATE_COMM",
+                  "statusDesc" : "In Senate Committee",
+                  "actionDate" : "2026-02-24",
+                  "committeeName" : "Aging",
+                  "billCalNo" : null
+                },
+                "milestones" : {
+                  "items" : [ {
+                    "statusType" : "IN_SENATE_COMM",
+                    "statusDesc" : "In Senate Committee",
+                    "actionDate" : "2026-02-24",
+                    "committeeName" : "Aging",
+                    "billCalNo" : null
+                  } ],
+                  "size" : 1
+                },
+                "actions" : {
+                  "items" : [ {
+                    "billId" : {
+                      "basePrintNo" : "S893",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S893-2025",
+                      "printNo" : "S893",
+                      "version" : ""
+                    },
+                    "date" : "2025-01-08",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 1,
+                    "text" : "REFERRED TO HEALTH"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S893",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S893-2025",
+                      "printNo" : "S893",
+                      "version" : ""
+                    },
+                    "date" : "2025-03-04",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 2,
+                    "text" : "REPORTED AND COMMITTED TO AGING"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S893",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S893-2025",
+                      "printNo" : "S893",
+                      "version" : ""
+                    },
+                    "date" : "2025-05-07",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 3,
+                    "text" : "AMEND AND RECOMMIT TO AGING"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S893",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S893-2025",
+                      "printNo" : "S893A",
+                      "version" : "A"
+                    },
+                    "date" : "2025-05-07",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 4,
+                    "text" : "PRINT NUMBER 893A"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S893",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S893-2025",
+                      "printNo" : "S893A",
+                      "version" : "A"
+                    },
+                    "date" : "2026-01-07",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 5,
+                    "text" : "REFERRED TO HEALTH"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S893",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S893-2025",
+                      "printNo" : "S893A",
+                      "version" : "A"
+                    },
+                    "date" : "2026-02-24",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 6,
+                    "text" : "REPORTED AND COMMITTED TO AGING"
+                  } ],
+                  "size" : 6
+                },
+                "publishStatusMap" : {
+                  "items" : {
+                    "" : {
+                      "version" : "",
+                      "published" : true,
+                      "effectDateTime" : "2025-01-06T15:02:46.704339"
+                    },
+                    "A" : {
+                      "version" : "A",
+                      "published" : true,
+                      "effectDateTime" : "2025-05-07T00:00"
+                    }
+                  },
+                  "size" : 2
+                },
+                "programInfo" : null
+              },
+              "message" : "Refer to Aging"
+            }, {
+              "billId" : {
+                "basePrintNo" : "S1224",
+                "session" : 2025,
+                "basePrintNoStr" : "S1224-2025",
+                "printNo" : "S1224",
+                "version" : ""
+              },
+              "billInfo" : {
+                "basePrintNo" : "S1224",
+                "session" : 2025,
+                "basePrintNoStr" : "S1224-2025",
+                "printNo" : "S1224",
+                "billType" : {
+                  "chamber" : "SENATE",
+                  "desc" : "Senate",
+                  "resolution" : false
+                },
+                "title" : "Relates to coverage for services provided by school-based health centers for medical assistance recipients",
+                "activeVersion" : "",
+                "year" : 2025,
+                "publishedDateTime" : "2025-01-08T14:46:43.0504",
+                "substitutedBy" : null,
+                "sponsor" : {
+                  "member" : {
+                    "memberId" : 377,
+                    "chamber" : "SENATE",
+                    "incumbent" : true,
+                    "fullName" : "Gustavo Rivera",
+                    "shortName" : "RIVERA",
+                    "imgName" : "377_gustavo_rivera.jpg",
+                    "sessionMemberId" : 2350,
+                    "sessionYear" : 2025,
+                    "districtCode" : 33,
+                    "alternate" : false
+                  },
+                  "budget" : false,
+                  "rules" : false,
+                  "redistricting" : false
+                },
+                "reprintOf" : null,
+                "summary" : "Ensures services provided in school-based health centers are not provided to medical assistance recipients through managed care programs.",
+                "signed" : false,
+                "adopted" : false,
+                "vetoed" : true,
+                "status" : {
+                  "statusType" : "VETOED",
+                  "statusDesc" : "Vetoed",
+                  "actionDate" : "2025-10-16",
+                  "committeeName" : null,
+                  "billCalNo" : null
+                },
+                "milestones" : {
+                  "items" : [ {
+                    "statusType" : "IN_SENATE_COMM",
+                    "statusDesc" : "In Senate Committee",
+                    "actionDate" : "2025-01-08",
+                    "committeeName" : "Health",
+                    "billCalNo" : null
+                  }, {
+                    "statusType" : "SENATE_FLOOR",
+                    "statusDesc" : "Senate Floor Calendar",
+                    "actionDate" : "2025-03-10",
+                    "committeeName" : null,
+                    "billCalNo" : 485
+                  }, {
+                    "statusType" : "PASSED_SENATE",
+                    "statusDesc" : "Passed Senate",
+                    "actionDate" : "2025-06-11",
+                    "committeeName" : null,
+                    "billCalNo" : null
+                  }, {
+                    "statusType" : "IN_ASSEMBLY_COMM",
+                    "statusDesc" : "In Assembly Committee",
+                    "actionDate" : "2025-06-11",
+                    "committeeName" : "Ways And Means",
+                    "billCalNo" : null
+                  }, {
+                    "statusType" : "ASSEMBLY_FLOOR",
+                    "statusDesc" : "Assembly Floor Calendar",
+                    "actionDate" : "2025-06-13",
+                    "committeeName" : null,
+                    "billCalNo" : 707
+                  }, {
+                    "statusType" : "PASSED_ASSEMBLY",
+                    "statusDesc" : "Passed Assembly",
+                    "actionDate" : "2025-06-13",
+                    "committeeName" : null,
+                    "billCalNo" : null
+                  }, {
+                    "statusType" : "DELIVERED_TO_GOV",
+                    "statusDesc" : "Delivered to Governor",
+                    "actionDate" : "2025-10-09",
+                    "committeeName" : null,
+                    "billCalNo" : null
+                  }, {
+                    "statusType" : "VETOED",
+                    "statusDesc" : "Vetoed",
+                    "actionDate" : "2025-10-16",
+                    "committeeName" : null,
+                    "billCalNo" : null
+                  } ],
+                  "size" : 8
+                },
+                "actions" : {
+                  "items" : [ {
+                    "billId" : {
+                      "basePrintNo" : "S1224",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S1224-2025",
+                      "printNo" : "S1224",
+                      "version" : ""
+                    },
+                    "date" : "2025-01-08",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 1,
+                    "text" : "REFERRED TO HEALTH"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S1224",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S1224-2025",
+                      "printNo" : "S1224",
+                      "version" : ""
+                    },
+                    "date" : "2025-03-04",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 2,
+                    "text" : "1ST REPORT CAL.485"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S1224",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S1224-2025",
+                      "printNo" : "S1224",
+                      "version" : ""
+                    },
+                    "date" : "2025-03-05",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 3,
+                    "text" : "2ND REPORT CAL."
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S1224",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S1224-2025",
+                      "printNo" : "S1224",
+                      "version" : ""
+                    },
+                    "date" : "2025-03-10",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 4,
+                    "text" : "ADVANCED TO THIRD READING"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S1224",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S1224-2025",
+                      "printNo" : "S1224",
+                      "version" : ""
+                    },
+                    "date" : "2025-06-11",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 5,
+                    "text" : "PASSED SENATE"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S1224",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S1224-2025",
+                      "printNo" : "S1224",
+                      "version" : ""
+                    },
+                    "date" : "2025-06-11",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 6,
+                    "text" : "DELIVERED TO ASSEMBLY"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S1224",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S1224-2025",
+                      "printNo" : "S1224",
+                      "version" : ""
+                    },
+                    "date" : "2025-06-11",
+                    "chamber" : "ASSEMBLY",
+                    "sequenceNo" : 7,
+                    "text" : "REFERRED TO WAYS AND MEANS"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S1224",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S1224-2025",
+                      "printNo" : "S1224",
+                      "version" : ""
+                    },
+                    "date" : "2025-06-13",
+                    "chamber" : "ASSEMBLY",
+                    "sequenceNo" : 8,
+                    "text" : "SUBSTITUTED FOR A957"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S1224",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S1224-2025",
+                      "printNo" : "S1224",
+                      "version" : ""
+                    },
+                    "date" : "2025-06-13",
+                    "chamber" : "ASSEMBLY",
+                    "sequenceNo" : 9,
+                    "text" : "ORDERED TO THIRD READING RULES CAL.707"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S1224",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S1224-2025",
+                      "printNo" : "S1224",
+                      "version" : ""
+                    },
+                    "date" : "2025-06-13",
+                    "chamber" : "ASSEMBLY",
+                    "sequenceNo" : 10,
+                    "text" : "PASSED ASSEMBLY"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S1224",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S1224-2025",
+                      "printNo" : "S1224",
+                      "version" : ""
+                    },
+                    "date" : "2025-06-13",
+                    "chamber" : "ASSEMBLY",
+                    "sequenceNo" : 11,
+                    "text" : "RETURNED TO SENATE"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S1224",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S1224-2025",
+                      "printNo" : "S1224",
+                      "version" : ""
+                    },
+                    "date" : "2025-10-09",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 12,
+                    "text" : "DELIVERED TO GOVERNOR"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S1224",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S1224-2025",
+                      "printNo" : "S1224",
+                      "version" : ""
+                    },
+                    "date" : "2025-10-16",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 13,
+                    "text" : "VETOED MEMO.45"
+                  } ],
+                  "size" : 13
+                },
+                "publishStatusMap" : {
+                  "items" : { },
+                  "size" : 0
+                },
+                "programInfo" : null
+              },
+              "message" : ""
+            }, {
+              "billId" : {
+                "basePrintNo" : "S1225",
+                "session" : 2025,
+                "basePrintNoStr" : "S1225-2025",
+                "printNo" : "S1225",
+                "version" : ""
+              },
+              "billInfo" : {
+                "basePrintNo" : "S1225",
+                "session" : 2025,
+                "basePrintNoStr" : "S1225-2025",
+                "printNo" : "S1225",
+                "billType" : {
+                  "chamber" : "SENATE",
+                  "desc" : "Senate",
+                  "resolution" : false
+                },
+                "title" : "Requires periodic reviews of pending applications for material change in the coverage status of certain matters relative to new health technology assessment or medical evidence",
+                "activeVersion" : "",
+                "year" : 2026,
+                "publishedDateTime" : "2025-01-08T14:47:23.744911",
+                "substitutedBy" : null,
+                "sponsor" : {
+                  "member" : {
+                    "memberId" : 377,
+                    "chamber" : "SENATE",
+                    "incumbent" : true,
+                    "fullName" : "Gustavo Rivera",
+                    "shortName" : "RIVERA",
+                    "imgName" : "377_gustavo_rivera.jpg",
+                    "sessionMemberId" : 2350,
+                    "sessionYear" : 2025,
+                    "districtCode" : 33,
+                    "alternate" : false
+                  },
+                  "budget" : false,
+                  "rules" : false,
+                  "redistricting" : false
+                },
+                "reprintOf" : null,
+                "summary" : "Requires periodic reviews of pending applications for material change in the coverage status of certain matters relative to new health technology assessment or medical evidence.",
+                "signed" : false,
+                "adopted" : false,
+                "vetoed" : false,
+                "status" : {
+                  "statusType" : "IN_ASSEMBLY_COMM",
+                  "statusDesc" : "In Assembly Committee",
+                  "actionDate" : "2026-03-05",
+                  "committeeName" : "Health",
+                  "billCalNo" : null
+                },
+                "milestones" : {
+                  "items" : [ {
+                    "statusType" : "IN_SENATE_COMM",
+                    "statusDesc" : "In Senate Committee",
+                    "actionDate" : "2026-01-07",
+                    "committeeName" : "Health",
+                    "billCalNo" : null
+                  }, {
+                    "statusType" : "SENATE_FLOOR",
+                    "statusDesc" : "Senate Floor Calendar",
+                    "actionDate" : "2026-02-11",
+                    "committeeName" : null,
+                    "billCalNo" : 303
+                  }, {
+                    "statusType" : "PASSED_SENATE",
+                    "statusDesc" : "Passed Senate",
+                    "actionDate" : "2026-03-05",
+                    "committeeName" : null,
+                    "billCalNo" : null
+                  }, {
+                    "statusType" : "IN_ASSEMBLY_COMM",
+                    "statusDesc" : "In Assembly Committee",
+                    "actionDate" : "2026-03-05",
+                    "committeeName" : "Health",
+                    "billCalNo" : null
+                  } ],
+                  "size" : 4
+                },
+                "actions" : {
+                  "items" : [ {
+                    "billId" : {
+                      "basePrintNo" : "S1225",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S1225-2025",
+                      "printNo" : "S1225",
+                      "version" : ""
+                    },
+                    "date" : "2025-01-08",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 1,
+                    "text" : "REFERRED TO HEALTH"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S1225",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S1225-2025",
+                      "printNo" : "S1225",
+                      "version" : ""
+                    },
+                    "date" : "2025-03-04",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 2,
+                    "text" : "1ST REPORT CAL.486"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S1225",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S1225-2025",
+                      "printNo" : "S1225",
+                      "version" : ""
+                    },
+                    "date" : "2025-03-05",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 3,
+                    "text" : "2ND REPORT CAL."
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S1225",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S1225-2025",
+                      "printNo" : "S1225",
+                      "version" : ""
+                    },
+                    "date" : "2025-03-10",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 4,
+                    "text" : "ADVANCED TO THIRD READING"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S1225",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S1225-2025",
+                      "printNo" : "S1225",
+                      "version" : ""
+                    },
+                    "date" : "2025-04-28",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 5,
+                    "text" : "PASSED SENATE"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S1225",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S1225-2025",
+                      "printNo" : "S1225",
+                      "version" : ""
+                    },
+                    "date" : "2025-04-28",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 6,
+                    "text" : "DELIVERED TO ASSEMBLY"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S1225",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S1225-2025",
+                      "printNo" : "S1225",
+                      "version" : ""
+                    },
+                    "date" : "2025-04-28",
+                    "chamber" : "ASSEMBLY",
+                    "sequenceNo" : 7,
+                    "text" : "REFERRED TO HEALTH"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S1225",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S1225-2025",
+                      "printNo" : "S1225",
+                      "version" : ""
+                    },
+                    "date" : "2026-01-07",
+                    "chamber" : "ASSEMBLY",
+                    "sequenceNo" : 8,
+                    "text" : "DIED IN ASSEMBLY"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S1225",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S1225-2025",
+                      "printNo" : "S1225",
+                      "version" : ""
+                    },
+                    "date" : "2026-01-07",
+                    "chamber" : "ASSEMBLY",
+                    "sequenceNo" : 9,
+                    "text" : "RETURNED TO SENATE"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S1225",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S1225-2025",
+                      "printNo" : "S1225",
+                      "version" : ""
+                    },
+                    "date" : "2026-01-07",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 10,
+                    "text" : "REFERRED TO HEALTH"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S1225",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S1225-2025",
+                      "printNo" : "S1225",
+                      "version" : ""
+                    },
+                    "date" : "2026-02-09",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 11,
+                    "text" : "1ST REPORT CAL.303"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S1225",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S1225-2025",
+                      "printNo" : "S1225",
+                      "version" : ""
+                    },
+                    "date" : "2026-02-10",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 12,
+                    "text" : "2ND REPORT CAL."
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S1225",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S1225-2025",
+                      "printNo" : "S1225",
+                      "version" : ""
+                    },
+                    "date" : "2026-02-11",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 13,
+                    "text" : "ADVANCED TO THIRD READING"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S1225",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S1225-2025",
+                      "printNo" : "S1225",
+                      "version" : ""
+                    },
+                    "date" : "2026-03-05",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 14,
+                    "text" : "PASSED SENATE"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S1225",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S1225-2025",
+                      "printNo" : "S1225",
+                      "version" : ""
+                    },
+                    "date" : "2026-03-05",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 15,
+                    "text" : "DELIVERED TO ASSEMBLY"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S1225",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S1225-2025",
+                      "printNo" : "S1225",
+                      "version" : ""
+                    },
+                    "date" : "2026-03-05",
+                    "chamber" : "ASSEMBLY",
+                    "sequenceNo" : 16,
+                    "text" : "REFERRED TO HEALTH"
+                  } ],
+                  "size" : 16
+                },
+                "publishStatusMap" : {
+                  "items" : { },
+                  "size" : 0
+                },
+                "programInfo" : null
+              },
+              "message" : ""
+            }, {
+              "billId" : {
+                "basePrintNo" : "S1287",
+                "session" : 2025,
+                "basePrintNoStr" : "S1287-2025",
+                "printNo" : "S1287A",
+                "version" : "A"
+              },
+              "billInfo" : {
+                "basePrintNo" : "S1287",
+                "session" : 2025,
+                "basePrintNoStr" : "S1287-2025",
+                "printNo" : "S1287B",
+                "billType" : {
+                  "chamber" : "SENATE",
+                  "desc" : "Senate",
+                  "resolution" : false
+                },
+                "title" : "Establishes the rare disease advisory council",
+                "activeVersion" : "B",
+                "year" : 2026,
+                "publishedDateTime" : "2025-01-09T09:31:08.66868",
+                "substitutedBy" : null,
+                "sponsor" : {
+                  "member" : {
+                    "memberId" : 914,
+                    "chamber" : "SENATE",
+                    "incumbent" : true,
+                    "fullName" : "Roxanne J. Persaud",
+                    "shortName" : "PERSAUD",
+                    "imgName" : "736_Roxanne_Persaud.jpg",
+                    "sessionMemberId" : 2336,
+                    "sessionYear" : 2025,
+                    "districtCode" : 19,
+                    "alternate" : false
+                  },
+                  "budget" : false,
+                  "rules" : false,
+                  "redistricting" : false
+                },
+                "reprintOf" : null,
+                "summary" : "Establishes the rare disease advisory council to identify best practices, raise awareness regarding rare diseases, evaluate barriers to access to care, and to make recommendations to the legislature and the governor.",
+                "signed" : false,
+                "adopted" : false,
+                "vetoed" : false,
+                "status" : {
+                  "statusType" : "DELIVERED_TO_GOV",
+                  "statusDesc" : "Delivered to Governor",
+                  "actionDate" : "2026-12-04",
+                  "committeeName" : null,
+                  "billCalNo" : null
+                },
+                "milestones" : {
+                  "items" : [ {
+                    "statusType" : "IN_SENATE_COMM",
+                    "statusDesc" : "In Senate Committee",
+                    "actionDate" : "2026-01-08",
+                    "committeeName" : "Health",
+                    "billCalNo" : null
+                  }, {
+                    "statusType" : "SENATE_FLOOR",
+                    "statusDesc" : "Senate Floor Calendar",
+                    "actionDate" : "2026-02-09",
+                    "committeeName" : null,
+                    "billCalNo" : 283
+                  }, {
+                    "statusType" : "PASSED_SENATE",
+                    "statusDesc" : "Passed Senate",
+                    "actionDate" : "2026-02-10",
+                    "committeeName" : null,
+                    "billCalNo" : null
+                  }, {
+                    "statusType" : "IN_ASSEMBLY_COMM",
+                    "statusDesc" : "In Assembly Committee",
+                    "actionDate" : "2026-02-10",
+                    "committeeName" : "Ways And Means",
+                    "billCalNo" : null
+                  }, {
+                    "statusType" : "ASSEMBLY_FLOOR",
+                    "statusDesc" : "Assembly Floor Calendar",
+                    "actionDate" : "2026-03-10",
+                    "committeeName" : null,
+                    "billCalNo" : 47
+                  }, {
+                    "statusType" : "PASSED_ASSEMBLY",
+                    "statusDesc" : "Passed Assembly",
+                    "actionDate" : "2026-03-10",
+                    "committeeName" : null,
+                    "billCalNo" : null
+                  }, {
+                    "statusType" : "DELIVERED_TO_GOV",
+                    "statusDesc" : "Delivered to Governor",
+                    "actionDate" : "2026-12-04",
+                    "committeeName" : null,
+                    "billCalNo" : null
+                  } ],
+                  "size" : 7
+                },
+                "actions" : {
+                  "items" : [ {
+                    "billId" : {
+                      "basePrintNo" : "S1287",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S1287-2025",
+                      "printNo" : "S1287",
+                      "version" : ""
+                    },
+                    "date" : "2025-01-09",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 1,
+                    "text" : "REFERRED TO HEALTH"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S1287",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S1287-2025",
+                      "printNo" : "S1287",
+                      "version" : ""
+                    },
+                    "date" : "2025-01-30",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 2,
+                    "text" : "AMEND AND RECOMMIT TO HEALTH"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S1287",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S1287-2025",
+                      "printNo" : "S1287A",
+                      "version" : "A"
+                    },
+                    "date" : "2025-01-30",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 3,
+                    "text" : "PRINT NUMBER 1287A"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S1287",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S1287-2025",
+                      "printNo" : "S1287A",
+                      "version" : "A"
+                    },
+                    "date" : "2025-03-04",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 4,
+                    "text" : "1ST REPORT CAL.487"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S1287",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S1287-2025",
+                      "printNo" : "S1287A",
+                      "version" : "A"
+                    },
+                    "date" : "2025-03-05",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 5,
+                    "text" : "2ND REPORT CAL."
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S1287",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S1287-2025",
+                      "printNo" : "S1287A",
+                      "version" : "A"
+                    },
+                    "date" : "2025-03-10",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 6,
+                    "text" : "ADVANCED TO THIRD READING"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S1287",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S1287-2025",
+                      "printNo" : "S1287A",
+                      "version" : "A"
+                    },
+                    "date" : "2025-03-19",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 7,
+                    "text" : "PASSED SENATE"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S1287",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S1287-2025",
+                      "printNo" : "S1287A",
+                      "version" : "A"
+                    },
+                    "date" : "2025-03-19",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 8,
+                    "text" : "DELIVERED TO ASSEMBLY"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S1287",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S1287-2025",
+                      "printNo" : "S1287A",
+                      "version" : "A"
+                    },
+                    "date" : "2025-03-19",
+                    "chamber" : "ASSEMBLY",
+                    "sequenceNo" : 9,
+                    "text" : "REFERRED TO WAYS AND MEANS"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S1287",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S1287-2025",
+                      "printNo" : "S1287A",
+                      "version" : "A"
+                    },
+                    "date" : "2025-05-29",
+                    "chamber" : "ASSEMBLY",
+                    "sequenceNo" : 10,
+                    "text" : "SUBSTITUTED FOR A1296A"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S1287",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S1287-2025",
+                      "printNo" : "S1287A",
+                      "version" : "A"
+                    },
+                    "date" : "2025-05-29",
+                    "chamber" : "ASSEMBLY",
+                    "sequenceNo" : 11,
+                    "text" : "ORDERED TO THIRD READING RULES CAL.291"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S1287",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S1287-2025",
+                      "printNo" : "S1287A",
+                      "version" : "A"
+                    },
+                    "date" : "2026-01-07",
+                    "chamber" : "ASSEMBLY",
+                    "sequenceNo" : 12,
+                    "text" : "DIED IN ASSEMBLY"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S1287",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S1287-2025",
+                      "printNo" : "S1287A",
+                      "version" : "A"
+                    },
+                    "date" : "2026-01-07",
+                    "chamber" : "ASSEMBLY",
+                    "sequenceNo" : 13,
+                    "text" : "RETURNED TO SENATE"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S1287",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S1287-2025",
+                      "printNo" : "S1287A",
+                      "version" : "A"
+                    },
+                    "date" : "2026-01-07",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 14,
+                    "text" : "REFERRED TO HEALTH"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S1287",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S1287-2025",
+                      "printNo" : "S1287A",
+                      "version" : "A"
+                    },
+                    "date" : "2026-01-08",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 15,
+                    "text" : "AMEND AND RECOMMIT TO HEALTH"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S1287",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S1287-2025",
+                      "printNo" : "S1287B",
+                      "version" : "B"
+                    },
+                    "date" : "2026-01-08",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 16,
+                    "text" : "PRINT NUMBER 1287B"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S1287",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S1287-2025",
+                      "printNo" : "S1287B",
+                      "version" : "B"
+                    },
+                    "date" : "2026-02-04",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 17,
+                    "text" : "1ST REPORT CAL.283"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S1287",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S1287-2025",
+                      "printNo" : "S1287B",
+                      "version" : "B"
+                    },
+                    "date" : "2026-02-05",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 18,
+                    "text" : "2ND REPORT CAL."
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S1287",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S1287-2025",
+                      "printNo" : "S1287B",
+                      "version" : "B"
+                    },
+                    "date" : "2026-02-09",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 19,
+                    "text" : "ADVANCED TO THIRD READING"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S1287",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S1287-2025",
+                      "printNo" : "S1287B",
+                      "version" : "B"
+                    },
+                    "date" : "2026-02-10",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 20,
+                    "text" : "PASSED SENATE"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S1287",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S1287-2025",
+                      "printNo" : "S1287B",
+                      "version" : "B"
+                    },
+                    "date" : "2026-02-10",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 21,
+                    "text" : "DELIVERED TO ASSEMBLY"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S1287",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S1287-2025",
+                      "printNo" : "S1287B",
+                      "version" : "B"
+                    },
+                    "date" : "2026-02-10",
+                    "chamber" : "ASSEMBLY",
+                    "sequenceNo" : 22,
+                    "text" : "REFERRED TO WAYS AND MEANS"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S1287",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S1287-2025",
+                      "printNo" : "S1287B",
+                      "version" : "B"
+                    },
+                    "date" : "2026-03-10",
+                    "chamber" : "ASSEMBLY",
+                    "sequenceNo" : 23,
+                    "text" : "SUBSTITUTED FOR A1296B"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S1287",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S1287-2025",
+                      "printNo" : "S1287B",
+                      "version" : "B"
+                    },
+                    "date" : "2026-03-10",
+                    "chamber" : "ASSEMBLY",
+                    "sequenceNo" : 24,
+                    "text" : "ORDERED TO THIRD READING CAL.47"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S1287",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S1287-2025",
+                      "printNo" : "S1287B",
+                      "version" : "B"
+                    },
+                    "date" : "2026-03-10",
+                    "chamber" : "ASSEMBLY",
+                    "sequenceNo" : 25,
+                    "text" : "PASSED ASSEMBLY"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S1287",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S1287-2025",
+                      "printNo" : "S1287B",
+                      "version" : "B"
+                    },
+                    "date" : "2026-03-10",
+                    "chamber" : "ASSEMBLY",
+                    "sequenceNo" : 26,
+                    "text" : "RETURNED TO SENATE"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S1287",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S1287-2025",
+                      "printNo" : "S1287B",
+                      "version" : "B"
+                    },
+                    "date" : "2026-12-04",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 27,
+                    "text" : "DELIVERED TO GOVERNOR"
+                  } ],
+                  "size" : 27
+                },
+                "publishStatusMap" : {
+                  "items" : {
+                    "" : {
+                      "version" : "",
+                      "published" : true,
+                      "effectDateTime" : "2025-01-09T09:31:08.668680"
+                    },
+                    "A" : {
+                      "version" : "A",
+                      "published" : true,
+                      "effectDateTime" : "2025-01-30T00:00"
+                    },
+                    "B" : {
+                      "version" : "B",
+                      "published" : true,
+                      "effectDateTime" : "2026-01-08T00:00"
+                    }
+                  },
+                  "size" : 3
+                },
+                "programInfo" : null
+              },
+              "message" : ""
+            }, {
+              "billId" : {
+                "basePrintNo" : "S1571",
+                "session" : 2025,
+                "basePrintNoStr" : "S1571-2025",
+                "printNo" : "S1571A",
+                "version" : "A"
+              },
+              "billInfo" : {
+                "basePrintNo" : "S1571",
+                "session" : 2025,
+                "basePrintNoStr" : "S1571-2025",
+                "printNo" : "S1571A",
+                "billType" : {
+                  "chamber" : "SENATE",
+                  "desc" : "Senate",
+                  "resolution" : false
+                },
+                "title" : "Provides funding for abortion services and travel-related expenses not covered by the military for certain New York state residents",
+                "activeVersion" : "A",
+                "year" : 2026,
+                "publishedDateTime" : "2025-01-10T15:19:10.04375",
+                "substitutedBy" : null,
+                "sponsor" : {
+                  "member" : {
+                    "memberId" : 401,
+                    "chamber" : "SENATE",
+                    "incumbent" : true,
+                    "fullName" : "Liz Krueger",
+                    "shortName" : "KRUEGER",
+                    "imgName" : "401_liz_krueger.jpg",
+                    "sessionMemberId" : 2345,
+                    "sessionYear" : 2025,
+                    "districtCode" : 28,
+                    "alternate" : false
+                  },
+                  "budget" : false,
+                  "rules" : false,
+                  "redistricting" : false
+                },
+                "reprintOf" : null,
+                "summary" : "Provides funding for abortion services and travel-related expenses not covered by the military for active duty members of the armed forces of the United States, or their spouses or dependents, who are New York state residents.",
+                "signed" : false,
+                "adopted" : false,
+                "vetoed" : false,
+                "status" : {
+                  "statusType" : "IN_SENATE_COMM",
+                  "statusDesc" : "In Senate Committee",
+                  "actionDate" : "2026-02-24",
+                  "committeeName" : "Finance",
+                  "billCalNo" : null
+                },
+                "milestones" : {
+                  "items" : [ {
+                    "statusType" : "IN_SENATE_COMM",
+                    "statusDesc" : "In Senate Committee",
+                    "actionDate" : "2026-02-24",
+                    "committeeName" : "Finance",
+                    "billCalNo" : null
+                  } ],
+                  "size" : 1
+                },
+                "actions" : {
+                  "items" : [ {
+                    "billId" : {
+                      "basePrintNo" : "S1571",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S1571-2025",
+                      "printNo" : "S1571",
+                      "version" : ""
+                    },
+                    "date" : "2025-01-10",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 1,
+                    "text" : "REFERRED TO HEALTH"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S1571",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S1571-2025",
+                      "printNo" : "S1571",
+                      "version" : ""
+                    },
+                    "date" : "2025-02-19",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 2,
+                    "text" : "AMEND (T) AND RECOMMIT TO HEALTH"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S1571",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S1571-2025",
+                      "printNo" : "S1571A",
+                      "version" : "A"
+                    },
+                    "date" : "2025-02-19",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 3,
+                    "text" : "PRINT NUMBER 1571A"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S1571",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S1571-2025",
+                      "printNo" : "S1571A",
+                      "version" : "A"
+                    },
+                    "date" : "2025-03-04",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 4,
+                    "text" : "REPORTED AND COMMITTED TO FINANCE"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S1571",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S1571-2025",
+                      "printNo" : "S1571A",
+                      "version" : "A"
+                    },
+                    "date" : "2026-01-07",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 5,
+                    "text" : "REFERRED TO HEALTH"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S1571",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S1571-2025",
+                      "printNo" : "S1571A",
+                      "version" : "A"
+                    },
+                    "date" : "2026-02-24",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 6,
+                    "text" : "REPORTED AND COMMITTED TO FINANCE"
+                  } ],
+                  "size" : 6
+                },
+                "publishStatusMap" : {
+                  "items" : {
+                    "" : {
+                      "version" : "",
+                      "published" : true,
+                      "effectDateTime" : "2025-01-10T15:19:10.043750"
+                    },
+                    "A" : {
+                      "version" : "A",
+                      "published" : true,
+                      "effectDateTime" : "2025-02-19T00:00"
+                    }
+                  },
+                  "size" : 2
+                },
+                "programInfo" : null
+              },
+              "message" : "Refer to Finance"
+            }, {
+              "billId" : {
+                "basePrintNo" : "S1714",
+                "session" : 2025,
+                "basePrintNoStr" : "S1714-2025",
+                "printNo" : "S1714",
+                "version" : ""
+              },
+              "billInfo" : {
+                "basePrintNo" : "S1714",
+                "session" : 2025,
+                "basePrintNoStr" : "S1714-2025",
+                "printNo" : "S1714A",
+                "billType" : {
+                  "chamber" : "SENATE",
+                  "desc" : "Senate",
+                  "resolution" : false
+                },
+                "title" : "Prohibits the use of the term \"excited delirium\" as a diagnosis, label, or cause of death",
+                "activeVersion" : "A",
+                "year" : 2026,
+                "publishedDateTime" : "2025-01-13T11:38:25.309372",
+                "substitutedBy" : null,
+                "sponsor" : {
+                  "member" : {
+                    "memberId" : 1500,
+                    "chamber" : "SENATE",
+                    "incumbent" : true,
+                    "fullName" : "Samra Brouk",
+                    "shortName" : "BROUK",
+                    "imgName" : "1317_Samra_Brouk.jpg",
+                    "sessionMemberId" : 2372,
+                    "sessionYear" : 2025,
+                    "districtCode" : 55,
+                    "alternate" : false
+                  },
+                  "budget" : false,
+                  "rules" : false,
+                  "redistricting" : false
+                },
+                "reprintOf" : null,
+                "summary" : "Prohibits the use of the term \"excited delirium\" as a diagnosis, label, or cause of death on death certificates, autopsy reports, police reports or any report, policy or procedure by a public agency or contractor; defines excited delirium.",
+                "signed" : false,
+                "adopted" : false,
+                "vetoed" : false,
+                "status" : {
+                  "statusType" : "IN_ASSEMBLY_COMM",
+                  "statusDesc" : "In Assembly Committee",
+                  "actionDate" : "2026-05-13",
+                  "committeeName" : "Codes",
+                  "billCalNo" : null
+                },
+                "milestones" : {
+                  "items" : [ {
+                    "statusType" : "IN_SENATE_COMM",
+                    "statusDesc" : "In Senate Committee",
+                    "actionDate" : "2026-01-07",
+                    "committeeName" : "Health",
+                    "billCalNo" : null
+                  }, {
+                    "statusType" : "SENATE_FLOOR",
+                    "statusDesc" : "Senate Floor Calendar",
+                    "actionDate" : "2026-05-05",
+                    "committeeName" : null,
+                    "billCalNo" : 169
+                  }, {
+                    "statusType" : "PASSED_SENATE",
+                    "statusDesc" : "Passed Senate",
+                    "actionDate" : "2026-05-13",
+                    "committeeName" : null,
+                    "billCalNo" : null
+                  }, {
+                    "statusType" : "IN_ASSEMBLY_COMM",
+                    "statusDesc" : "In Assembly Committee",
+                    "actionDate" : "2026-05-13",
+                    "committeeName" : "Codes",
+                    "billCalNo" : null
+                  } ],
+                  "size" : 4
+                },
+                "actions" : {
+                  "items" : [ {
+                    "billId" : {
+                      "basePrintNo" : "S1714",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S1714-2025",
+                      "printNo" : "S1714",
+                      "version" : ""
+                    },
+                    "date" : "2025-01-13",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 1,
+                    "text" : "REFERRED TO HEALTH"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S1714",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S1714-2025",
+                      "printNo" : "S1714",
+                      "version" : ""
+                    },
+                    "date" : "2025-03-04",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 2,
+                    "text" : "1ST REPORT CAL.488"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S1714",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S1714-2025",
+                      "printNo" : "S1714",
+                      "version" : ""
+                    },
+                    "date" : "2025-03-05",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 3,
+                    "text" : "2ND REPORT CAL."
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S1714",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S1714-2025",
+                      "printNo" : "S1714",
+                      "version" : ""
+                    },
+                    "date" : "2025-03-10",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 4,
+                    "text" : "ADVANCED TO THIRD READING"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S1714",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S1714-2025",
+                      "printNo" : "S1714",
+                      "version" : ""
+                    },
+                    "date" : "2025-04-02",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 5,
+                    "text" : "PASSED SENATE"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S1714",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S1714-2025",
+                      "printNo" : "S1714",
+                      "version" : ""
+                    },
+                    "date" : "2025-04-02",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 6,
+                    "text" : "DELIVERED TO ASSEMBLY"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S1714",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S1714-2025",
+                      "printNo" : "S1714",
+                      "version" : ""
+                    },
+                    "date" : "2025-04-02",
+                    "chamber" : "ASSEMBLY",
+                    "sequenceNo" : 7,
+                    "text" : "REFERRED TO HEALTH"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S1714",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S1714-2025",
+                      "printNo" : "S1714",
+                      "version" : ""
+                    },
+                    "date" : "2025-06-06",
+                    "chamber" : "ASSEMBLY",
+                    "sequenceNo" : 8,
+                    "text" : "SUBSTITUTED FOR A697"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S1714",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S1714-2025",
+                      "printNo" : "S1714",
+                      "version" : ""
+                    },
+                    "date" : "2025-06-06",
+                    "chamber" : "ASSEMBLY",
+                    "sequenceNo" : 9,
+                    "text" : "ORDERED TO THIRD READING RULES CAL.413"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S1714",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S1714-2025",
+                      "printNo" : "S1714",
+                      "version" : ""
+                    },
+                    "date" : "2026-01-07",
+                    "chamber" : "ASSEMBLY",
+                    "sequenceNo" : 10,
+                    "text" : "DIED IN ASSEMBLY"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S1714",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S1714-2025",
+                      "printNo" : "S1714",
+                      "version" : ""
+                    },
+                    "date" : "2026-01-07",
+                    "chamber" : "ASSEMBLY",
+                    "sequenceNo" : 11,
+                    "text" : "RETURNED TO SENATE"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S1714",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S1714-2025",
+                      "printNo" : "S1714",
+                      "version" : ""
+                    },
+                    "date" : "2026-01-07",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 12,
+                    "text" : "REFERRED TO HEALTH"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S1714",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S1714-2025",
+                      "printNo" : "S1714",
+                      "version" : ""
+                    },
+                    "date" : "2026-01-27",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 13,
+                    "text" : "1ST REPORT CAL.169"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S1714",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S1714-2025",
+                      "printNo" : "S1714",
+                      "version" : ""
+                    },
+                    "date" : "2026-01-28",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 14,
+                    "text" : "2ND REPORT CAL."
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S1714",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S1714-2025",
+                      "printNo" : "S1714",
+                      "version" : ""
+                    },
+                    "date" : "2026-01-29",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 15,
+                    "text" : "ADVANCED TO THIRD READING"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S1714",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S1714-2025",
+                      "printNo" : "S1714",
+                      "version" : ""
+                    },
+                    "date" : "2026-04-21",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 16,
+                    "text" : "PASSED SENATE"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S1714",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S1714-2025",
+                      "printNo" : "S1714",
+                      "version" : ""
+                    },
+                    "date" : "2026-04-21",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 17,
+                    "text" : "DELIVERED TO ASSEMBLY"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S1714",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S1714-2025",
+                      "printNo" : "S1714",
+                      "version" : ""
+                    },
+                    "date" : "2026-04-22",
+                    "chamber" : "ASSEMBLY",
+                    "sequenceNo" : 18,
+                    "text" : "REFERRED TO HEALTH"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S1714",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S1714-2025",
+                      "printNo" : "S1714",
+                      "version" : ""
+                    },
+                    "date" : "2026-05-05",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 19,
+                    "text" : "RECALLED FROM ASSEMBLY"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S1714",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S1714-2025",
+                      "printNo" : "S1714",
+                      "version" : ""
+                    },
+                    "date" : "2026-05-05",
+                    "chamber" : "ASSEMBLY",
+                    "sequenceNo" : 20,
+                    "text" : "RETURNED TO SENATE"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S1714",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S1714-2025",
+                      "printNo" : "S1714",
+                      "version" : ""
+                    },
+                    "date" : "2026-05-05",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 21,
+                    "text" : "VOTE RECONSIDERED - RESTORED TO THIRD READING"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S1714",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S1714-2025",
+                      "printNo" : "S1714A",
+                      "version" : "A"
+                    },
+                    "date" : "2026-05-05",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 22,
+                    "text" : "AMENDED ON THIRD READING 1714A"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S1714",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S1714-2025",
+                      "printNo" : "S1714A",
+                      "version" : "A"
+                    },
+                    "date" : "2026-05-13",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 23,
+                    "text" : "REPASSED SENATE"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S1714",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S1714-2025",
+                      "printNo" : "S1714A",
+                      "version" : "A"
+                    },
+                    "date" : "2026-05-13",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 24,
+                    "text" : "RETURNED TO ASSEMBLY"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S1714",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S1714-2025",
+                      "printNo" : "S1714A",
+                      "version" : "A"
+                    },
+                    "date" : "2026-05-13",
+                    "chamber" : "ASSEMBLY",
+                    "sequenceNo" : 25,
+                    "text" : "REFERRED TO CODES"
+                  } ],
+                  "size" : 25
+                },
+                "publishStatusMap" : {
+                  "items" : { },
+                  "size" : 0
+                },
+                "programInfo" : null
+              },
+              "message" : ""
+            }, {
+              "billId" : {
+                "basePrintNo" : "S1816",
+                "session" : 2025,
+                "basePrintNoStr" : "S1816-2025",
+                "printNo" : "S1816",
+                "version" : ""
+              },
+              "billInfo" : {
+                "basePrintNo" : "S1816",
+                "session" : 2025,
+                "basePrintNoStr" : "S1816-2025",
+                "printNo" : "S1816",
+                "billType" : {
+                  "chamber" : "SENATE",
+                  "desc" : "Senate",
+                  "resolution" : false
+                },
+                "title" : "Relates to the definition of blood lead levels",
+                "activeVersion" : "",
+                "year" : 2026,
+                "publishedDateTime" : "2025-01-14T09:15:54.7262",
+                "substitutedBy" : null,
+                "sponsor" : {
+                  "member" : {
+                    "memberId" : 1520,
+                    "chamber" : "SENATE",
+                    "incumbent" : true,
+                    "fullName" : "Nathalia Fernandez",
+                    "shortName" : "FERNANDEZ",
+                    "imgName" : "966_Nathalia_Fernandez.jpg",
+                    "sessionMemberId" : 2351,
+                    "sessionYear" : 2025,
+                    "districtCode" : 34,
+                    "alternate" : false
+                  },
+                  "budget" : false,
+                  "rules" : false,
+                  "redistricting" : false
+                },
+                "reprintOf" : null,
+                "summary" : "Relates to the definition of elevated blood lead levels; provides that elevated lead levels means a blood lead level greater than or equal to 3.5 micrograms of lead per deciliter of whole blood or such lower blood lead level as may be established by the department of health pursuant to rule or regulation.",
+                "signed" : false,
+                "adopted" : false,
+                "vetoed" : false,
+                "status" : {
+                  "statusType" : "IN_ASSEMBLY_COMM",
+                  "statusDesc" : "In Assembly Committee",
+                  "actionDate" : "2026-03-23",
+                  "committeeName" : "Ways And Means",
+                  "billCalNo" : null
+                },
+                "milestones" : {
+                  "items" : [ {
+                    "statusType" : "IN_SENATE_COMM",
+                    "statusDesc" : "In Senate Committee",
+                    "actionDate" : "2026-01-07",
+                    "committeeName" : "Health",
+                    "billCalNo" : null
+                  }, {
+                    "statusType" : "SENATE_FLOOR",
+                    "statusDesc" : "Senate Floor Calendar",
+                    "actionDate" : "2026-03-19",
+                    "committeeName" : null,
+                    "billCalNo" : 555
+                  }, {
+                    "statusType" : "PASSED_SENATE",
+                    "statusDesc" : "Passed Senate",
+                    "actionDate" : "2026-03-23",
+                    "committeeName" : null,
+                    "billCalNo" : null
+                  }, {
+                    "statusType" : "IN_ASSEMBLY_COMM",
+                    "statusDesc" : "In Assembly Committee",
+                    "actionDate" : "2026-03-23",
+                    "committeeName" : "Ways And Means",
+                    "billCalNo" : null
+                  } ],
+                  "size" : 4
+                },
+                "actions" : {
+                  "items" : [ {
+                    "billId" : {
+                      "basePrintNo" : "S1816",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S1816-2025",
+                      "printNo" : "S1816",
+                      "version" : ""
+                    },
+                    "date" : "2025-01-14",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 1,
+                    "text" : "REFERRED TO HEALTH"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S1816",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S1816-2025",
+                      "printNo" : "S1816",
+                      "version" : ""
+                    },
+                    "date" : "2025-03-04",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 2,
+                    "text" : "1ST REPORT CAL.489"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S1816",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S1816-2025",
+                      "printNo" : "S1816",
+                      "version" : ""
+                    },
+                    "date" : "2025-03-05",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 3,
+                    "text" : "2ND REPORT CAL."
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S1816",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S1816-2025",
+                      "printNo" : "S1816",
+                      "version" : ""
+                    },
+                    "date" : "2025-03-10",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 4,
+                    "text" : "ADVANCED TO THIRD READING"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S1816",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S1816-2025",
+                      "printNo" : "S1816",
+                      "version" : ""
+                    },
+                    "date" : "2025-03-17",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 5,
+                    "text" : "PASSED SENATE"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S1816",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S1816-2025",
+                      "printNo" : "S1816",
+                      "version" : ""
+                    },
+                    "date" : "2025-03-17",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 6,
+                    "text" : "DELIVERED TO ASSEMBLY"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S1816",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S1816-2025",
+                      "printNo" : "S1816",
+                      "version" : ""
+                    },
+                    "date" : "2025-03-17",
+                    "chamber" : "ASSEMBLY",
+                    "sequenceNo" : 7,
+                    "text" : "REFERRED TO WAYS AND MEANS"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S1816",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S1816-2025",
+                      "printNo" : "S1816",
+                      "version" : ""
+                    },
+                    "date" : "2026-01-07",
+                    "chamber" : "ASSEMBLY",
+                    "sequenceNo" : 8,
+                    "text" : "DIED IN ASSEMBLY"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S1816",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S1816-2025",
+                      "printNo" : "S1816",
+                      "version" : ""
+                    },
+                    "date" : "2026-01-07",
+                    "chamber" : "ASSEMBLY",
+                    "sequenceNo" : 9,
+                    "text" : "RETURNED TO SENATE"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S1816",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S1816-2025",
+                      "printNo" : "S1816",
+                      "version" : ""
+                    },
+                    "date" : "2026-01-07",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 10,
+                    "text" : "REFERRED TO HEALTH"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S1816",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S1816-2025",
+                      "printNo" : "S1816",
+                      "version" : ""
+                    },
+                    "date" : "2026-03-17",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 11,
+                    "text" : "1ST REPORT CAL.555"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S1816",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S1816-2025",
+                      "printNo" : "S1816",
+                      "version" : ""
+                    },
+                    "date" : "2026-03-18",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 12,
+                    "text" : "2ND REPORT CAL."
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S1816",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S1816-2025",
+                      "printNo" : "S1816",
+                      "version" : ""
+                    },
+                    "date" : "2026-03-19",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 13,
+                    "text" : "ADVANCED TO THIRD READING"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S1816",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S1816-2025",
+                      "printNo" : "S1816",
+                      "version" : ""
+                    },
+                    "date" : "2026-03-23",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 14,
+                    "text" : "PASSED SENATE"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S1816",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S1816-2025",
+                      "printNo" : "S1816",
+                      "version" : ""
+                    },
+                    "date" : "2026-03-23",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 15,
+                    "text" : "DELIVERED TO ASSEMBLY"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S1816",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S1816-2025",
+                      "printNo" : "S1816",
+                      "version" : ""
+                    },
+                    "date" : "2026-03-23",
+                    "chamber" : "ASSEMBLY",
+                    "sequenceNo" : 16,
+                    "text" : "REFERRED TO WAYS AND MEANS"
+                  } ],
+                  "size" : 16
+                },
+                "publishStatusMap" : {
+                  "items" : {
+                    "" : {
+                      "version" : "",
+                      "published" : true,
+                      "effectDateTime" : "2025-01-14T09:15:54.726200"
+                    }
+                  },
+                  "size" : 1
+                },
+                "programInfo" : null
+              },
+              "message" : ""
+            }, {
+              "billId" : {
+                "basePrintNo" : "S1963",
+                "session" : 2025,
+                "basePrintNoStr" : "S1963-2025",
+                "printNo" : "S1963",
+                "version" : ""
+              },
+              "billInfo" : {
+                "basePrintNo" : "S1963",
+                "session" : 2025,
+                "basePrintNoStr" : "S1963-2025",
+                "printNo" : "S1963",
+                "billType" : {
+                  "chamber" : "SENATE",
+                  "desc" : "Senate",
+                  "resolution" : false
+                },
+                "title" : "Authorizes retail clinics to provide certain services",
+                "activeVersion" : "",
+                "year" : 2026,
+                "publishedDateTime" : "2025-01-14T12:38:20.213638",
+                "substitutedBy" : null,
+                "sponsor" : {
+                  "member" : {
+                    "memberId" : 377,
+                    "chamber" : "SENATE",
+                    "incumbent" : true,
+                    "fullName" : "Gustavo Rivera",
+                    "shortName" : "RIVERA",
+                    "imgName" : "377_gustavo_rivera.jpg",
+                    "sessionMemberId" : 2350,
+                    "sessionYear" : 2025,
+                    "districtCode" : 33,
+                    "alternate" : false
+                  },
+                  "budget" : false,
+                  "rules" : false,
+                  "redistricting" : false
+                },
+                "reprintOf" : null,
+                "summary" : "Authorizes retail clinics to provide certain services; directs the commissioner of health to enact regulations imposing certain standards and restrictions.",
+                "signed" : false,
+                "adopted" : false,
+                "vetoed" : false,
+                "status" : {
+                  "statusType" : "IN_SENATE_COMM",
+                  "statusDesc" : "In Senate Committee",
+                  "actionDate" : "2026-06-05",
+                  "committeeName" : "Rules",
+                  "billCalNo" : null
+                },
+                "milestones" : {
+                  "items" : [ {
+                    "statusType" : "IN_SENATE_COMM",
+                    "statusDesc" : "In Senate Committee",
+                    "actionDate" : "2026-06-05",
+                    "committeeName" : "Rules",
+                    "billCalNo" : null
+                  } ],
+                  "size" : 1
+                },
+                "actions" : {
+                  "items" : [ {
+                    "billId" : {
+                      "basePrintNo" : "S1963",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S1963-2025",
+                      "printNo" : "S1963",
+                      "version" : ""
+                    },
+                    "date" : "2025-01-14",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 1,
+                    "text" : "REFERRED TO HEALTH"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S1963",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S1963-2025",
+                      "printNo" : "S1963",
+                      "version" : ""
+                    },
+                    "date" : "2025-03-04",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 2,
+                    "text" : "1ST REPORT CAL.490"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S1963",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S1963-2025",
+                      "printNo" : "S1963",
+                      "version" : ""
+                    },
+                    "date" : "2025-03-05",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 3,
+                    "text" : "2ND REPORT CAL."
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S1963",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S1963-2025",
+                      "printNo" : "S1963",
+                      "version" : ""
+                    },
+                    "date" : "2025-03-10",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 4,
+                    "text" : "ADVANCED TO THIRD READING"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S1963",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S1963-2025",
+                      "printNo" : "S1963",
+                      "version" : ""
+                    },
+                    "date" : "2025-06-13",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 5,
+                    "text" : "COMMITTED TO RULES"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S1963",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S1963-2025",
+                      "printNo" : "S1963",
+                      "version" : ""
+                    },
+                    "date" : "2026-01-07",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 6,
+                    "text" : "REFERRED TO HEALTH"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S1963",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S1963-2025",
+                      "printNo" : "S1963",
+                      "version" : ""
+                    },
+                    "date" : "2026-02-24",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 7,
+                    "text" : "1ST REPORT CAL.389"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S1963",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S1963-2025",
+                      "printNo" : "S1963",
+                      "version" : ""
+                    },
+                    "date" : "2026-02-25",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 8,
+                    "text" : "2ND REPORT CAL."
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S1963",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S1963-2025",
+                      "printNo" : "S1963",
+                      "version" : ""
+                    },
+                    "date" : "2026-02-26",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 9,
+                    "text" : "ADVANCED TO THIRD READING"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S1963",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S1963-2025",
+                      "printNo" : "S1963",
+                      "version" : ""
+                    },
+                    "date" : "2026-06-05",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 10,
+                    "text" : "COMMITTED TO RULES"
+                  } ],
+                  "size" : 10
+                },
+                "publishStatusMap" : {
+                  "items" : { },
+                  "size" : 0
+                },
+                "programInfo" : null
+              },
+              "message" : ""
+            }, {
+              "billId" : {
+                "basePrintNo" : "S2400",
+                "session" : 2025,
+                "basePrintNoStr" : "S2400-2025",
+                "printNo" : "S2400",
+                "version" : ""
+              },
+              "billInfo" : {
+                "basePrintNo" : "S2400",
+                "session" : 2025,
+                "basePrintNoStr" : "S2400-2025",
+                "printNo" : "S2400",
+                "billType" : {
+                  "chamber" : "SENATE",
+                  "desc" : "Senate",
+                  "resolution" : false
+                },
+                "title" : "Establishes a blood clot and pulmonary embolism policy workgroup",
+                "activeVersion" : "",
+                "year" : 2026,
+                "publishedDateTime" : "2025-01-17T09:17:09.836425",
+                "substitutedBy" : null,
+                "sponsor" : {
+                  "member" : {
+                    "memberId" : 914,
+                    "chamber" : "SENATE",
+                    "incumbent" : true,
+                    "fullName" : "Roxanne J. Persaud",
+                    "shortName" : "PERSAUD",
+                    "imgName" : "736_Roxanne_Persaud.jpg",
+                    "sessionMemberId" : 2336,
+                    "sessionYear" : 2025,
+                    "districtCode" : 19,
+                    "alternate" : false
+                  },
+                  "budget" : false,
+                  "rules" : false,
+                  "redistricting" : false
+                },
+                "reprintOf" : null,
+                "summary" : "Directs the commissioner of health to establish a blood clot and pulmonary embolism policy workgroup.",
+                "signed" : false,
+                "adopted" : false,
+                "vetoed" : false,
+                "status" : {
+                  "statusType" : "IN_ASSEMBLY_COMM",
+                  "statusDesc" : "In Assembly Committee",
+                  "actionDate" : "2026-03-10",
+                  "committeeName" : "Health",
+                  "billCalNo" : null
+                },
+                "milestones" : {
+                  "items" : [ {
+                    "statusType" : "IN_SENATE_COMM",
+                    "statusDesc" : "In Senate Committee",
+                    "actionDate" : "2026-01-07",
+                    "committeeName" : "Health",
+                    "billCalNo" : null
+                  }, {
+                    "statusType" : "SENATE_FLOOR",
+                    "statusDesc" : "Senate Floor Calendar",
+                    "actionDate" : "2026-02-26",
+                    "committeeName" : null,
+                    "billCalNo" : 391
+                  }, {
+                    "statusType" : "PASSED_SENATE",
+                    "statusDesc" : "Passed Senate",
+                    "actionDate" : "2026-03-10",
+                    "committeeName" : null,
+                    "billCalNo" : null
+                  }, {
+                    "statusType" : "IN_ASSEMBLY_COMM",
+                    "statusDesc" : "In Assembly Committee",
+                    "actionDate" : "2026-03-10",
+                    "committeeName" : "Health",
+                    "billCalNo" : null
+                  } ],
+                  "size" : 4
+                },
+                "actions" : {
+                  "items" : [ {
+                    "billId" : {
+                      "basePrintNo" : "S2400",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S2400-2025",
+                      "printNo" : "S2400",
+                      "version" : ""
+                    },
+                    "date" : "2025-01-17",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 1,
+                    "text" : "REFERRED TO HEALTH"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S2400",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S2400-2025",
+                      "printNo" : "S2400",
+                      "version" : ""
+                    },
+                    "date" : "2025-03-04",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 2,
+                    "text" : "1ST REPORT CAL.491"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S2400",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S2400-2025",
+                      "printNo" : "S2400",
+                      "version" : ""
+                    },
+                    "date" : "2025-03-05",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 3,
+                    "text" : "2ND REPORT CAL."
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S2400",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S2400-2025",
+                      "printNo" : "S2400",
+                      "version" : ""
+                    },
+                    "date" : "2025-03-10",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 4,
+                    "text" : "ADVANCED TO THIRD READING"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S2400",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S2400-2025",
+                      "printNo" : "S2400",
+                      "version" : ""
+                    },
+                    "date" : "2025-03-26",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 5,
+                    "text" : "PASSED SENATE"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S2400",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S2400-2025",
+                      "printNo" : "S2400",
+                      "version" : ""
+                    },
+                    "date" : "2025-03-26",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 6,
+                    "text" : "DELIVERED TO ASSEMBLY"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S2400",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S2400-2025",
+                      "printNo" : "S2400",
+                      "version" : ""
+                    },
+                    "date" : "2025-03-26",
+                    "chamber" : "ASSEMBLY",
+                    "sequenceNo" : 7,
+                    "text" : "REFERRED TO HEALTH"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S2400",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S2400-2025",
+                      "printNo" : "S2400",
+                      "version" : ""
+                    },
+                    "date" : "2026-01-07",
+                    "chamber" : "ASSEMBLY",
+                    "sequenceNo" : 8,
+                    "text" : "DIED IN ASSEMBLY"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S2400",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S2400-2025",
+                      "printNo" : "S2400",
+                      "version" : ""
+                    },
+                    "date" : "2026-01-07",
+                    "chamber" : "ASSEMBLY",
+                    "sequenceNo" : 9,
+                    "text" : "RETURNED TO SENATE"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S2400",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S2400-2025",
+                      "printNo" : "S2400",
+                      "version" : ""
+                    },
+                    "date" : "2026-01-07",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 10,
+                    "text" : "REFERRED TO HEALTH"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S2400",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S2400-2025",
+                      "printNo" : "S2400",
+                      "version" : ""
+                    },
+                    "date" : "2026-02-24",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 11,
+                    "text" : "1ST REPORT CAL.391"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S2400",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S2400-2025",
+                      "printNo" : "S2400",
+                      "version" : ""
+                    },
+                    "date" : "2026-02-25",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 12,
+                    "text" : "2ND REPORT CAL."
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S2400",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S2400-2025",
+                      "printNo" : "S2400",
+                      "version" : ""
+                    },
+                    "date" : "2026-02-26",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 13,
+                    "text" : "ADVANCED TO THIRD READING"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S2400",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S2400-2025",
+                      "printNo" : "S2400",
+                      "version" : ""
+                    },
+                    "date" : "2026-03-10",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 14,
+                    "text" : "PASSED SENATE"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S2400",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S2400-2025",
+                      "printNo" : "S2400",
+                      "version" : ""
+                    },
+                    "date" : "2026-03-10",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 15,
+                    "text" : "DELIVERED TO ASSEMBLY"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S2400",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S2400-2025",
+                      "printNo" : "S2400",
+                      "version" : ""
+                    },
+                    "date" : "2026-03-10",
+                    "chamber" : "ASSEMBLY",
+                    "sequenceNo" : 16,
+                    "text" : "REFERRED TO HEALTH"
+                  } ],
+                  "size" : 16
+                },
+                "publishStatusMap" : {
+                  "items" : { },
+                  "size" : 0
+                },
+                "programInfo" : null
+              },
+              "message" : ""
+            }, {
+              "billId" : {
+                "basePrintNo" : "S3184",
+                "session" : 2025,
+                "basePrintNoStr" : "S3184-2025",
+                "printNo" : "S3184",
+                "version" : ""
+              },
+              "billInfo" : {
+                "basePrintNo" : "S3184",
+                "session" : 2025,
+                "basePrintNoStr" : "S3184-2025",
+                "printNo" : "S3184",
+                "billType" : {
+                  "chamber" : "SENATE",
+                  "desc" : "Senate",
+                  "resolution" : false
+                },
+                "title" : "Allows certain adult care facilities to arrange for limited nursing services",
+                "activeVersion" : "",
+                "year" : 2026,
+                "publishedDateTime" : "2025-01-24T09:48:42.164543",
+                "substitutedBy" : null,
+                "sponsor" : {
+                  "member" : {
+                    "memberId" : 377,
+                    "chamber" : "SENATE",
+                    "incumbent" : true,
+                    "fullName" : "Gustavo Rivera",
+                    "shortName" : "RIVERA",
+                    "imgName" : "377_gustavo_rivera.jpg",
+                    "sessionMemberId" : 2350,
+                    "sessionYear" : 2025,
+                    "districtCode" : 33,
+                    "alternate" : false
+                  },
+                  "budget" : false,
+                  "rules" : false,
+                  "redistricting" : false
+                },
+                "reprintOf" : null,
+                "summary" : "Allows an adult home, enriched housing facility, assisted living residence or special needs assisted living residence to provide for nursing services in the facility that are not continual, either by arrangement with a provider of nursing services or by employment.",
+                "signed" : false,
+                "adopted" : false,
+                "vetoed" : false,
+                "status" : {
+                  "statusType" : "IN_SENATE_COMM",
+                  "statusDesc" : "In Senate Committee",
+                  "actionDate" : "2026-06-05",
+                  "committeeName" : "Rules",
+                  "billCalNo" : null
+                },
+                "milestones" : {
+                  "items" : [ {
+                    "statusType" : "IN_SENATE_COMM",
+                    "statusDesc" : "In Senate Committee",
+                    "actionDate" : "2026-06-05",
+                    "committeeName" : "Rules",
+                    "billCalNo" : null
+                  } ],
+                  "size" : 1
+                },
+                "actions" : {
+                  "items" : [ {
+                    "billId" : {
+                      "basePrintNo" : "S3184",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S3184-2025",
+                      "printNo" : "S3184",
+                      "version" : ""
+                    },
+                    "date" : "2025-01-24",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 1,
+                    "text" : "REFERRED TO HEALTH"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S3184",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S3184-2025",
+                      "printNo" : "S3184",
+                      "version" : ""
+                    },
+                    "date" : "2025-03-04",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 2,
+                    "text" : "1ST REPORT CAL.492"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S3184",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S3184-2025",
+                      "printNo" : "S3184",
+                      "version" : ""
+                    },
+                    "date" : "2025-03-05",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 3,
+                    "text" : "2ND REPORT CAL."
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S3184",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S3184-2025",
+                      "printNo" : "S3184",
+                      "version" : ""
+                    },
+                    "date" : "2025-03-10",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 4,
+                    "text" : "ADVANCED TO THIRD READING"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S3184",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S3184-2025",
+                      "printNo" : "S3184",
+                      "version" : ""
+                    },
+                    "date" : "2025-06-13",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 5,
+                    "text" : "COMMITTED TO RULES"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S3184",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S3184-2025",
+                      "printNo" : "S3184",
+                      "version" : ""
+                    },
+                    "date" : "2026-01-07",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 6,
+                    "text" : "REFERRED TO HEALTH"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S3184",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S3184-2025",
+                      "printNo" : "S3184",
+                      "version" : ""
+                    },
+                    "date" : "2026-05-05",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 7,
+                    "text" : "1ST REPORT CAL.970"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S3184",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S3184-2025",
+                      "printNo" : "S3184",
+                      "version" : ""
+                    },
+                    "date" : "2026-05-06",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 8,
+                    "text" : "2ND REPORT CAL."
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S3184",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S3184-2025",
+                      "printNo" : "S3184",
+                      "version" : ""
+                    },
+                    "date" : "2026-05-07",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 9,
+                    "text" : "ADVANCED TO THIRD READING"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S3184",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S3184-2025",
+                      "printNo" : "S3184",
+                      "version" : ""
+                    },
+                    "date" : "2026-06-05",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 10,
+                    "text" : "COMMITTED TO RULES"
+                  } ],
+                  "size" : 10
+                },
+                "publishStatusMap" : {
+                  "items" : {
+                    "" : {
+                      "version" : "",
+                      "published" : true,
+                      "effectDateTime" : "2025-01-24T09:48:42.164543"
+                    }
+                  },
+                  "size" : 1
+                },
+                "programInfo" : null
+              },
+              "message" : ""
+            }, {
+              "billId" : {
+                "basePrintNo" : "S3203",
+                "session" : 2025,
+                "basePrintNoStr" : "S3203-2025",
+                "printNo" : "S3203",
+                "version" : ""
+              },
+              "billInfo" : {
+                "basePrintNo" : "S3203",
+                "session" : 2025,
+                "basePrintNoStr" : "S3203-2025",
+                "printNo" : "S3203",
+                "billType" : {
+                  "chamber" : "SENATE",
+                  "desc" : "Senate",
+                  "resolution" : false
+                },
+                "title" : "Preserves access to affordable drugs",
+                "activeVersion" : "",
+                "year" : 2026,
+                "publishedDateTime" : "2025-01-24T10:38:35.135011",
+                "substitutedBy" : null,
+                "sponsor" : {
+                  "member" : {
+                    "memberId" : 1520,
+                    "chamber" : "SENATE",
+                    "incumbent" : true,
+                    "fullName" : "Nathalia Fernandez",
+                    "shortName" : "FERNANDEZ",
+                    "imgName" : "966_Nathalia_Fernandez.jpg",
+                    "sessionMemberId" : 2351,
+                    "sessionYear" : 2025,
+                    "districtCode" : 34,
+                    "alternate" : false
+                  },
+                  "budget" : false,
+                  "rules" : false,
+                  "redistricting" : false
+                },
+                "reprintOf" : null,
+                "summary" : "Relates to preserving access to affordable drugs; provides that an agreement resolving or settling, on a final or interim basis, a patent infringement claim, in connection with the sale of a pharmaceutical product, shall be presumed to have anticompetitive effects if a nonreference drug filer receives anything of value from another company asserting patent infringement and if the nonreference drug filer agrees to limit or forego research, development, manufacturing, marketing, or sales of the nonreference drug filer's product for any period of time.",
+                "signed" : false,
+                "adopted" : false,
+                "vetoed" : false,
+                "status" : {
+                  "statusType" : "IN_ASSEMBLY_COMM",
+                  "statusDesc" : "In Assembly Committee",
+                  "actionDate" : "2026-02-24",
+                  "committeeName" : "Health",
+                  "billCalNo" : null
+                },
+                "milestones" : {
+                  "items" : [ {
+                    "statusType" : "IN_SENATE_COMM",
+                    "statusDesc" : "In Senate Committee",
+                    "actionDate" : "2026-01-07",
+                    "committeeName" : "Health",
+                    "billCalNo" : null
+                  }, {
+                    "statusType" : "SENATE_FLOOR",
+                    "statusDesc" : "Senate Floor Calendar",
+                    "actionDate" : "2026-02-11",
+                    "committeeName" : null,
+                    "billCalNo" : 304
+                  }, {
+                    "statusType" : "PASSED_SENATE",
+                    "statusDesc" : "Passed Senate",
+                    "actionDate" : "2026-02-24",
+                    "committeeName" : null,
+                    "billCalNo" : null
+                  }, {
+                    "statusType" : "IN_ASSEMBLY_COMM",
+                    "statusDesc" : "In Assembly Committee",
+                    "actionDate" : "2026-02-24",
+                    "committeeName" : "Health",
+                    "billCalNo" : null
+                  } ],
+                  "size" : 4
+                },
+                "actions" : {
+                  "items" : [ {
+                    "billId" : {
+                      "basePrintNo" : "S3203",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S3203-2025",
+                      "printNo" : "S3203",
+                      "version" : ""
+                    },
+                    "date" : "2025-01-24",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 1,
+                    "text" : "REFERRED TO HEALTH"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S3203",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S3203-2025",
+                      "printNo" : "S3203",
+                      "version" : ""
+                    },
+                    "date" : "2025-03-04",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 2,
+                    "text" : "REPORTED AND COMMITTED TO FINANCE"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S3203",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S3203-2025",
+                      "printNo" : "S3203",
+                      "version" : ""
+                    },
+                    "date" : "2025-04-29",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 3,
+                    "text" : "1ST REPORT CAL.755"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S3203",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S3203-2025",
+                      "printNo" : "S3203",
+                      "version" : ""
+                    },
+                    "date" : "2025-04-30",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 4,
+                    "text" : "2ND REPORT CAL."
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S3203",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S3203-2025",
+                      "printNo" : "S3203",
+                      "version" : ""
+                    },
+                    "date" : "2025-05-01",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 5,
+                    "text" : "ADVANCED TO THIRD READING"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S3203",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S3203-2025",
+                      "printNo" : "S3203",
+                      "version" : ""
+                    },
+                    "date" : "2025-05-20",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 6,
+                    "text" : "PASSED SENATE"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S3203",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S3203-2025",
+                      "printNo" : "S3203",
+                      "version" : ""
+                    },
+                    "date" : "2025-05-20",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 7,
+                    "text" : "DELIVERED TO ASSEMBLY"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S3203",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S3203-2025",
+                      "printNo" : "S3203",
+                      "version" : ""
+                    },
+                    "date" : "2025-05-20",
+                    "chamber" : "ASSEMBLY",
+                    "sequenceNo" : 8,
+                    "text" : "REFERRED TO HEALTH"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S3203",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S3203-2025",
+                      "printNo" : "S3203",
+                      "version" : ""
+                    },
+                    "date" : "2026-01-07",
+                    "chamber" : "ASSEMBLY",
+                    "sequenceNo" : 9,
+                    "text" : "DIED IN ASSEMBLY"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S3203",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S3203-2025",
+                      "printNo" : "S3203",
+                      "version" : ""
+                    },
+                    "date" : "2026-01-07",
+                    "chamber" : "ASSEMBLY",
+                    "sequenceNo" : 10,
+                    "text" : "RETURNED TO SENATE"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S3203",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S3203-2025",
+                      "printNo" : "S3203",
+                      "version" : ""
+                    },
+                    "date" : "2026-01-07",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 11,
+                    "text" : "REFERRED TO HEALTH"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S3203",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S3203-2025",
+                      "printNo" : "S3203",
+                      "version" : ""
+                    },
+                    "date" : "2026-02-09",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 12,
+                    "text" : "1ST REPORT CAL.304"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S3203",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S3203-2025",
+                      "printNo" : "S3203",
+                      "version" : ""
+                    },
+                    "date" : "2026-02-10",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 13,
+                    "text" : "2ND REPORT CAL."
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S3203",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S3203-2025",
+                      "printNo" : "S3203",
+                      "version" : ""
+                    },
+                    "date" : "2026-02-11",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 14,
+                    "text" : "ADVANCED TO THIRD READING"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S3203",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S3203-2025",
+                      "printNo" : "S3203",
+                      "version" : ""
+                    },
+                    "date" : "2026-02-24",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 15,
+                    "text" : "PASSED SENATE"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S3203",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S3203-2025",
+                      "printNo" : "S3203",
+                      "version" : ""
+                    },
+                    "date" : "2026-02-24",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 16,
+                    "text" : "DELIVERED TO ASSEMBLY"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S3203",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S3203-2025",
+                      "printNo" : "S3203",
+                      "version" : ""
+                    },
+                    "date" : "2026-02-24",
+                    "chamber" : "ASSEMBLY",
+                    "sequenceNo" : 17,
+                    "text" : "REFERRED TO HEALTH"
+                  } ],
+                  "size" : 17
+                },
+                "publishStatusMap" : {
+                  "items" : { },
+                  "size" : 0
+                },
+                "programInfo" : null
+              },
+              "message" : "Refer to Finance"
+            }, {
+              "billId" : {
+                "basePrintNo" : "S3361",
+                "session" : 2025,
+                "basePrintNoStr" : "S3361-2025",
+                "printNo" : "S3361",
+                "version" : ""
+              },
+              "billInfo" : {
+                "basePrintNo" : "S3361",
+                "session" : 2025,
+                "basePrintNoStr" : "S3361-2025",
+                "printNo" : "S3361",
+                "billType" : {
+                  "chamber" : "SENATE",
+                  "desc" : "Senate",
+                  "resolution" : false
+                },
+                "title" : "Requires medical evaluations for assisted living eligibility to be conducted within thirty days prior to the date of admission",
+                "activeVersion" : "",
+                "year" : 2025,
+                "publishedDateTime" : "2025-01-27T11:33:56.693917",
+                "substitutedBy" : {
+                  "basePrintNo" : "A2027",
+                  "session" : 2025,
+                  "basePrintNoStr" : "A2027-2025"
+                },
+                "sponsor" : {
+                  "member" : {
+                    "memberId" : 377,
+                    "chamber" : "SENATE",
+                    "incumbent" : true,
+                    "fullName" : "Gustavo Rivera",
+                    "shortName" : "RIVERA",
+                    "imgName" : "377_gustavo_rivera.jpg",
+                    "sessionMemberId" : 2350,
+                    "sessionYear" : 2025,
+                    "districtCode" : 33,
+                    "alternate" : false
+                  },
+                  "budget" : false,
+                  "rules" : false,
+                  "redistricting" : false
+                },
+                "reprintOf" : null,
+                "summary" : "Requires medical evaluations for assisted living eligibility to be conducted within thirty days prior to the date of admission.",
+                "signed" : false,
+                "adopted" : false,
+                "vetoed" : false,
+                "status" : {
+                  "statusType" : "SENATE_FLOOR",
+                  "statusDesc" : "Senate Floor Calendar",
+                  "actionDate" : "2025-03-10",
+                  "committeeName" : null,
+                  "billCalNo" : 493
+                },
+                "milestones" : {
+                  "items" : [ {
+                    "statusType" : "IN_SENATE_COMM",
+                    "statusDesc" : "In Senate Committee",
+                    "actionDate" : "2025-01-27",
+                    "committeeName" : "Health",
+                    "billCalNo" : null
+                  }, {
+                    "statusType" : "SENATE_FLOOR",
+                    "statusDesc" : "Senate Floor Calendar",
+                    "actionDate" : "2025-03-10",
+                    "committeeName" : null,
+                    "billCalNo" : 493
+                  } ],
+                  "size" : 2
+                },
+                "actions" : {
+                  "items" : [ {
+                    "billId" : {
+                      "basePrintNo" : "S3361",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S3361-2025",
+                      "printNo" : "S3361",
+                      "version" : ""
+                    },
+                    "date" : "2025-01-27",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 1,
+                    "text" : "REFERRED TO HEALTH"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S3361",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S3361-2025",
+                      "printNo" : "S3361",
+                      "version" : ""
+                    },
+                    "date" : "2025-03-04",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 2,
+                    "text" : "1ST REPORT CAL.493"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S3361",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S3361-2025",
+                      "printNo" : "S3361",
+                      "version" : ""
+                    },
+                    "date" : "2025-03-05",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 3,
+                    "text" : "2ND REPORT CAL."
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S3361",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S3361-2025",
+                      "printNo" : "S3361",
+                      "version" : ""
+                    },
+                    "date" : "2025-03-10",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 4,
+                    "text" : "ADVANCED TO THIRD READING"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S3361",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S3361-2025",
+                      "printNo" : "S3361",
+                      "version" : ""
+                    },
+                    "date" : "2025-06-12",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 5,
+                    "text" : "SUBSTITUTED BY A2027"
+                  } ],
+                  "size" : 5
+                },
+                "publishStatusMap" : {
+                  "items" : {
+                    "" : {
+                      "version" : "",
+                      "published" : true,
+                      "effectDateTime" : "2025-01-27T11:33:56.693917"
+                    }
+                  },
+                  "size" : 1
+                },
+                "programInfo" : null
+              },
+              "message" : ""
+            }, {
+              "billId" : {
+                "basePrintNo" : "S3437",
+                "session" : 2025,
+                "basePrintNoStr" : "S3437-2025",
+                "printNo" : "S3437",
+                "version" : ""
+              },
+              "billInfo" : {
+                "basePrintNo" : "S3437",
+                "session" : 2025,
+                "basePrintNoStr" : "S3437-2025",
+                "printNo" : "S3437",
+                "billType" : {
+                  "chamber" : "SENATE",
+                  "desc" : "Senate",
+                  "resolution" : false
+                },
+                "title" : "Relates to prohibiting the establishment of new for-profit hospices",
+                "activeVersion" : "",
+                "year" : 2025,
+                "publishedDateTime" : "2025-01-27T14:14:46.122115",
+                "substitutedBy" : {
+                  "basePrintNo" : "A565",
+                  "session" : 2025,
+                  "basePrintNoStr" : "A565-2025"
+                },
+                "sponsor" : {
+                  "member" : {
+                    "memberId" : 401,
+                    "chamber" : "SENATE",
+                    "incumbent" : true,
+                    "fullName" : "Liz Krueger",
+                    "shortName" : "KRUEGER",
+                    "imgName" : "401_liz_krueger.jpg",
+                    "sessionMemberId" : 2345,
+                    "sessionYear" : 2025,
+                    "districtCode" : 28,
+                    "alternate" : false
+                  },
+                  "budget" : false,
+                  "rules" : false,
+                  "redistricting" : false
+                },
+                "reprintOf" : null,
+                "summary" : "Prohibits the establishment of new for-profit hospices or increasing the capacity of existing for-profit hospices.",
+                "signed" : false,
+                "adopted" : false,
+                "vetoed" : false,
+                "status" : {
+                  "statusType" : "SENATE_FLOOR",
+                  "statusDesc" : "Senate Floor Calendar",
+                  "actionDate" : "2025-03-10",
+                  "committeeName" : null,
+                  "billCalNo" : 494
+                },
+                "milestones" : {
+                  "items" : [ {
+                    "statusType" : "IN_SENATE_COMM",
+                    "statusDesc" : "In Senate Committee",
+                    "actionDate" : "2025-01-27",
+                    "committeeName" : "Health",
+                    "billCalNo" : null
+                  }, {
+                    "statusType" : "SENATE_FLOOR",
+                    "statusDesc" : "Senate Floor Calendar",
+                    "actionDate" : "2025-03-10",
+                    "committeeName" : null,
+                    "billCalNo" : 494
+                  } ],
+                  "size" : 2
+                },
+                "actions" : {
+                  "items" : [ {
+                    "billId" : {
+                      "basePrintNo" : "S3437",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S3437-2025",
+                      "printNo" : "S3437",
+                      "version" : ""
+                    },
+                    "date" : "2025-01-27",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 1,
+                    "text" : "REFERRED TO HEALTH"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S3437",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S3437-2025",
+                      "printNo" : "S3437",
+                      "version" : ""
+                    },
+                    "date" : "2025-03-04",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 2,
+                    "text" : "1ST REPORT CAL.494"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S3437",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S3437-2025",
+                      "printNo" : "S3437",
+                      "version" : ""
+                    },
+                    "date" : "2025-03-05",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 3,
+                    "text" : "2ND REPORT CAL."
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S3437",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S3437-2025",
+                      "printNo" : "S3437",
+                      "version" : ""
+                    },
+                    "date" : "2025-03-10",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 4,
+                    "text" : "ADVANCED TO THIRD READING"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S3437",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S3437-2025",
+                      "printNo" : "S3437",
+                      "version" : ""
+                    },
+                    "date" : "2025-04-09",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 5,
+                    "text" : "SUBSTITUTED BY A565"
+                  } ],
+                  "size" : 5
+                },
+                "publishStatusMap" : {
+                  "items" : {
+                    "" : {
+                      "version" : "",
+                      "published" : true,
+                      "effectDateTime" : "2025-01-27T14:14:46.122115"
+                    }
+                  },
+                  "size" : 1
+                },
+                "programInfo" : null
+              },
+              "message" : ""
+            }, {
+              "billId" : {
+                "basePrintNo" : "S3765",
+                "session" : 2025,
+                "basePrintNoStr" : "S3765-2025",
+                "printNo" : "S3765",
+                "version" : ""
+              },
+              "billInfo" : {
+                "basePrintNo" : "S3765",
+                "session" : 2025,
+                "basePrintNoStr" : "S3765-2025",
+                "printNo" : "S3765",
+                "billType" : {
+                  "chamber" : "SENATE",
+                  "desc" : "Senate",
+                  "resolution" : false
+                },
+                "title" : "Relates to birth certificates for foreign adoptions",
+                "activeVersion" : "",
+                "year" : 2025,
+                "publishedDateTime" : "2025-01-29T15:45:23.959608",
+                "substitutedBy" : {
+                  "basePrintNo" : "A1944",
+                  "session" : 2025,
+                  "basePrintNoStr" : "A1944-2025"
+                },
+                "sponsor" : {
+                  "member" : {
+                    "memberId" : 438,
+                    "chamber" : "SENATE",
+                    "incumbent" : false,
+                    "fullName" : "Brad Hoylman-Sigal",
+                    "shortName" : "HOYLMAN-SIGAL",
+                    "imgName" : "438_brad_hoylman.jpg",
+                    "sessionMemberId" : 2364,
+                    "sessionYear" : 2025,
+                    "districtCode" : 47,
+                    "alternate" : false
+                  },
+                  "budget" : false,
+                  "rules" : false,
+                  "redistricting" : false
+                },
+                "reprintOf" : null,
+                "summary" : "Relates to birth certificates for foreign adoptions; makes certain provisions retroactive.",
+                "signed" : false,
+                "adopted" : false,
+                "vetoed" : false,
+                "status" : {
+                  "statusType" : "SENATE_FLOOR",
+                  "statusDesc" : "Senate Floor Calendar",
+                  "actionDate" : "2025-03-10",
+                  "committeeName" : null,
+                  "billCalNo" : 495
+                },
+                "milestones" : {
+                  "items" : [ {
+                    "statusType" : "IN_SENATE_COMM",
+                    "statusDesc" : "In Senate Committee",
+                    "actionDate" : "2025-01-29",
+                    "committeeName" : "Health",
+                    "billCalNo" : null
+                  }, {
+                    "statusType" : "SENATE_FLOOR",
+                    "statusDesc" : "Senate Floor Calendar",
+                    "actionDate" : "2025-03-10",
+                    "committeeName" : null,
+                    "billCalNo" : 495
+                  } ],
+                  "size" : 2
+                },
+                "actions" : {
+                  "items" : [ {
+                    "billId" : {
+                      "basePrintNo" : "S3765",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S3765-2025",
+                      "printNo" : "S3765",
+                      "version" : ""
+                    },
+                    "date" : "2025-01-29",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 1,
+                    "text" : "REFERRED TO HEALTH"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S3765",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S3765-2025",
+                      "printNo" : "S3765",
+                      "version" : ""
+                    },
+                    "date" : "2025-03-04",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 2,
+                    "text" : "1ST REPORT CAL.495"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S3765",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S3765-2025",
+                      "printNo" : "S3765",
+                      "version" : ""
+                    },
+                    "date" : "2025-03-05",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 3,
+                    "text" : "2ND REPORT CAL."
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S3765",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S3765-2025",
+                      "printNo" : "S3765",
+                      "version" : ""
+                    },
+                    "date" : "2025-03-10",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 4,
+                    "text" : "ADVANCED TO THIRD READING"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S3765",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S3765-2025",
+                      "printNo" : "S3765",
+                      "version" : ""
+                    },
+                    "date" : "2025-06-13",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 5,
+                    "text" : "SUBSTITUTED BY A1944"
+                  } ],
+                  "size" : 5
+                },
+                "publishStatusMap" : {
+                  "items" : { },
+                  "size" : 0
+                },
+                "programInfo" : null
+              },
+              "message" : ""
+            }, {
+              "billId" : {
+                "basePrintNo" : "S4801",
+                "session" : 2025,
+                "basePrintNoStr" : "S4801-2025",
+                "printNo" : "S4801",
+                "version" : ""
+              },
+              "billInfo" : {
+                "basePrintNo" : "S4801",
+                "session" : 2025,
+                "basePrintNoStr" : "S4801-2025",
+                "printNo" : "S4801",
+                "billType" : {
+                  "chamber" : "SENATE",
+                  "desc" : "Senate",
+                  "resolution" : false
+                },
+                "title" : "Relates to the amount of state aid reimbursement for public health services by a municipality in the city of New York",
+                "activeVersion" : "",
+                "year" : 2026,
+                "publishedDateTime" : "2025-02-13T09:13:56.838166",
+                "substitutedBy" : null,
+                "sponsor" : {
+                  "member" : {
+                    "memberId" : 377,
+                    "chamber" : "SENATE",
+                    "incumbent" : true,
+                    "fullName" : "Gustavo Rivera",
+                    "shortName" : "RIVERA",
+                    "imgName" : "377_gustavo_rivera.jpg",
+                    "sessionMemberId" : 2350,
+                    "sessionYear" : 2025,
+                    "districtCode" : 33,
+                    "alternate" : false
+                  },
+                  "budget" : false,
+                  "rules" : false,
+                  "redistricting" : false
+                },
+                "reprintOf" : null,
+                "summary" : "Relates to the amount of state aid reimbursement for public health services by a municipality in the city of New York when the municipality is providing some or all of certain identified core public health services.",
+                "signed" : false,
+                "adopted" : false,
+                "vetoed" : false,
+                "status" : {
+                  "statusType" : "IN_SENATE_COMM",
+                  "statusDesc" : "In Senate Committee",
+                  "actionDate" : "2026-01-07",
+                  "committeeName" : "Health",
+                  "billCalNo" : null
+                },
+                "milestones" : {
+                  "items" : [ {
+                    "statusType" : "IN_SENATE_COMM",
+                    "statusDesc" : "In Senate Committee",
+                    "actionDate" : "2026-01-07",
+                    "committeeName" : "Health",
+                    "billCalNo" : null
+                  } ],
+                  "size" : 1
+                },
+                "actions" : {
+                  "items" : [ {
+                    "billId" : {
+                      "basePrintNo" : "S4801",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S4801-2025",
+                      "printNo" : "S4801",
+                      "version" : ""
+                    },
+                    "date" : "2025-02-13",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 1,
+                    "text" : "REFERRED TO HEALTH"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S4801",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S4801-2025",
+                      "printNo" : "S4801",
+                      "version" : ""
+                    },
+                    "date" : "2025-03-04",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 2,
+                    "text" : "REPORTED AND COMMITTED TO FINANCE"
+                  }, {
+                    "billId" : {
+                      "basePrintNo" : "S4801",
+                      "session" : 2025,
+                      "basePrintNoStr" : "S4801-2025",
+                      "printNo" : "S4801",
+                      "version" : ""
+                    },
+                    "date" : "2026-01-07",
+                    "chamber" : "SENATE",
+                    "sequenceNo" : 3,
+                    "text" : "REFERRED TO HEALTH"
+                  } ],
+                  "size" : 3
+                },
+                "publishStatusMap" : {
+                  "items" : {
+                    "" : {
+                      "version" : "",
+                      "published" : true,
+                      "effectDateTime" : "2025-02-13T09:13:56.838166"
+                    }
+                  },
+                  "size" : 1
+                },
+                "programInfo" : null
+              },
+              "message" : "Refer to Finance"
+            } ],
+            "size" : 16
+          },
+          "voteInfo" : {
+            "attendanceList" : {
+              "items" : [ {
+                "member" : {
+                  "memberId" : 377,
+                  "chamber" : "SENATE",
+                  "incumbent" : true,
+                  "fullName" : "Gustavo Rivera",
+                  "shortName" : "RIVERA",
+                  "imgName" : "377_gustavo_rivera.jpg",
+                  "sessionMemberId" : 2350,
+                  "sessionYear" : 2025,
+                  "districtCode" : 33,
+                  "alternate" : false
+                },
+                "rank" : 1,
+                "party" : "D",
+                "attend" : "Present"
+              }, {
+                "member" : {
+                  "memberId" : 1500,
+                  "chamber" : "SENATE",
+                  "incumbent" : true,
+                  "fullName" : "Samra Brouk",
+                  "shortName" : "BROUK",
+                  "imgName" : "1317_Samra_Brouk.jpg",
+                  "sessionMemberId" : 2372,
+                  "sessionYear" : 2025,
+                  "districtCode" : 55,
+                  "alternate" : false
+                },
+                "rank" : 2,
+                "party" : "D",
+                "attend" : "Present"
+              }, {
+                "member" : {
+                  "memberId" : 439,
+                  "chamber" : "SENATE",
+                  "incumbent" : false,
+                  "fullName" : "Simcha Felder",
+                  "shortName" : "FELDER",
+                  "imgName" : "439_simcha_felder.jpg",
+                  "sessionMemberId" : 2339,
+                  "sessionYear" : 2025,
+                  "districtCode" : 22,
+                  "alternate" : false
+                },
+                "rank" : 3,
+                "party" : "D",
+                "attend" : "Present"
+              }, {
+                "member" : {
+                  "memberId" : 1513,
+                  "chamber" : "SENATE",
+                  "incumbent" : true,
+                  "fullName" : "Kristen Gonzalez",
+                  "shortName" : "GONZALEZ",
+                  "imgName" : "1330_Kristen_Gonzalez.jpg",
+                  "sessionMemberId" : 2376,
+                  "sessionYear" : 2025,
+                  "districtCode" : 59,
+                  "alternate" : false
+                },
+                "rank" : 4,
+                "party" : "D",
+                "attend" : "Present"
+              }, {
+                "member" : {
+                  "memberId" : 438,
+                  "chamber" : "SENATE",
+                  "incumbent" : false,
+                  "fullName" : "Brad Hoylman-Sigal",
+                  "shortName" : "HOYLMAN-SIGAL",
+                  "imgName" : "438_brad_hoylman.jpg",
+                  "sessionMemberId" : 2364,
+                  "sessionYear" : 2025,
+                  "districtCode" : 47,
+                  "alternate" : false
+                },
+                "rank" : 5,
+                "party" : "D",
+                "attend" : "Present"
+              }, {
+                "member" : {
+                  "memberId" : 1230,
+                  "chamber" : "SENATE",
+                  "incumbent" : true,
+                  "fullName" : "Robert Jackson",
+                  "shortName" : "JACKSON",
+                  "imgName" : "1050_Robert_Jackson.jpg",
+                  "sessionMemberId" : 2348,
+                  "sessionYear" : 2025,
+                  "districtCode" : 31,
+                  "alternate" : false
+                },
+                "rank" : 6,
+                "party" : "D",
+                "attend" : "Present"
+              }, {
+                "member" : {
+                  "memberId" : 1228,
+                  "chamber" : "SENATE",
+                  "incumbent" : true,
+                  "fullName" : "Zellnor Myrie",
+                  "shortName" : "MYRIE",
+                  "imgName" : "1048_Zellnor_Myrie.jpg",
+                  "sessionMemberId" : 2337,
+                  "sessionYear" : 2025,
+                  "districtCode" : 20,
+                  "alternate" : false
+                },
+                "rank" : 7,
+                "party" : "D",
+                "attend" : "Present"
+              }, {
+                "member" : {
+                  "memberId" : 416,
+                  "chamber" : "SENATE",
+                  "incumbent" : true,
+                  "fullName" : "Kevin S. Parker",
+                  "shortName" : "PARKER",
+                  "imgName" : "416_kevin_s._parker.jpg",
+                  "sessionMemberId" : 2338,
+                  "sessionYear" : 2025,
+                  "districtCode" : 21,
+                  "alternate" : false
+                },
+                "rank" : 8,
+                "party" : "D",
+                "attend" : "Present"
+              }, {
+                "member" : {
+                  "memberId" : 1551,
+                  "chamber" : "SENATE",
+                  "incumbent" : true,
+                  "fullName" : "Christopher Ryan",
+                  "shortName" : "RYAN C",
+                  "imgName" : "no_image.jpg",
+                  "sessionMemberId" : 2367,
+                  "sessionYear" : 2025,
+                  "districtCode" : 50,
+                  "alternate" : false
+                },
+                "rank" : 9,
+                "party" : "D",
+                "attend" : "Present"
+              }, {
+                "member" : {
+                  "memberId" : 1515,
+                  "chamber" : "SENATE",
+                  "incumbent" : true,
+                  "fullName" : "Lea Webb",
+                  "shortName" : "WEBB",
+                  "imgName" : "1332_Lea_Webb.jpg",
+                  "sessionMemberId" : 2369,
+                  "sessionYear" : 2025,
+                  "districtCode" : 52,
+                  "alternate" : false
+                },
+                "rank" : 10,
+                "party" : "D",
+                "attend" : "Present"
+              }, {
+                "member" : {
+                  "memberId" : 427,
+                  "chamber" : "SENATE",
+                  "incumbent" : true,
+                  "fullName" : "Patrick M. Gallivan",
+                  "shortName" : "GALLIVAN",
+                  "imgName" : "427_patrick_m._gallivan.jpg",
+                  "sessionMemberId" : 2377,
+                  "sessionYear" : 2025,
+                  "districtCode" : 60,
+                  "alternate" : false
+                },
+                "rank" : 11,
+                "party" : "R",
+                "attend" : "Present"
+              }, {
+                "member" : {
+                  "memberId" : 1522,
+                  "chamber" : "SENATE",
+                  "incumbent" : true,
+                  "fullName" : "Jake Ashby",
+                  "shortName" : "ASHBY",
+                  "imgName" : "971_Jake_Ashby.jpg",
+                  "sessionMemberId" : 2360,
+                  "sessionYear" : 2025,
+                  "districtCode" : 43,
+                  "alternate" : false
+                },
+                "rank" : 12,
+                "party" : "R",
+                "attend" : "Present"
+              }, {
+                "member" : {
+                  "memberId" : 397,
+                  "chamber" : "SENATE",
+                  "incumbent" : true,
+                  "fullName" : "Jack M. Martins",
+                  "shortName" : "MARTINS",
+                  "imgName" : "397_jack_m._martins.jpg",
+                  "sessionMemberId" : 2324,
+                  "sessionYear" : 2025,
+                  "districtCode" : 7,
+                  "alternate" : false
+                },
+                "rank" : 13,
+                "party" : "R",
+                "attend" : "Present"
+              }, {
+                "member" : {
+                  "memberId" : 1490,
+                  "chamber" : "SENATE",
+                  "incumbent" : true,
+                  "fullName" : "Dan Stec",
+                  "shortName" : "STEC",
+                  "imgName" : "674_dan_stec.jpg",
+                  "sessionMemberId" : 2362,
+                  "sessionYear" : 2025,
+                  "districtCode" : 45,
+                  "alternate" : false
+                },
+                "rank" : 14,
+                "party" : "R",
+                "attend" : "Present"
+              }, {
+                "member" : {
+                  "memberId" : 1516,
+                  "chamber" : "SENATE",
+                  "incumbent" : true,
+                  "fullName" : "Steve Rhoads",
+                  "shortName" : "RHOADS",
+                  "imgName" : "1333_Steve_Rhoads.jpg",
+                  "sessionMemberId" : 2322,
+                  "sessionYear" : 2025,
+                  "districtCode" : 5,
+                  "alternate" : false
+                },
+                "rank" : 15,
+                "party" : "R",
+                "attend" : "Present"
+              } ],
+              "size" : 15
+            },
+            "votesList" : {
+              "items" : [ ],
+              "size" : 0
+            }
+          },
+          "committeeAgendaAddendumId" : {
+            "agendaId" : {
+              "number" : 7,
+              "year" : 2025
+            },
+            "committeeId" : {
+              "chamber" : "SENATE",
+              "name" : "Health"
+            },
+            "addendum" : "ORIGINAL"
+          }
+        }, {
+          "agendaId" : {
+            "number" : 7,
+            "year" : 2025
+          },
+          "addendumId" : "A",
+          "committeeId" : {
+            "chamber" : "SENATE",
+            "name" : "Health"
+          },
+          "modifiedDateTime" : "2025-02-28T17:30:10",
+          "hasVotes" : false,
+          "meeting" : {
+            "chair" : "Gustavo Rivera",
+            "location" : "Room 124 CAP",
+            "meetingDateTime" : "2025-03-04T11:45:00",
+            "notes" : "\nThe meeting of the Committee on Health previously scheduled for 12:00 noon on Tuesday, March 4, will now occur at 11:45 am on Tuesday, March 4.\n"
+          },
+          "bills" : {
+            "items" : [ ],
+            "size" : 0
+          },
+          "voteInfo" : null,
+          "committeeAgendaAddendumId" : {
+            "agendaId" : {
+              "number" : 7,
+              "year" : 2025
+            },
+            "committeeId" : {
+              "chamber" : "SENATE",
+              "name" : "Health"
+            },
+            "addendum" : "A"
+          }
+        } ],
+        "size" : 2
+      }
+    }
+  }
+}

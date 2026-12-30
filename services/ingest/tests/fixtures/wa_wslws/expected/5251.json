@@ -1,0 +1,124 @@
+{
+ "actions": [
+  {
+   "acted_on": "2025-01-14",
+   "actor": "chamber",
+   "chamber_id": "wa-upper",
+   "classification": [
+    "introduction",
+    "reading-1",
+    "referral-committee"
+   ],
+   "committee_ref": "Business, Financial Services & Trade",
+   "committee_source_key": null,
+   "description": "First reading, referred to Business, Financial Services & Trade."
+  },
+  {
+   "acted_on": "2026-01-12",
+   "actor": "chamber",
+   "chamber_id": "wa-upper",
+   "classification": [],
+   "committee_source_key": null,
+   "description": "By resolution, reintroduced and retained in present status."
+  },
+  {
+   "acted_on": "2026-01-12",
+   "actor": "chamber",
+   "chamber_id": "wa-upper",
+   "classification": [
+    "referral-committee"
+   ],
+   "committee_ref": "Business, Trade & Economic Development",
+   "committee_source_key": null,
+   "description": "Due to Senate committee reorganization, referred to Business, Trade & Economic Development."
+  }
+ ],
+ "base_number": 5251,
+ "bill_type": "SB",
+ "classification": [
+  "bill"
+ ],
+ "committees": [],
+ "description": "AN ACT Relating to lodging tax revenues;",
+ "effective_on": null,
+ "hearings": [
+  {
+   "agenda_url": null,
+   "chamber_id": "wa-upper",
+   "committee_name": "Senate Business, Trade & Economic Development",
+   "committee_source_key": "wa-wslws:committee:29195",
+   "items": [
+    {
+     "description": "Concerning lodging tax revenues. (Remote Testimony Available).",
+     "item_kind": "public_hearing"
+    }
+   ],
+   "kind": "committee",
+   "location": "Senate Hearing Rm 2 and Virtual, J.A. Cherberg",
+   "source_key": "wa-wslws:agenda:32437",
+   "starts_at": "2025-01-23T08:00:00-08:00",
+   "status": "scheduled"
+  }
+ ],
+ "identifier": "SB 5251",
+ "introduced_on": "2025-01-14",
+ "jurisdiction_id": "ocd-jurisdiction/country:us/state:wa/government",
+ "origin_chamber_id": "wa-upper",
+ "other_source_keys": [],
+ "session_ended": false,
+ "session_identifier": "2025-2026",
+ "session_law_cite": null,
+ "short_title": "Lodging tax revenues",
+ "simple_resolution": false,
+ "source": "wa-wslws",
+ "source_key": "2025-26/SB 5251",
+ "sponsors": [
+  {
+   "added_on": null,
+   "chamber_id": "wa-upper",
+   "kind": "primary",
+   "name_raw": "Christian",
+   "ocd_person_id": null,
+   "ordinal": 0,
+   "person_id": null,
+   "removed_on": null,
+   "source_member_id": "18458"
+  },
+  {
+   "added_on": null,
+   "chamber_id": "wa-upper",
+   "kind": "cosponsor",
+   "name_raw": "Chapman",
+   "ocd_person_id": null,
+   "ordinal": 1,
+   "person_id": null,
+   "removed_on": null,
+   "source_member_id": "26176"
+  },
+  {
+   "added_on": null,
+   "chamber_id": "wa-upper",
+   "kind": "cosponsor",
+   "name_raw": "Frame",
+   "ocd_person_id": null,
+   "ordinal": 2,
+   "person_id": null,
+   "removed_on": null,
+   "source_member_id": "23902"
+  }
+ ],
+ "subjects": [],
+ "title": "Concerning lodging tax revenues.",
+ "unicameral": false,
+ "versions": [
+  {
+   "media_type": "application/pdf",
+   "note": "Senate Bill 5251",
+   "source_version_key": "5251",
+   "url": "http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/Senate Bills/5251.pdf",
+   "version_date": "2025-01-13",
+   "version_label": "Original Bill"
+  }
+ ],
+ "votes": []
+}

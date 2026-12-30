@@ -1,0 +1,70 @@
+{
+  "me-132-fn013202.htm.gz": {
+    "status": 200,
+    "url": "https://legislature.maine.gov/legis/bills/bills_132nd/fiscalnotes/FN013202.htm"
+  },
+  "me-132-fn144902.htm.gz": {
+    "status": 200,
+    "url": "https://legislature.maine.gov/legis/bills/bills_132nd/fiscalnotes/FN144902.htm"
+  },
+  "me-132-fn144903.htm.gz": {
+    "status": 200,
+    "url": "https://legislature.maine.gov/legis/bills/bills_132nd/fiscalnotes/FN144903.htm"
+  },
+  "me-132-ld132.html.gz": {
+    "status": 200,
+    "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=132&snum=132"
+  },
+  "me-132-ld1449.html.gz": {
+    "status": 200,
+    "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=1449&snum=132"
+  },
+  "tx-hb00002a.htm.gz": {
+    "status": 200,
+    "url": "ftp://ftp.legis.state.tx.us/bills/89R/fiscalNotes/HTML/house_bills/HB00001_HB00099/HB00002A.htm"
+  },
+  "tx-hb00002e.htm.gz": {
+    "status": 200,
+    "url": "ftp://ftp.legis.state.tx.us/bills/89R/fiscalNotes/HTML/house_bills/HB00001_HB00099/HB00002E.htm"
+  },
+  "tx-hb00002f.htm.gz": {
+    "status": 200,
+    "url": "ftp://ftp.legis.state.tx.us/bills/89R/fiscalNotes/HTML/house_bills/HB00001_HB00099/HB00002F.htm"
+  },
+  "tx-listing.txt.gz": {
+    "status": 200,
+    "url": "ftp://ftp.legis.state.tx.us/bills/89R/fiscalNotes/HTML/house_bills/HB00001_HB00099"
+  },
+  "ut-2025-HB30.html.gz": {
+    "status": 200,
+    "url": "https://pf.utleg.gov/public-web/sessions/2025GS/fiscal-notes/HB0030.fn.html"
+  },
+  "ut-2025-HB9999.html.gz": {
+    "status": 404,
+    "url": "https://pf.utleg.gov/public-web/sessions/2025GS/fiscal-notes/HB9999.fn.html"
+  },
+  "ut-2026-HB1.html.gz": {
+    "status": 200,
+    "url": "https://pf.utleg.gov/public-web/sessions/2026GS/fiscal-notes/HB0001.fn.html"
+  },
+  "wy-2025-HB18.json.gz": {
+    "status": 200,
+    "url": "https://api.wyoleg.gov/v1/odata/BillReferences?year=2025&billNumber=HB0018&select=bill,year,fiscalNote,fiscalNoteHTML"
+  },
+  "wy-2025-HB2.json.gz": {
+    "status": 200,
+    "url": "https://api.wyoleg.gov/v1/odata/BillReferences?year=2025&billNumber=HB0002&select=bill,year,fiscalNote,fiscalNoteHTML"
+  },
+  "wy-2025-HB3.json.gz": {
+    "status": 200,
+    "url": "https://api.wyoleg.gov/v1/odata/BillReferences?year=2025&billNumber=HB0003&select=bill,year,fiscalNote,fiscalNoteHTML"
+  },
+  "wy-2025-HB4.json.gz": {
+    "status": 200,
+    "url": "https://api.wyoleg.gov/v1/odata/BillReferences?year=2025&billNumber=HB0004&select=bill,year,fiscalNote,fiscalNoteHTML"
+  },
+  "wy-2025-HB6.json.gz": {
+    "status": 200,
+    "url": "https://api.wyoleg.gov/v1/odata/BillReferences?year=2025&billNumber=HB0006&select=bill,year,fiscalNote,fiscalNoteHTML"
+  }
+}

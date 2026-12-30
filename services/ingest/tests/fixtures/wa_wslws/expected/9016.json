@@ -1,0 +1,113 @@
+{
+ "actions": [
+  {
+   "acted_on": "2025-01-15",
+   "actor": "chamber",
+   "chamber_id": "wa-upper",
+   "classification": [
+    "introduction",
+    "reading-1",
+    "referral-committee"
+   ],
+   "committee_ref": "Higher Education & Workforce Development",
+   "committee_source_key": null,
+   "description": "First reading, referred to Higher Education & Workforce Development."
+  },
+  {
+   "acted_on": "2025-02-03",
+   "actor": "committee",
+   "chamber_id": "wa-upper",
+   "classification": [
+    "committee-passage"
+   ],
+   "committee_ref": "HEWD",
+   "committee_source_key": null,
+   "description": "HEWD - Majority; do confirm."
+  },
+  {
+   "acted_on": "2025-02-05",
+   "actor": "chamber",
+   "chamber_id": "wa-upper",
+   "classification": [],
+   "committee_source_key": null,
+   "description": "Passed to Rules."
+  },
+  {
+   "acted_on": "2025-04-11",
+   "actor": "chamber",
+   "chamber_id": "wa-upper",
+   "classification": [],
+   "committee_source_key": null,
+   "description": "Placed on confirmation calendar."
+  },
+  {
+   "acted_on": "2025-04-27",
+   "actor": "chamber",
+   "chamber_id": "wa-upper",
+   "classification": [],
+   "committee_source_key": null,
+   "description": "Returned to Rules."
+  },
+  {
+   "acted_on": "2025-09-30",
+   "actor": "chamber",
+   "chamber_id": "wa-upper",
+   "classification": [],
+   "committee_source_key": null,
+   "description": "Term expired."
+  },
+  {
+   "acted_on": "2026-01-12",
+   "actor": "chamber",
+   "chamber_id": "wa-upper",
+   "classification": [],
+   "committee_source_key": null,
+   "description": "By resolution, reintroduced and retained in present status."
+  }
+ ],
+ "base_number": 9016,
+ "bill_type": "SGA",
+ "classification": [
+  "appointment"
+ ],
+ "committees": [],
+ "description": null,
+ "effective_on": null,
+ "hearings": [
+  {
+   "agenda_url": null,
+   "chamber_id": "wa-upper",
+   "committee_name": "Senate Higher Education & Workforce Development",
+   "committee_source_key": "wa-wslws:committee:28242",
+   "items": [
+    {
+     "description": "Kim Wells, Member, Shoreline Community College Board of Trustees.",
+     "item_kind": "executive_action"
+    }
+   ],
+   "kind": "committee",
+   "location": "Senate Hearing Rm 2 and Virtual, J.A. Cherberg",
+   "source_key": "wa-wslws:agenda:32691",
+   "starts_at": "2025-02-03T10:30:00-08:00",
+   "status": "scheduled"
+  }
+ ],
+ "identifier": "SGA 9016",
+ "introduced_on": "2025-01-15",
+ "jurisdiction_id": "ocd-jurisdiction/country:us/state:wa/government",
+ "origin_chamber_id": "wa-upper",
+ "other_source_keys": [],
+ "session_ended": false,
+ "session_identifier": "2025-2026",
+ "session_law_cite": null,
+ "short_title": "KIM WELLS",
+ "simple_resolution": false,
+ "source": "wa-wslws",
+ "source_key": "2025-26/SGA 9016",
+ "sponsors": [],
+ "subjects": [],
+ "title": "KIM WELLS",
+ "unicameral": false,
+ "versions": [],
+ "votes": []
+}

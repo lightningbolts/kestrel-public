@@ -1,0 +1,46 @@
+{
+  "success" : true,
+  "message" : "",
+  "responseType" : "agenda-summary list",
+  "total" : 21,
+  "offsetStart" : 1,
+  "offsetEnd" : 3,
+  "limit" : 3,
+  "result" : {
+    "items" : [ {
+      "id" : {
+        "number" : 1,
+        "year" : 2025
+      },
+      "weekOf" : "2025-01-13",
+      "publishedDateTime" : "2025-01-13T15:21:28.027862",
+      "totalAddendum" : 1,
+      "totalBillsConsidered" : 98,
+      "totalBillsVotedOn" : 0,
+      "totalCommittees" : 1
+    }, {
+      "id" : {
+        "number" : 2,
+        "year" : 2025
+      },
+      "weekOf" : "2025-01-20",
+      "publishedDateTime" : "2025-01-16T17:00:23.23708",
+      "totalAddendum" : 2,
+      "totalBillsConsidered" : 66,
+      "totalBillsVotedOn" : 33,
+      "totalCommittees" : 7
+    }, {
+      "id" : {
+        "number" : 3,
+        "year" : 2025
+      },
+      "weekOf" : "2025-01-27",
+      "publishedDateTime" : "2025-01-23T17:00:14.414571",
+      "totalAddendum" : 6,
+      "totalBillsConsidered" : 107,
+      "totalBillsVotedOn" : 44,
+      "totalCommittees" : 12
+    } ],
+    "size" : 3
+  }
+}

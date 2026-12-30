@@ -1,0 +1,77 @@
+- id:
+    bioguide: H001104
+    lis: S438
+    govtrack: 457032
+    fec:
+    - S6OH00304
+    wikipedia: Jon Husted
+    wikidata: Q6270269
+    votesmart: 45796
+    ballotpedia: Jon Husted
+  name:
+    first: Jon
+    middle: Allen
+    last: Husted
+    official_full: Jon Husted
+  bio:
+    gender: M
+    birthday: '1967-08-25'
+  terms:
+  - type: sen
+    start: '2025-01-21'
+    end: '2026-12-15'
+    how: appointment
+    end-type: special-election
+    state: OH
+    class: 3
+    party: Republican
+    state_rank: junior
+    url: https://www.husted.senate.gov
+    address: 304 Russell Senate Office Building Washington DC 20510
+    office: 304 Russell Senate Office Building
+    phone: 202-224-3353
+- id:
+    bioguide: M001244
+    lis: S439
+    govtrack: 457033
+    fec:
+    - S6FL00640
+    wikipedia: Ashley Moody
+    wikidata: Q58333626
+    votesmart: 183198
+    ballotpedia: Ashley B. Moody
+    google_entity_id: kg:/g/11gzrp7jtr
+  name:
+    first: Ashley
+    middle: Brooke
+    last: Moody
+    official_full: Ashley Moody
+  bio:
+    gender: F
+    birthday: '1975-03-28'
+  terms:
+  - type: sen
+    start: '2025-01-21'
+    end: '2026-11-03'
+    how: appointment
+    end-type: special-election
+    state: FL
+    class: 3
+    party: Republican
+    state_rank: junior
+    url: https://www.moody.senate.gov
+    address: 387 Russell Senate Office Building Washington DC 20510
+    office: 387 Russell Senate Office Building
+    phone: 202-224-3041
+  - type: sen
+    start: '2026-11-04'
+    end: '2029-01-03'
+    how: special-election
+    state: FL
+    class: 3
+    party: Republican
+    state_rank: junior
+    url: https://www.moody.senate.gov
+    address: 387 Russell Senate Office Building Washington DC 20510
+    office: 387 Russell Senate Office Building
+    phone: 202-224-3041

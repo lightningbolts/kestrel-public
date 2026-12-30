@@ -1,0 +1,406 @@
+{
+ "events": [
+  {
+   "id": 52988,
+   "global_id": "dccouncil.gov?id=52988",
+   "global_id_lineage": [
+    "dccouncil.gov?id=52988"
+   ],
+   "author": "3",
+   "status": "publish",
+   "date": "2024-12-18 11:51:06",
+   "date_utc": "2024-12-18 16:51:06",
+   "modified": "2024-12-18 11:51:07",
+   "modified_utc": "2024-12-18 16:51:07",
+   "url": "https://dccouncil.gov/event/dc-council-public-hearing/",
+   "rest_url": "https://dccouncil.gov/wp-json/tribe/events/v1/events/52988",
+   "title": "DC Council Public Hearing",
+   "description": "<p>The Council of the District of Columbia will hold a Public Hearing on the following Matter:</p>\n<ul>\n<li> Expulsion of Councilmember Trayon White, Sr. for Code of Conduct Violations</li>\n</ul>\n<p>Watch Live:<br />\n– On the Council site, at <a href=\"https://dc.granicus.com/MediaPlayer.php?publish_id=87\">https://bit.ly/2ooL0l1</a><br />\n– On the OCTFME site, at <a href=\"https://bit.ly/2JNZIro\">https://bit.ly/2JNZIro</a><br />\n– On TV, Channel 13 or 18</p>\n<p>Witness list &amp; testimony (if applicable/available):<br />\n– In the Hearing Management System, at <a href=\"https://bit.ly/3ZIRIQD\">https://bit.ly/3ZIRIQD</a></p>\n<p>&nbsp;</p>\n<p>[pdf-embedder url=&#8221;https://dccouncil.gov/wp-content/uploads/2024/12/1.28-CDC-PUB-HRNG-Hearing-Notice-Expulsion-of-CM-T.-White-1.28.25.pdf&#8221; title=&#8221;1.28 CDC PUB HRNG Hearing Notice &#8211; Expulsion of CM T. White (1.28.25)&#8221;]</p>",
+   "excerpt": "",
+   "slug": "dc-council-public-hearing",
+   "image": false,
+   "all_day": false,
+   "start_date": "2025-01-28 12:00:00",
+   "start_date_details": {
+    "year": "2025",
+    "month": "01",
+    "day": "28",
+    "hour": "12",
+    "minutes": "00",
+    "seconds": "00"
+   },
+   "end_date": "2025-01-28 18:00:00",
+   "end_date_details": {
+    "year": "2025",
+    "month": "01",
+    "day": "28",
+    "hour": "18",
+    "minutes": "00",
+    "seconds": "00"
+   },
+   "utc_start_date": "2025-01-28 17:00:00",
+   "utc_start_date_details": {
+    "year": "2025",
+    "month": "01",
+    "day": "28",
+    "hour": "17",
+    "minutes": "00",
+    "seconds": "00"
+   },
+   "utc_end_date": "2025-01-28 23:00:00",
+   "utc_end_date_details": {
+    "year": "2025",
+    "month": "01",
+    "day": "28",
+    "hour": "23",
+    "minutes": "00",
+    "seconds": "00"
+   },
+   "timezone": "America/New_York",
+   "timezone_abbr": "EST",
+   "cost": "",
+   "cost_details": {
+    "currency_symbol": "",
+    "currency_code": "",
+    "currency_position": "",
+    "values": []
+   },
+   "website": "",
+   "show_map": false,
+   "show_map_link": true,
+   "hide_from_listings": false,
+   "sticky": true,
+   "featured": true,
+   "categories": [
+    {
+     "name": "Public Hearing",
+     "slug": "public-hearing",
+     "term_group": 0,
+     "term_taxonomy_id": 36,
+     "taxonomy": "tribe_events_cat",
+     "description": "",
+     "parent": 0,
+     "count": 597,
+     "filter": "raw",
+     "id": 36,
+     "urls": {
+      "self": "https://dccouncil.gov/wp-json/tribe/events/v1/categories/36",
+      "collection": "https://dccouncil.gov/wp-json/tribe/events/v1/categories"
+     }
+    }
+   ],
+   "tags": [],
+   "venue": {
+    "id": 51910,
+    "author": "3",
+    "status": "publish",
+    "date": "2024-09-26 10:42:58",
+    "date_utc": "2024-09-26 14:42:58",
+    "modified": "2024-09-26 10:42:58",
+    "modified_utc": "2024-09-26 14:42:58",
+    "url": "https://dccouncil.gov/venue/virtual-meeting-room-500/",
+    "venue": "Virtual Meeting/Room 500",
+    "slug": "virtual-meeting-room-500",
+    "address": "1350 Pennsylvania Avenue, NW",
+    "city": "Washington",
+    "country": "United States",
+    "state": "DC",
+    "zip": "20004",
+    "phone": "(202) 724-8000",
+    "stateprovince": "DC",
+    "show_map": false,
+    "show_map_link": true,
+    "global_id": "dccouncil.gov?id=51910",
+    "global_id_lineage": [
+     "dccouncil.gov?id=51910"
+    ]
+   },
+   "organizer": [],
+   "custom_fields": [],
+   "is_virtual": false,
+   "virtual_url": null,
+   "virtual_video_source": ""
+  },
+  {
+   "id": 53115,
+   "global_id": "dccouncil.gov?id=53115",
+   "global_id_lineage": [
+    "dccouncil.gov?id=53115"
+   ],
+   "author": "3",
+   "status": "publish",
+   "date": "2025-01-10 12:05:00",
+   "date_utc": "2025-01-10 17:05:00",
+   "modified": "2025-01-10 12:05:00",
+   "modified_utc": "2025-01-10 17:05:00",
+   "url": "https://dccouncil.gov/event/executive-administration-labor-roundtable-7/",
+   "rest_url": "https://dccouncil.gov/wp-json/tribe/events/v1/events/53115",
+   "title": "Executive Administration &#038; Labor Roundtable",
+   "description": "<p>The Committee of Executive Administration &amp; Labor will hold a Roundtable on the following Matters:</p>\n<ul>\n<li> Examine tipped minimum wages in the District</li>\n<li>The outcomes of eliminating the tipped wage credit</li>\n</ul>\n<p>Persons who wish to testify must register using the Council’s Hearing Management System at <a href=\"https://lims.dccouncil.gov/hearings\">https://lims.dccouncil.gov/hearings</a> or phone the Committee at (202) 724-8198, at least by Tuesday, January 14, 2025. Each witness will receive an individual Zoom invitation for the hearing in a separate e-mail. Witnesses are encouraged to submit an electronic version of their testimony. Testimony should be submitted through the Council’s Hearing Management System at <a href=\"https://lims.dccouncil.gov/hearings\">https://lims.dccouncil.gov/hearings</a> in advance of the hearing. Oral testimony will be limited to 5 minutes for those testifying on behalf of an organization and 3 minutes for those testifying on behalf of themselves.</p>\n<p>Watch Live:<br />\n– On the Council site, at <a href=\"https://dc.granicus.com/MediaPlayer.php?publish_id=87\">https://bit.ly/2ooL0l1</a><br />\n– On the OCTFME site, at <a href=\"https://bit.ly/2JNZIro\">https://bit.ly/2JNZIro</a><br />\n– On TV, Channel 13 or 18</p>\n<p>Witness list &amp; testimony (if applicable/available):<br />\n– In the Hearing Management System, at <a href=\"https://bit.ly/3ZIRIQD\">https://bit.ly/3ZIRIQD</a></p>\n<p>&nbsp;</p>\n<p>[pdf-embedder url=&#8221;https://dccouncil.gov/wp-content/uploads/2025/01/1.15-EAL-RNDTBLE-Tipped-Wage-Roundtable-Notice.pdf&#8221; title=&#8221;1.15 EAL RNDTBLE Tipped Wage Roundtable Notice&#8221;]</p>",
+   "excerpt": "",
+   "slug": "executive-administration-labor-roundtable-7",
+   "image": false,
+   "all_day": false,
+   "start_date": "2025-01-15 13:00:00",
+   "start_date_details": {
+    "year": "2025",
+    "month": "01",
+    "day": "15",
+    "hour": "13",
+    "minutes": "00",
+    "seconds": "00"
+   },
+   "end_date": "2025-01-15 18:00:00",
+   "end_date_details": {
+    "year": "2025",
+    "month": "01",
+    "day": "15",
+    "hour": "18",
+    "minutes": "00",
+    "seconds": "00"
+   },
+   "utc_start_date": "2025-01-15 18:00:00",
+   "utc_start_date_details": {
+    "year": "2025",
+    "month": "01",
+    "day": "15",
+    "hour": "18",
+    "minutes": "00",
+    "seconds": "00"
+   },
+   "utc_end_date": "2025-01-15 23:00:00",
+   "utc_end_date_details": {
+    "year": "2025",
+    "month": "01",
+    "day": "15",
+    "hour": "23",
+    "minutes": "00",
+    "seconds": "00"
+   },
+   "timezone": "America/New_York",
+   "timezone_abbr": "EST",
+   "cost": "",
+   "cost_details": {
+    "currency_symbol": "",
+    "currency_code": "",
+    "currency_position": "",
+    "values": []
+   },
+   "website": "",
+   "show_map": false,
+   "show_map_link": true,
+   "hide_from_listings": false,
+   "sticky": false,
+   "featured": false,
+   "categories": [
+    {
+     "name": "Public Roundtable",
+     "slug": "roundtable",
+     "term_group": 0,
+     "term_taxonomy_id": 37,
+     "taxonomy": "tribe_events_cat",
+     "description": "",
+     "parent": 0,
+     "count": 517,
+     "filter": "raw",
+     "id": 37,
+     "urls": {
+      "self": "https://dccouncil.gov/wp-json/tribe/events/v1/categories/37",
+      "collection": "https://dccouncil.gov/wp-json/tribe/events/v1/categories"
+     }
+    }
+   ],
+   "tags": [],
+   "venue": {
+    "id": 51910,
+    "author": "3",
+    "status": "publish",
+    "date": "2024-09-26 10:42:58",
+    "date_utc": "2024-09-26 14:42:58",
+    "modified": "2024-09-26 10:42:58",
+    "modified_utc": "2024-09-26 14:42:58",
+    "url": "https://dccouncil.gov/venue/virtual-meeting-room-500/",
+    "venue": "Virtual Meeting/Room 500",
+    "slug": "virtual-meeting-room-500",
+    "address": "1350 Pennsylvania Avenue, NW",
+    "city": "Washington",
+    "country": "United States",
+    "state": "DC",
+    "zip": "20004",
+    "phone": "(202) 724-8000",
+    "stateprovince": "DC",
+    "show_map": false,
+    "show_map_link": true,
+    "global_id": "dccouncil.gov?id=51910",
+    "global_id_lineage": [
+     "dccouncil.gov?id=51910"
+    ]
+   },
+   "organizer": [
+    {
+     "id": 44439,
+     "author": "3",
+     "status": "publish",
+     "date": "2023-01-18 12:15:20",
+     "date_utc": "2023-01-18 17:15:20",
+     "modified": "2023-01-18 12:15:20",
+     "modified_utc": "2023-01-18 17:15:20",
+     "url": "https://dccouncil.gov/organizer/executive-administration-and-labor/",
+     "organizer": "Executive Administration and Labor",
+     "slug": "executive-administration-and-labor",
+     "global_id": "dccouncil.gov?id=44439",
+     "global_id_lineage": [
+      "dccouncil.gov?id=44439"
+     ]
+    }
+   ],
+   "custom_fields": [],
+   "is_virtual": false,
+   "virtual_url": null,
+   "virtual_video_source": ""
+  },
+  {
+   "id": 53232,
+   "global_id": "dccouncil.gov?id=53232",
+   "global_id_lineage": [
+    "dccouncil.gov?id=53232"
+   ],
+   "author": "3",
+   "status": "publish",
+   "date": "2025-01-22 12:13:39",
+   "date_utc": "2025-01-22 17:13:39",
+   "modified": "2025-01-22 13:39:16",
+   "modified_utc": "2025-01-22 18:39:16",
+   "url": "https://dccouncil.gov/event/performance-oversight-hearing-committee-on-public-works-operations-14/",
+   "rest_url": "https://dccouncil.gov/wp-json/tribe/events/v1/events/53232",
+   "title": "Performance Oversight Hearing: Committee on Public Works &#038; Operations",
+   "description": "<p>The Committee on Public Works &amp; Operations will hold a Performance Oversight Hearing.</p>\n<p>The following agencies will testify:</p>\n<ul>\n<li>\n<div>Department of Licensing and Consumer Protection</div>\n</li>\n</ul>\n<p>Watch Live:<br />\n– On the Council site, at <a href=\"https://dc.granicus.com/MediaPlayer.php?publish_id=93\">https://bit.ly/2ooL0l1</a><br />\n– On the OCTFME site, at <a href=\"https://bit.ly/2JNZIro\">https://bit.ly/2JNZIro</a><br />\n– On TV, Channel 13 or 18</p>\n<p>Witness list &amp; testimony (if applicable/available):<br />\n– In the Hearing Management System, at <a href=\"https://bit.ly/3ZIRIQD\">https://bit.ly/3ZIRIQD</a></p>",
+   "excerpt": "",
+   "slug": "performance-oversight-hearing-committee-on-public-works-operations-14",
+   "image": false,
+   "all_day": false,
+   "start_date": "2025-01-23 09:30:00",
+   "start_date_details": {
+    "year": "2025",
+    "month": "01",
+    "day": "23",
+    "hour": "09",
+    "minutes": "30",
+    "seconds": "00"
+   },
+   "end_date": "2025-01-23 13:30:00",
+   "end_date_details": {
+    "year": "2025",
+    "month": "01",
+    "day": "23",
+    "hour": "13",
+    "minutes": "30",
+    "seconds": "00"
+   },
+   "utc_start_date": "2025-01-23 14:30:00",
+   "utc_start_date_details": {
+    "year": "2025",
+    "month": "01",
+    "day": "23",
+    "hour": "14",
+    "minutes": "30",
+    "seconds": "00"
+   },
+   "utc_end_date": "2025-01-23 18:30:00",
+   "utc_end_date_details": {
+    "year": "2025",
+    "month": "01",
+    "day": "23",
+    "hour": "18",
+    "minutes": "30",
+    "seconds": "00"
+   },
+   "timezone": "America/New_York",
+   "timezone_abbr": "EST",
+   "cost": "",
+   "cost_details": {
+    "currency_symbol": "",
+    "currency_code": "",
+    "currency_position": "",
+    "values": []
+   },
+   "website": "",
+   "show_map": false,
+   "show_map_link": true,
+   "hide_from_listings": false,
+   "sticky": false,
+   "featured": false,
+   "categories": [
+    {
+     "name": "Performance Oversight Hearing",
+     "slug": "performance-oversight-hearing",
+     "term_group": 0,
+     "term_taxonomy_id": 39,
+     "taxonomy": "tribe_events_cat",
+     "description": "",
+     "parent": 0,
+     "count": 448,
+     "filter": "raw",
+     "id": 39,
+     "urls": {
+      "self": "https://dccouncil.gov/wp-json/tribe/events/v1/categories/39",
+      "collection": "https://dccouncil.gov/wp-json/tribe/events/v1/categories"
+     }
+    }
+   ],
+   "tags": [],
+   "venue": {
+    "id": 51910,
+    "author": "3",
+    "status": "publish",
+    "date": "2024-09-26 10:42:58",
+    "date_utc": "2024-09-26 14:42:58",
+    "modified": "2024-09-26 10:42:58",
+    "modified_utc": "2024-09-26 14:42:58",
+    "url": "https://dccouncil.gov/venue/virtual-meeting-room-500/",
+    "venue": "Virtual Meeting/Room 500",
+    "slug": "virtual-meeting-room-500",
+    "address": "1350 Pennsylvania Avenue, NW",
+    "city": "Washington",
+    "country": "United States",
+    "state": "DC",
+    "zip": "20004",
+    "phone": "(202) 724-8000",
+    "stateprovince": "DC",
+    "show_map": false,
+    "show_map_link": true,
+    "global_id": "dccouncil.gov?id=51910",
+    "global_id_lineage": [
+     "dccouncil.gov?id=51910"
+    ]
+   },
+   "organizer": [
+    {
+     "id": 44492,
+     "author": "3",
+     "status": "publish",
+     "date": "2023-01-20 14:29:07",
+     "date_utc": "2023-01-20 19:29:07",
+     "modified": "2023-01-20 14:29:07",
+     "modified_utc": "2023-01-20 19:29:07",
+     "url": "https://dccouncil.gov/organizer/public-works-and-operations/",
+     "organizer": "Public Works and Operations",
+     "slug": "public-works-and-operations",
+     "global_id": "dccouncil.gov?id=44492",
+     "global_id_lineage": [
+      "dccouncil.gov?id=44492"
+     ]
+    }
+   ],
+   "custom_fields": [],
+   "is_virtual": false,
+   "virtual_url": null,
+   "virtual_video_source": ""
+  }
+ ],
+ "rest_url": "https://dccouncil.gov/wp-json/tribe/events/v1/events/",
+ "total": 3,
+ "total_pages": 1,
+ "next_rest_url": null,
+ "previous_rest_url": null
+}

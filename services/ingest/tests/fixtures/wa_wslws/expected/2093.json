@@ -1,0 +1,218 @@
+{
+ "actions": [
+  {
+   "acted_on": "2025-12-02",
+   "actor": "chamber",
+   "chamber_id": "wa-lower",
+   "classification": [
+    "filing"
+   ],
+   "committee_source_key": null,
+   "description": "Prefiled for introduction."
+  },
+  {
+   "acted_on": "2026-01-12",
+   "actor": "chamber",
+   "chamber_id": "wa-lower",
+   "classification": [
+    "introduction",
+    "reading-1",
+    "referral-committee"
+   ],
+   "committee_ref": "Finance",
+   "committee_source_key": null,
+   "description": "First reading, referred to Finance."
+  }
+ ],
+ "base_number": 2093,
+ "bill_type": "HB",
+ "classification": [
+  "bill"
+ ],
+ "committees": [],
+ "description": "AN ACT Relating to reinstating the tax exemptions for the sale of precious metals and bullion;",
+ "effective_on": null,
+ "hearings": [],
+ "identifier": "HB 2093",
+ "introduced_on": "2026-01-12",
+ "jurisdiction_id": "ocd-jurisdiction/country:us/state:wa/government",
+ "origin_chamber_id": "wa-lower",
+ "other_source_keys": [],
+ "session_ended": false,
+ "session_identifier": "2025-2026",
+ "session_law_cite": null,
+ "short_title": "Precious metals tax exempt.",
+ "simple_resolution": false,
+ "source": "wa-wslws",
+ "source_key": "2025-26/HB 2093",
+ "sponsors": [
+  {
+   "added_on": null,
+   "chamber_id": "wa-lower",
+   "kind": "primary",
+   "name_raw": "Dufault",
+   "ocd_person_id": null,
+   "ordinal": 0,
+   "person_id": null,
+   "removed_on": null,
+   "source_member_id": "29098"
+  },
+  {
+   "added_on": null,
+   "chamber_id": "wa-lower",
+   "kind": "cosponsor",
+   "name_raw": "Corry",
+   "ocd_person_id": null,
+   "ordinal": 1,
+   "person_id": null,
+   "removed_on": null,
+   "source_member_id": "29097"
+  },
+  {
+   "added_on": null,
+   "chamber_id": "wa-lower",
+   "kind": "cosponsor",
+   "name_raw": "Jacobsen",
+   "ocd_person_id": null,
+   "ordinal": 2,
+   "person_id": null,
+   "removed_on": null,
+   "source_member_id": "31528"
+  },
+  {
+   "added_on": null,
+   "chamber_id": "wa-lower",
+   "kind": "cosponsor",
+   "name_raw": "Marshall",
+   "ocd_person_id": null,
+   "ordinal": 3,
+   "person_id": null,
+   "removed_on": null,
+   "source_member_id": "35413"
+  },
+  {
+   "added_on": null,
+   "chamber_id": "wa-lower",
+   "kind": "cosponsor",
+   "name_raw": "Chase",
+   "ocd_person_id": null,
+   "ordinal": 4,
+   "person_id": null,
+   "removed_on": null,
+   "source_member_id": "31521"
+  },
+  {
+   "added_on": null,
+   "chamber_id": "wa-lower",
+   "kind": "cosponsor",
+   "name_raw": "Schmidt",
+   "ocd_person_id": null,
+   "ordinal": 5,
+   "person_id": null,
+   "removed_on": null,
+   "source_member_id": "34035"
+  },
+  {
+   "added_on": null,
+   "chamber_id": "wa-lower",
+   "kind": "cosponsor",
+   "name_raw": "Abbarno",
+   "ocd_person_id": null,
+   "ordinal": 6,
+   "person_id": null,
+   "removed_on": null,
+   "source_member_id": "31526"
+  },
+  {
+   "added_on": null,
+   "chamber_id": "wa-lower",
+   "kind": "cosponsor",
+   "name_raw": "Barnard",
+   "ocd_person_id": null,
+   "ordinal": 7,
+   "person_id": null,
+   "removed_on": null,
+   "source_member_id": "34025"
+  },
+  {
+   "added_on": null,
+   "chamber_id": "wa-lower",
+   "kind": "cosponsor",
+   "name_raw": "Griffey",
+   "ocd_person_id": null,
+   "ordinal": 8,
+   "person_id": null,
+   "removed_on": null,
+   "source_member_id": "20752"
+  },
+  {
+   "added_on": null,
+   "chamber_id": "wa-lower",
+   "kind": "cosponsor",
+   "name_raw": "Mendoza",
+   "ocd_person_id": null,
+   "ordinal": 9,
+   "person_id": null,
+   "removed_on": null,
+   "source_member_id": "35414"
+  },
+  {
+   "added_on": null,
+   "chamber_id": "wa-lower",
+   "kind": "cosponsor",
+   "name_raw": "Graham",
+   "ocd_person_id": null,
+   "ordinal": 10,
+   "person_id": null,
+   "removed_on": null,
+   "source_member_id": "29093"
+  },
+  {
+   "added_on": null,
+   "chamber_id": "wa-lower",
+   "kind": "cosponsor",
+   "name_raw": "Valdez",
+   "ocd_person_id": null,
+   "ordinal": 11,
+   "person_id": null,
+   "removed_on": null,
+   "source_member_id": "20760"
+  },
+  {
+   "added_on": null,
+   "chamber_id": "wa-lower",
+   "kind": "cosponsor",
+   "name_raw": "Couture",
+   "ocd_person_id": null,
+   "ordinal": 12,
+   "person_id": null,
+   "removed_on": null,
+   "source_member_id": "34029"
+  },
+  {
+   "added_on": null,
+   "chamber_id": "wa-lower",
+   "kind": "cosponsor",
+   "name_raw": "Schmick",
+   "ocd_person_id": null,
+   "ordinal": 13,
+   "person_id": null,
+   "removed_on": null,
+   "source_member_id": "13209"
+  }
+ ],
+ "subjects": [],
+ "title": "Reinstating the tax exemptions for the sale of precious metals and bullion.",
+ "unicameral": false,
+ "versions": [
+  {
+   "media_type": "application/pdf",
+   "note": "House Bill 2093",
+   "source_version_key": "2093",
+   "url": "http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/House Bills/2093.pdf",
+   "version_date": "2025-12-02",
+   "version_label": "Original Bill"
+  }
+ ],
+ "votes": []
+}

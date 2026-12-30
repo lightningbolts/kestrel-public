@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfLegislativeDocument xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://WSLWebServices.leg.wa.gov/">
+  <LegislativeDocument>
+    <Name>5963</Name>
+    <ShortFriendlyName>Original Bill</ShortFriendlyName>
+    <Biennium>2025-26</Biennium>
+    <LongFriendlyName>Senate Bill 5963</LongFriendlyName>
+    <Description />
+    <Type>Senate Bills</Type>
+    <Class>Bills</Class>
+    <HtmUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bills/Senate Bills/5963.htm</HtmUrl>
+    <HtmCreateDate>2026-01-05T14:19:50.473</HtmCreateDate>
+    <HtmLastModifiedDate>2026-01-05T14:19:50.473</HtmLastModifiedDate>
+    <PdfUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/Senate Bills/5963.pdf</PdfUrl>
+    <PdfCreateDate>2026-01-05T14:19:50.687</PdfCreateDate>
+    <PdfLastModifiedDate>2026-01-05T14:19:50.687</PdfLastModifiedDate>
+    <BillId>SB 5963</BillId>
+  </LegislativeDocument>
+  <LegislativeDocument>
+    <Name>5963.PL</Name>
+    <ShortFriendlyName>Bill as Passed Legislature</ShortFriendlyName>
+    <Biennium>2025-26</Biennium>
+    <LongFriendlyName>Senate Bill 5963 - as passed by the Legislature</LongFriendlyName>
+    <Description />
+    <Type>Senate Passed Legislature</Type>
+    <Class>Bills</Class>
+    <HtmUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bills/Senate Passed Legislature/5963.PL.htm</HtmUrl>
+    <HtmCreateDate>2026-03-09T11:50:24.54</HtmCreateDate>
+    <HtmLastModifiedDate>2026-03-09T11:50:24.54</HtmLastModifiedDate>
+    <PdfUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/Senate Passed Legislature/5963.PL.pdf</PdfUrl>
+    <PdfCreateDate>2026-03-09T11:50:24.68</PdfCreateDate>
+    <PdfLastModifiedDate>2026-03-09T11:50:24.68</PdfLastModifiedDate>
+    <BillId>SB 5963</BillId>
+  </LegislativeDocument>
+  <LegislativeDocument>
+    <Name>5963.SL</Name>
+    <ShortFriendlyName>Session Law</ShortFriendlyName>
+    <Biennium>2025-26</Biennium>
+    <LongFriendlyName>Senate Bill 5963 - Session Law Chapter 044 Year 2026</LongFriendlyName>
+    <Description>C 044 L 26</Description>
+    <Type>Session Laws</Type>
+    <Class>Bills</Class>
+    <HtmUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bills/Session Laws/Senate/5963.SL.htm</HtmUrl>
+    <HtmCreateDate>2026-03-17T12:46:11.913</HtmCreateDate>
+    <HtmLastModifiedDate>2026-03-17T12:46:11.913</HtmLastModifiedDate>
+    <PdfUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/Session Laws/Senate/5963.SL.pdf</PdfUrl>
+    <PdfCreateDate>2026-03-17T12:46:12.05</PdfCreateDate>
+    <PdfLastModifiedDate>2026-03-17T12:46:12.05</PdfLastModifiedDate>
+    <BillId>SB 5963</BillId>
+  </LegislativeDocument>
+</ArrayOfLegislativeDocument>

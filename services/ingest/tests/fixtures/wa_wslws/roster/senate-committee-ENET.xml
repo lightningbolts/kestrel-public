@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfMember xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://WSLWebServices.leg.wa.gov/">
+  <Member>
+    <Id>29108</Id>
+    <Name>Sharon Shewmake</Name>
+    <LongName>Senator Shewmake</LongName>
+    <Agency>Senate</Agency>
+    <Acronym>SHEW</Acronym>
+    <Party>Democrat</Party>
+    <District>42</District>
+    <Phone>(360) 786-7682</Phone>
+    <Email>sharon.shewmake@leg.wa.gov</Email>
+    <FirstName>Sharon</FirstName>
+    <LastName>Shewmake</LastName>
+  </Member>
+  <Member>
+    <Id>35410</Id>
+    <Name>Victoria Hunt</Name>
+    <LongName>Senator Hunt</LongName>
+    <Agency>Senate</Agency>
+    <Acronym>HUNV</Acronym>
+    <Party>Democrat</Party>
+    <District>5</District>
+    <Phone>(360) 786-7608</Phone>
+    <Email>Victoria.Hunt@leg.wa.gov</Email>
+    <FirstName>Victoria</FirstName>
+    <LastName>Hunt</LastName>
+  </Member>
+  <Member>
+    <Id>27504</Id>
+    <Name>Vandana Slatter</Name>
+    <LongName>Senator Slatter</LongName>
+    <Agency>Senate</Agency>
+    <Acronym>SLAT</Acronym>
+    <Party>Democrat</Party>
+    <District>48</District>
+    <Phone>(360) 786-7694</Phone>
+    <Email>vandana.slatter@leg.wa.gov</Email>
+    <FirstName>Vandana</FirstName>
+    <LastName>Slatter</LastName>
+  </Member>
+  <Member>
+    <Id>29094</Id>
+    <Name>Matt Boehnke</Name>
+    <LongName>Senator Boehnke</LongName>
+    <Agency>Senate</Agency>
+    <Acronym>BOEH</Acronym>
+    <Party>Republican</Party>
+    <District>8</District>
+    <Phone>(360) 786-7614</Phone>
+    <Email>matt.boehnke@leg.wa.gov</Email>
+    <FirstName>Matt</FirstName>
+    <LastName>Boehnke</LastName>
+  </Member>
+  <Member>
+    <Id>28022</Id>
+    <Name>Manka Dhingra</Name>
+    <LongName>Senator Dhingra</LongName>
+    <Agency>Senate</Agency>
+    <Acronym>DHIN</Acronym>
+    <Party>Democrat</Party>
+    <District>45</District>
+    <Phone>(360) 786-7672</Phone>
+    <Email>manka.dhingra@leg.wa.gov</Email>
+    <FirstName>Manka</FirstName>
+    <LastName>Dhingra</LastName>
+  </Member>
+  <Member>
+    <Id>15813</Id>
+    <Name>Paul Harris</Name>
+    <LongName>Senator Harris</LongName>
+    <Agency>Senate</Agency>
+    <Acronym>HARR</Acronym>
+    <Party>Republican</Party>
+    <District>17</District>
+    <Phone>(360) 786-7632</Phone>
+    <Email>paul.harris@leg.wa.gov</Email>
+    <FirstName>Paul</FirstName>
+    <LastName>Harris</LastName>
+  </Member>
+  <Member>
+    <Id>13546</Id>
+    <Name>Marko Liias</Name>
+    <LongName>Senator Liias</LongName>
+    <Agency>Senate</Agency>
+    <Acronym>LIIA</Acronym>
+    <Party>Democrat</Party>
+    <District>21</District>
+    <Phone>(360) 786-7640</Phone>
+    <Email>marko.liias@leg.wa.gov</Email>
+    <FirstName>Marko</FirstName>
+    <LastName>Liias</LastName>
+  </Member>
+  <Member>
+    <Id>29548</Id>
+    <Name>Liz Lovelett</Name>
+    <LongName>Senator Lovelett</LongName>
+    <Agency>Senate</Agency>
+    <Acronym>LOVE</Acronym>
+    <Party>Democrat</Party>
+    <District>40</District>
+    <Phone>(360) 786-7678</Phone>
+    <Email>liz.lovelett@leg.wa.gov</Email>
+    <FirstName>Liz</FirstName>
+    <LastName>Lovelett</LastName>
+  </Member>
+  <Member>
+    <Id>17221</Id>
+    <Name>Drew MacEwen</Name>
+    <LongName>Senator MacEwen</LongName>
+    <Agency>Senate</Agency>
+    <Acronym>MACE</Acronym>
+    <Party>Republican</Party>
+    <District>35</District>
+    <Phone>(360) 786-7668</Phone>
+    <Email>drew.macewen@leg.wa.gov</Email>
+    <FirstName>Drew</FirstName>
+    <LastName>MacEwen</LastName>
+  </Member>
+  <Member>
+    <Id>11952</Id>
+    <Name>Shelly Short</Name>
+    <LongName>Senator Short</LongName>
+    <Agency>Senate</Agency>
+    <Acronym>SHOR</Acronym>
+    <Party>Republican</Party>
+    <District>7</District>
+    <Phone>(360) 786-7612</Phone>
+    <Email>shelly.short@leg.wa.gov</Email>
+    <FirstName>Shelly</FirstName>
+    <LastName>Short</LastName>
+  </Member>
+  <Member>
+    <Id>27211</Id>
+    <Name>Lisa Wellman</Name>
+    <LongName>Senator Wellman</LongName>
+    <Agency>Senate</Agency>
+    <Acronym>WELL</Acronym>
+    <Party>Democrat</Party>
+    <District>41</District>
+    <Phone>(360) 786-7641</Phone>
+    <Email>lisa.wellman@leg.wa.gov</Email>
+    <FirstName>Lisa</FirstName>
+    <LastName>Wellman</LastName>
+  </Member>
+</ArrayOfMember>

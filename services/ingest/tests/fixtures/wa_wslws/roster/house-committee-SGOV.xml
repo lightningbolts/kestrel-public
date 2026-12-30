@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfMember xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://WSLWebServices.leg.wa.gov/">
+  <Member>
+    <Id>27494</Id>
+    <Name>Sharlett Mena</Name>
+    <LongName>Representative Mena</LongName>
+    <Agency>House</Agency>
+    <Acronym>MENA</Acronym>
+    <Party>Democrat</Party>
+    <District>29</District>
+    <Phone>(360) 786-7996</Phone>
+    <Email>sharlett.mena@leg.wa.gov</Email>
+    <FirstName>Sharlett</FirstName>
+    <LastName>Mena</LastName>
+  </Member>
+  <Member>
+    <Id>34023</Id>
+    <Name>Chris Stearns</Name>
+    <LongName>Representative Stearns</LongName>
+    <Agency>House</Agency>
+    <Acronym>STEA</Acronym>
+    <Party>Democrat</Party>
+    <District>47</District>
+    <Phone>(360) 786-7858</Phone>
+    <Email>Chris.Stearns@leg.wa.gov</Email>
+    <FirstName>Chris</FirstName>
+    <LastName>Stearns</LastName>
+  </Member>
+  <Member>
+    <Id>34038</Id>
+    <Name>Kevin Waters</Name>
+    <LongName>Representative Waters</LongName>
+    <Agency>House</Agency>
+    <Acronym>WATE</Acronym>
+    <Party>Republican</Party>
+    <District>17</District>
+    <Phone>(360) 786-7994</Phone>
+    <Email>Kevin.Waters@leg.wa.gov</Email>
+    <FirstName>Kevin</FirstName>
+    <LastName>Waters</LastName>
+  </Member>
+  <Member>
+    <Id>27181</Id>
+    <Name>Jim Walsh</Name>
+    <LongName>Representative Walsh</LongName>
+    <Agency>House</Agency>
+    <Acronym>WALJ</Acronym>
+    <Party>Republican</Party>
+    <District>19</District>
+    <Phone>(360) 786-7806</Phone>
+    <Email>jim.walsh@leg.wa.gov</Email>
+    <FirstName>Jim</FirstName>
+    <LastName>Walsh</LastName>
+  </Member>
+  <Member>
+    <Id>31521</Id>
+    <Name>Rob Chase</Name>
+    <LongName>Representative Chase</LongName>
+    <Agency>House</Agency>
+    <Acronym>CHAS</Acronym>
+    <Party>Republican</Party>
+    <District>4</District>
+    <Phone>(360) 786-7984</Phone>
+    <Email>Rob.Chase@leg.wa.gov</Email>
+    <FirstName>Rob</FirstName>
+    <LastName>Chase</LastName>
+  </Member>
+  <Member>
+    <Id>26175</Id>
+    <Name>Beth Doglio</Name>
+    <LongName>Representative Doglio</LongName>
+    <Agency>House</Agency>
+    <Acronym>DOGL</Acronym>
+    <Party>Democrat</Party>
+    <District>22</District>
+    <Phone>(360) 786-7940</Phone>
+    <Email>beth.doglio@leg.wa.gov</Email>
+    <FirstName>Beth</FirstName>
+    <LastName>Doglio</LastName>
+  </Member>
+  <Member>
+    <Id>34030</Id>
+    <Name>Darya Farivar</Name>
+    <LongName>Representative Farivar</LongName>
+    <Agency>House</Agency>
+    <Acronym>FARI</Acronym>
+    <Party>Democrat</Party>
+    <District>46</District>
+    <Phone>(360) 786-7818</Phone>
+    <Email>Darya.Farivar@leg.wa.gov</Email>
+    <FirstName>Darya</FirstName>
+    <LastName>Farivar</LastName>
+  </Member>
+</ArrayOfMember>

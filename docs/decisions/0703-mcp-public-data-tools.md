@@ -1,0 +1,28 @@
+# 0703 MCP public data tools, saved answers, and two more purge tag kinds
+
+Date: 2026-12-09
+
+Task: K-730. Builds on decisions 0157, 0262, and 0036.
+
+## Context
+
+Decision 0157 gave the free MCP tier only the four bill tools, because the paid tools were the reason to upgrade. The public site already gives away people, committee, hearing, dashboard, trend, and district pages for free, so an assistant had to guess at data the site shows without a sign-in. The site also keeps public saved AI answers for a bill version (`app.ai_outputs`), and the assistant could not read them. K-725 adds person, committee, and other answer subjects, but its `subject_kind` and `subject_id` columns are not on main yet.
+
+## Decision
+
+1. **Nine more free tools.** `search_people`, `get_person`, `get_person_votes`, `get_committee`, `get_hearings`, `get_dashboard`, `get_trends`, `get_district`, and `get_ai_answers` join the free tier. They read the same public pages and tables the site already shows without a sign-in, so the free tier gets no data the public site withholds. Lists, events, and workspaces stay paid.
+2. **`BILL_TOOLS` keeps its name and now means the free tools.** It is the four bill tools followed by the nine public tools, so `toolsFor` and the K-160 tool-list tests keep their shape. `PUBLIC_TOOLS` names the nine. `ALL_TOOLS` is still the free tools plus the workspace tools.
+3. **The bill read path, unchanged.** Every new tool calls `readBills`: a free call reads through the shared cache (`ctx.shared`), a paid call through `asUser` with a read-only transaction. The underlying `lib/data` readers run inside that read with the given client, never through `sharedRead` of their own, except `search_people`'s legislatures read: it uses the people page's `directory-legislatures` key so the tool and the page share one entry, and the directory no longer counts every sitting member on each query. A test can count the reads and a paid user never reads as an anonymous visitor.
+4. **Saved answers are bill versions only.** `get_ai_answers` accepts `bill_version:<version_id>`. It reads `app.ai_outputs` with `version_id = $1 and status = 'done' and visibility = 'public'`, newest first, limit 10. The explicit `visibility = 'public'` matters: a paid user reading as themselves passes the row-level policy that lets an owner see a private answer, so the query itself must keep that answer out. Any other well-formed subject kind (`person`, `committee`, `vote`, `dashboard`, `trend`, `district_map`) returns a tool error saying saved answers about that kind are not stored yet until K-725's columns land. The result carries only `model`, `provider`, `preset_version`, `compare_version_id`, `task`, `audience`, `length`, `format`, `language`, `checks`, `created_at`, and `body`; never the owner id, cache key, prompt template, or params. `compare_version_id` names the version a `changed` answer compares against. `source` is `core.bill_versions.url`, the official text, and `url` is the Kestrel text page. The head lookup also requires `b.removed_at is null`, so a removed bill's answers are not served.
+5. **One district, never a layer.** `get_district` takes a map key and a district code or id. The code path filters the map's own rows by `map_key` and `code` (the primary key's leading column), and the id path is an exact primary-key lookup. `ml.district_shapes` stores a bounding box, not a geometry, so the row is returned whole. No layer read runs.
+6. **Cap and cache tag per tool.** Every result carries `source` and `as_of`, and every list carries its cap. People reads use `personTag`; the public reads for committees, hearings, dashboards, trends, and districts use no tags yet, because nothing sends `committee:` or `dashboard:` tags. They therefore keep the untagged stale limit (one hour), the same as the matching site pages. `committeeTag` and `dashboardTag` stay in `lib/cache.ts` and the signed purge still accepts them, ready for a later change that sends them. The trend cache key is `(scope, type, weeks)`, and its reader uses the primary key `(scope, bill_type, week)` for one legislature; no entry holds every legislature and no paid call reads every state's series.
+7. **Two more signed purge tags.** `lib/cache.ts` adds `committeeTag` and `dashboardTag`. `lib/cache-purge.ts` adds `purgeTags(body)`, which reads an optional `tags` array from the already-verified body and keeps only `committee:<uuid>` and `dashboard:<1-40 chars>` entries, deduped, at most `MAX_EVENTS`. `readPurgeRequest` is unchanged, so a body without `tags` behaves exactly as before; the route revalidates the extra tags after the event tags, and a bad signature still purges nothing. Nothing sends these tags yet: the dispatcher's `purge.py` sends only `events`, and the dashboards job sends nothing, so the support is unused until a later task wires one of them.
+
+## Consequence
+
+- An assistant can now answer questions about people, committees, hearings, dashboards, trends, and districts from the same free data the public site shows, while lists and alerts stay paid.
+- The tool names and fields are part of the public contract. They may be added to, never renamed or reordered.
+- The daily free-call counts include these tools, so the existing caps guard them without new counting code.
+- Saved answers about subjects other than bill versions will stay errors until K-725's columns are on main; adding them then is a query change, not a contract change.
+- The committee, hearing, dashboard, trend, and district reads are untagged until something sends `committee:` and `dashboard:` tags, so they stay at the one-hour untagged stale limit rather than 24 hours.
+- No migration is needed: the new reads use existing tables and indexes.

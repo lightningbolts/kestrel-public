@@ -1,0 +1,72 @@
+[
+ {
+  "ref": "refs/heads/publication/2021-10-18",
+  "node_id": "MDM6UmVmNDAxNDMyNzY5OnJlZnMvaGVhZHMvcHVibGljYXRpb24vMjAyMS0xMC0xOA==",
+  "url": "https://api.github.com/repos/DCCouncil/law-xml-codified/git/refs/heads/publication/2021-10-18",
+  "object": {
+   "sha": "6231fae42de60c3c498548c489b0ca84ef60353a",
+   "type": "commit",
+   "url": "https://api.github.com/repos/DCCouncil/law-xml-codified/git/commits/6231fae42de60c3c498548c489b0ca84ef60353a"
+  }
+ },
+ {
+  "ref": "refs/heads/publication/2021-10-18.2022-11-30",
+  "node_id": "MDM6UmVmNDAxNDMyNzY5OnJlZnMvaGVhZHMvcHVibGljYXRpb24vMjAyMS0xMC0xOC4yMDIyLTExLTMw",
+  "url": "https://api.github.com/repos/DCCouncil/law-xml-codified/git/refs/heads/publication/2021-10-18.2022-11-30",
+  "object": {
+   "sha": "41b42866726e5bdfe12036abb3d2fc38ad966e98",
+   "type": "commit",
+   "url": "https://api.github.com/repos/DCCouncil/law-xml-codified/git/commits/41b42866726e5bdfe12036abb3d2fc38ad966e98"
+  }
+ },
+ {
+  "ref": "refs/heads/publication/2021-10-18.2022-12-17",
+  "node_id": "MDM6UmVmNDAxNDMyNzY5OnJlZnMvaGVhZHMvcHVibGljYXRpb24vMjAyMS0xMC0xOC4yMDIyLTEyLTE3",
+  "url": "https://api.github.com/repos/DCCouncil/law-xml-codified/git/refs/heads/publication/2021-10-18.2022-12-17",
+  "object": {
+   "sha": "6248ab09686e8fa5d7f27653f2694570e5a8c84e",
+   "type": "commit",
+   "url": "https://api.github.com/repos/DCCouncil/law-xml-codified/git/commits/6248ab09686e8fa5d7f27653f2694570e5a8c84e"
+  }
+ },
+ {
+  "ref": "refs/heads/publication/2021-10-18.2025-12-20",
+  "node_id": "MDM6UmVmNDAxNDMyNzY5OnJlZnMvaGVhZHMvcHVibGljYXRpb24vMjAyMS0xMC0xOC4yMDI1LTEyLTIw",
+  "url": "https://api.github.com/repos/DCCouncil/law-xml-codified/git/refs/heads/publication/2021-10-18.2025-12-20",
+  "object": {
+   "sha": "adf7f04ef010ebaaf23a5734d40dfb4eb5df249d",
+   "type": "commit",
+   "url": "https://api.github.com/repos/DCCouncil/law-xml-codified/git/commits/adf7f04ef010ebaaf23a5734d40dfb4eb5df249d"
+  }
+ },
+ {
+  "ref": "refs/heads/publication/2026-05-23",
+  "node_id": "MDM6UmVmNDAxNDMyNzY5OnJlZnMvaGVhZHMvcHVibGljYXRpb24vMjAyNi0wNS0yMw==",
+  "url": "https://api.github.com/repos/DCCouncil/law-xml-codified/git/refs/heads/publication/2026-05-23",
+  "object": {
+   "sha": "c7cc2f89d05667ca0e806ee95d742c9e509e10f5",
+   "type": "commit",
+   "url": "https://api.github.com/repos/DCCouncil/law-xml-codified/git/commits/c7cc2f89d05667ca0e806ee95d742c9e509e10f5"
+  }
+ },
+ {
+  "ref": "refs/heads/publication/2026-05-23.2026-12-17",
+  "node_id": "MDM6UmVmNDAxNDMyNzY5OnJlZnMvaGVhZHMvcHVibGljYXRpb24vMjAyNi0wNS0yMy4yMDI2LTEyLTE3",
+  "url": "https://api.github.com/repos/DCCouncil/law-xml-codified/git/refs/heads/publication/2026-05-23.2026-12-17",
+  "object": {
+   "sha": "0f9533ea04fa6af545404393877abc916b09a37e",
+   "type": "commit",
+   "url": "https://api.github.com/repos/DCCouncil/law-xml-codified/git/commits/0f9533ea04fa6af545404393877abc916b09a37e"
+  }
+ },
+ {
+  "ref": "refs/heads/publication/2026-05-23.2026-12-20",
+  "node_id": "MDM6UmVmNDAxNDMyNzY5OnJlZnMvaGVhZHMvcHVibGljYXRpb24vMjAyNi0wNS0yMy4yMDI2LTEyLTIw",
+  "url": "https://api.github.com/repos/DCCouncil/law-xml-codified/git/refs/heads/publication/2026-05-23.2026-12-20",
+  "object": {
+   "sha": "c7cc2f89d05667ca0e806ee95d742c9e509e10f5",
+   "type": "commit",
+   "url": "https://api.github.com/repos/DCCouncil/law-xml-codified/git/commits/c7cc2f89d05667ca0e806ee95d742c9e509e10f5"
+  }
+ }
+]

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfSponsor xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://WSLWebServices.leg.wa.gov/">
+  <Sponsor>
+    <Id>17241</Id>
+    <Name>Fey</Name>
+    <LongName>Representative Fey</LongName>
+    <Agency>House</Agency>
+    <Acronym>FEYJ</Acronym>
+    <Type>Primary</Type>
+    <Order>0</Order>
+    <Phone>(360) 786-7974</Phone>
+    <Email>jake.fey@leg.wa.gov</Email>
+    <FirstName>Jake</FirstName>
+    <LastName>Fey</LastName>
+  </Sponsor>
+  <Sponsor>
+    <Id>29098</Id>
+    <Name>Dufault</Name>
+    <LongName>Representative Dufault</LongName>
+    <Agency>House</Agency>
+    <Acronym>DUFA</Acronym>
+    <Type>Secondary</Type>
+    <Order>1</Order>
+    <Phone>(360) 786-7874</Phone>
+    <Email>DUFAULT_JE@leg.wa.gov</Email>
+    <FirstName>Jeremie</FirstName>
+    <LastName>Dufault</LastName>
+  </Sponsor>
+  <Sponsor>
+    <Id>24075</Id>
+    <Name>Barkis</Name>
+    <LongName>Representative Barkis</LongName>
+    <Agency>House</Agency>
+    <Acronym>BARK</Acronym>
+    <Type>Secondary</Type>
+    <Order>2</Order>
+    <Phone>(360) 786-7824</Phone>
+    <Email>andrew.barkis@leg.wa.gov</Email>
+    <FirstName>Andrew</FirstName>
+    <LastName>Barkis</LastName>
+  </Sponsor>
+</ArrayOfSponsor>

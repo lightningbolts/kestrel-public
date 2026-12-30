@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfLegislativeDocument xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://WSLWebServices.leg.wa.gov/">
+  <LegislativeDocument>
+    <Name>1295</Name>
+    <ShortFriendlyName>Original Bill</ShortFriendlyName>
+    <Biennium>2025-26</Biennium>
+    <LongFriendlyName>House Bill 1295</LongFriendlyName>
+    <Description />
+    <Type>House Bills</Type>
+    <Class>Bills</Class>
+    <HtmUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bills/House Bills/1295.htm</HtmUrl>
+    <HtmCreateDate>2025-01-13T11:25:52.793</HtmCreateDate>
+    <HtmLastModifiedDate>2025-01-13T11:25:52.793</HtmLastModifiedDate>
+    <PdfUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/House Bills/1295.pdf</PdfUrl>
+    <PdfCreateDate>2025-01-13T11:25:52.967</PdfCreateDate>
+    <PdfLastModifiedDate>2025-01-13T11:25:52.967</PdfLastModifiedDate>
+    <BillId>HB 1295</BillId>
+  </LegislativeDocument>
+  <LegislativeDocument>
+    <Name>1295-S</Name>
+    <ShortFriendlyName>Substitute Bill</ShortFriendlyName>
+    <Biennium>2025-26</Biennium>
+    <LongFriendlyName>Substitute House Bill 1295 as Recommended by Education</LongFriendlyName>
+    <Description />
+    <Type>House Bills</Type>
+    <Class>Bills</Class>
+    <HtmUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bills/House Bills/1295-S.htm</HtmUrl>
+    <HtmCreateDate>2026-02-05T12:47:55.053</HtmCreateDate>
+    <HtmLastModifiedDate>2026-02-05T12:47:55.053</HtmLastModifiedDate>
+    <PdfUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/House Bills/1295-S.pdf</PdfUrl>
+    <PdfCreateDate>2026-02-05T12:47:55.283</PdfCreateDate>
+    <PdfLastModifiedDate>2026-02-05T12:47:55.283</PdfLastModifiedDate>
+    <BillId>ESHB 1295</BillId>
+  </LegislativeDocument>
+  <LegislativeDocument>
+    <Name>1295-S.E</Name>
+    <ShortFriendlyName>Engrossed Substitute</ShortFriendlyName>
+    <Biennium>2025-26</Biennium>
+    <LongFriendlyName>Engrossed Substitute House Bill 1295 as Recommended by Education</LongFriendlyName>
+    <Description />
+    <Type>House Bills</Type>
+    <Class>Bills</Class>
+    <HtmUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bills/House Bills/1295-S.E.htm</HtmUrl>
+    <HtmCreateDate>2026-02-17T13:51:15.607</HtmCreateDate>
+    <HtmLastModifiedDate>2026-02-17T13:51:15.607</HtmLastModifiedDate>
+    <PdfUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/House Bills/1295-S.E.pdf</PdfUrl>
+    <PdfCreateDate>2026-02-17T13:51:15.78</PdfCreateDate>
+    <PdfLastModifiedDate>2026-02-17T13:51:15.78</PdfLastModifiedDate>
+    <BillId>ESHB 1295</BillId>
+  </LegislativeDocument>
+  <LegislativeDocument>
+    <Name>1295-S.PL</Name>
+    <ShortFriendlyName>Bill as Passed Legislature</ShortFriendlyName>
+    <Biennium>2025-26</Biennium>
+    <LongFriendlyName>Engrossed Substitute House Bill 1295 as Recommended by Education - as passed by the Legislature</LongFriendlyName>
+    <Description />
+    <Type>House Passed Legislature</Type>
+    <Class>Bills</Class>
+    <HtmUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bills/House Passed Legislature/1295-S.PL.htm</HtmUrl>
+    <HtmCreateDate>2026-03-12T16:15:01.707</HtmCreateDate>
+    <HtmLastModifiedDate>2026-03-12T16:15:01.707</HtmLastModifiedDate>
+    <PdfUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/House Passed Legislature/1295-S.PL.pdf</PdfUrl>
+    <PdfCreateDate>2026-03-12T16:15:11.883</PdfCreateDate>
+    <PdfLastModifiedDate>2026-03-12T16:15:11.883</PdfLastModifiedDate>
+    <BillId>ESHB 1295</BillId>
+  </LegislativeDocument>
+  <LegislativeDocument>
+    <Name>1295-S.SL</Name>
+    <ShortFriendlyName>Session Law</ShortFriendlyName>
+    <Biennium>2025-26</Biennium>
+    <LongFriendlyName>Engrossed Substitute House Bill 1295 - Session Law Chapter 190 Year 2026 as Recommended by Education</LongFriendlyName>
+    <Description>C 190 L 26</Description>
+    <Type>Session Laws</Type>
+    <Class>Bills</Class>
+    <HtmUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bills/Session Laws/House/1295-S.SL.htm</HtmUrl>
+    <HtmCreateDate>2026-03-31T10:56:56.767</HtmCreateDate>
+    <HtmLastModifiedDate>2026-03-31T10:56:56.767</HtmLastModifiedDate>
+    <PdfUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/Session Laws/House/1295-S.SL.pdf</PdfUrl>
+    <PdfCreateDate>2026-03-31T10:56:56.97</PdfCreateDate>
+    <PdfLastModifiedDate>2026-03-31T10:56:56.97</PdfLastModifiedDate>
+    <BillId>ESHB 1295</BillId>
+  </LegislativeDocument>
+</ArrayOfLegislativeDocument>

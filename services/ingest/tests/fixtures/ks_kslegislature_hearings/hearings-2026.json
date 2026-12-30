@@ -1,0 +1,375 @@
+{
+ "count": 23,
+ "next_offset": null,
+ "previous_offset": null,
+ "results": [
+  {
+   "committee_kpid": "ctte_s_wam_1",
+   "committee_title": "Ways and Means",
+   "chamber": "Senate",
+   "hearing_date": "2026-03-18",
+   "hearing_time": "11:30 AM",
+   "hearing_datetime": "2026-03-18T11:30:00Z",
+   "room": "548-S",
+   "status": "scheduled",
+   "hearing_type": "Hearing on:",
+   "bill_numbers": [
+    "HB2781"
+   ],
+   "is_past": true,
+   "streaming": "http://sg001-harmony.sliq.net/00287/Harmony/en/PowerBrowser/RoomRouter?location=548-S&viewMode=1#handoutFile_"
+  },
+  {
+   "committee_kpid": "ctte_h_trnsprt_1",
+   "committee_title": "Transportation",
+   "chamber": "House",
+   "hearing_date": "2026-03-17",
+   "hearing_time": "1:30 PM",
+   "hearing_datetime": "2026-03-17T13:30:00Z",
+   "room": "582-N",
+   "status": "scheduled",
+   "hearing_type": "Hearing on:",
+   "bill_numbers": [
+    "SB439"
+   ],
+   "is_past": true,
+   "streaming": "http://sg001-harmony.sliq.net/00287/Harmony/en/PowerBrowser/RoomRouter?location=582-N&viewMode=1#handoutFile_"
+  },
+  {
+   "committee_kpid": "ctte_s_jud_1",
+   "committee_title": "Judiciary",
+   "chamber": "Senate",
+   "hearing_date": "2026-03-17",
+   "hearing_time": "10:30 AM",
+   "hearing_datetime": "2026-03-17T10:30:00Z",
+   "room": "346-S",
+   "status": "scheduled",
+   "hearing_type": "Hearing on:",
+   "bill_numbers": [
+    "HB2613"
+   ],
+   "is_past": true,
+   "streaming": "http://sg001-harmony.sliq.net/00287/Harmony/en/PowerBrowser/RoomRouter?location=346-S&viewMode=1#handoutFile_"
+  },
+  {
+   "committee_kpid": "ctte_s_jud_1",
+   "committee_title": "Judiciary",
+   "chamber": "Senate",
+   "hearing_date": "2026-03-17",
+   "hearing_time": "10:30 AM",
+   "hearing_datetime": "2026-03-17T10:30:00Z",
+   "room": "346-S",
+   "status": "scheduled",
+   "hearing_type": "Hearing on:",
+   "bill_numbers": [
+    "HB2537"
+   ],
+   "is_past": true,
+   "streaming": "http://sg001-harmony.sliq.net/00287/Harmony/en/PowerBrowser/RoomRouter?location=346-S&viewMode=1#handoutFile_"
+  },
+  {
+   "committee_kpid": "ctte_s_jud_1",
+   "committee_title": "Judiciary",
+   "chamber": "Senate",
+   "hearing_date": "2026-03-17",
+   "hearing_time": "10:30 AM",
+   "hearing_datetime": "2026-03-17T10:30:00Z",
+   "room": "346-S",
+   "status": "scheduled",
+   "hearing_type": "Hearing on:",
+   "bill_numbers": [
+    "HB2651"
+   ],
+   "is_past": true,
+   "streaming": "http://sg001-harmony.sliq.net/00287/Harmony/en/PowerBrowser/RoomRouter?location=346-S&viewMode=1#handoutFile_"
+  },
+  {
+   "committee_kpid": "ctte_h_jud_1",
+   "committee_title": "Judiciary",
+   "chamber": "House",
+   "hearing_date": "2026-03-11",
+   "hearing_time": "3:30 PM",
+   "hearing_datetime": "2026-03-11T15:30:00Z",
+   "room": "582-N",
+   "status": "canceled",
+   "hearing_type": "Hearing on:",
+   "bill_numbers": [
+    "SB413"
+   ],
+   "is_past": true,
+   "streaming": "http://sg001-harmony.sliq.net/00287/Harmony/en/PowerBrowser/RoomRouter?location=582-N&viewMode=1#handoutFile_"
+  },
+  {
+   "committee_kpid": "ctte_s_jud_1",
+   "committee_title": "Judiciary",
+   "chamber": "Senate",
+   "hearing_date": "2026-03-11",
+   "hearing_time": "10:30 AM",
+   "hearing_datetime": "2026-03-11T10:30:00Z",
+   "room": "346-S",
+   "status": "scheduled",
+   "hearing_type": "Hearing on:",
+   "bill_numbers": [
+    "HB2594"
+   ],
+   "is_past": true,
+   "streaming": "http://sg001-harmony.sliq.net/00287/Harmony/en/PowerBrowser/RoomRouter?location=346-S&viewMode=1#handoutFile_"
+  },
+  {
+   "committee_kpid": "ctte_s_jud_1",
+   "committee_title": "Judiciary",
+   "chamber": "Senate",
+   "hearing_date": "2026-03-11",
+   "hearing_time": "10:30 AM",
+   "hearing_datetime": "2026-03-11T10:30:00Z",
+   "room": "346-S",
+   "status": "scheduled",
+   "hearing_type": "Hearing on:",
+   "bill_numbers": [
+    "HB2518"
+   ],
+   "is_past": true,
+   "streaming": "http://sg001-harmony.sliq.net/00287/Harmony/en/PowerBrowser/RoomRouter?location=346-S&viewMode=1#handoutFile_"
+  },
+  {
+   "committee_kpid": "ctte_s_jud_1",
+   "committee_title": "Judiciary",
+   "chamber": "Senate",
+   "hearing_date": "2026-03-11",
+   "hearing_time": "10:30 AM",
+   "hearing_datetime": "2026-03-11T10:30:00Z",
+   "room": "346-S",
+   "status": "scheduled",
+   "hearing_type": "Hearing on:",
+   "bill_numbers": [
+    "HB2521"
+   ],
+   "is_past": true,
+   "streaming": "http://sg001-harmony.sliq.net/00287/Harmony/en/PowerBrowser/RoomRouter?location=346-S&viewMode=1#handoutFile_"
+  },
+  {
+   "committee_kpid": "ctte_h_ed_1",
+   "committee_title": "Education",
+   "chamber": "House",
+   "hearing_date": "2026-03-10",
+   "hearing_time": "1:30 PM",
+   "hearing_datetime": "2026-03-10T13:30:00Z",
+   "room": "218-N",
+   "status": "scheduled",
+   "hearing_type": "Hearing on:",
+   "bill_numbers": [
+    "SB361"
+   ],
+   "is_past": true,
+   "streaming": "http://sg001-harmony.sliq.net/00287/Harmony/en/PowerBrowser/RoomRouter?location=218-N&viewMode=1#handoutFile_"
+  },
+  {
+   "committee_kpid": "ctte_h_trnsprt_1",
+   "committee_title": "Transportation",
+   "chamber": "House",
+   "hearing_date": "2026-03-10",
+   "hearing_time": "1:30 PM",
+   "hearing_datetime": "2026-03-10T13:30:00Z",
+   "room": "582-N",
+   "status": "scheduled",
+   "hearing_type": "Hearing on:",
+   "bill_numbers": [
+    "HB2792"
+   ],
+   "is_past": true,
+   "streaming": "http://sg001-harmony.sliq.net/00287/Harmony/en/PowerBrowser/RoomRouter?location=582-N&viewMode=1#handoutFile_"
+  },
+  {
+   "committee_kpid": "ctte_h_trnsprt_1",
+   "committee_title": "Transportation",
+   "chamber": "House",
+   "hearing_date": "2026-03-10",
+   "hearing_time": "1:30 PM",
+   "hearing_datetime": "2026-03-10T13:30:00Z",
+   "room": "582-N",
+   "status": "canceled",
+   "hearing_type": "Hearing on:",
+   "bill_numbers": [
+    "SB321"
+   ],
+   "is_past": true,
+   "streaming": "http://sg001-harmony.sliq.net/00287/Harmony/en/PowerBrowser/RoomRouter?location=582-N&viewMode=1#handoutFile_"
+  },
+  {
+   "committee_kpid": "ctte_h_trnsprt_1",
+   "committee_title": "Transportation",
+   "chamber": "House",
+   "hearing_date": "2026-03-10",
+   "hearing_time": "1:30 PM",
+   "hearing_datetime": "2026-03-10T13:30:00Z",
+   "room": "582-N",
+   "status": "scheduled",
+   "hearing_type": "Hearing on:",
+   "bill_numbers": [
+    "SB321"
+   ],
+   "is_past": true,
+   "streaming": "http://sg001-harmony.sliq.net/00287/Harmony/en/PowerBrowser/RoomRouter?location=582-N&viewMode=1#handoutFile_"
+  },
+  {
+   "committee_kpid": "ctte_s_ed_1",
+   "committee_title": "Education",
+   "chamber": "Senate",
+   "hearing_date": "2026-03-10",
+   "hearing_time": "1:30 PM",
+   "hearing_datetime": "2026-03-10T13:30:00Z",
+   "room": "144-S",
+   "status": "scheduled",
+   "hearing_type": "Hearing on:",
+   "bill_numbers": [
+    "HB2618"
+   ],
+   "is_past": true,
+   "streaming": "http://sg001-harmony.sliq.net/00287/Harmony/en/PowerBrowser/RoomRouter?location=144-S&viewMode=1#handoutFile_"
+  },
+  {
+   "committee_kpid": "ctte_s_ed_1",
+   "committee_title": "Education",
+   "chamber": "Senate",
+   "hearing_date": "2026-03-10",
+   "hearing_time": "1:30 PM",
+   "hearing_datetime": "2026-03-10T13:30:00Z",
+   "room": "144-S",
+   "status": "scheduled",
+   "hearing_type": "Hearing on:",
+   "bill_numbers": [
+    "HB2482"
+   ],
+   "is_past": true,
+   "streaming": "http://sg001-harmony.sliq.net/00287/Harmony/en/PowerBrowser/RoomRouter?location=144-S&viewMode=1#handoutFile_"
+  },
+  {
+   "committee_kpid": "",
+   "committee_title": "",
+   "chamber": "Senate",
+   "hearing_date": "2026-03-10",
+   "hearing_time": "8:30 AM",
+   "hearing_datetime": "2026-03-10T08:30:00Z",
+   "room": "144-S",
+   "status": "scheduled",
+   "hearing_type": "Hearing On:",
+   "bill_numbers": [
+    "HB2476"
+   ],
+   "is_past": true,
+   "streaming": "http://sg001-harmony.sliq.net/00287/Harmony/en/PowerBrowser/RoomRouter?location=144-S&viewMode=1#handoutFile_"
+  },
+  {
+   "committee_kpid": "ctte_s_trnsprt_1",
+   "committee_title": "Transportation",
+   "chamber": "Senate",
+   "hearing_date": "2026-03-10",
+   "hearing_time": "8:30 AM",
+   "hearing_datetime": "2026-03-10T08:30:00Z",
+   "room": "546-S",
+   "status": "scheduled",
+   "hearing_type": "Hearing on:",
+   "bill_numbers": [
+    "HB2647"
+   ],
+   "is_past": true,
+   "streaming": "http://sg001-harmony.sliq.net/00287/Harmony/en/PowerBrowser/RoomRouter?location=546-S&viewMode=1#handoutFile_"
+  },
+  {
+   "committee_kpid": "ctte_s_trnsprt_1",
+   "committee_title": "Transportation",
+   "chamber": "Senate",
+   "hearing_date": "2026-03-10",
+   "hearing_time": "8:30 AM",
+   "hearing_datetime": "2026-03-10T08:30:00Z",
+   "room": "546-S",
+   "status": "scheduled",
+   "hearing_type": "Hearing on:",
+   "bill_numbers": [
+    "HB2471"
+   ],
+   "is_past": true,
+   "streaming": "http://sg001-harmony.sliq.net/00287/Harmony/en/PowerBrowser/RoomRouter?location=546-S&viewMode=1#handoutFile_"
+  },
+  {
+   "committee_kpid": "ctte_h_trnsprt_1",
+   "committee_title": "Transportation",
+   "chamber": "House",
+   "hearing_date": "2026-02-12",
+   "hearing_time": "1:30 PM",
+   "hearing_datetime": "2026-02-12T13:30:00Z",
+   "room": "582-N",
+   "status": "",
+   "hearing_type": "Hearing on:",
+   "bill_numbers": [
+    "HB2647"
+   ],
+   "is_past": true,
+   "streaming": "http://sg001-harmony.sliq.net/00287/Harmony/en/PowerBrowser/RoomRouter?location=582-N&viewMode=1#handoutFile_"
+  },
+  {
+   "committee_kpid": "ctte_h_trnsprt_1",
+   "committee_title": "Transportation",
+   "chamber": "House",
+   "hearing_date": "2026-02-12",
+   "hearing_time": "1:30 PM",
+   "hearing_datetime": "2026-02-12T13:30:00Z",
+   "room": "582-N",
+   "status": "scheduled",
+   "hearing_type": "Hearing on:",
+   "bill_numbers": [
+    "HB2583"
+   ],
+   "is_past": true,
+   "streaming": "http://sg001-harmony.sliq.net/00287/Harmony/en/PowerBrowser/RoomRouter?location=582-N&viewMode=1#handoutFile_"
+  },
+  {
+   "committee_kpid": "ctte_s_wam_1",
+   "committee_title": "Ways and Means",
+   "chamber": "Senate",
+   "hearing_date": "2025-03-13",
+   "hearing_time": "10:30 AM",
+   "hearing_datetime": "2025-03-13T10:30:00Z",
+   "room": "548-S",
+   "status": "scheduled",
+   "hearing_type": "Hearing continuation on:",
+   "bill_numbers": [
+    "HB2007"
+   ],
+   "is_past": true,
+   "streaming": "http://sg001-harmony.sliq.net/00287/Harmony/en/PowerBrowser/RoomRouter?location=548-S&viewMode=1#handoutFile_"
+  },
+  {
+   "committee_kpid": "ctte_h_tax_1",
+   "committee_title": "Taxation",
+   "chamber": "House",
+   "hearing_date": "2025-01-22",
+   "hearing_time": "3:30 PM",
+   "hearing_datetime": "2025-01-22T15:30:00Z",
+   "room": "346-S",
+   "status": "scheduled",
+   "hearing_type": "Hearing on:",
+   "bill_numbers": [
+    "HB2011"
+   ],
+   "is_past": true,
+   "streaming": "http://sg001-harmony.sliq.net/00287/Harmony/en/PowerBrowser/RoomRouter?location=346-S&viewMode=1#handoutFile_"
+  },
+  {
+   "committee_kpid": "ctte_h_electns_1",
+   "committee_title": "Elections",
+   "chamber": "House",
+   "hearing_date": "2025-01-21",
+   "hearing_time": "3:30 PM",
+   "hearing_datetime": "2025-01-21T15:30:00Z",
+   "room": "218-N",
+   "status": "scheduled",
+   "hearing_type": "Hearing on:",
+   "bill_numbers": [
+    "HB2020"
+   ],
+   "is_past": true,
+   "streaming": "http://sg001-harmony.sliq.net/00287/Harmony/en/PowerBrowser/RoomRouter?location=218-N&viewMode=1#handoutFile_"
+  }
+ ]
+}

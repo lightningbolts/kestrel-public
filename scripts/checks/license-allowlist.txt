@@ -1,0 +1,2 @@
+# Packages allowed despite a GPL-family license. One `name  # reason` per line.
+# Adding a line needs the owner's approval (AGENTS.md section 7, Safety).

@@ -1,0 +1,7162 @@
+{
+ "backfill-page": [
+  {
+   "actions": [
+    {
+     "acted_on": "2025-01-08",
+     "actor": "chamber",
+     "chamber_id": "me-upper",
+     "classification": [
+      "introduction",
+      "referral-committee"
+     ],
+     "committee_ref": "Judiciary",
+     "committee_source_key": null,
+     "description": "Committee on JUDICIARY suggested and ordered printed REFERENCE to the Committee on JUDICIARY Ordered sent down forthwith for concurrence"
+    },
+    {
+     "acted_on": "2025-01-08",
+     "actor": "chamber",
+     "chamber_id": "me-lower",
+     "classification": [
+      "referral-committee"
+     ],
+     "committee_ref": "Judiciary",
+     "committee_source_key": null,
+     "description": "The Bill was REFERRED to the Committee on JUDICIARY. In concurrence. ORDERED SENT FORTHWITH."
+    },
+    {
+     "acted_on": "2025-03-21",
+     "actor": "chamber",
+     "chamber_id": "me-upper",
+     "classification": [],
+     "committee_source_key": null,
+     "description": "CARRIED OVER, in the same posture, to the next special or regular session of the 132nd Legislature, pursuant to Joint Order SP 519."
+    },
+    {
+     "acted_on": "2025-06-25",
+     "actor": "chamber",
+     "chamber_id": "me-upper",
+     "classification": [],
+     "committee_source_key": null,
+     "description": "CARRIED OVER, in the same posture, to any special or regular session of the 132nd Legislature, pursuant to Joint Order SP 800."
+    },
+    {
+     "acted_on": "2026-04-07",
+     "actor": "chamber",
+     "chamber_id": "me-upper",
+     "classification": [
+      "committee-passage-favorable",
+      "reading-1",
+      "amendment-passage",
+      "reading-3",
+      "passage"
+     ],
+     "committee_source_key": null,
+     "description": "Reports READ Motion by Senator CARNEY of Cumberland to ACCEPT the Minority Ought to Pass as Amended by Committee Amendment \"B\" (S-631) Report FAILED Roll Call Ordered Roll Call Number 900 Yeas 10 - Nays 24 - Excused 1 - Absent 0 Subsequently, The Majority Ought to Pass As Amended by Committee Amendment \"A\" (S-630) Report ACCEPTED. READ ONCE. Committee Amendment \"A\" (S-630) READ and ADOPTED. Under suspension of the Rules, READ A SECOND TIME and PASSED TO BE ENGROSSED AS AMENDED by Committee Amendment \"A\" (S-630) Sent down for concurrence"
+    },
+    {
+     "acted_on": "2026-04-09",
+     "actor": "chamber",
+     "chamber_id": "me-lower",
+     "classification": [],
+     "committee_source_key": null,
+     "description": "Reports READ. On motion of Representative MOONEN of Portland, TABLED pending ACCEPTANCE of Either Report. Later today assigned."
+    },
+    {
+     "acted_on": "2026-04-09",
+     "actor": "chamber",
+     "chamber_id": "me-lower",
+     "classification": [],
+     "committee_source_key": null,
+     "description": "Unfinished Business"
+    },
+    {
+     "acted_on": "2026-04-13",
+     "actor": "chamber",
+     "chamber_id": "me-lower",
+     "classification": [],
+     "committee_source_key": null,
+     "description": "Unfinished Business"
+    },
+    {
+     "acted_on": "2026-04-14",
+     "actor": "chamber",
+     "chamber_id": "me-lower",
+     "classification": [
+      "committee-passage-favorable",
+      "reading-1",
+      "amendment-passage"
+     ],
+     "committee_source_key": null,
+     "description": "Speaker laid before the House Subsequently, motion of Representative KUHN of Falmouth to ACCEPT the Minority Ought to Pass as Amended Report FAILED. ROLL CALL NO. 819 (Yeas 69 - Nays 75 - Absent 6 - Excused 0 - Vacant 1) Subsequently, on motion of Representative KUHN of Falmouth, the Majority Ought to Pass as Amended Report was ACCEPTED. The Bill was READ ONCE. Committee Amendment \"A\" (S-630) was READ and ADOPTED. Representative MOONEN of Portland OBJECTED to SUSPENDING THE RULES for the purpose of giving this Bill its SECOND READING without REFERENCE to the Committee on Bills in the Second Reading. Motion of Representative FAULKINGHAM of Winter Harbor to suspend House Rule 515 FAILED. ROLL CALL NO. 820 (Yeas 72 - Nays 72 - Absent 6 - Excused 0 - Vacant 1) Subsequently, NEXT LEGISLATIVE DAY ASSIGNED FOR SECOND READING. HELD."
+    }
+   ],
+   "base_number": 127,
+   "bill_type": "LD",
+   "classification": [
+    "bill"
+   ],
+   "committees": [],
+   "description": null,
+   "effective_on": null,
+   "hearings": [],
+   "identifier": "LD 127",
+   "introduced_on": "2025-01-08",
+   "jurisdiction_id": "ocd-jurisdiction/country:us/state:me/government",
+   "origin_chamber_id": "me-upper",
+   "other_source_keys": [],
+   "session_ended": false,
+   "session_identifier": "132",
+   "session_law_cite": null,
+   "short_title": null,
+   "simple_resolution": false,
+   "source": "me-legislature",
+   "source_key": "132/LD 127",
+   "sponsors": [
+    {
+     "added_on": null,
+     "chamber_id": "me-upper",
+     "kind": "primary",
+     "name_raw": "Craig Hickman",
+     "ocd_person_id": null,
+     "ordinal": 1,
+     "person_id": null,
+     "removed_on": null,
+     "source_member_id": "HICKCV2"
+    },
+    {
+     "added_on": null,
+     "chamber_id": "me-lower",
+     "kind": "cosponsor",
+     "name_raw": "Amy Bradstreet Arata",
+     "ocd_person_id": null,
+     "ordinal": 2,
+     "person_id": null,
+     "removed_on": null,
+     "source_member_id": "ARATAB"
+    },
+    {
+     "added_on": null,
+     "chamber_id": "me-upper",
+     "kind": "cosponsor",
+     "name_raw": "Richard A. Bennett",
+     "ocd_person_id": null,
+     "ordinal": 3,
+     "person_id": null,
+     "removed_on": null,
+     "source_member_id": "BENNRA"
+    },
+    {
+     "added_on": null,
+     "chamber_id": "me-upper",
+     "kind": "cosponsor",
+     "name_raw": "Donna Bailey",
+     "ocd_person_id": null,
+     "ordinal": 4,
+     "person_id": null,
+     "removed_on": null,
+     "source_member_id": "BAILDA2"
+    },
+    {
+     "added_on": null,
+     "chamber_id": "me-lower",
+     "kind": "cosponsor",
+     "name_raw": "Mark John Blier",
+     "ocd_person_id": null,
+     "ordinal": 5,
+     "person_id": null,
+     "removed_on": null,
+     "source_member_id": "BLIEMJ"
+    },
+    {
+     "added_on": null,
+     "chamber_id": "me-lower",
+     "kind": "cosponsor",
+     "name_raw": "Holly B. Stover",
+     "ocd_person_id": null,
+     "ordinal": 6,
+     "person_id": null,
+     "removed_on": null,
+     "source_member_id": "STOVHB"
+    },
+    {
+     "added_on": null,
+     "chamber_id": "me-upper",
+     "kind": "cosponsor",
+     "name_raw": "Jill C. Duson",
+     "ocd_person_id": null,
+     "ordinal": 7,
+     "person_id": null,
+     "removed_on": null,
+     "source_member_id": "DUSOJC"
+    },
+    {
+     "added_on": null,
+     "chamber_id": "me-lower",
+     "kind": "cosponsor",
+     "name_raw": "Adam R. Lee",
+     "ocd_person_id": null,
+     "ordinal": 8,
+     "person_id": null,
+     "removed_on": null,
+     "source_member_id": "LEEAR"
+    },
+    {
+     "added_on": null,
+     "chamber_id": "me-upper",
+     "kind": "cosponsor",
+     "name_raw": "Michael Tipping",
+     "ocd_person_id": null,
+     "ordinal": 9,
+     "person_id": null,
+     "removed_on": null,
+     "source_member_id": "TIPPML"
+    },
+    {
+     "added_on": null,
+     "chamber_id": "me-upper",
+     "kind": "cosponsor",
+     "name_raw": "Jeffrey L. Timberlake",
+     "ocd_person_id": null,
+     "ordinal": 10,
+     "person_id": null,
+     "removed_on": null,
+     "source_member_id": "TIMBJL2"
+    }
+   ],
+   "subjects": [],
+   "title": "An Act to Strengthen Legislative Oversight of Government Agencies and Programs by Reaffirming the Legislature's Access to Confidential Records",
+   "unicameral": false,
+   "versions": [],
+   "votes": [
+    {
+     "casts": [
+      {
+       "name_raw": "Donna Bailey",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "BAILDA2"
+      },
+      {
+       "name_raw": "Joseph Baldacci",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "BALJH"
+      },
+      {
+       "name_raw": "Anne Beebe-Center",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "BEEBE-CA"
+      },
+      {
+       "name_raw": "Richard A. Bennett",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "BENNRA"
+      },
+      {
+       "name_raw": "Susan Bernard",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "BERNSU2"
+      },
+      {
+       "name_raw": "Bruce A. Bickford",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "BICKBA2"
+      },
+      {
+       "name_raw": "Russell J. Black",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "BLACRJ2"
+      },
+      {
+       "name_raw": "Richard T. Bradstreet",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "BRADRT2"
+      },
+      {
+       "name_raw": "Anne M. Carney",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "CARNAM2"
+      },
+      {
+       "name_raw": "Glenn Curry",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "CURCP"
+      },
+      {
+       "name_raw": "Scott W. Cyrway",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "CYRWSW"
+      },
+      {
+       "name_raw": "Matthea Daughtry",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "DAUGME2"
+      },
+      {
+       "name_raw": "Jill C. Duson",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "DUSOJC"
+      },
+      {
+       "name_raw": "Bradlee Thomas Farrin",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "FARRBT2"
+      },
+      {
+       "name_raw": "Nicole Grohoski",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "GROHNI2"
+      },
+      {
+       "name_raw": "Stacey K. Guerin",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "GUERSK2"
+      },
+      {
+       "name_raw": "David G. Haggan",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "HAGGDG2"
+      },
+      {
+       "name_raw": "Matthew A. Harrington",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "HARRMA2"
+      },
+      {
+       "name_raw": "Craig Hickman",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "HICKCV2"
+      },
+      {
+       "name_raw": "Henry L. Ingwersen",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "INGWHL2"
+      },
+      {
+       "name_raw": "Mark W. Lawrence",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "LAWRMW2"
+      },
+      {
+       "name_raw": "James D. Libby",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "LIBBJD"
+      },
+      {
+       "name_raw": "Joseph E. Martin",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "MARTINJ"
+      },
+      {
+       "name_raw": "Marianne Moore",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "MOORM"
+      },
+      {
+       "name_raw": "Timothy Nangle",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "NANGTY"
+      },
+      {
+       "name_raw": "Teresa S. Pierce",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "PIERTS2"
+      },
+      {
+       "name_raw": "Joseph Rafferty",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "RAFJH"
+      },
+      {
+       "name_raw": "Cameron D. Reny",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "excused",
+       "source_member_id": "RENYCD"
+      },
+      {
+       "name_raw": "Margaret Rotundo",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "ROTUM@2"
+      },
+      {
+       "name_raw": "Stacy Brenner",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "STABR"
+      },
+      {
+       "name_raw": "Harold L. Stewart III",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "STEWHL2"
+      },
+      {
+       "name_raw": "Rachel Talbot Ross",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "TALBR@2"
+      },
+      {
+       "name_raw": "Denise A. Tepler",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "TEPLDA2"
+      },
+      {
+       "name_raw": "Jeffrey L. Timberlake",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "TIMBJL2"
+      },
+      {
+       "name_raw": "Michael Tipping",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "TIPPML"
+      }
+     ],
+     "chamber_id": "me-upper",
+     "committee_source_key": null,
+     "direction": null,
+     "motion": "ACCEPT MINORITY OUGHT TO PASS AS AMENDED REPORT",
+     "motion_kind": "committee",
+     "record_kind": "roll_call",
+     "reported_counts": {
+      "absent": 0,
+      "aye": 10,
+      "excused": 1,
+      "nay": 24
+     },
+     "result": "fail",
+     "source_key": "rollcall/15860",
+     "threshold": "majority_voting",
+     "voted_at": null,
+     "voted_on": "2026-04-07"
+    },
+    {
+     "casts": [
+      {
+       "name_raw": "Mana H. Abdi",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "ABDIMH"
+      },
+      {
+       "name_raw": "Jeffrey Sean Adams",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "ADAMJS"
+      },
+      {
+       "name_raw": "Roger Clarence Albert",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "ALBERC"
+      },
+      {
+       "name_raw": "Daniel J. Ankeles",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "ANKEDJ"
+      },
+      {
+       "name_raw": "Amy Bradstreet Arata",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "ARATAB"
+      },
+      {
+       "name_raw": "Marshall F. Archer",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "ARCHMF"
+      },
+      {
+       "name_raw": "Donald J. Ardell",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "ARDEDJ"
+      },
+      {
+       "name_raw": "Poppy Arford",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "ARFOPO"
+      },
+      {
+       "name_raw": "Mark Michael Babin",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "BABIMM"
+      },
+      {
+       "name_raw": "Barbara A. Bagshaw",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "BAGSBA"
+      },
+      {
+       "name_raw": "Matthew D. Beck",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "BECKMD"
+      },
+      {
+       "name_raw": "Arthur L. Bell",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "BELLAL"
+      },
+      {
+       "name_raw": "Steven M. Bishop",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "BISHSM"
+      },
+      {
+       "name_raw": "Mark John Blier",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "BLIEMJ"
+      },
+      {
+       "name_raw": "David W. Boyer Jr.",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "BOYEDW"
+      },
+      {
+       "name_raw": "Michelle Nicole Boyer",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "BOYEMN"
+      },
+      {
+       "name_raw": "Michael F. Brennan",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "BRENMF2"
+      },
+      {
+       "name_raw": "William R. Bridgeo",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "BRIDWR"
+      },
+      {
+       "name_raw": "Stephan M. Bunker",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "BUNKSM"
+      },
+      {
+       "name_raw": "Richard H. Campbell",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "CAMPRH"
+      },
+      {
+       "name_raw": "Nathan M. Carlow",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "CARLNM"
+      },
+      {
+       "name_raw": "Elizabeth M. Caruso",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "CARUEM"
+      },
+      {
+       "name_raw": "Quentin J. Chapman",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "CHAPQJ"
+      },
+      {
+       "name_raw": "Marygrace Caroline Cimino",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "CIMIMC"
+      },
+      {
+       "name_raw": "Sally Jeane Cluchey",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "CLUCSJ"
+      },
+      {
+       "name_raw": "Alicia Collins",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "COLLAC"
+      },
+      {
+       "name_raw": "Amanda N. Collamore",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "COLLAN"
+      },
+      {
+       "name_raw": "Mark C. Cooper",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "COOPMC"
+      },
+      {
+       "name_raw": "Lynn Holland Copeland",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "COPELH"
+      },
+      {
+       "name_raw": "Lydia V. Crafts",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "CRAFLV"
+      },
+      {
+       "name_raw": "Dean A. Cray",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "CRAYDA"
+      },
+      {
+       "name_raw": "W. Edward Crockett",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "CROCWE"
+      },
+      {
+       "name_raw": "Lucien J.B. Daigle",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "DAIGLJ"
+      },
+      {
+       "name_raw": "Flavia M. DeBrito",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "DEBRFM"
+      },
+      {
+       "name_raw": "Deqa Dhalac",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "DHALDE"
+      },
+      {
+       "name_raw": "James F. Dill",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "DILLJF"
+      },
+      {
+       "name_raw": "Janice S. Dodge",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "DODGJS"
+      },
+      {
+       "name_raw": "Victoria W. Doudera",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "DOUDVW"
+      },
+      {
+       "name_raw": "Gary A. Drinkwater",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "DRINGA"
+      },
+      {
+       "name_raw": "John E. Ducharme III",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "DUCHJE"
+      },
+      {
+       "name_raw": "Holly Rae Eaton",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "EATOHR"
+      },
+      {
+       "name_raw": "John Eder",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "EDERJ@"
+      },
+      {
+       "name_raw": "Sean Faircloth",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "FAIRSF"
+      },
+      {
+       "name_raw": "Wayne K. Farrin",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "FARRWK"
+      },
+      {
+       "name_raw": "Billy Bob Faulkingham",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "FAULWB"
+      },
+      {
+       "name_raw": "Ryan D. Fecteau",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "FECTRM"
+      },
+      {
+       "name_raw": "Paul R. Flynn",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "FLYNPR"
+      },
+      {
+       "name_raw": "Robert A. Foley",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "FOLERA"
+      },
+      {
+       "name_raw": "Steven D. Foster",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "FOSTSD"
+      },
+      {
+       "name_raw": "Ann Fredericks",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "FREDAN"
+      },
+      {
+       "name_raw": "Kenneth Wade Fredette",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "FREDKW"
+      },
+      {
+       "name_raw": "Gary Friedmann",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "FRIEGA"
+      },
+      {
+       "name_raw": "Sharon C. Frost",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "FROSSC"
+      },
+      {
+       "name_raw": "Drew Gattine",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "GATTAM"
+      },
+      {
+       "name_raw": "Valli D. Geiger",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "GEIGVD"
+      },
+      {
+       "name_raw": "Traci Gere",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "GERETR"
+      },
+      {
+       "name_raw": "Irene A. Gifford",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "GIFFIA"
+      },
+      {
+       "name_raw": "Cheryl A. Golek",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "GOLECA"
+      },
+      {
+       "name_raw": "Anne P. Graham",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "GRAHAP"
+      },
+      {
+       "name_raw": "Lori K. Gramlich",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "GRAMLK"
+      },
+      {
+       "name_raw": "Randall Adam Greenwood",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "GREERA"
+      },
+      {
+       "name_raw": "Abigail W. Griffin",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "absent",
+       "source_member_id": "GRIFAW"
+      },
+      {
+       "name_raw": "Timothy C. Guerrette",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "GUERTC"
+      },
+      {
+       "name_raw": "Kimberly M. Haggan",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "HAGGKM"
+      },
+      {
+       "name_raw": "Randall C. Hall",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "HALLRC"
+      },
+      {
+       "name_raw": "Scott A. Harriman",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "HARRSA"
+      },
+      {
+       "name_raw": "Tavis Rock Hasenfus",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "HASETR"
+      },
+      {
+       "name_raw": "Rachel A. Henderson",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "HENDRA"
+      },
+      {
+       "name_raw": "Allison Hepler",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "HEPLAL"
+      },
+      {
+       "name_raw": "Benjamin C. Hymes",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "HYMEBC"
+      },
+      {
+       "name_raw": "Caldwell Jackson",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "absent",
+       "source_member_id": "JACKCA"
+      },
+      {
+       "name_raw": "Cassie Lynn Julia",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "JULICL"
+      },
+      {
+       "name_raw": "Christopher J. Kessler",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "KESSCJ"
+      },
+      {
+       "name_raw": "Amy D. Kuhn",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "KUHNAD"
+      },
+      {
+       "name_raw": "Michel A. Lajoie",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "LAJOMA"
+      },
+      {
+       "name_raw": "Michael J. Lance",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "LANCMJ"
+      },
+      {
+       "name_raw": "Lucas John Lanigan",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "absent",
+       "source_member_id": "LANILJ"
+      },
+      {
+       "name_raw": "Thomas A. Lavigne",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "LAVITA"
+      },
+      {
+       "name_raw": "Adam R. Lee",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "LEEAR"
+      },
+      {
+       "name_raw": "Michael H. Lemelin",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "LEMEMH"
+      },
+      {
+       "name_raw": "Laurel D. Libby",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "LIBBLD"
+      },
+      {
+       "name_raw": "Grayson B. Lookner",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "LOOKGB"
+      },
+      {
+       "name_raw": "Sheila A. Lyman",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "absent",
+       "source_member_id": "LYMASA"
+      },
+      {
+       "name_raw": "Rafael Leo Macias",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "MACIRL"
+      },
+      {
+       "name_raw": "Marc G. Malon II",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "MALOMG"
+      },
+      {
+       "name_raw": "Richard G. Mason",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "MASORG"
+      },
+      {
+       "name_raw": "Anne-Marie Mastraccio",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "MASTA@"
+      },
+      {
+       "name_raw": "Kristi Michele Mathieson",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "MATHKM"
+      },
+      {
+       "name_raw": "Ann Higgins Matlack",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "MATLAH"
+      },
+      {
+       "name_raw": "Julia A.G. McCabe",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "MCCAJA"
+      },
+      {
+       "name_raw": "Mathew David McIntyre",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "MCINMD"
+      },
+      {
+       "name_raw": "Michele Meyer",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "MEYEMI"
+      },
+      {
+       "name_raw": "Nina Azella Milliken",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "MILLNA"
+      },
+      {
+       "name_raw": "Arthur Kevin Mingo",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "MINGAK"
+      },
+      {
+       "name_raw": "Christina R.C. Mitchell",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "MITCCR"
+      },
+      {
+       "name_raw": "Karen L. Montell",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "MONTKL"
+      },
+      {
+       "name_raw": "Matt Moonen",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "MOONMW"
+      },
+      {
+       "name_raw": "Joshua Morris",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "MORRJO"
+      },
+      {
+       "name_raw": "Kelly Noonan Murphy",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "MURPKN"
+      },
+      {
+       "name_raw": "Robert W. Nutting",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "NUTTRW"
+      },
+      {
+       "name_raw": "Dani L. O'Halloran",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "OHALDL"
+      },
+      {
+       "name_raw": "Rolf A. Olsen Jr.",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "OLSERA"
+      },
+      {
+       "name_raw": "Laurie Osher",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "OSHELA"
+      },
+      {
+       "name_raw": "Wayne R. Parry",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "PARRWR"
+      },
+      {
+       "name_raw": "Reagan L. Paul",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "PAULRL"
+      },
+      {
+       "name_raw": "Chad R. Perkins",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "PERKCR"
+      },
+      {
+       "name_raw": "William D. Pluecker",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "PLUEWD"
+      },
+      {
+       "name_raw": "Jennifer L. Poirier",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "POIRJL"
+      },
+      {
+       "name_raw": "Kimberly J. Pomerleau",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "POMEKJ"
+      },
+      {
+       "name_raw": "Dylan R. Pugh",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "PUGHDR"
+      },
+      {
+       "name_raw": "Tracy L. Quint",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "QUINTL"
+      },
+      {
+       "name_raw": "Ambureen Rana",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "RANAAM"
+      },
+      {
+       "name_raw": "D. Michael Ray",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "RAYDMI"
+      },
+      {
+       "name_raw": "Morgan J. Rielly",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "RIELMJ"
+      },
+      {
+       "name_raw": "Tiffany Roberts",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "ROBETI"
+      },
+      {
+       "name_raw": "Amy J. Roeder",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "ROEDAJ"
+      },
+      {
+       "name_raw": "David M. Rollins",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "ROLLDM"
+      },
+      {
+       "name_raw": "Shelley Rudnicki",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "RUDNSH"
+      },
+      {
+       "name_raw": "Walter Gerard Runte Jr.",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "RUNTWG"
+      },
+      {
+       "name_raw": "Melanie F. Sachs",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "SACHMF"
+      },
+      {
+       "name_raw": "Suzanne M. Salisbury",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "SALISM"
+      },
+      {
+       "name_raw": "Holly T. Sargent",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "SARGHT"
+      },
+      {
+       "name_raw": "Eleanor Y. Sato",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "SATOEY"
+      },
+      {
+       "name_raw": "Daniel Sayre",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "SAYRDA"
+      },
+      {
+       "name_raw": "Tammy L. Schmersal-Burgess",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "SCHMTL"
+      },
+      {
+       "name_raw": "Daniel Joseph Shagoury",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "SHAGDJ"
+      },
+      {
+       "name_raw": "Abden S. Simmons",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "SIMMAS"
+      },
+      {
+       "name_raw": "David A. Sinclair",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "SINCDA"
+      },
+      {
+       "name_raw": "Charles A. Skold",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "SKOLCA"
+      },
+      {
+       "name_raw": "Katrina J. Smith",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "SMITKJ"
+      },
+      {
+       "name_raw": "Michael Soboleski",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "SOBOMI"
+      },
+      {
+       "name_raw": "Holly B. Stover",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "STOVHB"
+      },
+      {
+       "name_raw": "Tiffany Strout",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "STROTI"
+      },
+      {
+       "name_raw": "Laura D. Supica",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "SUPILD"
+      },
+      {
+       "name_raw": "Gregory Lewis Swallow",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "SWALGL"
+      },
+      {
+       "name_raw": "Parnell William Terry",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "TERRPW"
+      },
+      {
+       "name_raw": "James E. Thorne",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "THORJE"
+      },
+      {
+       "name_raw": "William R. Tuell",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "TUELWR"
+      },
+      {
+       "name_raw": "Joseph F. Underwood",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "absent",
+       "source_member_id": "UNDEJF"
+      },
+      {
+       "name_raw": "Nathan J. Wadsworth",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "WADSNJ"
+      },
+      {
+       "name_raw": "Mark Walker",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "WALKMA"
+      },
+      {
+       "name_raw": "Sophia B. Warren",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "WARRSB"
+      },
+      {
+       "name_raw": "Kilton M. Webb",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "WEBBKM"
+      },
+      {
+       "name_raw": "James Lee White",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "WHITJL"
+      },
+      {
+       "name_raw": "Russell P. White",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "WHITRP"
+      },
+      {
+       "name_raw": "David Woodsome",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "absent",
+       "source_member_id": "WOODDA"
+      },
+      {
+       "name_raw": "Peter Conley Wood",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "WOODPC"
+      },
+      {
+       "name_raw": "Stephen J. Wood",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "WOODSJ"
+      },
+      {
+       "name_raw": "Yusuf M. Yusuf",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "YUSUYM"
+      },
+      {
+       "name_raw": "Samuel Lewis Zager",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "ZAGESL"
+      }
+     ],
+     "chamber_id": "me-lower",
+     "committee_source_key": null,
+     "direction": null,
+     "motion": "ACC MIN OTP-AM BY CA-B",
+     "motion_kind": "committee",
+     "record_kind": "roll_call",
+     "reported_counts": {
+      "absent": 6,
+      "aye": 69,
+      "excused": 0,
+      "nay": 75
+     },
+     "result": "fail",
+     "source_key": "rollcall/15978",
+     "threshold": "majority_voting",
+     "voted_at": null,
+     "voted_on": "2026-04-14"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "acted_on": "2025-01-30",
+     "actor": "chamber",
+     "chamber_id": "me-lower",
+     "classification": [
+      "introduction",
+      "referral-committee"
+     ],
+     "committee_ref": "Education And Cultural Affairs",
+     "committee_source_key": null,
+     "description": "Received by the Clerk of the House on January 30, 2025. The Bill was REFERRED to the Committee on EDUCATION AND CULTURAL AFFAIRS pursuant to Joint Rule 308.2 and ordered printed pursuant to Joint Rule 401."
+    },
+    {
+     "acted_on": "2025-03-21",
+     "actor": "chamber",
+     "chamber_id": "me-lower",
+     "classification": [],
+     "committee_source_key": null,
+     "description": "Carried over, in the same posture, to the next special or regular session of the 132nd Legislature, pursuant to Joint Order SP 519."
+    },
+    {
+     "acted_on": "2025-05-22",
+     "actor": "chamber",
+     "chamber_id": "me-lower",
+     "classification": [
+      "committee-passage-favorable",
+      "reading-1",
+      "amendment-passage",
+      "reading-3",
+      "passage"
+     ],
+     "committee_source_key": null,
+     "description": "Reports READ. On motion of Representative MURPHY of Scarborough, the Majority Ought to Pass as Amended Report was ACCEPTED. The Bill was READ ONCE. Committee Amendment \"A\" (H-209) was READ and ADOPTED. Under suspension of the rules, the Bill was given its SECOND READING without REFERENCE to the Committee on Bills in the Second Reading. The Bill was PASSED TO BE ENGROSSED as Amended by Committee Amendment \"A\" (H-209). Sent for concurrence. ORDERED SENT FORTHWITH."
+    },
+    {
+     "acted_on": "2025-05-27",
+     "actor": "chamber",
+     "chamber_id": "me-upper",
+     "classification": [
+      "committee-passage-favorable",
+      "reading-1",
+      "amendment-passage",
+      "reading-3",
+      "passage",
+      "concurrence"
+     ],
+     "committee_source_key": null,
+     "description": "Reports Read On motion by Senator RAFFERTY of York the Majority Ought to Pass as Amended Report ACCEPTED. Bill READ ONCE. Committee Amendment \"A\" (H-209) READ and ADOPTED. Under suspension of the Rules, READ A SECOND TIME and PASSED TO BE ENGROSSED AS AMENDED by Committee Amendment \"A\" (H-209) in concurrence."
+    },
+    {
+     "acted_on": "2025-05-28",
+     "actor": "chamber",
+     "chamber_id": "me-lower",
+     "classification": [
+      "passage"
+     ],
+     "committee_source_key": null,
+     "description": "PASSED TO BE ENACTED. Sent for concurrence. ORDERED SENT FORTHWITH."
+    },
+    {
+     "acted_on": "2025-05-28",
+     "actor": "chamber",
+     "chamber_id": "me-upper",
+     "classification": [],
+     "committee_source_key": null,
+     "description": "On motion by Senator ROTUNDO of Androscoggin PLACED ON THE SPECIAL APPROPRIATIONS TABLE pending ENACTMENT in concurrence"
+    },
+    {
+     "acted_on": "2025-06-25",
+     "actor": "chamber",
+     "chamber_id": "me-upper",
+     "classification": [],
+     "committee_source_key": null,
+     "description": "CARRIED OVER, in the same posture, to any special or regular session of the 132nd Legislature, pursuant to Joint Order SP 800."
+    },
+    {
+     "acted_on": "2026-04-13",
+     "actor": "chamber",
+     "chamber_id": "me-upper",
+     "classification": [
+      "reconsideration",
+      "amendment-passage",
+      "reading-3",
+      "passage"
+     ],
+     "committee_source_key": null,
+     "description": "On motion by Senator ROTUNDO of Androscoggin taken from the Special Appropriations Table On motion by Same Senator the Senate SUSPENDED THE RULES to RECONSIDER their actions whereby the Bill was PASSED TO BE ENGROSSED AS AMENDED by Committee Amendment \"A\" (H-209) in concurrence. On further motion by Same Senator the Senate SUSPENDED THE RULES to RECONSIDER their actions whereby Committee Amendment \"A\" (H-209) was ADOPTED. On further motion by Same Senator Senate Amendment \"A\" (S-666) to Committee Amendment \"A\" (H-209) READ and ADOPTED. Committee Amendment \"A\" (H-209) as Amended by Senate Amendment \"A\" (S-666) thereto ADOPTED. PASSED TO BE ENGROSSED AS AMENDED BY Committee Amendment \"A\" (H-209) as Amended by Senate Amendment \"A\" (S-666) thereto in NON-CONCURRENCE. Sent down for concurrence."
+    },
+    {
+     "acted_on": "2026-04-13",
+     "actor": "chamber",
+     "chamber_id": "me-lower",
+     "classification": [
+      "reading-3",
+      "passage",
+      "concurrence"
+     ],
+     "committee_source_key": null,
+     "description": "The House RECEDED and CONCURRED to PASSAGE TO BE ENGROSSED as Amended by Committee Amendment \"A\" (H-209) as Amended by Senate Amendment \"A\" (S-666) thereto. ORDERED SENT FORTHWITH."
+    },
+    {
+     "acted_on": "2026-04-13",
+     "actor": "chamber",
+     "chamber_id": "me-lower",
+     "classification": [
+      "passage"
+     ],
+     "committee_source_key": null,
+     "description": "PASSED TO BE ENACTED. Sent for concurrence. ORDERED SENT FORTHWITH."
+    },
+    {
+     "acted_on": "2026-04-13",
+     "actor": "chamber",
+     "chamber_id": "me-upper",
+     "classification": [
+      "passage",
+      "concurrence"
+     ],
+     "committee_source_key": null,
+     "description": "PASSED TO BE ENACTED, in concurrence."
+    }
+   ],
+   "base_number": 323,
+   "bill_type": "LD",
+   "classification": [
+    "bill"
+   ],
+   "committees": [],
+   "description": null,
+   "effective_on": null,
+   "hearings": [],
+   "identifier": "LD 323",
+   "introduced_on": "2025-01-30",
+   "jurisdiction_id": "ocd-jurisdiction/country:us/state:me/government",
+   "origin_chamber_id": "me-lower",
+   "other_source_keys": [],
+   "session_ended": false,
+   "session_identifier": "132",
+   "session_law_cite": null,
+   "short_title": null,
+   "simple_resolution": false,
+   "source": "me-legislature",
+   "source_key": "132/LD 323",
+   "sponsors": [
+    {
+     "added_on": null,
+     "chamber_id": "me-lower",
+     "kind": "primary",
+     "name_raw": "Michael F. Brennan",
+     "ocd_person_id": null,
+     "ordinal": 1,
+     "person_id": null,
+     "removed_on": null,
+     "source_member_id": "BRENMF2"
+    },
+    {
+     "added_on": null,
+     "chamber_id": "me-lower",
+     "kind": "cosponsor",
+     "name_raw": "Drew Gattine",
+     "ocd_person_id": null,
+     "ordinal": 2,
+     "person_id": null,
+     "removed_on": null,
+     "source_member_id": "GATTAM"
+    },
+    {
+     "added_on": null,
+     "chamber_id": "me-lower",
+     "kind": "cosponsor",
+     "name_raw": "Lori K. Gramlich",
+     "ocd_person_id": null,
+     "ordinal": 3,
+     "person_id": null,
+     "removed_on": null,
+     "source_member_id": "GRAMLK"
+    },
+    {
+     "added_on": null,
+     "chamber_id": "me-lower",
+     "kind": "cosponsor",
+     "name_raw": "Kristen Cloutier",
+     "ocd_person_id": null,
+     "ordinal": 4,
+     "person_id": null,
+     "removed_on": null,
+     "source_member_id": "CLOUKS"
+    },
+    {
+     "added_on": null,
+     "chamber_id": "me-lower",
+     "kind": "cosponsor",
+     "name_raw": "Holly B. Stover",
+     "ocd_person_id": null,
+     "ordinal": 5,
+     "person_id": null,
+     "removed_on": null,
+     "source_member_id": "STOVHB"
+    },
+    {
+     "added_on": null,
+     "chamber_id": "me-lower",
+     "kind": "cosponsor",
+     "name_raw": "Janice S. Dodge",
+     "ocd_person_id": null,
+     "ordinal": 6,
+     "person_id": null,
+     "removed_on": null,
+     "source_member_id": "DODGJS"
+    },
+    {
+     "added_on": null,
+     "chamber_id": "me-lower",
+     "kind": "cosponsor",
+     "name_raw": "Kelly Noonan Murphy",
+     "ocd_person_id": null,
+     "ordinal": 7,
+     "person_id": null,
+     "removed_on": null,
+     "source_member_id": "MURPKN"
+    },
+    {
+     "added_on": null,
+     "chamber_id": "me-lower",
+     "kind": "cosponsor",
+     "name_raw": "Holly T. Sargent",
+     "ocd_person_id": null,
+     "ordinal": 8,
+     "person_id": null,
+     "removed_on": null,
+     "source_member_id": "SARGHT"
+    }
+   ],
+   "subjects": [],
+   "title": "An Act to Fund Staff Support for the State Board of Education",
+   "unicameral": false,
+   "versions": [],
+   "votes": []
+  }
+ ],
+ "items-live": [
+  {
+   "actions": [
+    {
+     "acted_on": "2025-01-08",
+     "actor": "chamber",
+     "chamber_id": "me-upper",
+     "classification": [
+      "introduction",
+      "referral-committee"
+     ],
+     "committee_ref": "Judiciary",
+     "committee_source_key": null,
+     "description": "Committee on JUDICIARY suggested and ordered printed REFERENCE to the Committee on JUDICIARY Ordered sent down forthwith for concurrence"
+    },
+    {
+     "acted_on": "2025-01-08",
+     "actor": "chamber",
+     "chamber_id": "me-lower",
+     "classification": [
+      "referral-committee"
+     ],
+     "committee_ref": "Judiciary",
+     "committee_source_key": null,
+     "description": "The Bill was REFERRED to the Committee on JUDICIARY. In concurrence. ORDERED SENT FORTHWITH."
+    },
+    {
+     "acted_on": "2025-03-21",
+     "actor": "chamber",
+     "chamber_id": "me-upper",
+     "classification": [],
+     "committee_source_key": null,
+     "description": "CARRIED OVER, in the same posture, to the next special or regular session of the 132nd Legislature, pursuant to Joint Order SP 519."
+    },
+    {
+     "acted_on": "2025-06-25",
+     "actor": "chamber",
+     "chamber_id": "me-upper",
+     "classification": [],
+     "committee_source_key": null,
+     "description": "CARRIED OVER, in the same posture, to any special or regular session of the 132nd Legislature, pursuant to Joint Order SP 800."
+    },
+    {
+     "acted_on": "2026-04-07",
+     "actor": "chamber",
+     "chamber_id": "me-upper",
+     "classification": [
+      "committee-passage-favorable",
+      "reading-1",
+      "amendment-passage",
+      "reading-3",
+      "passage"
+     ],
+     "committee_source_key": null,
+     "description": "Reports READ Motion by Senator CARNEY of Cumberland to ACCEPT the Minority Ought to Pass as Amended by Committee Amendment \"B\" (S-631) Report FAILED Roll Call Ordered Roll Call Number 900 Yeas 10 - Nays 24 - Excused 1 - Absent 0 Subsequently, The Majority Ought to Pass As Amended by Committee Amendment \"A\" (S-630) Report ACCEPTED. READ ONCE. Committee Amendment \"A\" (S-630) READ and ADOPTED. Under suspension of the Rules, READ A SECOND TIME and PASSED TO BE ENGROSSED AS AMENDED by Committee Amendment \"A\" (S-630) Sent down for concurrence"
+    },
+    {
+     "acted_on": "2026-04-09",
+     "actor": "chamber",
+     "chamber_id": "me-lower",
+     "classification": [],
+     "committee_source_key": null,
+     "description": "Reports READ. On motion of Representative MOONEN of Portland, TABLED pending ACCEPTANCE of Either Report. Later today assigned."
+    },
+    {
+     "acted_on": "2026-04-09",
+     "actor": "chamber",
+     "chamber_id": "me-lower",
+     "classification": [],
+     "committee_source_key": null,
+     "description": "Unfinished Business"
+    },
+    {
+     "acted_on": "2026-04-13",
+     "actor": "chamber",
+     "chamber_id": "me-lower",
+     "classification": [],
+     "committee_source_key": null,
+     "description": "Unfinished Business"
+    },
+    {
+     "acted_on": "2026-04-14",
+     "actor": "chamber",
+     "chamber_id": "me-lower",
+     "classification": [
+      "committee-passage-favorable",
+      "reading-1",
+      "amendment-passage"
+     ],
+     "committee_source_key": null,
+     "description": "Speaker laid before the House Subsequently, motion of Representative KUHN of Falmouth to ACCEPT the Minority Ought to Pass as Amended Report FAILED. ROLL CALL NO. 819 (Yeas 69 - Nays 75 - Absent 6 - Excused 0 - Vacant 1) Subsequently, on motion of Representative KUHN of Falmouth, the Majority Ought to Pass as Amended Report was ACCEPTED. The Bill was READ ONCE. Committee Amendment \"A\" (S-630) was READ and ADOPTED. Representative MOONEN of Portland OBJECTED to SUSPENDING THE RULES for the purpose of giving this Bill its SECOND READING without REFERENCE to the Committee on Bills in the Second Reading. Motion of Representative FAULKINGHAM of Winter Harbor to suspend House Rule 515 FAILED. ROLL CALL NO. 820 (Yeas 72 - Nays 72 - Absent 6 - Excused 0 - Vacant 1) Subsequently, NEXT LEGISLATIVE DAY ASSIGNED FOR SECOND READING. HELD."
+    },
+    {
+     "acted_on": "2026-04-14",
+     "actor": "chamber",
+     "chamber_id": "me-lower",
+     "classification": [
+      "reconsideration",
+      "committee-passage-favorable",
+      "amendment-passage"
+     ],
+     "committee_source_key": null,
+     "description": "RELEASED. On motion of Representative FAULKINGHAM of Winter Harbor, the House RECONSIDERED whereby the Majority Ought to Pass as Amended Report was ACCEPTED. ROLL CALL NO. 824 (Yeas 74 - Nays 70 - Absent 6 - Excused 0 - Vacant 1) Subsequently, the Majority Ought to Pass as Amended Report was ACCEPTED. Committee Amendment \"A\" (S-630) was READ and ADOPTED. Representative MOONEN of Portland OBJECTED to SUSPENDING THE RULES for the purpose of giving this Bill its SECOND READING without REFERENCE to the Committee on Bills in the Second Reading. Motion of Representative FAULKINGHAM of Winter Harbor, to suspend House Rule 515 FAILED. ROLL CALL NO. 825 (Yeas 74 - Nays 71 - Absent 5 - Excused 0 - Vacant 1) Subsequently, NEXT LEGISLATIVE DAY ASSIGNED FOR SECOND READING."
+    },
+    {
+     "acted_on": "2026-04-29",
+     "actor": "chamber",
+     "chamber_id": "me-lower",
+     "classification": [
+      "reconsideration",
+      "amendment-passage",
+      "reading-3",
+      "passage"
+     ],
+     "committee_source_key": null,
+     "description": "Committee on Bills in the Second Reading Reports no further verbal amendments necessary. Report Accepted. READ the Second Time. On motion of Representative BOYER of Poland, the House RECONSIDERED ADOPTION of Committee Amendment \"A\" (S-630). On motion of Representative BOYER of Poland, House Amendment \"A\" (H-1074) to Committee Amendment \"A\" (S-630) was READ and ADOPTED. Committee Amendment \"A\" (S-630) as Amended by House Amendment \"A\" (H-1074) thereto was ADOPTED. Subsequently, the Bill was PASSED TO BE ENGROSSED as Amended by Committee Amendment \"A\" (S-630) as Amended by House Amendment \"A\" (H-1074) thereto. In NON-CONCURRENCE and sent for concurrence. ORDERED SENT FORTHWITH."
+    },
+    {
+     "acted_on": "2026-04-29",
+     "actor": "chamber",
+     "chamber_id": "me-upper",
+     "classification": [
+      "reading-3",
+      "passage",
+      "concurrence"
+     ],
+     "committee_source_key": null,
+     "description": "On motion by Senator PIERCE of Cumberland the Senate RECEDED and CONCURRED to The Majority Ought to Pass As Amended by Committee Amendment \"A\" (S-630) as Amended by House Amendment \"A\" (H-1074) thereto and PASSAGE TO BE ENGROSSED AS AMENDED BY Committee Amendment \"A\" (S-630) as Amended by House Amendment \"A\" (H-1074) thereto. Roll Call Ordered Roll Call Number 963 Yeas 22 - Nays 9 - Excused 4 - Absent 0 Ordered sent down forthwith."
+    },
+    {
+     "acted_on": "2026-04-29",
+     "actor": "chamber",
+     "chamber_id": "me-lower",
+     "classification": [
+      "failure"
+     ],
+     "committee_source_key": null,
+     "description": "The Bill was in the possession of the House when the Legislature adjourned Sine Die and was placed in the Legislative Files. (DEAD)"
+    }
+   ],
+   "base_number": 127,
+   "bill_type": "LD",
+   "classification": [
+    "bill"
+   ],
+   "committees": [],
+   "description": null,
+   "effective_on": null,
+   "hearings": [],
+   "identifier": "LD 127",
+   "introduced_on": "2025-01-08",
+   "jurisdiction_id": "ocd-jurisdiction/country:us/state:me/government",
+   "origin_chamber_id": "me-upper",
+   "other_source_keys": [],
+   "session_ended": false,
+   "session_identifier": "132",
+   "session_law_cite": null,
+   "short_title": null,
+   "simple_resolution": false,
+   "source": "me-legislature",
+   "source_key": "132/LD 127",
+   "sponsors": [
+    {
+     "added_on": null,
+     "chamber_id": "me-upper",
+     "kind": "primary",
+     "name_raw": "Craig Hickman",
+     "ocd_person_id": null,
+     "ordinal": 1,
+     "person_id": null,
+     "removed_on": null,
+     "source_member_id": "HICKCV2"
+    },
+    {
+     "added_on": null,
+     "chamber_id": "me-lower",
+     "kind": "cosponsor",
+     "name_raw": "Amy Bradstreet Arata",
+     "ocd_person_id": null,
+     "ordinal": 2,
+     "person_id": null,
+     "removed_on": null,
+     "source_member_id": "ARATAB"
+    },
+    {
+     "added_on": null,
+     "chamber_id": "me-upper",
+     "kind": "cosponsor",
+     "name_raw": "Richard A. Bennett",
+     "ocd_person_id": null,
+     "ordinal": 3,
+     "person_id": null,
+     "removed_on": null,
+     "source_member_id": "BENNRA"
+    },
+    {
+     "added_on": null,
+     "chamber_id": "me-upper",
+     "kind": "cosponsor",
+     "name_raw": "Donna Bailey",
+     "ocd_person_id": null,
+     "ordinal": 4,
+     "person_id": null,
+     "removed_on": null,
+     "source_member_id": "BAILDA2"
+    },
+    {
+     "added_on": null,
+     "chamber_id": "me-lower",
+     "kind": "cosponsor",
+     "name_raw": "Mark John Blier",
+     "ocd_person_id": null,
+     "ordinal": 5,
+     "person_id": null,
+     "removed_on": null,
+     "source_member_id": "BLIEMJ"
+    },
+    {
+     "added_on": null,
+     "chamber_id": "me-lower",
+     "kind": "cosponsor",
+     "name_raw": "Holly B. Stover",
+     "ocd_person_id": null,
+     "ordinal": 6,
+     "person_id": null,
+     "removed_on": null,
+     "source_member_id": "STOVHB"
+    },
+    {
+     "added_on": null,
+     "chamber_id": "me-upper",
+     "kind": "cosponsor",
+     "name_raw": "Jill C. Duson",
+     "ocd_person_id": null,
+     "ordinal": 7,
+     "person_id": null,
+     "removed_on": null,
+     "source_member_id": "DUSOJC"
+    },
+    {
+     "added_on": null,
+     "chamber_id": "me-lower",
+     "kind": "cosponsor",
+     "name_raw": "Adam R. Lee",
+     "ocd_person_id": null,
+     "ordinal": 8,
+     "person_id": null,
+     "removed_on": null,
+     "source_member_id": "LEEAR"
+    },
+    {
+     "added_on": null,
+     "chamber_id": "me-upper",
+     "kind": "cosponsor",
+     "name_raw": "Michael Tipping",
+     "ocd_person_id": null,
+     "ordinal": 9,
+     "person_id": null,
+     "removed_on": null,
+     "source_member_id": "TIPPML"
+    },
+    {
+     "added_on": null,
+     "chamber_id": "me-upper",
+     "kind": "cosponsor",
+     "name_raw": "Jeffrey L. Timberlake",
+     "ocd_person_id": null,
+     "ordinal": 10,
+     "person_id": null,
+     "removed_on": null,
+     "source_member_id": "TIMBJL2"
+    }
+   ],
+   "subjects": [],
+   "title": "An Act to Strengthen Legislative Oversight of Government Agencies and Programs by Reaffirming the Legislature's Access to Confidential Records",
+   "unicameral": false,
+   "versions": [],
+   "votes": [
+    {
+     "casts": [
+      {
+       "name_raw": "Donna Bailey",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "BAILDA2"
+      },
+      {
+       "name_raw": "Joseph Baldacci",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "BALJH"
+      },
+      {
+       "name_raw": "Anne Beebe-Center",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "BEEBE-CA"
+      },
+      {
+       "name_raw": "Richard A. Bennett",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "BENNRA"
+      },
+      {
+       "name_raw": "Susan Bernard",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "BERNSU2"
+      },
+      {
+       "name_raw": "Bruce A. Bickford",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "BICKBA2"
+      },
+      {
+       "name_raw": "Russell J. Black",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "BLACRJ2"
+      },
+      {
+       "name_raw": "Richard T. Bradstreet",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "BRADRT2"
+      },
+      {
+       "name_raw": "Anne M. Carney",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "CARNAM2"
+      },
+      {
+       "name_raw": "Glenn Curry",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "CURCP"
+      },
+      {
+       "name_raw": "Scott W. Cyrway",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "CYRWSW"
+      },
+      {
+       "name_raw": "Matthea Daughtry",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "DAUGME2"
+      },
+      {
+       "name_raw": "Jill C. Duson",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "DUSOJC"
+      },
+      {
+       "name_raw": "Bradlee Thomas Farrin",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "FARRBT2"
+      },
+      {
+       "name_raw": "Nicole Grohoski",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "GROHNI2"
+      },
+      {
+       "name_raw": "Stacey K. Guerin",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "GUERSK2"
+      },
+      {
+       "name_raw": "David G. Haggan",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "HAGGDG2"
+      },
+      {
+       "name_raw": "Matthew A. Harrington",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "HARRMA2"
+      },
+      {
+       "name_raw": "Craig Hickman",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "HICKCV2"
+      },
+      {
+       "name_raw": "Henry L. Ingwersen",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "INGWHL2"
+      },
+      {
+       "name_raw": "Mark W. Lawrence",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "LAWRMW2"
+      },
+      {
+       "name_raw": "James D. Libby",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "LIBBJD"
+      },
+      {
+       "name_raw": "Joseph E. Martin",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "MARTINJ"
+      },
+      {
+       "name_raw": "Marianne Moore",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "MOORM"
+      },
+      {
+       "name_raw": "Timothy Nangle",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "NANGTY"
+      },
+      {
+       "name_raw": "Teresa S. Pierce",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "PIERTS2"
+      },
+      {
+       "name_raw": "Joseph Rafferty",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "RAFJH"
+      },
+      {
+       "name_raw": "Cameron D. Reny",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "excused",
+       "source_member_id": "RENYCD"
+      },
+      {
+       "name_raw": "Margaret Rotundo",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "ROTUM@2"
+      },
+      {
+       "name_raw": "Stacy Brenner",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "STABR"
+      },
+      {
+       "name_raw": "Harold L. Stewart III",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "STEWHL2"
+      },
+      {
+       "name_raw": "Rachel Talbot Ross",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "TALBR@2"
+      },
+      {
+       "name_raw": "Denise A. Tepler",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "TEPLDA2"
+      },
+      {
+       "name_raw": "Jeffrey L. Timberlake",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "TIMBJL2"
+      },
+      {
+       "name_raw": "Michael Tipping",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "TIPPML"
+      }
+     ],
+     "chamber_id": "me-upper",
+     "committee_source_key": null,
+     "direction": null,
+     "motion": "ACCEPT MINORITY OUGHT TO PASS AS AMENDED REPORT",
+     "motion_kind": "committee",
+     "record_kind": "roll_call",
+     "reported_counts": {
+      "absent": 0,
+      "aye": 10,
+      "excused": 1,
+      "nay": 24
+     },
+     "result": "fail",
+     "source_key": "rollcall/15860",
+     "threshold": "majority_voting",
+     "voted_at": null,
+     "voted_on": "2026-04-07"
+    },
+    {
+     "casts": [
+      {
+       "name_raw": "Mana H. Abdi",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "ABDIMH"
+      },
+      {
+       "name_raw": "Jeffrey Sean Adams",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "ADAMJS"
+      },
+      {
+       "name_raw": "Roger Clarence Albert",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "ALBERC"
+      },
+      {
+       "name_raw": "Daniel J. Ankeles",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "ANKEDJ"
+      },
+      {
+       "name_raw": "Amy Bradstreet Arata",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "ARATAB"
+      },
+      {
+       "name_raw": "Marshall F. Archer",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "ARCHMF"
+      },
+      {
+       "name_raw": "Donald J. Ardell",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "ARDEDJ"
+      },
+      {
+       "name_raw": "Poppy Arford",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "ARFOPO"
+      },
+      {
+       "name_raw": "Mark Michael Babin",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "BABIMM"
+      },
+      {
+       "name_raw": "Barbara A. Bagshaw",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "BAGSBA"
+      },
+      {
+       "name_raw": "Matthew D. Beck",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "BECKMD"
+      },
+      {
+       "name_raw": "Arthur L. Bell",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "BELLAL"
+      },
+      {
+       "name_raw": "Steven M. Bishop",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "BISHSM"
+      },
+      {
+       "name_raw": "Mark John Blier",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "BLIEMJ"
+      },
+      {
+       "name_raw": "David W. Boyer Jr.",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "BOYEDW"
+      },
+      {
+       "name_raw": "Michelle Nicole Boyer",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "BOYEMN"
+      },
+      {
+       "name_raw": "Michael F. Brennan",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "BRENMF2"
+      },
+      {
+       "name_raw": "William R. Bridgeo",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "BRIDWR"
+      },
+      {
+       "name_raw": "Stephan M. Bunker",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "BUNKSM"
+      },
+      {
+       "name_raw": "Richard H. Campbell",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "CAMPRH"
+      },
+      {
+       "name_raw": "Nathan M. Carlow",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "CARLNM"
+      },
+      {
+       "name_raw": "Elizabeth M. Caruso",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "CARUEM"
+      },
+      {
+       "name_raw": "Quentin J. Chapman",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "CHAPQJ"
+      },
+      {
+       "name_raw": "Marygrace Caroline Cimino",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "CIMIMC"
+      },
+      {
+       "name_raw": "Sally Jeane Cluchey",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "CLUCSJ"
+      },
+      {
+       "name_raw": "Alicia Collins",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "COLLAC"
+      },
+      {
+       "name_raw": "Amanda N. Collamore",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "COLLAN"
+      },
+      {
+       "name_raw": "Mark C. Cooper",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "COOPMC"
+      },
+      {
+       "name_raw": "Lynn Holland Copeland",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "COPELH"
+      },
+      {
+       "name_raw": "Lydia V. Crafts",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "CRAFLV"
+      },
+      {
+       "name_raw": "Dean A. Cray",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "CRAYDA"
+      },
+      {
+       "name_raw": "W. Edward Crockett",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "CROCWE"
+      },
+      {
+       "name_raw": "Lucien J.B. Daigle",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "DAIGLJ"
+      },
+      {
+       "name_raw": "Flavia M. DeBrito",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "DEBRFM"
+      },
+      {
+       "name_raw": "Deqa Dhalac",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "DHALDE"
+      },
+      {
+       "name_raw": "James F. Dill",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "DILLJF"
+      },
+      {
+       "name_raw": "Janice S. Dodge",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "DODGJS"
+      },
+      {
+       "name_raw": "Victoria W. Doudera",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "DOUDVW"
+      },
+      {
+       "name_raw": "Gary A. Drinkwater",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "DRINGA"
+      },
+      {
+       "name_raw": "John E. Ducharme III",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "DUCHJE"
+      },
+      {
+       "name_raw": "Holly Rae Eaton",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "EATOHR"
+      },
+      {
+       "name_raw": "John Eder",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "EDERJ@"
+      },
+      {
+       "name_raw": "Sean Faircloth",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "FAIRSF"
+      },
+      {
+       "name_raw": "Wayne K. Farrin",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "FARRWK"
+      },
+      {
+       "name_raw": "Billy Bob Faulkingham",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "FAULWB"
+      },
+      {
+       "name_raw": "Ryan D. Fecteau",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "FECTRM"
+      },
+      {
+       "name_raw": "Paul R. Flynn",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "FLYNPR"
+      },
+      {
+       "name_raw": "Robert A. Foley",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "FOLERA"
+      },
+      {
+       "name_raw": "Steven D. Foster",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "FOSTSD"
+      },
+      {
+       "name_raw": "Ann Fredericks",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "FREDAN"
+      },
+      {
+       "name_raw": "Kenneth Wade Fredette",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "FREDKW"
+      },
+      {
+       "name_raw": "Gary Friedmann",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "FRIEGA"
+      },
+      {
+       "name_raw": "Sharon C. Frost",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "FROSSC"
+      },
+      {
+       "name_raw": "Drew Gattine",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "GATTAM"
+      },
+      {
+       "name_raw": "Valli D. Geiger",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "GEIGVD"
+      },
+      {
+       "name_raw": "Traci Gere",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "GERETR"
+      },
+      {
+       "name_raw": "Irene A. Gifford",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "GIFFIA"
+      },
+      {
+       "name_raw": "Cheryl A. Golek",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "GOLECA"
+      },
+      {
+       "name_raw": "Anne P. Graham",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "GRAHAP"
+      },
+      {
+       "name_raw": "Lori K. Gramlich",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "GRAMLK"
+      },
+      {
+       "name_raw": "Randall Adam Greenwood",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "GREERA"
+      },
+      {
+       "name_raw": "Abigail W. Griffin",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "absent",
+       "source_member_id": "GRIFAW"
+      },
+      {
+       "name_raw": "Timothy C. Guerrette",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "GUERTC"
+      },
+      {
+       "name_raw": "Kimberly M. Haggan",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "HAGGKM"
+      },
+      {
+       "name_raw": "Randall C. Hall",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "HALLRC"
+      },
+      {
+       "name_raw": "Scott A. Harriman",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "HARRSA"
+      },
+      {
+       "name_raw": "Tavis Rock Hasenfus",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "HASETR"
+      },
+      {
+       "name_raw": "Rachel A. Henderson",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "HENDRA"
+      },
+      {
+       "name_raw": "Allison Hepler",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "HEPLAL"
+      },
+      {
+       "name_raw": "Benjamin C. Hymes",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "HYMEBC"
+      },
+      {
+       "name_raw": "Caldwell Jackson",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "absent",
+       "source_member_id": "JACKCA"
+      },
+      {
+       "name_raw": "Cassie Lynn Julia",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "JULICL"
+      },
+      {
+       "name_raw": "Christopher J. Kessler",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "KESSCJ"
+      },
+      {
+       "name_raw": "Amy D. Kuhn",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "KUHNAD"
+      },
+      {
+       "name_raw": "Michel A. Lajoie",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "LAJOMA"
+      },
+      {
+       "name_raw": "Michael J. Lance",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "LANCMJ"
+      },
+      {
+       "name_raw": "Lucas John Lanigan",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "absent",
+       "source_member_id": "LANILJ"
+      },
+      {
+       "name_raw": "Thomas A. Lavigne",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "LAVITA"
+      },
+      {
+       "name_raw": "Adam R. Lee",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "LEEAR"
+      },
+      {
+       "name_raw": "Michael H. Lemelin",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "LEMEMH"
+      },
+      {
+       "name_raw": "Laurel D. Libby",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "LIBBLD"
+      },
+      {
+       "name_raw": "Grayson B. Lookner",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "LOOKGB"
+      },
+      {
+       "name_raw": "Sheila A. Lyman",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "absent",
+       "source_member_id": "LYMASA"
+      },
+      {
+       "name_raw": "Rafael Leo Macias",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "MACIRL"
+      },
+      {
+       "name_raw": "Marc G. Malon II",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "MALOMG"
+      },
+      {
+       "name_raw": "Richard G. Mason",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "MASORG"
+      },
+      {
+       "name_raw": "Anne-Marie Mastraccio",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "MASTA@"
+      },
+      {
+       "name_raw": "Kristi Michele Mathieson",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "MATHKM"
+      },
+      {
+       "name_raw": "Ann Higgins Matlack",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "MATLAH"
+      },
+      {
+       "name_raw": "Julia A.G. McCabe",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "MCCAJA"
+      },
+      {
+       "name_raw": "Mathew David McIntyre",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "MCINMD"
+      },
+      {
+       "name_raw": "Michele Meyer",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "MEYEMI"
+      },
+      {
+       "name_raw": "Nina Azella Milliken",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "MILLNA"
+      },
+      {
+       "name_raw": "Arthur Kevin Mingo",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "MINGAK"
+      },
+      {
+       "name_raw": "Christina R.C. Mitchell",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "MITCCR"
+      },
+      {
+       "name_raw": "Karen L. Montell",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "MONTKL"
+      },
+      {
+       "name_raw": "Matt Moonen",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "MOONMW"
+      },
+      {
+       "name_raw": "Joshua Morris",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "MORRJO"
+      },
+      {
+       "name_raw": "Kelly Noonan Murphy",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "MURPKN"
+      },
+      {
+       "name_raw": "Robert W. Nutting",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "NUTTRW"
+      },
+      {
+       "name_raw": "Dani L. O'Halloran",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "OHALDL"
+      },
+      {
+       "name_raw": "Rolf A. Olsen Jr.",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "OLSERA"
+      },
+      {
+       "name_raw": "Laurie Osher",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "OSHELA"
+      },
+      {
+       "name_raw": "Wayne R. Parry",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "PARRWR"
+      },
+      {
+       "name_raw": "Reagan L. Paul",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "PAULRL"
+      },
+      {
+       "name_raw": "Chad R. Perkins",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "PERKCR"
+      },
+      {
+       "name_raw": "William D. Pluecker",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "PLUEWD"
+      },
+      {
+       "name_raw": "Jennifer L. Poirier",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "POIRJL"
+      },
+      {
+       "name_raw": "Kimberly J. Pomerleau",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "POMEKJ"
+      },
+      {
+       "name_raw": "Dylan R. Pugh",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "PUGHDR"
+      },
+      {
+       "name_raw": "Tracy L. Quint",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "QUINTL"
+      },
+      {
+       "name_raw": "Ambureen Rana",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "RANAAM"
+      },
+      {
+       "name_raw": "D. Michael Ray",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "RAYDMI"
+      },
+      {
+       "name_raw": "Morgan J. Rielly",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "RIELMJ"
+      },
+      {
+       "name_raw": "Tiffany Roberts",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "ROBETI"
+      },
+      {
+       "name_raw": "Amy J. Roeder",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "ROEDAJ"
+      },
+      {
+       "name_raw": "David M. Rollins",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "ROLLDM"
+      },
+      {
+       "name_raw": "Shelley Rudnicki",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "RUDNSH"
+      },
+      {
+       "name_raw": "Walter Gerard Runte Jr.",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "RUNTWG"
+      },
+      {
+       "name_raw": "Melanie F. Sachs",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "SACHMF"
+      },
+      {
+       "name_raw": "Suzanne M. Salisbury",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "SALISM"
+      },
+      {
+       "name_raw": "Holly T. Sargent",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "SARGHT"
+      },
+      {
+       "name_raw": "Eleanor Y. Sato",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "SATOEY"
+      },
+      {
+       "name_raw": "Daniel Sayre",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "SAYRDA"
+      },
+      {
+       "name_raw": "Tammy L. Schmersal-Burgess",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "SCHMTL"
+      },
+      {
+       "name_raw": "Daniel Joseph Shagoury",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "SHAGDJ"
+      },
+      {
+       "name_raw": "Abden S. Simmons",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "SIMMAS"
+      },
+      {
+       "name_raw": "David A. Sinclair",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "SINCDA"
+      },
+      {
+       "name_raw": "Charles A. Skold",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "SKOLCA"
+      },
+      {
+       "name_raw": "Katrina J. Smith",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "SMITKJ"
+      },
+      {
+       "name_raw": "Michael Soboleski",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "SOBOMI"
+      },
+      {
+       "name_raw": "Holly B. Stover",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "STOVHB"
+      },
+      {
+       "name_raw": "Tiffany Strout",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "STROTI"
+      },
+      {
+       "name_raw": "Laura D. Supica",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "SUPILD"
+      },
+      {
+       "name_raw": "Gregory Lewis Swallow",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "SWALGL"
+      },
+      {
+       "name_raw": "Parnell William Terry",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "TERRPW"
+      },
+      {
+       "name_raw": "James E. Thorne",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "THORJE"
+      },
+      {
+       "name_raw": "William R. Tuell",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "TUELWR"
+      },
+      {
+       "name_raw": "Joseph F. Underwood",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "absent",
+       "source_member_id": "UNDEJF"
+      },
+      {
+       "name_raw": "Nathan J. Wadsworth",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "WADSNJ"
+      },
+      {
+       "name_raw": "Mark Walker",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "WALKMA"
+      },
+      {
+       "name_raw": "Sophia B. Warren",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "WARRSB"
+      },
+      {
+       "name_raw": "Kilton M. Webb",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "WEBBKM"
+      },
+      {
+       "name_raw": "James Lee White",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "WHITJL"
+      },
+      {
+       "name_raw": "Russell P. White",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "WHITRP"
+      },
+      {
+       "name_raw": "David Woodsome",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "absent",
+       "source_member_id": "WOODDA"
+      },
+      {
+       "name_raw": "Peter Conley Wood",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "WOODPC"
+      },
+      {
+       "name_raw": "Stephen J. Wood",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "WOODSJ"
+      },
+      {
+       "name_raw": "Yusuf M. Yusuf",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "YUSUYM"
+      },
+      {
+       "name_raw": "Samuel Lewis Zager",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "ZAGESL"
+      }
+     ],
+     "chamber_id": "me-lower",
+     "committee_source_key": null,
+     "direction": null,
+     "motion": "ACC MIN OTP-AM BY CA-B",
+     "motion_kind": "committee",
+     "record_kind": "roll_call",
+     "reported_counts": {
+      "absent": 6,
+      "aye": 69,
+      "excused": 0,
+      "nay": 75
+     },
+     "result": "fail",
+     "source_key": "rollcall/15978",
+     "threshold": "majority_voting",
+     "voted_at": null,
+     "voted_on": "2026-04-14"
+    },
+    {
+     "casts": [
+      {
+       "name_raw": "Mana H. Abdi",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "ABDIMH"
+      },
+      {
+       "name_raw": "Jeffrey Sean Adams",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "ADAMJS"
+      },
+      {
+       "name_raw": "Roger Clarence Albert",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "ALBERC"
+      },
+      {
+       "name_raw": "Daniel J. Ankeles",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "ANKEDJ"
+      },
+      {
+       "name_raw": "Amy Bradstreet Arata",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "ARATAB"
+      },
+      {
+       "name_raw": "Marshall F. Archer",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "ARCHMF"
+      },
+      {
+       "name_raw": "Donald J. Ardell",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "ARDEDJ"
+      },
+      {
+       "name_raw": "Poppy Arford",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "ARFOPO"
+      },
+      {
+       "name_raw": "Mark Michael Babin",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "BABIMM"
+      },
+      {
+       "name_raw": "Barbara A. Bagshaw",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "BAGSBA"
+      },
+      {
+       "name_raw": "Matthew D. Beck",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "BECKMD"
+      },
+      {
+       "name_raw": "Arthur L. Bell",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "BELLAL"
+      },
+      {
+       "name_raw": "Steven M. Bishop",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "BISHSM"
+      },
+      {
+       "name_raw": "Mark John Blier",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "BLIEMJ"
+      },
+      {
+       "name_raw": "David W. Boyer Jr.",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "BOYEDW"
+      },
+      {
+       "name_raw": "Michelle Nicole Boyer",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "BOYEMN"
+      },
+      {
+       "name_raw": "Michael F. Brennan",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "BRENMF2"
+      },
+      {
+       "name_raw": "William R. Bridgeo",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "BRIDWR"
+      },
+      {
+       "name_raw": "Stephan M. Bunker",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "BUNKSM"
+      },
+      {
+       "name_raw": "Richard H. Campbell",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "CAMPRH"
+      },
+      {
+       "name_raw": "Nathan M. Carlow",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "CARLNM"
+      },
+      {
+       "name_raw": "Elizabeth M. Caruso",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "CARUEM"
+      },
+      {
+       "name_raw": "Quentin J. Chapman",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "CHAPQJ"
+      },
+      {
+       "name_raw": "Marygrace Caroline Cimino",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "CIMIMC"
+      },
+      {
+       "name_raw": "Sally Jeane Cluchey",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "CLUCSJ"
+      },
+      {
+       "name_raw": "Alicia Collins",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "COLLAC"
+      },
+      {
+       "name_raw": "Amanda N. Collamore",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "COLLAN"
+      },
+      {
+       "name_raw": "Mark C. Cooper",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "COOPMC"
+      },
+      {
+       "name_raw": "Lynn Holland Copeland",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "COPELH"
+      },
+      {
+       "name_raw": "Lydia V. Crafts",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "CRAFLV"
+      },
+      {
+       "name_raw": "Dean A. Cray",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "CRAYDA"
+      },
+      {
+       "name_raw": "W. Edward Crockett",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "CROCWE"
+      },
+      {
+       "name_raw": "Lucien J.B. Daigle",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "DAIGLJ"
+      },
+      {
+       "name_raw": "Flavia M. DeBrito",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "DEBRFM"
+      },
+      {
+       "name_raw": "Deqa Dhalac",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "DHALDE"
+      },
+      {
+       "name_raw": "James F. Dill",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "DILLJF"
+      },
+      {
+       "name_raw": "Janice S. Dodge",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "DODGJS"
+      },
+      {
+       "name_raw": "Victoria W. Doudera",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "DOUDVW"
+      },
+      {
+       "name_raw": "Gary A. Drinkwater",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "DRINGA"
+      },
+      {
+       "name_raw": "John E. Ducharme III",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "DUCHJE"
+      },
+      {
+       "name_raw": "Holly Rae Eaton",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "EATOHR"
+      },
+      {
+       "name_raw": "John Eder",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "EDERJ@"
+      },
+      {
+       "name_raw": "Sean Faircloth",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "FAIRSF"
+      },
+      {
+       "name_raw": "Wayne K. Farrin",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "FARRWK"
+      },
+      {
+       "name_raw": "Billy Bob Faulkingham",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "FAULWB"
+      },
+      {
+       "name_raw": "Ryan D. Fecteau",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "FECTRM"
+      },
+      {
+       "name_raw": "Paul R. Flynn",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "FLYNPR"
+      },
+      {
+       "name_raw": "Robert A. Foley",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "FOLERA"
+      },
+      {
+       "name_raw": "Steven D. Foster",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "FOSTSD"
+      },
+      {
+       "name_raw": "Ann Fredericks",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "FREDAN"
+      },
+      {
+       "name_raw": "Kenneth Wade Fredette",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "FREDKW"
+      },
+      {
+       "name_raw": "Gary Friedmann",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "FRIEGA"
+      },
+      {
+       "name_raw": "Sharon C. Frost",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "FROSSC"
+      },
+      {
+       "name_raw": "Drew Gattine",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "GATTAM"
+      },
+      {
+       "name_raw": "Valli D. Geiger",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "GEIGVD"
+      },
+      {
+       "name_raw": "Traci Gere",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "GERETR"
+      },
+      {
+       "name_raw": "Irene A. Gifford",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "GIFFIA"
+      },
+      {
+       "name_raw": "Cheryl A. Golek",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "GOLECA"
+      },
+      {
+       "name_raw": "Anne P. Graham",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "GRAHAP"
+      },
+      {
+       "name_raw": "Lori K. Gramlich",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "GRAMLK"
+      },
+      {
+       "name_raw": "Randall Adam Greenwood",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "GREERA"
+      },
+      {
+       "name_raw": "Abigail W. Griffin",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "absent",
+       "source_member_id": "GRIFAW"
+      },
+      {
+       "name_raw": "Timothy C. Guerrette",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "GUERTC"
+      },
+      {
+       "name_raw": "Kimberly M. Haggan",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "HAGGKM"
+      },
+      {
+       "name_raw": "Randall C. Hall",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "HALLRC"
+      },
+      {
+       "name_raw": "Scott A. Harriman",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "HARRSA"
+      },
+      {
+       "name_raw": "Tavis Rock Hasenfus",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "HASETR"
+      },
+      {
+       "name_raw": "Rachel A. Henderson",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "HENDRA"
+      },
+      {
+       "name_raw": "Allison Hepler",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "HEPLAL"
+      },
+      {
+       "name_raw": "Benjamin C. Hymes",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "HYMEBC"
+      },
+      {
+       "name_raw": "Caldwell Jackson",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "absent",
+       "source_member_id": "JACKCA"
+      },
+      {
+       "name_raw": "Cassie Lynn Julia",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "JULICL"
+      },
+      {
+       "name_raw": "Christopher J. Kessler",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "KESSCJ"
+      },
+      {
+       "name_raw": "Amy D. Kuhn",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "KUHNAD"
+      },
+      {
+       "name_raw": "Michel A. Lajoie",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "LAJOMA"
+      },
+      {
+       "name_raw": "Michael J. Lance",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "LANCMJ"
+      },
+      {
+       "name_raw": "Lucas John Lanigan",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "absent",
+       "source_member_id": "LANILJ"
+      },
+      {
+       "name_raw": "Thomas A. Lavigne",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "LAVITA"
+      },
+      {
+       "name_raw": "Adam R. Lee",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "LEEAR"
+      },
+      {
+       "name_raw": "Michael H. Lemelin",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "LEMEMH"
+      },
+      {
+       "name_raw": "Laurel D. Libby",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "LIBBLD"
+      },
+      {
+       "name_raw": "Grayson B. Lookner",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "LOOKGB"
+      },
+      {
+       "name_raw": "Sheila A. Lyman",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "absent",
+       "source_member_id": "LYMASA"
+      },
+      {
+       "name_raw": "Rafael Leo Macias",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "MACIRL"
+      },
+      {
+       "name_raw": "Marc G. Malon II",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "MALOMG"
+      },
+      {
+       "name_raw": "Richard G. Mason",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "MASORG"
+      },
+      {
+       "name_raw": "Anne-Marie Mastraccio",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "MASTA@"
+      },
+      {
+       "name_raw": "Kristi Michele Mathieson",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "MATHKM"
+      },
+      {
+       "name_raw": "Ann Higgins Matlack",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "MATLAH"
+      },
+      {
+       "name_raw": "Julia A.G. McCabe",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "MCCAJA"
+      },
+      {
+       "name_raw": "Mathew David McIntyre",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "MCINMD"
+      },
+      {
+       "name_raw": "Michele Meyer",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "MEYEMI"
+      },
+      {
+       "name_raw": "Nina Azella Milliken",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "MILLNA"
+      },
+      {
+       "name_raw": "Arthur Kevin Mingo",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "MINGAK"
+      },
+      {
+       "name_raw": "Christina R.C. Mitchell",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "MITCCR"
+      },
+      {
+       "name_raw": "Karen L. Montell",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "MONTKL"
+      },
+      {
+       "name_raw": "Matt Moonen",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "MOONMW"
+      },
+      {
+       "name_raw": "Joshua Morris",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "MORRJO"
+      },
+      {
+       "name_raw": "Kelly Noonan Murphy",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "MURPKN"
+      },
+      {
+       "name_raw": "Robert W. Nutting",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "NUTTRW"
+      },
+      {
+       "name_raw": "Dani L. O'Halloran",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "OHALDL"
+      },
+      {
+       "name_raw": "Rolf A. Olsen Jr.",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "OLSERA"
+      },
+      {
+       "name_raw": "Laurie Osher",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "OSHELA"
+      },
+      {
+       "name_raw": "Wayne R. Parry",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "PARRWR"
+      },
+      {
+       "name_raw": "Reagan L. Paul",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "PAULRL"
+      },
+      {
+       "name_raw": "Chad R. Perkins",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "PERKCR"
+      },
+      {
+       "name_raw": "William D. Pluecker",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "PLUEWD"
+      },
+      {
+       "name_raw": "Jennifer L. Poirier",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "POIRJL"
+      },
+      {
+       "name_raw": "Kimberly J. Pomerleau",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "POMEKJ"
+      },
+      {
+       "name_raw": "Dylan R. Pugh",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "PUGHDR"
+      },
+      {
+       "name_raw": "Tracy L. Quint",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "QUINTL"
+      },
+      {
+       "name_raw": "Ambureen Rana",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "RANAAM"
+      },
+      {
+       "name_raw": "D. Michael Ray",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "RAYDMI"
+      },
+      {
+       "name_raw": "Morgan J. Rielly",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "RIELMJ"
+      },
+      {
+       "name_raw": "Tiffany Roberts",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "ROBETI"
+      },
+      {
+       "name_raw": "Amy J. Roeder",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "ROEDAJ"
+      },
+      {
+       "name_raw": "David M. Rollins",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "ROLLDM"
+      },
+      {
+       "name_raw": "Shelley Rudnicki",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "RUDNSH"
+      },
+      {
+       "name_raw": "Walter Gerard Runte Jr.",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "RUNTWG"
+      },
+      {
+       "name_raw": "Melanie F. Sachs",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "SACHMF"
+      },
+      {
+       "name_raw": "Suzanne M. Salisbury",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "SALISM"
+      },
+      {
+       "name_raw": "Holly T. Sargent",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "SARGHT"
+      },
+      {
+       "name_raw": "Eleanor Y. Sato",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "SATOEY"
+      },
+      {
+       "name_raw": "Daniel Sayre",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "SAYRDA"
+      },
+      {
+       "name_raw": "Tammy L. Schmersal-Burgess",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "SCHMTL"
+      },
+      {
+       "name_raw": "Daniel Joseph Shagoury",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "SHAGDJ"
+      },
+      {
+       "name_raw": "Abden S. Simmons",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "SIMMAS"
+      },
+      {
+       "name_raw": "David A. Sinclair",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "SINCDA"
+      },
+      {
+       "name_raw": "Charles A. Skold",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "SKOLCA"
+      },
+      {
+       "name_raw": "Katrina J. Smith",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "SMITKJ"
+      },
+      {
+       "name_raw": "Michael Soboleski",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "SOBOMI"
+      },
+      {
+       "name_raw": "Holly B. Stover",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "STOVHB"
+      },
+      {
+       "name_raw": "Tiffany Strout",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "STROTI"
+      },
+      {
+       "name_raw": "Laura D. Supica",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "SUPILD"
+      },
+      {
+       "name_raw": "Gregory Lewis Swallow",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "SWALGL"
+      },
+      {
+       "name_raw": "Parnell William Terry",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "TERRPW"
+      },
+      {
+       "name_raw": "James E. Thorne",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "THORJE"
+      },
+      {
+       "name_raw": "William R. Tuell",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "TUELWR"
+      },
+      {
+       "name_raw": "Joseph F. Underwood",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "absent",
+       "source_member_id": "UNDEJF"
+      },
+      {
+       "name_raw": "Nathan J. Wadsworth",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "WADSNJ"
+      },
+      {
+       "name_raw": "Mark Walker",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "WALKMA"
+      },
+      {
+       "name_raw": "Sophia B. Warren",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "WARRSB"
+      },
+      {
+       "name_raw": "Kilton M. Webb",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "WEBBKM"
+      },
+      {
+       "name_raw": "James Lee White",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "WHITJL"
+      },
+      {
+       "name_raw": "Russell P. White",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "WHITRP"
+      },
+      {
+       "name_raw": "David Woodsome",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "absent",
+       "source_member_id": "WOODDA"
+      },
+      {
+       "name_raw": "Peter Conley Wood",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "WOODPC"
+      },
+      {
+       "name_raw": "Stephen J. Wood",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "WOODSJ"
+      },
+      {
+       "name_raw": "Yusuf M. Yusuf",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "YUSUYM"
+      },
+      {
+       "name_raw": "Samuel Lewis Zager",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "ZAGESL"
+      }
+     ],
+     "chamber_id": "me-lower",
+     "committee_source_key": null,
+     "direction": null,
+     "motion": "suspend house rule 515",
+     "motion_kind": "procedural",
+     "record_kind": "roll_call",
+     "reported_counts": {
+      "absent": 6,
+      "aye": 72,
+      "excused": 0,
+      "nay": 72
+     },
+     "result": "fail",
+     "source_key": "rollcall/15979",
+     "threshold": "majority_voting",
+     "voted_at": null,
+     "voted_on": "2026-04-14"
+    },
+    {
+     "casts": [
+      {
+       "name_raw": "Mana H. Abdi",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "ABDIMH"
+      },
+      {
+       "name_raw": "Jeffrey Sean Adams",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "ADAMJS"
+      },
+      {
+       "name_raw": "Roger Clarence Albert",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "ALBERC"
+      },
+      {
+       "name_raw": "Daniel J. Ankeles",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "ANKEDJ"
+      },
+      {
+       "name_raw": "Amy Bradstreet Arata",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "ARATAB"
+      },
+      {
+       "name_raw": "Marshall F. Archer",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "ARCHMF"
+      },
+      {
+       "name_raw": "Donald J. Ardell",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "ARDEDJ"
+      },
+      {
+       "name_raw": "Poppy Arford",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "ARFOPO"
+      },
+      {
+       "name_raw": "Mark Michael Babin",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "BABIMM"
+      },
+      {
+       "name_raw": "Barbara A. Bagshaw",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "BAGSBA"
+      },
+      {
+       "name_raw": "Matthew D. Beck",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "BECKMD"
+      },
+      {
+       "name_raw": "Arthur L. Bell",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "BELLAL"
+      },
+      {
+       "name_raw": "Steven M. Bishop",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "BISHSM"
+      },
+      {
+       "name_raw": "Mark John Blier",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "BLIEMJ"
+      },
+      {
+       "name_raw": "David W. Boyer Jr.",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "BOYEDW"
+      },
+      {
+       "name_raw": "Michelle Nicole Boyer",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "BOYEMN"
+      },
+      {
+       "name_raw": "Michael F. Brennan",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "BRENMF2"
+      },
+      {
+       "name_raw": "William R. Bridgeo",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "BRIDWR"
+      },
+      {
+       "name_raw": "Stephan M. Bunker",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "BUNKSM"
+      },
+      {
+       "name_raw": "Richard H. Campbell",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "CAMPRH"
+      },
+      {
+       "name_raw": "Nathan M. Carlow",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "CARLNM"
+      },
+      {
+       "name_raw": "Elizabeth M. Caruso",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "CARUEM"
+      },
+      {
+       "name_raw": "Quentin J. Chapman",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "CHAPQJ"
+      },
+      {
+       "name_raw": "Marygrace Caroline Cimino",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "CIMIMC"
+      },
+      {
+       "name_raw": "Sally Jeane Cluchey",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "CLUCSJ"
+      },
+      {
+       "name_raw": "Alicia Collins",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "COLLAC"
+      },
+      {
+       "name_raw": "Amanda N. Collamore",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "COLLAN"
+      },
+      {
+       "name_raw": "Mark C. Cooper",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "COOPMC"
+      },
+      {
+       "name_raw": "Lynn Holland Copeland",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "COPELH"
+      },
+      {
+       "name_raw": "Lydia V. Crafts",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "CRAFLV"
+      },
+      {
+       "name_raw": "Dean A. Cray",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "CRAYDA"
+      },
+      {
+       "name_raw": "W. Edward Crockett",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "CROCWE"
+      },
+      {
+       "name_raw": "Lucien J.B. Daigle",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "DAIGLJ"
+      },
+      {
+       "name_raw": "Flavia M. DeBrito",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "DEBRFM"
+      },
+      {
+       "name_raw": "Deqa Dhalac",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "DHALDE"
+      },
+      {
+       "name_raw": "James F. Dill",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "DILLJF"
+      },
+      {
+       "name_raw": "Janice S. Dodge",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "DODGJS"
+      },
+      {
+       "name_raw": "Victoria W. Doudera",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "DOUDVW"
+      },
+      {
+       "name_raw": "Gary A. Drinkwater",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "DRINGA"
+      },
+      {
+       "name_raw": "John E. Ducharme III",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "DUCHJE"
+      },
+      {
+       "name_raw": "Holly Rae Eaton",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "EATOHR"
+      },
+      {
+       "name_raw": "John Eder",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "EDERJ@"
+      },
+      {
+       "name_raw": "Sean Faircloth",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "FAIRSF"
+      },
+      {
+       "name_raw": "Wayne K. Farrin",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "FARRWK"
+      },
+      {
+       "name_raw": "Billy Bob Faulkingham",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "FAULWB"
+      },
+      {
+       "name_raw": "Ryan D. Fecteau",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "FECTRM"
+      },
+      {
+       "name_raw": "Paul R. Flynn",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "FLYNPR"
+      },
+      {
+       "name_raw": "Robert A. Foley",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "FOLERA"
+      },
+      {
+       "name_raw": "Steven D. Foster",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "FOSTSD"
+      },
+      {
+       "name_raw": "Ann Fredericks",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "FREDAN"
+      },
+      {
+       "name_raw": "Kenneth Wade Fredette",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "FREDKW"
+      },
+      {
+       "name_raw": "Gary Friedmann",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "FRIEGA"
+      },
+      {
+       "name_raw": "Sharon C. Frost",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "FROSSC"
+      },
+      {
+       "name_raw": "Drew Gattine",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "GATTAM"
+      },
+      {
+       "name_raw": "Valli D. Geiger",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "GEIGVD"
+      },
+      {
+       "name_raw": "Traci Gere",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "GERETR"
+      },
+      {
+       "name_raw": "Irene A. Gifford",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "GIFFIA"
+      },
+      {
+       "name_raw": "Cheryl A. Golek",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "GOLECA"
+      },
+      {
+       "name_raw": "Anne P. Graham",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "GRAHAP"
+      },
+      {
+       "name_raw": "Lori K. Gramlich",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "GRAMLK"
+      },
+      {
+       "name_raw": "Randall Adam Greenwood",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "GREERA"
+      },
+      {
+       "name_raw": "Abigail W. Griffin",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "absent",
+       "source_member_id": "GRIFAW"
+      },
+      {
+       "name_raw": "Timothy C. Guerrette",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "GUERTC"
+      },
+      {
+       "name_raw": "Kimberly M. Haggan",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "HAGGKM"
+      },
+      {
+       "name_raw": "Randall C. Hall",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "HALLRC"
+      },
+      {
+       "name_raw": "Scott A. Harriman",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "HARRSA"
+      },
+      {
+       "name_raw": "Tavis Rock Hasenfus",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "HASETR"
+      },
+      {
+       "name_raw": "Rachel A. Henderson",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "HENDRA"
+      },
+      {
+       "name_raw": "Allison Hepler",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "HEPLAL"
+      },
+      {
+       "name_raw": "Benjamin C. Hymes",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "HYMEBC"
+      },
+      {
+       "name_raw": "Caldwell Jackson",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "absent",
+       "source_member_id": "JACKCA"
+      },
+      {
+       "name_raw": "Cassie Lynn Julia",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "JULICL"
+      },
+      {
+       "name_raw": "Christopher J. Kessler",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "KESSCJ"
+      },
+      {
+       "name_raw": "Amy D. Kuhn",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "KUHNAD"
+      },
+      {
+       "name_raw": "Michel A. Lajoie",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "LAJOMA"
+      },
+      {
+       "name_raw": "Michael J. Lance",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "LANCMJ"
+      },
+      {
+       "name_raw": "Lucas John Lanigan",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "absent",
+       "source_member_id": "LANILJ"
+      },
+      {
+       "name_raw": "Thomas A. Lavigne",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "LAVITA"
+      },
+      {
+       "name_raw": "Adam R. Lee",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "LEEAR"
+      },
+      {
+       "name_raw": "Michael H. Lemelin",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "LEMEMH"
+      },
+      {
+       "name_raw": "Laurel D. Libby",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "LIBBLD"
+      },
+      {
+       "name_raw": "Grayson B. Lookner",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "LOOKGB"
+      },
+      {
+       "name_raw": "Sheila A. Lyman",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "absent",
+       "source_member_id": "LYMASA"
+      },
+      {
+       "name_raw": "Rafael Leo Macias",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "MACIRL"
+      },
+      {
+       "name_raw": "Marc G. Malon II",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "MALOMG"
+      },
+      {
+       "name_raw": "Richard G. Mason",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "MASORG"
+      },
+      {
+       "name_raw": "Anne-Marie Mastraccio",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "MASTA@"
+      },
+      {
+       "name_raw": "Kristi Michele Mathieson",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "MATHKM"
+      },
+      {
+       "name_raw": "Ann Higgins Matlack",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "MATLAH"
+      },
+      {
+       "name_raw": "Julia A.G. McCabe",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "MCCAJA"
+      },
+      {
+       "name_raw": "Mathew David McIntyre",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "MCINMD"
+      },
+      {
+       "name_raw": "Michele Meyer",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "MEYEMI"
+      },
+      {
+       "name_raw": "Nina Azella Milliken",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "MILLNA"
+      },
+      {
+       "name_raw": "Arthur Kevin Mingo",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "MINGAK"
+      },
+      {
+       "name_raw": "Christina R.C. Mitchell",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "MITCCR"
+      },
+      {
+       "name_raw": "Karen L. Montell",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "MONTKL"
+      },
+      {
+       "name_raw": "Matt Moonen",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "MOONMW"
+      },
+      {
+       "name_raw": "Joshua Morris",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "MORRJO"
+      },
+      {
+       "name_raw": "Kelly Noonan Murphy",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "MURPKN"
+      },
+      {
+       "name_raw": "Robert W. Nutting",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "NUTTRW"
+      },
+      {
+       "name_raw": "Dani L. O'Halloran",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "OHALDL"
+      },
+      {
+       "name_raw": "Rolf A. Olsen Jr.",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "OLSERA"
+      },
+      {
+       "name_raw": "Laurie Osher",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "OSHELA"
+      },
+      {
+       "name_raw": "Wayne R. Parry",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "PARRWR"
+      },
+      {
+       "name_raw": "Reagan L. Paul",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "PAULRL"
+      },
+      {
+       "name_raw": "Chad R. Perkins",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "PERKCR"
+      },
+      {
+       "name_raw": "William D. Pluecker",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "PLUEWD"
+      },
+      {
+       "name_raw": "Jennifer L. Poirier",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "POIRJL"
+      },
+      {
+       "name_raw": "Kimberly J. Pomerleau",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "POMEKJ"
+      },
+      {
+       "name_raw": "Dylan R. Pugh",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "PUGHDR"
+      },
+      {
+       "name_raw": "Tracy L. Quint",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "QUINTL"
+      },
+      {
+       "name_raw": "Ambureen Rana",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "RANAAM"
+      },
+      {
+       "name_raw": "D. Michael Ray",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "RAYDMI"
+      },
+      {
+       "name_raw": "Morgan J. Rielly",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "RIELMJ"
+      },
+      {
+       "name_raw": "Tiffany Roberts",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "ROBETI"
+      },
+      {
+       "name_raw": "Amy J. Roeder",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "ROEDAJ"
+      },
+      {
+       "name_raw": "David M. Rollins",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "ROLLDM"
+      },
+      {
+       "name_raw": "Shelley Rudnicki",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "RUDNSH"
+      },
+      {
+       "name_raw": "Walter Gerard Runte Jr.",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "RUNTWG"
+      },
+      {
+       "name_raw": "Melanie F. Sachs",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "SACHMF"
+      },
+      {
+       "name_raw": "Suzanne M. Salisbury",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "SALISM"
+      },
+      {
+       "name_raw": "Holly T. Sargent",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "SARGHT"
+      },
+      {
+       "name_raw": "Eleanor Y. Sato",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "SATOEY"
+      },
+      {
+       "name_raw": "Daniel Sayre",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "SAYRDA"
+      },
+      {
+       "name_raw": "Tammy L. Schmersal-Burgess",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "SCHMTL"
+      },
+      {
+       "name_raw": "Daniel Joseph Shagoury",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "SHAGDJ"
+      },
+      {
+       "name_raw": "Abden S. Simmons",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "SIMMAS"
+      },
+      {
+       "name_raw": "David A. Sinclair",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "SINCDA"
+      },
+      {
+       "name_raw": "Charles A. Skold",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "SKOLCA"
+      },
+      {
+       "name_raw": "Katrina J. Smith",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "SMITKJ"
+      },
+      {
+       "name_raw": "Michael Soboleski",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "SOBOMI"
+      },
+      {
+       "name_raw": "Holly B. Stover",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "STOVHB"
+      },
+      {
+       "name_raw": "Tiffany Strout",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "STROTI"
+      },
+      {
+       "name_raw": "Laura D. Supica",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "SUPILD"
+      },
+      {
+       "name_raw": "Gregory Lewis Swallow",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "SWALGL"
+      },
+      {
+       "name_raw": "Parnell William Terry",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "TERRPW"
+      },
+      {
+       "name_raw": "James E. Thorne",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "THORJE"
+      },
+      {
+       "name_raw": "William R. Tuell",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "TUELWR"
+      },
+      {
+       "name_raw": "Joseph F. Underwood",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "absent",
+       "source_member_id": "UNDEJF"
+      },
+      {
+       "name_raw": "Nathan J. Wadsworth",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "WADSNJ"
+      },
+      {
+       "name_raw": "Mark Walker",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "WALKMA"
+      },
+      {
+       "name_raw": "Sophia B. Warren",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "WARRSB"
+      },
+      {
+       "name_raw": "Kilton M. Webb",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "WEBBKM"
+      },
+      {
+       "name_raw": "James Lee White",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "WHITJL"
+      },
+      {
+       "name_raw": "Russell P. White",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "WHITRP"
+      },
+      {
+       "name_raw": "David Woodsome",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "absent",
+       "source_member_id": "WOODDA"
+      },
+      {
+       "name_raw": "Peter Conley Wood",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "WOODPC"
+      },
+      {
+       "name_raw": "Stephen J. Wood",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "WOODSJ"
+      },
+      {
+       "name_raw": "Yusuf M. Yusuf",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "YUSUYM"
+      },
+      {
+       "name_raw": "Samuel Lewis Zager",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "ZAGESL"
+      }
+     ],
+     "chamber_id": "me-lower",
+     "committee_source_key": null,
+     "direction": null,
+     "motion": "recon of maj rep otp-am by ca-a",
+     "motion_kind": "reconsider",
+     "record_kind": "roll_call",
+     "reported_counts": {
+      "absent": 6,
+      "aye": 74,
+      "excused": 0,
+      "nay": 70
+     },
+     "result": "pass",
+     "source_key": "rollcall/15981",
+     "threshold": "majority_voting",
+     "voted_at": null,
+     "voted_on": "2026-04-14"
+    },
+    {
+     "casts": [
+      {
+       "name_raw": "Mana H. Abdi",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "ABDIMH"
+      },
+      {
+       "name_raw": "Jeffrey Sean Adams",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "ADAMJS"
+      },
+      {
+       "name_raw": "Roger Clarence Albert",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "ALBERC"
+      },
+      {
+       "name_raw": "Daniel J. Ankeles",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "ANKEDJ"
+      },
+      {
+       "name_raw": "Amy Bradstreet Arata",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "ARATAB"
+      },
+      {
+       "name_raw": "Marshall F. Archer",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "ARCHMF"
+      },
+      {
+       "name_raw": "Donald J. Ardell",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "ARDEDJ"
+      },
+      {
+       "name_raw": "Poppy Arford",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "ARFOPO"
+      },
+      {
+       "name_raw": "Mark Michael Babin",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "BABIMM"
+      },
+      {
+       "name_raw": "Barbara A. Bagshaw",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "BAGSBA"
+      },
+      {
+       "name_raw": "Matthew D. Beck",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "BECKMD"
+      },
+      {
+       "name_raw": "Arthur L. Bell",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "BELLAL"
+      },
+      {
+       "name_raw": "Steven M. Bishop",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "BISHSM"
+      },
+      {
+       "name_raw": "Mark John Blier",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "BLIEMJ"
+      },
+      {
+       "name_raw": "David W. Boyer Jr.",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "BOYEDW"
+      },
+      {
+       "name_raw": "Michelle Nicole Boyer",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "BOYEMN"
+      },
+      {
+       "name_raw": "Michael F. Brennan",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "BRENMF2"
+      },
+      {
+       "name_raw": "William R. Bridgeo",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "BRIDWR"
+      },
+      {
+       "name_raw": "Stephan M. Bunker",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "BUNKSM"
+      },
+      {
+       "name_raw": "Richard H. Campbell",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "CAMPRH"
+      },
+      {
+       "name_raw": "Nathan M. Carlow",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "CARLNM"
+      },
+      {
+       "name_raw": "Elizabeth M. Caruso",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "CARUEM"
+      },
+      {
+       "name_raw": "Quentin J. Chapman",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "CHAPQJ"
+      },
+      {
+       "name_raw": "Marygrace Caroline Cimino",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "CIMIMC"
+      },
+      {
+       "name_raw": "Sally Jeane Cluchey",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "CLUCSJ"
+      },
+      {
+       "name_raw": "Alicia Collins",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "COLLAC"
+      },
+      {
+       "name_raw": "Amanda N. Collamore",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "COLLAN"
+      },
+      {
+       "name_raw": "Mark C. Cooper",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "COOPMC"
+      },
+      {
+       "name_raw": "Lynn Holland Copeland",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "COPELH"
+      },
+      {
+       "name_raw": "Lydia V. Crafts",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "CRAFLV"
+      },
+      {
+       "name_raw": "Dean A. Cray",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "CRAYDA"
+      },
+      {
+       "name_raw": "W. Edward Crockett",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "CROCWE"
+      },
+      {
+       "name_raw": "Lucien J.B. Daigle",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "DAIGLJ"
+      },
+      {
+       "name_raw": "Flavia M. DeBrito",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "DEBRFM"
+      },
+      {
+       "name_raw": "Deqa Dhalac",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "DHALDE"
+      },
+      {
+       "name_raw": "James F. Dill",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "DILLJF"
+      },
+      {
+       "name_raw": "Janice S. Dodge",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "DODGJS"
+      },
+      {
+       "name_raw": "Victoria W. Doudera",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "DOUDVW"
+      },
+      {
+       "name_raw": "Gary A. Drinkwater",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "DRINGA"
+      },
+      {
+       "name_raw": "John E. Ducharme III",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "DUCHJE"
+      },
+      {
+       "name_raw": "Holly Rae Eaton",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "EATOHR"
+      },
+      {
+       "name_raw": "John Eder",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "EDERJ@"
+      },
+      {
+       "name_raw": "Sean Faircloth",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "FAIRSF"
+      },
+      {
+       "name_raw": "Wayne K. Farrin",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "FARRWK"
+      },
+      {
+       "name_raw": "Billy Bob Faulkingham",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "FAULWB"
+      },
+      {
+       "name_raw": "Ryan D. Fecteau",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "FECTRM"
+      },
+      {
+       "name_raw": "Paul R. Flynn",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "FLYNPR"
+      },
+      {
+       "name_raw": "Robert A. Foley",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "FOLERA"
+      },
+      {
+       "name_raw": "Steven D. Foster",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "FOSTSD"
+      },
+      {
+       "name_raw": "Ann Fredericks",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "FREDAN"
+      },
+      {
+       "name_raw": "Kenneth Wade Fredette",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "FREDKW"
+      },
+      {
+       "name_raw": "Gary Friedmann",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "FRIEGA"
+      },
+      {
+       "name_raw": "Sharon C. Frost",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "FROSSC"
+      },
+      {
+       "name_raw": "Drew Gattine",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "GATTAM"
+      },
+      {
+       "name_raw": "Valli D. Geiger",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "GEIGVD"
+      },
+      {
+       "name_raw": "Traci Gere",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "GERETR"
+      },
+      {
+       "name_raw": "Irene A. Gifford",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "GIFFIA"
+      },
+      {
+       "name_raw": "Cheryl A. Golek",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "GOLECA"
+      },
+      {
+       "name_raw": "Anne P. Graham",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "GRAHAP"
+      },
+      {
+       "name_raw": "Lori K. Gramlich",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "GRAMLK"
+      },
+      {
+       "name_raw": "Randall Adam Greenwood",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "GREERA"
+      },
+      {
+       "name_raw": "Abigail W. Griffin",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "absent",
+       "source_member_id": "GRIFAW"
+      },
+      {
+       "name_raw": "Timothy C. Guerrette",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "GUERTC"
+      },
+      {
+       "name_raw": "Kimberly M. Haggan",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "HAGGKM"
+      },
+      {
+       "name_raw": "Randall C. Hall",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "HALLRC"
+      },
+      {
+       "name_raw": "Scott A. Harriman",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "HARRSA"
+      },
+      {
+       "name_raw": "Tavis Rock Hasenfus",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "HASETR"
+      },
+      {
+       "name_raw": "Rachel A. Henderson",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "HENDRA"
+      },
+      {
+       "name_raw": "Allison Hepler",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "HEPLAL"
+      },
+      {
+       "name_raw": "Benjamin C. Hymes",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "HYMEBC"
+      },
+      {
+       "name_raw": "Caldwell Jackson",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "absent",
+       "source_member_id": "JACKCA"
+      },
+      {
+       "name_raw": "Cassie Lynn Julia",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "JULICL"
+      },
+      {
+       "name_raw": "Christopher J. Kessler",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "KESSCJ"
+      },
+      {
+       "name_raw": "Amy D. Kuhn",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "KUHNAD"
+      },
+      {
+       "name_raw": "Michel A. Lajoie",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "LAJOMA"
+      },
+      {
+       "name_raw": "Michael J. Lance",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "LANCMJ"
+      },
+      {
+       "name_raw": "Lucas John Lanigan",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "LANILJ"
+      },
+      {
+       "name_raw": "Thomas A. Lavigne",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "LAVITA"
+      },
+      {
+       "name_raw": "Adam R. Lee",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "LEEAR"
+      },
+      {
+       "name_raw": "Michael H. Lemelin",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "LEMEMH"
+      },
+      {
+       "name_raw": "Laurel D. Libby",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "LIBBLD"
+      },
+      {
+       "name_raw": "Grayson B. Lookner",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "LOOKGB"
+      },
+      {
+       "name_raw": "Sheila A. Lyman",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "absent",
+       "source_member_id": "LYMASA"
+      },
+      {
+       "name_raw": "Rafael Leo Macias",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "MACIRL"
+      },
+      {
+       "name_raw": "Marc G. Malon II",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "MALOMG"
+      },
+      {
+       "name_raw": "Richard G. Mason",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "MASORG"
+      },
+      {
+       "name_raw": "Anne-Marie Mastraccio",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "MASTA@"
+      },
+      {
+       "name_raw": "Kristi Michele Mathieson",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "MATHKM"
+      },
+      {
+       "name_raw": "Ann Higgins Matlack",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "MATLAH"
+      },
+      {
+       "name_raw": "Julia A.G. McCabe",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "MCCAJA"
+      },
+      {
+       "name_raw": "Mathew David McIntyre",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "MCINMD"
+      },
+      {
+       "name_raw": "Michele Meyer",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "MEYEMI"
+      },
+      {
+       "name_raw": "Nina Azella Milliken",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "MILLNA"
+      },
+      {
+       "name_raw": "Arthur Kevin Mingo",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "MINGAK"
+      },
+      {
+       "name_raw": "Christina R.C. Mitchell",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "MITCCR"
+      },
+      {
+       "name_raw": "Karen L. Montell",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "MONTKL"
+      },
+      {
+       "name_raw": "Matt Moonen",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "MOONMW"
+      },
+      {
+       "name_raw": "Joshua Morris",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "MORRJO"
+      },
+      {
+       "name_raw": "Kelly Noonan Murphy",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "MURPKN"
+      },
+      {
+       "name_raw": "Robert W. Nutting",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "NUTTRW"
+      },
+      {
+       "name_raw": "Dani L. O'Halloran",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "OHALDL"
+      },
+      {
+       "name_raw": "Rolf A. Olsen Jr.",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "OLSERA"
+      },
+      {
+       "name_raw": "Laurie Osher",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "OSHELA"
+      },
+      {
+       "name_raw": "Wayne R. Parry",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "PARRWR"
+      },
+      {
+       "name_raw": "Reagan L. Paul",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "PAULRL"
+      },
+      {
+       "name_raw": "Chad R. Perkins",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "PERKCR"
+      },
+      {
+       "name_raw": "William D. Pluecker",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "PLUEWD"
+      },
+      {
+       "name_raw": "Jennifer L. Poirier",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "POIRJL"
+      },
+      {
+       "name_raw": "Kimberly J. Pomerleau",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "POMEKJ"
+      },
+      {
+       "name_raw": "Dylan R. Pugh",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "PUGHDR"
+      },
+      {
+       "name_raw": "Tracy L. Quint",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "QUINTL"
+      },
+      {
+       "name_raw": "Ambureen Rana",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "RANAAM"
+      },
+      {
+       "name_raw": "D. Michael Ray",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "RAYDMI"
+      },
+      {
+       "name_raw": "Morgan J. Rielly",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "RIELMJ"
+      },
+      {
+       "name_raw": "Tiffany Roberts",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "ROBETI"
+      },
+      {
+       "name_raw": "Amy J. Roeder",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "ROEDAJ"
+      },
+      {
+       "name_raw": "David M. Rollins",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "ROLLDM"
+      },
+      {
+       "name_raw": "Shelley Rudnicki",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "RUDNSH"
+      },
+      {
+       "name_raw": "Walter Gerard Runte Jr.",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "RUNTWG"
+      },
+      {
+       "name_raw": "Melanie F. Sachs",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "SACHMF"
+      },
+      {
+       "name_raw": "Suzanne M. Salisbury",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "SALISM"
+      },
+      {
+       "name_raw": "Holly T. Sargent",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "SARGHT"
+      },
+      {
+       "name_raw": "Eleanor Y. Sato",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "SATOEY"
+      },
+      {
+       "name_raw": "Daniel Sayre",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "SAYRDA"
+      },
+      {
+       "name_raw": "Tammy L. Schmersal-Burgess",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "SCHMTL"
+      },
+      {
+       "name_raw": "Daniel Joseph Shagoury",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "SHAGDJ"
+      },
+      {
+       "name_raw": "Abden S. Simmons",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "SIMMAS"
+      },
+      {
+       "name_raw": "David A. Sinclair",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "SINCDA"
+      },
+      {
+       "name_raw": "Charles A. Skold",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "SKOLCA"
+      },
+      {
+       "name_raw": "Katrina J. Smith",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "SMITKJ"
+      },
+      {
+       "name_raw": "Michael Soboleski",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "SOBOMI"
+      },
+      {
+       "name_raw": "Holly B. Stover",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "STOVHB"
+      },
+      {
+       "name_raw": "Tiffany Strout",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "STROTI"
+      },
+      {
+       "name_raw": "Laura D. Supica",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "SUPILD"
+      },
+      {
+       "name_raw": "Gregory Lewis Swallow",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "SWALGL"
+      },
+      {
+       "name_raw": "Parnell William Terry",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "TERRPW"
+      },
+      {
+       "name_raw": "James E. Thorne",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "THORJE"
+      },
+      {
+       "name_raw": "William R. Tuell",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "TUELWR"
+      },
+      {
+       "name_raw": "Joseph F. Underwood",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "absent",
+       "source_member_id": "UNDEJF"
+      },
+      {
+       "name_raw": "Nathan J. Wadsworth",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "WADSNJ"
+      },
+      {
+       "name_raw": "Mark Walker",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "WALKMA"
+      },
+      {
+       "name_raw": "Sophia B. Warren",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "WARRSB"
+      },
+      {
+       "name_raw": "Kilton M. Webb",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "WEBBKM"
+      },
+      {
+       "name_raw": "James Lee White",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "WHITJL"
+      },
+      {
+       "name_raw": "Russell P. White",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "WHITRP"
+      },
+      {
+       "name_raw": "David Woodsome",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "absent",
+       "source_member_id": "WOODDA"
+      },
+      {
+       "name_raw": "Peter Conley Wood",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "WOODPC"
+      },
+      {
+       "name_raw": "Stephen J. Wood",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "WOODSJ"
+      },
+      {
+       "name_raw": "Yusuf M. Yusuf",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "YUSUYM"
+      },
+      {
+       "name_raw": "Samuel Lewis Zager",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "ZAGESL"
+      }
+     ],
+     "chamber_id": "me-lower",
+     "committee_source_key": null,
+     "direction": null,
+     "motion": "suspension of house rule 515",
+     "motion_kind": "procedural",
+     "record_kind": "roll_call",
+     "reported_counts": {
+      "absent": 5,
+      "aye": 74,
+      "excused": 0,
+      "nay": 71
+     },
+     "result": "fail",
+     "source_key": "rollcall/15982",
+     "threshold": "majority_voting",
+     "voted_at": null,
+     "voted_on": "2026-04-14"
+    },
+    {
+     "casts": [
+      {
+       "name_raw": "Donna Bailey",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "BAILDA2"
+      },
+      {
+       "name_raw": "Joseph Baldacci",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "BALJH"
+      },
+      {
+       "name_raw": "Anne Beebe-Center",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "BEEBE-CA"
+      },
+      {
+       "name_raw": "Richard A. Bennett",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "BENNRA"
+      },
+      {
+       "name_raw": "Susan Bernard",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "BERNSU2"
+      },
+      {
+       "name_raw": "Bruce A. Bickford",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "BICKBA2"
+      },
+      {
+       "name_raw": "Russell J. Black",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "BLACRJ2"
+      },
+      {
+       "name_raw": "Richard T. Bradstreet",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "BRADRT2"
+      },
+      {
+       "name_raw": "Anne M. Carney",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "CARNAM2"
+      },
+      {
+       "name_raw": "Glenn Curry",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "CURCP"
+      },
+      {
+       "name_raw": "Scott W. Cyrway",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "CYRWSW"
+      },
+      {
+       "name_raw": "Matthea Daughtry",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "DAUGME2"
+      },
+      {
+       "name_raw": "Jill C. Duson",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "DUSOJC"
+      },
+      {
+       "name_raw": "Bradlee Thomas Farrin",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "excused",
+       "source_member_id": "FARRBT2"
+      },
+      {
+       "name_raw": "Nicole Grohoski",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "excused",
+       "source_member_id": "GROHNI2"
+      },
+      {
+       "name_raw": "Stacey K. Guerin",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "GUERSK2"
+      },
+      {
+       "name_raw": "David G. Haggan",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "HAGGDG2"
+      },
+      {
+       "name_raw": "Matthew A. Harrington",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "HARRMA2"
+      },
+      {
+       "name_raw": "Craig Hickman",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "HICKCV2"
+      },
+      {
+       "name_raw": "Henry L. Ingwersen",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "INGWHL2"
+      },
+      {
+       "name_raw": "Mark W. Lawrence",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "LAWRMW2"
+      },
+      {
+       "name_raw": "James D. Libby",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "LIBBJD"
+      },
+      {
+       "name_raw": "Joseph E. Martin",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "MARTINJ"
+      },
+      {
+       "name_raw": "Marianne Moore",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "excused",
+       "source_member_id": "MOORM"
+      },
+      {
+       "name_raw": "Timothy Nangle",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "NANGTY"
+      },
+      {
+       "name_raw": "Teresa S. Pierce",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "PIERTS2"
+      },
+      {
+       "name_raw": "Joseph Rafferty",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "RAFJH"
+      },
+      {
+       "name_raw": "Cameron D. Reny",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "RENYCD"
+      },
+      {
+       "name_raw": "Margaret Rotundo",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "ROTUM@2"
+      },
+      {
+       "name_raw": "Stacy Brenner",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "STABR"
+      },
+      {
+       "name_raw": "Harold L. Stewart III",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "excused",
+       "source_member_id": "STEWHL2"
+      },
+      {
+       "name_raw": "Rachel Talbot Ross",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "TALBR@2"
+      },
+      {
+       "name_raw": "Denise A. Tepler",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "nay",
+       "source_member_id": "TEPLDA2"
+      },
+      {
+       "name_raw": "Jeffrey L. Timberlake",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "TIMBJL2"
+      },
+      {
+       "name_raw": "Michael Tipping",
+       "ocd_person_id": null,
+       "person_id": null,
+       "position": "aye",
+       "source_member_id": "TIPPML"
+      }
+     ],
+     "chamber_id": "me-upper",
+     "committee_source_key": null,
+     "direction": null,
+     "motion": "RECEDE AND CONCUR",
+     "motion_kind": "concurrence",
+     "record_kind": "roll_call",
+     "reported_counts": {
+      "absent": 0,
+      "aye": 22,
+      "excused": 4,
+      "nay": 9
+     },
+     "result": "pass",
+     "source_key": "rollcall/15989",
+     "threshold": "majority_voting",
+     "voted_at": null,
+     "voted_on": "2026-04-29"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "acted_on": "2025-01-30",
+     "actor": "chamber",
+     "chamber_id": "me-lower",
+     "classification": [
+      "introduction",
+      "referral-committee"
+     ],
+     "committee_ref": "Education And Cultural Affairs",
+     "committee_source_key": null,
+     "description": "Received by the Clerk of the House on January 30, 2025. The Bill was REFERRED to the Committee on EDUCATION AND CULTURAL AFFAIRS pursuant to Joint Rule 308.2 and ordered printed pursuant to Joint Rule 401."
+    },
+    {
+     "acted_on": "2025-03-21",
+     "actor": "chamber",
+     "chamber_id": "me-lower",
+     "classification": [],
+     "committee_source_key": null,
+     "description": "Carried over, in the same posture, to the next special or regular session of the 132nd Legislature, pursuant to Joint Order SP 519."
+    },
+    {
+     "acted_on": "2025-05-22",
+     "actor": "chamber",
+     "chamber_id": "me-lower",
+     "classification": [
+      "committee-passage-favorable",
+      "reading-1",
+      "amendment-passage",
+      "reading-3",
+      "passage"
+     ],
+     "committee_source_key": null,
+     "description": "Reports READ. On motion of Representative MURPHY of Scarborough, the Majority Ought to Pass as Amended Report was ACCEPTED. The Bill was READ ONCE. Committee Amendment \"A\" (H-209) was READ and ADOPTED. Under suspension of the rules, the Bill was given its SECOND READING without REFERENCE to the Committee on Bills in the Second Reading. The Bill was PASSED TO BE ENGROSSED as Amended by Committee Amendment \"A\" (H-209). Sent for concurrence. ORDERED SENT FORTHWITH."
+    },
+    {
+     "acted_on": "2025-05-27",
+     "actor": "chamber",
+     "chamber_id": "me-upper",
+     "classification": [
+      "committee-passage-favorable",
+      "reading-1",
+      "amendment-passage",
+      "reading-3",
+      "passage",
+      "concurrence"
+     ],
+     "committee_source_key": null,
+     "description": "Reports Read On motion by Senator RAFFERTY of York the Majority Ought to Pass as Amended Report ACCEPTED. Bill READ ONCE. Committee Amendment \"A\" (H-209) READ and ADOPTED. Under suspension of the Rules, READ A SECOND TIME and PASSED TO BE ENGROSSED AS AMENDED by Committee Amendment \"A\" (H-209) in concurrence."
+    },
+    {
+     "acted_on": "2025-05-28",
+     "actor": "chamber",
+     "chamber_id": "me-lower",
+     "classification": [
+      "passage"
+     ],
+     "committee_source_key": null,
+     "description": "PASSED TO BE ENACTED. Sent for concurrence. ORDERED SENT FORTHWITH."
+    },
+    {
+     "acted_on": "2025-05-28",
+     "actor": "chamber",
+     "chamber_id": "me-upper",
+     "classification": [],
+     "committee_source_key": null,
+     "description": "On motion by Senator ROTUNDO of Androscoggin PLACED ON THE SPECIAL APPROPRIATIONS TABLE pending ENACTMENT in concurrence"
+    },
+    {
+     "acted_on": "2025-06-25",
+     "actor": "chamber",
+     "chamber_id": "me-upper",
+     "classification": [],
+     "committee_source_key": null,
+     "description": "CARRIED OVER, in the same posture, to any special or regular session of the 132nd Legislature, pursuant to Joint Order SP 800."
+    },
+    {
+     "acted_on": "2026-04-13",
+     "actor": "chamber",
+     "chamber_id": "me-upper",
+     "classification": [
+      "reconsideration",
+      "amendment-passage",
+      "reading-3",
+      "passage"
+     ],
+     "committee_source_key": null,
+     "description": "On motion by Senator ROTUNDO of Androscoggin taken from the Special Appropriations Table On motion by Same Senator the Senate SUSPENDED THE RULES to RECONSIDER their actions whereby the Bill was PASSED TO BE ENGROSSED AS AMENDED by Committee Amendment \"A\" (H-209) in concurrence. On further motion by Same Senator the Senate SUSPENDED THE RULES to RECONSIDER their actions whereby Committee Amendment \"A\" (H-209) was ADOPTED. On further motion by Same Senator Senate Amendment \"A\" (S-666) to Committee Amendment \"A\" (H-209) READ and ADOPTED. Committee Amendment \"A\" (H-209) as Amended by Senate Amendment \"A\" (S-666) thereto ADOPTED. PASSED TO BE ENGROSSED AS AMENDED BY Committee Amendment \"A\" (H-209) as Amended by Senate Amendment \"A\" (S-666) thereto in NON-CONCURRENCE. Sent down for concurrence."
+    },
+    {
+     "acted_on": "2026-04-13",
+     "actor": "chamber",
+     "chamber_id": "me-lower",
+     "classification": [
+      "reading-3",
+      "passage",
+      "concurrence"
+     ],
+     "committee_source_key": null,
+     "description": "The House RECEDED and CONCURRED to PASSAGE TO BE ENGROSSED as Amended by Committee Amendment \"A\" (H-209) as Amended by Senate Amendment \"A\" (S-666) thereto. ORDERED SENT FORTHWITH."
+    },
+    {
+     "acted_on": "2026-04-13",
+     "actor": "chamber",
+     "chamber_id": "me-lower",
+     "classification": [
+      "passage"
+     ],
+     "committee_source_key": null,
+     "description": "PASSED TO BE ENACTED. Sent for concurrence. ORDERED SENT FORTHWITH."
+    },
+    {
+     "acted_on": "2026-04-13",
+     "actor": "chamber",
+     "chamber_id": "me-upper",
+     "classification": [
+      "passage",
+      "concurrence"
+     ],
+     "committee_source_key": null,
+     "description": "PASSED TO BE ENACTED, in concurrence."
+    },
+    {
+     "acted_on": "2026-04-26",
+     "actor": "executive",
+     "chamber_id": null,
+     "classification": [
+      "became-law"
+     ],
+     "committee_source_key": null,
+     "description": "Became law without the Governor's signature"
+    }
+   ],
+   "base_number": 323,
+   "bill_type": "LD",
+   "classification": [
+    "bill"
+   ],
+   "committees": [],
+   "description": null,
+   "effective_on": null,
+   "hearings": [],
+   "identifier": "LD 323",
+   "introduced_on": "2025-01-30",
+   "jurisdiction_id": "ocd-jurisdiction/country:us/state:me/government",
+   "origin_chamber_id": "me-lower",
+   "other_source_keys": [],
+   "session_ended": false,
+   "session_identifier": "132",
+   "session_law_cite": "P.L. 2025, c. 773",
+   "short_title": null,
+   "simple_resolution": false,
+   "source": "me-legislature",
+   "source_key": "132/LD 323",
+   "sponsors": [
+    {
+     "added_on": null,
+     "chamber_id": "me-lower",
+     "kind": "primary",
+     "name_raw": "Michael F. Brennan",
+     "ocd_person_id": null,
+     "ordinal": 1,
+     "person_id": null,
+     "removed_on": null,
+     "source_member_id": "BRENMF2"
+    },
+    {
+     "added_on": null,
+     "chamber_id": "me-lower",
+     "kind": "cosponsor",
+     "name_raw": "Drew Gattine",
+     "ocd_person_id": null,
+     "ordinal": 2,
+     "person_id": null,
+     "removed_on": null,
+     "source_member_id": "GATTAM"
+    },
+    {
+     "added_on": null,
+     "chamber_id": "me-lower",
+     "kind": "cosponsor",
+     "name_raw": "Lori K. Gramlich",
+     "ocd_person_id": null,
+     "ordinal": 3,
+     "person_id": null,
+     "removed_on": null,
+     "source_member_id": "GRAMLK"
+    },
+    {
+     "added_on": null,
+     "chamber_id": "me-lower",
+     "kind": "cosponsor",
+     "name_raw": "Kristen Cloutier",
+     "ocd_person_id": null,
+     "ordinal": 4,
+     "person_id": null,
+     "removed_on": null,
+     "source_member_id": "CLOUKS"
+    },
+    {
+     "added_on": null,
+     "chamber_id": "me-lower",
+     "kind": "cosponsor",
+     "name_raw": "Holly B. Stover",
+     "ocd_person_id": null,
+     "ordinal": 5,
+     "person_id": null,
+     "removed_on": null,
+     "source_member_id": "STOVHB"
+    },
+    {
+     "added_on": null,
+     "chamber_id": "me-lower",
+     "kind": "cosponsor",
+     "name_raw": "Janice S. Dodge",
+     "ocd_person_id": null,
+     "ordinal": 6,
+     "person_id": null,
+     "removed_on": null,
+     "source_member_id": "DODGJS"
+    },
+    {
+     "added_on": null,
+     "chamber_id": "me-lower",
+     "kind": "cosponsor",
+     "name_raw": "Kelly Noonan Murphy",
+     "ocd_person_id": null,
+     "ordinal": 7,
+     "person_id": null,
+     "removed_on": null,
+     "source_member_id": "MURPKN"
+    },
+    {
+     "added_on": null,
+     "chamber_id": "me-lower",
+     "kind": "cosponsor",
+     "name_raw": "Holly T. Sargent",
+     "ocd_person_id": null,
+     "ordinal": 8,
+     "person_id": null,
+     "removed_on": null,
+     "source_member_id": "SARGHT"
+    }
+   ],
+   "subjects": [],
+   "title": "An Act to Fund Staff Support for the State Board of Education",
+   "unicameral": false,
+   "versions": [],
+   "votes": []
+  }
+ ]
+}

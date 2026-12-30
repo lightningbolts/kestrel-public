@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfLegislativeDocument xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://WSLWebServices.leg.wa.gov/">
+  <LegislativeDocument>
+    <Name>4409</Name>
+    <ShortFriendlyName>Original Bill</ShortFriendlyName>
+    <Biennium>2025-26</Biennium>
+    <LongFriendlyName>House Concurrent Resolution 4409</LongFriendlyName>
+    <Description />
+    <Type>House Concurrent Resolutions</Type>
+    <Class>Bills</Class>
+    <HtmUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bills/House Concurrent Resolutions/4409.htm</HtmUrl>
+    <HtmCreateDate>2026-03-11T14:32:17.643</HtmCreateDate>
+    <HtmLastModifiedDate>2026-03-11T14:32:17.643</HtmLastModifiedDate>
+    <PdfUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/House Concurrent Resolutions/4409.pdf</PdfUrl>
+    <PdfCreateDate>2026-03-11T14:32:17.9</PdfCreateDate>
+    <PdfLastModifiedDate>2026-03-11T14:32:17.9</PdfLastModifiedDate>
+    <BillId>HCR 4409</BillId>
+  </LegislativeDocument>
+  <LegislativeDocument>
+    <Name>4409.PL</Name>
+    <ShortFriendlyName>Bill as Passed Legislature</ShortFriendlyName>
+    <Biennium>2025-26</Biennium>
+    <LongFriendlyName>House Concurrent Resolution 4409 - as passed by the Legislature</LongFriendlyName>
+    <Description />
+    <Type>House Passed Legislature</Type>
+    <Class>Bills</Class>
+    <HtmUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bills/House Passed Legislature/4409.PL.htm</HtmUrl>
+    <HtmCreateDate>2026-03-12T20:46:01.203</HtmCreateDate>
+    <HtmLastModifiedDate>2026-03-12T20:46:01.203</HtmLastModifiedDate>
+    <PdfUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/House Passed Legislature/4409.PL.pdf</PdfUrl>
+    <PdfCreateDate>2026-03-12T20:46:01.343</PdfCreateDate>
+    <PdfLastModifiedDate>2026-03-12T20:46:01.343</PdfLastModifiedDate>
+    <BillId>HCR 4409</BillId>
+  </LegislativeDocument>
+</ArrayOfLegislativeDocument>

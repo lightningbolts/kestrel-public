@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfSponsor xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://WSLWebServices.leg.wa.gov/">
+  <Sponsor>
+    <Id>34025</Id>
+    <Name>Barnard</Name>
+    <LongName>Representative Barnard</LongName>
+    <Agency>House</Agency>
+    <Acronym>BARN</Acronym>
+    <Type>Primary</Type>
+    <Order>0</Order>
+    <Phone>(360) 786-7986</Phone>
+    <Email>Stephanie.Barnard@leg.wa.gov</Email>
+    <FirstName>Stephanie</FirstName>
+    <LastName>Barnard</LastName>
+  </Sponsor>
+  <Sponsor>
+    <Id>10039</Id>
+    <Name>Springer</Name>
+    <LongName>Representative Springer</LongName>
+    <Agency>House</Agency>
+    <Acronym>SPRI</Acronym>
+    <Type>Secondary</Type>
+    <Order>1</Order>
+    <Phone>(360) 786-7822</Phone>
+    <Email>larry.springer@leg.wa.gov</Email>
+    <FirstName>Larry</FirstName>
+    <LastName>Springer</LastName>
+  </Sponsor>
+</ArrayOfSponsor>

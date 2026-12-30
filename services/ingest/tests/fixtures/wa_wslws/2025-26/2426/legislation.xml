@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfLegislation xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://WSLWebServices.leg.wa.gov/">
+  <Legislation>
+    <Biennium>2025-26</Biennium>
+    <BillId>HB 2426</BillId>
+    <BillNumber>2426</BillNumber>
+    <SubstituteVersion>0</SubstituteVersion>
+    <EngrossedVersion>0</EngrossedVersion>
+    <ShortLegislationType>
+      <ShortLegislationType>B</ShortLegislationType>
+      <LongLegislationType>Bill</LongLegislationType>
+    </ShortLegislationType>
+    <OriginalAgency>House</OriginalAgency>
+    <Active>true</Active>
+    <StateFiscalNote>true</StateFiscalNote>
+    <LocalFiscalNote>false</LocalFiscalNote>
+    <Appropriations>false</Appropriations>
+    <RequestedByGovernor>false</RequestedByGovernor>
+    <RequestedByBudgetCommittee>false</RequestedByBudgetCommittee>
+    <RequestedByDepartment>false</RequestedByDepartment>
+    <RequestedByOther>false</RequestedByOther>
+    <ShortDescription>Pollution control appeals</ShortDescription>
+    <Request>H-2807.1</Request>
+    <IntroducedDate>2026-01-13T00:00:00</IntroducedDate>
+    <CurrentStatus>
+      <BillId>HB 2426</BillId>
+      <HistoryLine>Effective date 6/11/2026.</HistoryLine>
+      <ActionDate>2026-03-18T00:00:00</ActionDate>
+      <AmendedByOppositeBody>false</AmendedByOppositeBody>
+      <PartialVeto>false</PartialVeto>
+      <Veto>false</Veto>
+      <AmendmentsExist>false</AmendmentsExist>
+      <Status>C 98 L 26</Status>
+    </CurrentStatus>
+    <Sponsor>(Bernbaum)</Sponsor>
+    <PrimeSponsorID>34240</PrimeSponsorID>
+    <LongDescription>Improving efficiency in appeals to the pollution control hearings board.</LongDescription>
+    <LegalTitle>AN ACT Relating to improving efficiency in appeals to the pollution control hearings board;</LegalTitle>
+    <Companions />
+  </Legislation>
+</ArrayOfLegislation>

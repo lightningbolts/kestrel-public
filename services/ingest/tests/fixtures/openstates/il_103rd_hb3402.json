@@ -1,0 +1,2810 @@
+{
+ "opencivicdata_bill": [
+  {
+   "citations": [],
+   "classification": [
+    "bill"
+   ],
+   "created_at": "2023-02-18T02:56:09.168584+00:00",
+   "extras": {},
+   "first_action_date": "2023-02-17",
+   "from_organization_id": "ocd-organization/76120f9a-2982-4cc5-a6e2-de7401fa0d38",
+   "id": "ocd-bill/717fef4a-d60d-491a-98a5-9f947044a212",
+   "identifier": "HB 3402",
+   "latest_action_date": "2023-06-09",
+   "latest_action_description": "Public Act . . . . . . . . . 103-0046",
+   "latest_passage_date": "2023-05-04",
+   "legislative_session_id": "6f217854-f6b6-4df5-8c6a-a03d26f66b0e",
+   "subject": [],
+   "title": "SCH CD-HIRING PRIORITIES",
+   "updated_at": "2024-12-16T18:07:15.904949+00:00"
+  }
+ ],
+ "opencivicdata_billaction": [
+  {
+   "bill_id": "ocd-bill/717fef4a-d60d-491a-98a5-9f947044a212",
+   "classification": [
+    "executive-receipt"
+   ],
+   "date": "2023-06-02",
+   "description": "Sent to the Governor",
+   "id": "1029d0a6-f952-42db-bc7f-25ba1a9d2940",
+   "order": 45,
+   "organization_id": "ocd-organization/76120f9a-2982-4cc5-a6e2-de7401fa0d38"
+  },
+  {
+   "bill_id": "ocd-bill/717fef4a-d60d-491a-98a5-9f947044a212",
+   "classification": [
+    "amendment-introduction"
+   ],
+   "date": "2023-03-20",
+   "description": "House Floor Amendment No. 1 Filed with Clerk by Rep. Sharon Chung",
+   "id": "1b99ad2d-b15e-4ba2-97f2-748f3154ffbf",
+   "order": 18,
+   "organization_id": "ocd-organization/76120f9a-2982-4cc5-a6e2-de7401fa0d38"
+  },
+  {
+   "bill_id": "ocd-bill/717fef4a-d60d-491a-98a5-9f947044a212",
+   "classification": [],
+   "date": "2023-03-31",
+   "description": "Added as Alternate Chief Co-Sponsor Sen. Meg Loughran Cappel",
+   "id": "1d44ec70-620f-4c1f-9086-9c13202b9d2b",
+   "order": 35,
+   "organization_id": "ocd-organization/76120f9a-2982-4cc5-a6e2-de7401fa0d38"
+  },
+  {
+   "bill_id": "ocd-bill/717fef4a-d60d-491a-98a5-9f947044a212",
+   "classification": [
+    "reading-2"
+   ],
+   "date": "2023-03-10",
+   "description": "Placed on Calendar 2nd Reading - Short Debate",
+   "id": "281d4201-f515-4617-90df-2b61c7dcae20",
+   "order": 7,
+   "organization_id": "ocd-organization/76120f9a-2982-4cc5-a6e2-de7401fa0d38"
+  },
+  {
+   "bill_id": "ocd-bill/717fef4a-d60d-491a-98a5-9f947044a212",
+   "classification": [],
+   "date": "2023-03-13",
+   "description": "Added Co-Sponsor Rep. Camille Y. Lilly",
+   "id": "28d51318-8233-4820-b5f6-b4aa010e827d",
+   "order": 11,
+   "organization_id": "ocd-organization/76120f9a-2982-4cc5-a6e2-de7401fa0d38"
+  },
+  {
+   "bill_id": "ocd-bill/717fef4a-d60d-491a-98a5-9f947044a212",
+   "classification": [
+    "filing"
+   ],
+   "date": "2023-02-17",
+   "description": "Filed with the Clerk by Rep. Sharon Chung",
+   "id": "2916b708-c5e5-44ec-b002-bdecb5f834e1",
+   "order": 0,
+   "organization_id": "ocd-organization/76120f9a-2982-4cc5-a6e2-de7401fa0d38"
+  },
+  {
+   "bill_id": "ocd-bill/717fef4a-d60d-491a-98a5-9f947044a212",
+   "classification": [],
+   "date": "2023-03-21",
+   "description": "House Floor Amendment No. 1 Rules Refers to Elementary & Secondary Education: Administration, Licensing & Charter Schools",
+   "id": "292d923b-f055-4796-a62e-618a866876c7",
+   "order": 20,
+   "organization_id": "ocd-organization/76120f9a-2982-4cc5-a6e2-de7401fa0d38"
+  },
+  {
+   "bill_id": "ocd-bill/717fef4a-d60d-491a-98a5-9f947044a212",
+   "classification": [],
+   "date": "2023-03-15",
+   "description": "Added Co-Sponsor Rep. Jenn Ladisch Douglass",
+   "id": "2a5211fc-4d12-4214-85f5-6ce4bfdafeb1",
+   "order": 15,
+   "organization_id": "ocd-organization/76120f9a-2982-4cc5-a6e2-de7401fa0d38"
+  },
+  {
+   "bill_id": "ocd-bill/717fef4a-d60d-491a-98a5-9f947044a212",
+   "classification": [],
+   "date": "2023-03-20",
+   "description": "House Floor Amendment No. 1 Referred to Rules Committee",
+   "id": "2d71fe5a-3d21-4c79-a064-0387cfc90e08",
+   "order": 19,
+   "organization_id": "ocd-organization/76120f9a-2982-4cc5-a6e2-de7401fa0d38"
+  },
+  {
+   "bill_id": "ocd-bill/717fef4a-d60d-491a-98a5-9f947044a212",
+   "classification": [
+    "reading-2"
+   ],
+   "date": "2023-03-22",
+   "description": "Second Reading - Short Debate",
+   "id": "3760a071-bb0f-4d88-9d8c-006fdcdc7c91",
+   "order": 21,
+   "organization_id": "ocd-organization/76120f9a-2982-4cc5-a6e2-de7401fa0d38"
+  },
+  {
+   "bill_id": "ocd-bill/717fef4a-d60d-491a-98a5-9f947044a212",
+   "classification": [
+    "reading-1"
+   ],
+   "date": "2023-03-27",
+   "description": "First Reading",
+   "id": "3d5abdc1-b413-401b-8d8a-2c7d9f04d61a",
+   "order": 32,
+   "organization_id": "ocd-organization/76120f9a-2982-4cc5-a6e2-de7401fa0d38"
+  },
+  {
+   "bill_id": "ocd-bill/717fef4a-d60d-491a-98a5-9f947044a212",
+   "classification": [
+    "committee-passage-favorable"
+   ],
+   "date": "2023-03-23",
+   "description": "House Floor Amendment No. 1 Recommends Be Adopted Elementary & Secondary Education: Administration, Licensing & Charter Schools;  006-002-000",
+   "id": "47ed2dfd-23be-4104-9f83-b590e7f27bdc",
+   "order": 23,
+   "organization_id": "ocd-organization/76120f9a-2982-4cc5-a6e2-de7401fa0d38"
+  },
+  {
+   "bill_id": "ocd-bill/717fef4a-d60d-491a-98a5-9f947044a212",
+   "classification": [
+    "referral-committee"
+   ],
+   "date": "2023-04-18",
+   "description": "Assigned to Education",
+   "id": "4c75afd4-2f04-45e6-a724-dcafa1da016d",
+   "order": 37,
+   "organization_id": "ocd-organization/76120f9a-2982-4cc5-a6e2-de7401fa0d38"
+  },
+  {
+   "bill_id": "ocd-bill/717fef4a-d60d-491a-98a5-9f947044a212",
+   "classification": [],
+   "date": "2023-03-24",
+   "description": "Added Co-Sponsor Rep. Aar\u00f3n M. Ort\u00edz",
+   "id": "4f1207c7-66b5-4a1a-a1da-7a08f2e7201e",
+   "order": 25,
+   "organization_id": "ocd-organization/76120f9a-2982-4cc5-a6e2-de7401fa0d38"
+  },
+  {
+   "bill_id": "ocd-bill/717fef4a-d60d-491a-98a5-9f947044a212",
+   "classification": [],
+   "date": "2023-03-28",
+   "description": "Added as Alternate Co-Sponsor Sen. Laura M. Murphy",
+   "id": "51567dc7-024f-4572-953b-d1257834c61a",
+   "order": 34,
+   "organization_id": "ocd-organization/76120f9a-2982-4cc5-a6e2-de7401fa0d38"
+  },
+  {
+   "bill_id": "ocd-bill/717fef4a-d60d-491a-98a5-9f947044a212",
+   "classification": [
+    "referral-committee"
+   ],
+   "date": "2023-02-28",
+   "description": "Assigned to Elementary & Secondary Education: Administration, Licensing & Charter Schools",
+   "id": "517523de-7cb5-4791-a2fa-4078ab823ec9",
+   "order": 3,
+   "organization_id": "ocd-organization/76120f9a-2982-4cc5-a6e2-de7401fa0d38"
+  },
+  {
+   "bill_id": "ocd-bill/717fef4a-d60d-491a-98a5-9f947044a212",
+   "classification": [],
+   "date": "2023-03-13",
+   "description": "Added Co-Sponsor Rep. Laura Faver Dias",
+   "id": "52c1bb75-4aa1-442c-93fa-06f74224ff8d",
+   "order": 13,
+   "organization_id": "ocd-organization/76120f9a-2982-4cc5-a6e2-de7401fa0d38"
+  },
+  {
+   "bill_id": "ocd-bill/717fef4a-d60d-491a-98a5-9f947044a212",
+   "classification": [
+    "reading-2"
+   ],
+   "date": "2023-05-02",
+   "description": "Second Reading",
+   "id": "5c657c44-767b-4b9b-8bfc-7519cd30325e",
+   "order": 41,
+   "organization_id": "ocd-organization/76120f9a-2982-4cc5-a6e2-de7401fa0d38"
+  },
+  {
+   "bill_id": "ocd-bill/717fef4a-d60d-491a-98a5-9f947044a212",
+   "classification": [],
+   "date": "2023-03-13",
+   "description": "Added Co-Sponsor Rep. Rita Mayfield",
+   "id": "5feca8ea-4706-401b-aca7-0fd315796fc2",
+   "order": 12,
+   "organization_id": "ocd-organization/76120f9a-2982-4cc5-a6e2-de7401fa0d38"
+  },
+  {
+   "bill_id": "ocd-bill/717fef4a-d60d-491a-98a5-9f947044a212",
+   "classification": [
+    "executive-signature"
+   ],
+   "date": "2023-06-09",
+   "description": "Governor Approved",
+   "id": "62a0adcc-422b-4a28-8151-3e190645516a",
+   "order": 46,
+   "organization_id": "ocd-organization/76120f9a-2982-4cc5-a6e2-de7401fa0d38"
+  },
+  {
+   "bill_id": "ocd-bill/717fef4a-d60d-491a-98a5-9f947044a212",
+   "classification": [
+    "reading-2"
+   ],
+   "date": "2023-03-22",
+   "description": "Held on Calendar Order of Second Reading - Short Debate",
+   "id": "64ee31f7-173d-4b04-b59e-715b8f9f5132",
+   "order": 22,
+   "organization_id": "ocd-organization/76120f9a-2982-4cc5-a6e2-de7401fa0d38"
+  },
+  {
+   "bill_id": "ocd-bill/717fef4a-d60d-491a-98a5-9f947044a212",
+   "classification": [],
+   "date": "2023-03-27",
+   "description": "Chief Senate Sponsor Sen. Linda Holmes",
+   "id": "66c0d3db-ef13-4202-95bb-4d836a759cd5",
+   "order": 31,
+   "organization_id": "ocd-organization/76120f9a-2982-4cc5-a6e2-de7401fa0d38"
+  },
+  {
+   "bill_id": "ocd-bill/717fef4a-d60d-491a-98a5-9f947044a212",
+   "classification": [],
+   "date": "2023-03-08",
+   "description": "Added Co-Sponsor Rep. Kevin John Olickal",
+   "id": "7070720b-087c-4a05-8e39-7dce1b0257b9",
+   "order": 5,
+   "organization_id": "ocd-organization/76120f9a-2982-4cc5-a6e2-de7401fa0d38"
+  },
+  {
+   "bill_id": "ocd-bill/717fef4a-d60d-491a-98a5-9f947044a212",
+   "classification": [],
+   "date": "2023-05-04",
+   "description": "Passed Both Houses",
+   "id": "720e06c3-ec6f-455f-aece-089749c0ab2c",
+   "order": 44,
+   "organization_id": "ocd-organization/76120f9a-2982-4cc5-a6e2-de7401fa0d38"
+  },
+  {
+   "bill_id": "ocd-bill/717fef4a-d60d-491a-98a5-9f947044a212",
+   "classification": [],
+   "date": "2023-04-10",
+   "description": "Added as Alternate Co-Sponsor Sen. Emil Jones, III",
+   "id": "74af5ad5-0b64-4106-b280-0442e7ec97e1",
+   "order": 36,
+   "organization_id": "ocd-organization/76120f9a-2982-4cc5-a6e2-de7401fa0d38"
+  },
+  {
+   "bill_id": "ocd-bill/717fef4a-d60d-491a-98a5-9f947044a212",
+   "classification": [
+    "passage",
+    "reading-3"
+   ],
+   "date": "2023-05-04",
+   "description": "Third Reading - Passed; 053-000-000",
+   "id": "76eb38f4-51d6-42f3-9931-4e216d39b8a6",
+   "order": 43,
+   "organization_id": "ocd-organization/76120f9a-2982-4cc5-a6e2-de7401fa0d38"
+  },
+  {
+   "bill_id": "ocd-bill/717fef4a-d60d-491a-98a5-9f947044a212",
+   "classification": [
+    "reading-1"
+   ],
+   "date": "2023-03-27",
+   "description": "Placed on Calendar Order of First Reading",
+   "id": "78c5a2b4-6adc-450b-9e46-9f4066ba2285",
+   "order": 30,
+   "organization_id": "ocd-organization/76120f9a-2982-4cc5-a6e2-de7401fa0d38"
+  },
+  {
+   "bill_id": "ocd-bill/717fef4a-d60d-491a-98a5-9f947044a212",
+   "classification": [],
+   "date": "2023-03-23",
+   "description": "Added Co-Sponsor Rep. Marcus C. Evans, Jr.",
+   "id": "79489df8-172e-4475-b0fc-42ae275f437e",
+   "order": 24,
+   "organization_id": "ocd-organization/76120f9a-2982-4cc5-a6e2-de7401fa0d38"
+  },
+  {
+   "bill_id": "ocd-bill/717fef4a-d60d-491a-98a5-9f947044a212",
+   "classification": [],
+   "date": "2023-03-10",
+   "description": "Added Co-Sponsor Rep. Katie Stuart",
+   "id": "7a4a80d9-c898-4b7e-a9db-b6cf1ee61ca7",
+   "order": 8,
+   "organization_id": "ocd-organization/76120f9a-2982-4cc5-a6e2-de7401fa0d38"
+  },
+  {
+   "bill_id": "ocd-bill/717fef4a-d60d-491a-98a5-9f947044a212",
+   "classification": [
+    "reading-2"
+   ],
+   "date": "2023-04-26",
+   "description": "Placed on Calendar Order of 2nd Reading April 27, 2023",
+   "id": "8e556257-bafd-4391-b3cd-460591a5ca4c",
+   "order": 39,
+   "organization_id": "ocd-organization/76120f9a-2982-4cc5-a6e2-de7401fa0d38"
+  },
+  {
+   "bill_id": "ocd-bill/717fef4a-d60d-491a-98a5-9f947044a212",
+   "classification": [],
+   "date": "2023-02-17",
+   "description": "Referred to Rules Committee",
+   "id": "93b905a0-05f6-4fcf-b246-f16f463402bb",
+   "order": 2,
+   "organization_id": "ocd-organization/76120f9a-2982-4cc5-a6e2-de7401fa0d38"
+  },
+  {
+   "bill_id": "ocd-bill/717fef4a-d60d-491a-98a5-9f947044a212",
+   "classification": [
+    "reading-1"
+   ],
+   "date": "2023-02-17",
+   "description": "First Reading",
+   "id": "a30e6641-c224-4341-a0d5-b588aca40f9c",
+   "order": 1,
+   "organization_id": "ocd-organization/76120f9a-2982-4cc5-a6e2-de7401fa0d38"
+  },
+  {
+   "bill_id": "ocd-bill/717fef4a-d60d-491a-98a5-9f947044a212",
+   "classification": [
+    "became-law"
+   ],
+   "date": "2023-06-09",
+   "description": "Public Act . . . . . . . . . 103-0046",
+   "id": "a62404dd-7863-4356-91d3-c4c700fa9928",
+   "order": 48,
+   "organization_id": "ocd-organization/76120f9a-2982-4cc5-a6e2-de7401fa0d38"
+  },
+  {
+   "bill_id": "ocd-bill/717fef4a-d60d-491a-98a5-9f947044a212",
+   "classification": [],
+   "date": "2023-03-13",
+   "description": "Added Co-Sponsor Rep. Michelle Mussman",
+   "id": "a8e729eb-8465-4d77-a4c1-8c6f93174505",
+   "order": 14,
+   "organization_id": "ocd-organization/76120f9a-2982-4cc5-a6e2-de7401fa0d38"
+  },
+  {
+   "bill_id": "ocd-bill/717fef4a-d60d-491a-98a5-9f947044a212",
+   "classification": [],
+   "date": "2023-04-27",
+   "description": "Added as Alternate Co-Sponsor Sen. Jil Tracy",
+   "id": "b0c46e87-b6ef-43e3-879c-7ce6f9b7cb9a",
+   "order": 40,
+   "organization_id": "ocd-organization/76120f9a-2982-4cc5-a6e2-de7401fa0d38"
+  },
+  {
+   "bill_id": "ocd-bill/717fef4a-d60d-491a-98a5-9f947044a212",
+   "classification": [],
+   "date": "2023-03-13",
+   "description": "Added Co-Sponsor Rep. Harry Benton",
+   "id": "bee3286c-cc7f-4b35-9f31-927f8ad49574",
+   "order": 9,
+   "organization_id": "ocd-organization/76120f9a-2982-4cc5-a6e2-de7401fa0d38"
+  },
+  {
+   "bill_id": "ocd-bill/717fef4a-d60d-491a-98a5-9f947044a212",
+   "classification": [],
+   "date": "2023-03-08",
+   "description": "Added Co-Sponsor Rep. Joyce Mason",
+   "id": "c9377402-3385-4347-b6e8-326223a47f62",
+   "order": 4,
+   "organization_id": "ocd-organization/76120f9a-2982-4cc5-a6e2-de7401fa0d38"
+  },
+  {
+   "bill_id": "ocd-bill/717fef4a-d60d-491a-98a5-9f947044a212",
+   "classification": [
+    "introduction"
+   ],
+   "date": "2023-03-27",
+   "description": "Arrive in Senate",
+   "id": "ce35ceba-e903-465c-80e1-ffba8874c337",
+   "order": 29,
+   "organization_id": "ocd-organization/76120f9a-2982-4cc5-a6e2-de7401fa0d38"
+  },
+  {
+   "bill_id": "ocd-bill/717fef4a-d60d-491a-98a5-9f947044a212",
+   "classification": [],
+   "date": "2023-03-20",
+   "description": "Added Co-Sponsor Rep. Emanuel \"Chris\" Welch",
+   "id": "d5c15275-a3ef-4730-9105-93a90266b9cf",
+   "order": 17,
+   "organization_id": "ocd-organization/76120f9a-2982-4cc5-a6e2-de7401fa0d38"
+  },
+  {
+   "bill_id": "ocd-bill/717fef4a-d60d-491a-98a5-9f947044a212",
+   "classification": [
+    "amendment-passage"
+   ],
+   "date": "2023-03-24",
+   "description": "House Floor Amendment No. 1 Adopted",
+   "id": "d83d0631-ce66-409b-9011-9e013b9cfa25",
+   "order": 26,
+   "organization_id": "ocd-organization/76120f9a-2982-4cc5-a6e2-de7401fa0d38"
+  },
+  {
+   "bill_id": "ocd-bill/717fef4a-d60d-491a-98a5-9f947044a212",
+   "classification": [],
+   "date": "2023-03-08",
+   "description": "Do Pass / Short Debate Elementary & Secondary Education: Administration, Licensing & Charter Schools;  006-003-000",
+   "id": "d8e38bce-01a2-4c1a-98c0-352cffbdc589",
+   "order": 6,
+   "organization_id": "ocd-organization/76120f9a-2982-4cc5-a6e2-de7401fa0d38"
+  },
+  {
+   "bill_id": "ocd-bill/717fef4a-d60d-491a-98a5-9f947044a212",
+   "classification": [],
+   "date": "2023-04-26",
+   "description": "Do Pass Education;  013-000-000",
+   "id": "d9781d9e-6de2-47b3-a60d-78cee9387309",
+   "order": 38,
+   "organization_id": "ocd-organization/76120f9a-2982-4cc5-a6e2-de7401fa0d38"
+  },
+  {
+   "bill_id": "ocd-bill/717fef4a-d60d-491a-98a5-9f947044a212",
+   "classification": [],
+   "date": "2023-03-16",
+   "description": "Added Co-Sponsor Rep. Debbie Meyers-Martin",
+   "id": "d9951987-3d42-4216-8f27-8fd07e9051cf",
+   "order": 16,
+   "organization_id": "ocd-organization/76120f9a-2982-4cc5-a6e2-de7401fa0d38"
+  },
+  {
+   "bill_id": "ocd-bill/717fef4a-d60d-491a-98a5-9f947044a212",
+   "classification": [],
+   "date": "2023-05-02",
+   "description": "Placed on Calendar Order of 3rd Reading May 3, 2023",
+   "id": "da8a3145-c03c-444b-ae6d-2cb82ed2273d",
+   "order": 42,
+   "organization_id": "ocd-organization/76120f9a-2982-4cc5-a6e2-de7401fa0d38"
+  },
+  {
+   "bill_id": "ocd-bill/717fef4a-d60d-491a-98a5-9f947044a212",
+   "classification": [],
+   "date": "2023-06-09",
+   "description": "Effective Date January 1, 2024",
+   "id": "e6981c7a-03cd-4fd8-a547-0638db2ebff6",
+   "order": 47,
+   "organization_id": "ocd-organization/76120f9a-2982-4cc5-a6e2-de7401fa0d38"
+  },
+  {
+   "bill_id": "ocd-bill/717fef4a-d60d-491a-98a5-9f947044a212",
+   "classification": [],
+   "date": "2023-03-13",
+   "description": "Added Co-Sponsor Rep. Gregg Johnson",
+   "id": "e8d3c246-c2a4-4593-b1e4-b8ee36afbcec",
+   "order": 10,
+   "organization_id": "ocd-organization/76120f9a-2982-4cc5-a6e2-de7401fa0d38"
+  },
+  {
+   "bill_id": "ocd-bill/717fef4a-d60d-491a-98a5-9f947044a212",
+   "classification": [],
+   "date": "2023-03-24",
+   "description": "Placed on Calendar Order of 3rd Reading - Short Debate",
+   "id": "eb44e5a0-9b9e-486b-9ebe-f726b50df9da",
+   "order": 27,
+   "organization_id": "ocd-organization/76120f9a-2982-4cc5-a6e2-de7401fa0d38"
+  },
+  {
+   "bill_id": "ocd-bill/717fef4a-d60d-491a-98a5-9f947044a212",
+   "classification": [],
+   "date": "2023-03-27",
+   "description": "Referred to Assignments",
+   "id": "ed9c1dde-eb55-4b9e-a6a9-20023c73263b",
+   "order": 33,
+   "organization_id": "ocd-organization/76120f9a-2982-4cc5-a6e2-de7401fa0d38"
+  },
+  {
+   "bill_id": "ocd-bill/717fef4a-d60d-491a-98a5-9f947044a212",
+   "classification": [
+    "passage",
+    "reading-3"
+   ],
+   "date": "2023-03-24",
+   "description": "Third Reading - Short Debate - Passed 071-032-000",
+   "id": "f497527a-06d7-4e9b-9001-5770a72b9f00",
+   "order": 28,
+   "organization_id": "ocd-organization/76120f9a-2982-4cc5-a6e2-de7401fa0d38"
+  }
+ ],
+ "opencivicdata_billactionrelatedentity": [],
+ "opencivicdata_billsponsorship": [
+  {
+   "bill_id": "ocd-bill/717fef4a-d60d-491a-98a5-9f947044a212",
+   "classification": "cosponsor",
+   "entity_type": "person",
+   "id": "0420b9b6-144e-4636-bc6b-6482ea8f34fb",
+   "name": "Rita Mayfield",
+   "organization_id": null,
+   "person_id": "ocd-person/cb9d1283-1029-46cf-8507-1e7ed6937606",
+   "primary": false
+  },
+  {
+   "bill_id": "ocd-bill/717fef4a-d60d-491a-98a5-9f947044a212",
+   "classification": "cosponsor",
+   "entity_type": "person",
+   "id": "36aeed70-1c79-4d75-ba5f-0eb35b74cb05",
+   "name": "Gregg Johnson",
+   "organization_id": null,
+   "person_id": "ocd-person/26a0642d-d0b6-450f-9438-018a36b04cbf",
+   "primary": false
+  },
+  {
+   "bill_id": "ocd-bill/717fef4a-d60d-491a-98a5-9f947044a212",
+   "classification": "cosponsor",
+   "entity_type": "person",
+   "id": "3b974987-99e8-49d9-9006-3bbbe3a6717c",
+   "name": "Harry Benton",
+   "organization_id": null,
+   "person_id": "ocd-person/1574a50f-6d50-4d7d-87ee-db0254e5093e",
+   "primary": false
+  },
+  {
+   "bill_id": "ocd-bill/717fef4a-d60d-491a-98a5-9f947044a212",
+   "classification": "cosponsor",
+   "entity_type": "person",
+   "id": "3dcb39bc-c5dc-4d0f-b4a5-b25b5fd16528",
+   "name": "Aar\u00f3n M. Ort\u00edz",
+   "organization_id": null,
+   "person_id": null,
+   "primary": false
+  },
+  {
+   "bill_id": "ocd-bill/717fef4a-d60d-491a-98a5-9f947044a212",
+   "classification": "cosponsor",
+   "entity_type": "person",
+   "id": "3dddb885-fa96-4c3c-b5eb-05d0b8c7e6c9",
+   "name": "Meg Loughran Cappel",
+   "organization_id": null,
+   "person_id": "ocd-person/d218f82f-ce03-4277-9408-119857d1e61f",
+   "primary": false
+  },
+  {
+   "bill_id": "ocd-bill/717fef4a-d60d-491a-98a5-9f947044a212",
+   "classification": "cosponsor",
+   "entity_type": "person",
+   "id": "4d689142-e3c9-4e5b-8270-d58f7b895f73",
+   "name": "Debbie Meyers-Martin",
+   "organization_id": null,
+   "person_id": "ocd-person/e1d4b5b4-34b8-4d91-ab9f-08c8a361e12a",
+   "primary": false
+  },
+  {
+   "bill_id": "ocd-bill/717fef4a-d60d-491a-98a5-9f947044a212",
+   "classification": "cosponsor",
+   "entity_type": "person",
+   "id": "64a1f99a-3507-4ad2-8e05-ee844eea0fdd",
+   "name": "Michelle Mussman",
+   "organization_id": null,
+   "person_id": "ocd-person/394eec6a-ad20-447e-b72c-f09d76e66fa2",
+   "primary": false
+  },
+  {
+   "bill_id": "ocd-bill/717fef4a-d60d-491a-98a5-9f947044a212",
+   "classification": "cosponsor",
+   "entity_type": "person",
+   "id": "6d0bb289-8093-4b9d-9f77-c5b903a4dfca",
+   "name": "Marcus C. Evans, Jr.",
+   "organization_id": null,
+   "person_id": "ocd-person/4e02286b-b560-4837-8b9c-efa2c679e437",
+   "primary": false
+  },
+  {
+   "bill_id": "ocd-bill/717fef4a-d60d-491a-98a5-9f947044a212",
+   "classification": "cosponsor",
+   "entity_type": "person",
+   "id": "75651c5f-979d-467f-a3d7-ad63617b18f4",
+   "name": "Jil Tracy",
+   "organization_id": null,
+   "person_id": "ocd-person/be85f354-7f46-48aa-afc7-850502fda3cb",
+   "primary": false
+  },
+  {
+   "bill_id": "ocd-bill/717fef4a-d60d-491a-98a5-9f947044a212",
+   "classification": "primary",
+   "entity_type": "person",
+   "id": "7dc8cd58-c0b9-4356-8c9c-c4ac8ac479ec",
+   "name": "Sharon Chung",
+   "organization_id": null,
+   "person_id": "ocd-person/95032a7e-18c4-40be-b89f-1f61b132533a",
+   "primary": true
+  },
+  {
+   "bill_id": "ocd-bill/717fef4a-d60d-491a-98a5-9f947044a212",
+   "classification": "cosponsor",
+   "entity_type": "person",
+   "id": "aea59401-8eac-4dd8-964d-be451fc7cac3",
+   "name": "Joyce Mason",
+   "organization_id": null,
+   "person_id": "ocd-person/96f00b4c-0a56-4fe0-bd59-7d49eb93531c",
+   "primary": false
+  },
+  {
+   "bill_id": "ocd-bill/717fef4a-d60d-491a-98a5-9f947044a212",
+   "classification": "cosponsor",
+   "entity_type": "person",
+   "id": "b5385173-1624-4d13-98f1-26e4329c7ffd",
+   "name": "Laura Faver Dias",
+   "organization_id": null,
+   "person_id": "ocd-person/f0ab36db-6498-4d90-9b11-0191637421d2",
+   "primary": false
+  },
+  {
+   "bill_id": "ocd-bill/717fef4a-d60d-491a-98a5-9f947044a212",
+   "classification": "cosponsor",
+   "entity_type": "person",
+   "id": "c87da32c-a47f-46e0-abb2-54b23edce369",
+   "name": "Jenn Ladisch Douglass",
+   "organization_id": null,
+   "person_id": "ocd-person/09e0a21a-a775-4732-a163-a06d7f20a781",
+   "primary": false
+  },
+  {
+   "bill_id": "ocd-bill/717fef4a-d60d-491a-98a5-9f947044a212",
+   "classification": "cosponsor",
+   "entity_type": "person",
+   "id": "ced2cd75-373d-486e-9c83-ed2fa1e77b33",
+   "name": "Laura M. Murphy",
+   "organization_id": null,
+   "person_id": "ocd-person/55be467f-1dd9-4cb7-96b8-050c113f5975",
+   "primary": false
+  },
+  {
+   "bill_id": "ocd-bill/717fef4a-d60d-491a-98a5-9f947044a212",
+   "classification": "cosponsor",
+   "entity_type": "person",
+   "id": "d83daae1-2040-4ac0-8f10-07652049fe8c",
+   "name": "Katie Stuart",
+   "organization_id": null,
+   "person_id": "ocd-person/ceb7f558-3a2c-4041-bf3b-f5a9a511e8b3",
+   "primary": false
+  },
+  {
+   "bill_id": "ocd-bill/717fef4a-d60d-491a-98a5-9f947044a212",
+   "classification": "cosponsor",
+   "entity_type": "person",
+   "id": "e1d35928-9a73-4698-9bcb-869eb0f8f64f",
+   "name": "Emil Jones, III",
+   "organization_id": null,
+   "person_id": "ocd-person/05030c23-9600-4d1c-ab77-46c17aec2059",
+   "primary": false
+  },
+  {
+   "bill_id": "ocd-bill/717fef4a-d60d-491a-98a5-9f947044a212",
+   "classification": "cosponsor",
+   "entity_type": "person",
+   "id": "e2dd744f-5567-43a8-8d5c-c033b1dfed2e",
+   "name": "Kevin John Olickal",
+   "organization_id": null,
+   "person_id": "ocd-person/c2c8c6a1-ef1b-4a38-92fa-bde7563b7f23",
+   "primary": false
+  },
+  {
+   "bill_id": "ocd-bill/717fef4a-d60d-491a-98a5-9f947044a212",
+   "classification": "primary",
+   "entity_type": "person",
+   "id": "ea353be5-36c2-4e5d-954f-f7c3578c3ce8",
+   "name": "Linda Holmes",
+   "organization_id": null,
+   "person_id": "ocd-person/8d0beff8-000c-470a-a6c8-a05e1b6816cb",
+   "primary": true
+  },
+  {
+   "bill_id": "ocd-bill/717fef4a-d60d-491a-98a5-9f947044a212",
+   "classification": "cosponsor",
+   "entity_type": "person",
+   "id": "f2a000f0-a37e-4a30-bb2c-c5f3d4df84b1",
+   "name": "Camille Y. Lilly",
+   "organization_id": null,
+   "person_id": "ocd-person/a51455ff-b0ae-47f6-b3ee-2722adbe38c2",
+   "primary": false
+  },
+  {
+   "bill_id": "ocd-bill/717fef4a-d60d-491a-98a5-9f947044a212",
+   "classification": "cosponsor",
+   "entity_type": "person",
+   "id": "f3760205-ed60-404c-b3b9-77d6980fa877",
+   "name": "Emanuel \"Chris\" Welch",
+   "organization_id": null,
+   "person_id": "ocd-person/00cc6415-b2a7-45ab-8f69-be5c3ca6752a",
+   "primary": false
+  }
+ ],
+ "opencivicdata_billversion": [
+  {
+   "bill_id": "ocd-bill/717fef4a-d60d-491a-98a5-9f947044a212",
+   "classification": "",
+   "date": "",
+   "extras": {},
+   "id": "6a0951dd-79ae-472c-b188-9035483db5d7",
+   "note": "Introduced"
+  },
+  {
+   "bill_id": "ocd-bill/717fef4a-d60d-491a-98a5-9f947044a212",
+   "classification": "",
+   "date": "",
+   "extras": {},
+   "id": "9e27fe63-eff0-47be-ab78-8bfccca58022",
+   "note": "House Amendment 001"
+  },
+  {
+   "bill_id": "ocd-bill/717fef4a-d60d-491a-98a5-9f947044a212",
+   "classification": "",
+   "date": "",
+   "extras": {},
+   "id": "bbefc458-32d3-4b4d-a0a3-e7aa5c775381",
+   "note": "Enrolled"
+  },
+  {
+   "bill_id": "ocd-bill/717fef4a-d60d-491a-98a5-9f947044a212",
+   "classification": "",
+   "date": "",
+   "extras": {},
+   "id": "d0404592-5c5d-442f-a688-038affab687c",
+   "note": "Engrossed"
+  }
+ ],
+ "opencivicdata_billversionlink": [
+  {
+   "id": "029d0451-b7a9-4718-9856-d75a24415a85",
+   "media_type": "application/pdf",
+   "url": "https://beta.ilga.gov/documents/legislation/103/HB/PDF/10300HB3402ham001.pdf",
+   "version_id": "9e27fe63-eff0-47be-ab78-8bfccca58022"
+  },
+  {
+   "id": "1c853dfc-bcd3-4428-b394-96d20f4b50ff",
+   "media_type": "text/html",
+   "url": "https://beta.ilga.gov/Legislation/BillStatus/FullText?LegDocId=185138&DocName=10300HB3402enr&DocNum=3402&DocTypeID=HB&LegID=148568&GAID=17&SessionID=112&SpecSess=&Session=&Print=1",
+   "version_id": "bbefc458-32d3-4b4d-a0a3-e7aa5c775381"
+  },
+  {
+   "id": "4d8ff020-3ea1-4819-81c4-de295b760146",
+   "media_type": "text/html",
+   "url": "https://beta.ilga.gov/Legislation/BillStatus/FullText?LegDocId=185138&DocName=10300HB3402eng&DocNum=3402&DocTypeID=HB&LegID=148568&GAID=17&SessionID=112&SpecSess=&Session=&Print=1",
+   "version_id": "d0404592-5c5d-442f-a688-038affab687c"
+  },
+  {
+   "id": "64082c6a-ce04-4220-aab7-1810d7e20a9f",
+   "media_type": "application/pdf",
+   "url": "https://beta.ilga.gov/documents/legislation/103/HB/PDF/10300HB3402enr.pdf",
+   "version_id": "bbefc458-32d3-4b4d-a0a3-e7aa5c775381"
+  },
+  {
+   "id": "99debeee-9aeb-4eb2-8bb8-fef318eb8f31",
+   "media_type": "text/html",
+   "url": "https://beta.ilga.gov/Legislation/BillStatus/FullText?LegDocId=185138&DocName=10300HB3402&DocNum=3402&DocTypeID=HB&LegID=148568&GAID=17&SessionID=112&SpecSess=&Session=&Print=1",
+   "version_id": "6a0951dd-79ae-472c-b188-9035483db5d7"
+  },
+  {
+   "id": "a42bc2eb-c634-4087-957e-af77faba6a09",
+   "media_type": "application/pdf",
+   "url": "https://beta.ilga.gov/documents/legislation/103/HB/PDF/10300HB3402eng.pdf",
+   "version_id": "d0404592-5c5d-442f-a688-038affab687c"
+  },
+  {
+   "id": "f1e4e02e-a8c7-407d-865e-fb1495f08f30",
+   "media_type": "text/html",
+   "url": "https://beta.ilga.gov/Legislation/BillStatus/FullText?LegDocId=186740&DocName=10300HB3402ham001&DocNum=3402&DocTypeID=HB&LegID=148568&GAID=17&SessionID=112&SpecSess=&Session=&Print=1",
+   "version_id": "9e27fe63-eff0-47be-ab78-8bfccca58022"
+  },
+  {
+   "id": "faa77fda-c5e3-4b50-babd-eefa5835c765",
+   "media_type": "application/pdf",
+   "url": "https://beta.ilga.gov/documents/legislation/103/HB/PDF/10300HB3402.pdf",
+   "version_id": "6a0951dd-79ae-472c-b188-9035483db5d7"
+  }
+ ],
+ "opencivicdata_jurisdiction": [
+  {
+   "classification": "state",
+   "created_at": "2018-06-19T20:04:16.021567+00:00",
+   "division_id": "ocd-division/country:us/state:il",
+   "extras": {},
+   "id": "ocd-jurisdiction/country:us/state:il/government",
+   "latest_bill_update": "2026-10-31T20:33:08.223729+00:00",
+   "latest_people_update": "2026-10-22T06:44:37.615554+00:00",
+   "name": "Illinois",
+   "updated_at": "2026-10-26T20:33:41.604063+00:00",
+   "url": "http://www.ilga.gov/"
+  }
+ ],
+ "opencivicdata_legislativesession": [
+  {
+   "active": false,
+   "classification": "primary",
+   "end_date": "2024-05-24",
+   "id": "6f217854-f6b6-4df5-8c6a-a03d26f66b0e",
+   "identifier": "103rd",
+   "jurisdiction_id": "ocd-jurisdiction/country:us/state:il/government",
+   "name": "103rd Regular Session",
+   "start_date": "2023-01-11"
+  }
+ ],
+ "opencivicdata_organization": [
+  {
+   "classification": "executive",
+   "created_at": "2020-08-03T17:47:35.465874+00:00",
+   "extras": {},
+   "id": "ocd-organization/1cc0938a-ec95-595c-ada8-3c9379af4704",
+   "jurisdiction_id": "ocd-jurisdiction/country:us/state:il/government",
+   "links": [],
+   "name": "Office of the Governor",
+   "other_names": [],
+   "parent_id": null,
+   "sources": [],
+   "updated_at": "2020-08-03T17:47:35.465888+00:00"
+  },
+  {
+   "classification": "upper",
+   "created_at": "2018-06-19T20:04:16.333559+00:00",
+   "extras": {},
+   "id": "ocd-organization/20782ae5-cc22-4470-846b-fd9788ad3db7",
+   "jurisdiction_id": "ocd-jurisdiction/country:us/state:il/government",
+   "links": [],
+   "name": "Senate",
+   "other_names": [],
+   "parent_id": "ocd-organization/52332da7-9146-412e-bf64-a291e2757b63",
+   "sources": [],
+   "updated_at": "2020-04-29T05:07:05.486006+00:00"
+  },
+  {
+   "classification": "legislature",
+   "created_at": "2018-06-19T20:04:16.319367+00:00",
+   "extras": {},
+   "id": "ocd-organization/52332da7-9146-412e-bf64-a291e2757b63",
+   "jurisdiction_id": "ocd-jurisdiction/country:us/state:il/government",
+   "links": [],
+   "name": "Illinois General Assembly",
+   "other_names": [],
+   "parent_id": null,
+   "sources": [],
+   "updated_at": "2018-06-19T20:04:16.31939+00:00"
+  },
+  {
+   "classification": "lower",
+   "created_at": "2018-06-19T20:04:16.342217+00:00",
+   "extras": {},
+   "id": "ocd-organization/76120f9a-2982-4cc5-a6e2-de7401fa0d38",
+   "jurisdiction_id": "ocd-jurisdiction/country:us/state:il/government",
+   "links": [],
+   "name": "House",
+   "other_names": [],
+   "parent_id": "ocd-organization/52332da7-9146-412e-bf64-a291e2757b63",
+   "sources": [],
+   "updated_at": "2020-04-29T05:07:05.191229+00:00"
+  }
+ ],
+ "opencivicdata_personvote": [
+  {
+   "id": "0085bfd8-3676-4af9-84d7-bd4b1c2d4c43",
+   "note": "",
+   "option": "no",
+   "vote_event_id": "ocd-vote/8d87ba56-fb62-478c-a3c5-6e3a7dd60851",
+   "voter_id": null,
+   "voter_name": "Grant, Amy L"
+  },
+  {
+   "id": "01b189d5-727a-4cb6-8ba7-1b6d5a6e20fc",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/0000ae67-cbe1-4577-9d8f-05610b10588d",
+   "voter_id": null,
+   "voter_name": "Cunningham"
+  },
+  {
+   "id": "02f09192-3e94-4201-a490-bea89c07a6a7",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/0000ae67-cbe1-4577-9d8f-05610b10588d",
+   "voter_id": null,
+   "voter_name": "Preston"
+  },
+  {
+   "id": "040355b7-35c0-425f-ad11-c10cf8a8b60a",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/f2a3b7dc-eecb-4ab3-944e-8d5ee2084222",
+   "voter_id": null,
+   "voter_name": "Wilcox, Craig"
+  },
+  {
+   "id": "0502e9e5-4063-4b83-b6e9-b1bb8d4829d4",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/a983ea96-8e9b-445a-9e48-3ff297ddd176",
+   "voter_id": "ocd-person/f38a2b8a-b0e4-4e7d-92cf-7855d42e9c2d",
+   "voter_name": "Moeller"
+  },
+  {
+   "id": "05c1cb70-b178-4ade-9480-5060486c6c6c",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/a983ea96-8e9b-445a-9e48-3ff297ddd176",
+   "voter_id": "ocd-person/4c05af2c-7756-4002-a45d-cc9f2f5acbfd",
+   "voter_name": "Avelar"
+  },
+  {
+   "id": "065db9ad-01e3-4888-a31b-bdaf3cd3a860",
+   "note": "",
+   "option": "no",
+   "vote_event_id": "ocd-vote/a983ea96-8e9b-445a-9e48-3ff297ddd176",
+   "voter_id": "ocd-person/56914fff-eda2-403a-869a-895764908cd9",
+   "voter_name": "Reick"
+  },
+  {
+   "id": "06696d02-232f-4836-a998-156e19e08059",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/0000ae67-cbe1-4577-9d8f-05610b10588d",
+   "voter_id": null,
+   "voter_name": "Rose"
+  },
+  {
+   "id": "09b2588b-c9e7-4752-a10a-05740d94b7f0",
+   "note": "",
+   "option": "no",
+   "vote_event_id": "ocd-vote/a983ea96-8e9b-445a-9e48-3ff297ddd176",
+   "voter_id": "ocd-person/9729745e-386d-4f4b-8d04-0e762dcd87b2",
+   "voter_name": "Niemerg"
+  },
+  {
+   "id": "0a1751f0-ef7f-4f19-912c-8934bfa86b72",
+   "note": "",
+   "option": "excused",
+   "vote_event_id": "ocd-vote/a983ea96-8e9b-445a-9e48-3ff297ddd176",
+   "voter_id": "ocd-person/e1d4b5b4-34b8-4d91-ab9f-08c8a361e12a",
+   "voter_name": "Meyers-Martin"
+  },
+  {
+   "id": "0aeaef06-b6ca-43d5-a9bf-d00e34878193",
+   "note": "",
+   "option": "no",
+   "vote_event_id": "ocd-vote/a965587e-b749-491c-b417-56d6c6e019c8",
+   "voter_id": null,
+   "voter_name": "Sosnowski, Joe C"
+  },
+  {
+   "id": "0bbbf183-2b9e-4574-817e-fc2e66fcb5bf",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/0000ae67-cbe1-4577-9d8f-05610b10588d",
+   "voter_id": null,
+   "voter_name": "Edly-Allen"
+  },
+  {
+   "id": "0e48d9bf-13fb-449d-9ed3-c965b9f5b6c3",
+   "note": "",
+   "option": "excused",
+   "vote_event_id": "ocd-vote/a983ea96-8e9b-445a-9e48-3ff297ddd176",
+   "voter_id": "ocd-person/bc409660-f360-4624-914f-ba785bbf9b7b",
+   "voter_name": "Ammons"
+  },
+  {
+   "id": "0edaa1b4-f6ec-4a2b-8e5f-30d080332df9",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/f2a3b7dc-eecb-4ab3-944e-8d5ee2084222",
+   "voter_id": null,
+   "voter_name": "Villivalam, Ram"
+  },
+  {
+   "id": "0f0ba389-aa7b-43dc-b340-9790e50dff6d",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/a983ea96-8e9b-445a-9e48-3ff297ddd176",
+   "voter_id": "ocd-person/a5e32db2-c1a9-4b4a-b42e-d2d541bd5825",
+   "voter_name": "Smith"
+  },
+  {
+   "id": "107169ec-6318-491f-968a-d13408eaace4",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/a965587e-b749-491c-b417-56d6c6e019c8",
+   "voter_id": "ocd-person/fb481641-3999-4fe4-9bac-878becdde97d",
+   "voter_name": "Hernandez, Barbara"
+  },
+  {
+   "id": "13637917-b4a4-4a0d-a4ad-61ac17c19c01",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/a983ea96-8e9b-445a-9e48-3ff297ddd176",
+   "voter_id": "ocd-person/14b940c9-8843-4709-97a9-9faee25bb201",
+   "voter_name": "Hanson"
+  },
+  {
+   "id": "139b18a8-3981-44b1-98f0-b795ee52a82a",
+   "note": "",
+   "option": "excused",
+   "vote_event_id": "ocd-vote/a983ea96-8e9b-445a-9e48-3ff297ddd176",
+   "voter_id": "ocd-person/55a824f4-04c7-4834-8a5d-d204ca3bece5",
+   "voter_name": "Morgan"
+  },
+  {
+   "id": "14ed9e92-20d6-4181-bf37-a1cad3010a94",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/0000ae67-cbe1-4577-9d8f-05610b10588d",
+   "voter_id": null,
+   "voter_name": "Faraci"
+  },
+  {
+   "id": "18fd40e4-b0e8-452e-bd6b-43536cf6f348",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/a983ea96-8e9b-445a-9e48-3ff297ddd176",
+   "voter_id": "ocd-person/48d73b90-0109-4fb2-8689-57e803c8294a",
+   "voter_name": "Canty"
+  },
+  {
+   "id": "19c52166-bdd4-4585-a233-e7403699fc5e",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/a983ea96-8e9b-445a-9e48-3ff297ddd176",
+   "voter_id": "ocd-person/652fcf63-73c6-4983-8e61-55227ba5720b",
+   "voter_name": "Yednock"
+  },
+  {
+   "id": "1a6fd69a-96fd-4b3f-8b1e-59a48b1f1612",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/0000ae67-cbe1-4577-9d8f-05610b10588d",
+   "voter_id": null,
+   "voter_name": "Lewis"
+  },
+  {
+   "id": "1ac1a08a-0a75-4132-bda5-e1550cd0cf0d",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/8d87ba56-fb62-478c-a3c5-6e3a7dd60851",
+   "voter_id": "ocd-person/dc08395b-8a74-4795-b104-d7b11c1e42ca",
+   "voter_name": "Yang Rohr, Janet"
+  },
+  {
+   "id": "1c41f178-fb99-4331-b23c-42932e2a0be3",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/a983ea96-8e9b-445a-9e48-3ff297ddd176",
+   "voter_id": "ocd-person/d7b735a6-3b70-4a3d-ae53-948fde86e4e7",
+   "voter_name": "Manley"
+  },
+  {
+   "id": "1d670309-9aaf-4c3f-95c4-29bafb638d71",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/f2a3b7dc-eecb-4ab3-944e-8d5ee2084222",
+   "voter_id": null,
+   "voter_name": "Lightford, Kimberly A"
+  },
+  {
+   "id": "1df9b132-1a43-4a7b-8aba-bc543d3e89a5",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/f2a3b7dc-eecb-4ab3-944e-8d5ee2084222",
+   "voter_id": null,
+   "voter_name": "McConchie, Dan"
+  },
+  {
+   "id": "1e618cb2-1b2a-40e6-9c57-3376ddfd7df2",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/a983ea96-8e9b-445a-9e48-3ff297ddd176",
+   "voter_id": "ocd-person/5767cad7-5716-4153-bd2c-9b8328b23e77",
+   "voter_name": "Nichols"
+  },
+  {
+   "id": "1eb3b27e-becd-482a-9aee-c527d83a8805",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/a965587e-b749-491c-b417-56d6c6e019c8",
+   "voter_id": "ocd-person/e9bf3918-daaa-4fa4-b58d-538c147335dd",
+   "voter_name": "Scherer, Sue"
+  },
+  {
+   "id": "22ce11c9-b7e6-4d58-9eb9-3943f5f51a43",
+   "note": "",
+   "option": "excused",
+   "vote_event_id": "ocd-vote/a983ea96-8e9b-445a-9e48-3ff297ddd176",
+   "voter_id": "ocd-person/49c0fac1-8cf0-48d2-8166-811afe9ac5c5",
+   "voter_name": "Stephens"
+  },
+  {
+   "id": "236174fd-a5cd-4943-a782-7cd29ad9d40b",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/a965587e-b749-491c-b417-56d6c6e019c8",
+   "voter_id": "ocd-person/8b2bc102-d62b-47b2-91d8-5f9b3a172cea",
+   "voter_name": "Guerrero-Cuellar, Angelica"
+  },
+  {
+   "id": "25d1d0c9-f568-4422-9097-75389aa997fd",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/a983ea96-8e9b-445a-9e48-3ff297ddd176",
+   "voter_id": "ocd-person/adf823d2-7e3e-4a4d-898c-2dd404679012",
+   "voter_name": "Croke"
+  },
+  {
+   "id": "28f48661-fadb-4ba5-a2ac-43ae617fdc8f",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/a983ea96-8e9b-445a-9e48-3ff297ddd176",
+   "voter_id": "ocd-person/8b7174cd-4081-4717-8ba9-184518f7b31e",
+   "voter_name": "Buckner"
+  },
+  {
+   "id": "28fb806e-9d8f-404d-90a0-83146cc710b6",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/0000ae67-cbe1-4577-9d8f-05610b10588d",
+   "voter_id": null,
+   "voter_name": "Rezin"
+  },
+  {
+   "id": "2a945734-eaad-4761-9cc9-5109b6374fd4",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/a983ea96-8e9b-445a-9e48-3ff297ddd176",
+   "voter_id": "ocd-person/d1c2870a-8fee-47bf-a48e-4320311f06fd",
+   "voter_name": "Walker"
+  },
+  {
+   "id": "2c3f54c2-70e9-4adc-abea-b94525442d60",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/a983ea96-8e9b-445a-9e48-3ff297ddd176",
+   "voter_id": "ocd-person/256a1090-5fef-4f0c-b016-263735573c77",
+   "voter_name": "Jim\u00e9nez"
+  },
+  {
+   "id": "2ebae6fd-58c7-4166-97f7-8d4af0db1d64",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/0000ae67-cbe1-4577-9d8f-05610b10588d",
+   "voter_id": null,
+   "voter_name": "Morrison"
+  },
+  {
+   "id": "3212e062-0d65-43c6-b5a4-7f47a47a8a46",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/a983ea96-8e9b-445a-9e48-3ff297ddd176",
+   "voter_id": "ocd-person/7a4c9172-6836-453c-94a8-1254b76fa08f",
+   "voter_name": "Tarver"
+  },
+  {
+   "id": "32563c41-cb24-4c1a-b607-41aa628cbbef",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/a983ea96-8e9b-445a-9e48-3ff297ddd176",
+   "voter_id": "ocd-person/d5c22b1c-8057-40bf-aea6-0298070ad67b",
+   "voter_name": "Blair-Sherlock"
+  },
+  {
+   "id": "33875310-474f-4e59-93c0-f510f41ae3b7",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/a983ea96-8e9b-445a-9e48-3ff297ddd176",
+   "voter_id": "ocd-person/cf97f459-e1cd-474b-8306-3c55d7c009b0",
+   "voter_name": "Gong-Gershowitz"
+  },
+  {
+   "id": "346881d0-0df1-4127-92d2-5e8e42510cf6",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/0000ae67-cbe1-4577-9d8f-05610b10588d",
+   "voter_id": null,
+   "voter_name": "Pacione-Zayas"
+  },
+  {
+   "id": "34cdcbd2-d1d3-49b1-9afe-259b6f0c7b29",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/8d87ba56-fb62-478c-a3c5-6e3a7dd60851",
+   "voter_id": "ocd-person/e9bf3918-daaa-4fa4-b58d-538c147335dd",
+   "voter_name": "Scherer, Sue"
+  },
+  {
+   "id": "35879557-c67d-496b-bbb3-ab1264d2fbb6",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/a983ea96-8e9b-445a-9e48-3ff297ddd176",
+   "voter_id": "ocd-person/c5786e99-12fd-41eb-b40e-372187dde261",
+   "voter_name": "Didech"
+  },
+  {
+   "id": "3776463a-9ed0-4917-a311-a739493d656f",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/a983ea96-8e9b-445a-9e48-3ff297ddd176",
+   "voter_id": "ocd-person/c1ebba3c-4fc2-4b66-9ecc-e20aa4f793a9",
+   "voter_name": "Mah"
+  },
+  {
+   "id": "37e4153c-a463-41e6-a5a4-aa29982260f9",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/f2a3b7dc-eecb-4ab3-944e-8d5ee2084222",
+   "voter_id": null,
+   "voter_name": "Ellman, Laura"
+  },
+  {
+   "id": "399e4e88-c0cb-475c-8842-440efd62da97",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/8d87ba56-fb62-478c-a3c5-6e3a7dd60851",
+   "voter_id": "ocd-person/f38a2b8a-b0e4-4e7d-92cf-7855d42e9c2d",
+   "voter_name": "Moeller, Anna"
+  },
+  {
+   "id": "3a107369-446a-4ebb-9cd1-6c7db6021cb2",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/f2a3b7dc-eecb-4ab3-944e-8d5ee2084222",
+   "voter_id": null,
+   "voter_name": "Rezin, Sue"
+  },
+  {
+   "id": "3c4c4cfb-48a2-4368-a2bb-1a88c0243515",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/f2a3b7dc-eecb-4ab3-944e-8d5ee2084222",
+   "voter_id": null,
+   "voter_name": "Loughran Cappel, Meg"
+  },
+  {
+   "id": "3c73955e-f572-4479-9602-f713689e3640",
+   "note": "",
+   "option": "not voting",
+   "vote_event_id": "ocd-vote/a965587e-b749-491c-b417-56d6c6e019c8",
+   "voter_id": null,
+   "voter_name": "Grant, Amy L"
+  },
+  {
+   "id": "3ee8ba69-5755-4468-8989-8c9a6c2054ec",
+   "note": "",
+   "option": "no",
+   "vote_event_id": "ocd-vote/a983ea96-8e9b-445a-9e48-3ff297ddd176",
+   "voter_id": "ocd-person/c425f2ef-cad0-4dad-93c4-be11b80af613",
+   "voter_name": "Meier"
+  },
+  {
+   "id": "3f1481f9-9174-41d2-875c-c320c40cf2d6",
+   "note": "",
+   "option": "no",
+   "vote_event_id": "ocd-vote/a983ea96-8e9b-445a-9e48-3ff297ddd176",
+   "voter_id": "ocd-person/6cb9bc2c-97b3-4dd1-b5ba-36a644360057",
+   "voter_name": "Windhorst"
+  },
+  {
+   "id": "431be986-722e-45ec-b945-8e9e1cab26ec",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/0000ae67-cbe1-4577-9d8f-05610b10588d",
+   "voter_id": null,
+   "voter_name": "Peters"
+  },
+  {
+   "id": "4509de9c-f4fc-42a4-b1aa-fe95b30eaf80",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/a983ea96-8e9b-445a-9e48-3ff297ddd176",
+   "voter_id": "ocd-person/0ecdbb3f-7593-4959-8b27-4a03a925d927",
+   "voter_name": "Kifowit"
+  },
+  {
+   "id": "458b86b1-57ad-462f-8820-9ccbfe23aacb",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/0000ae67-cbe1-4577-9d8f-05610b10588d",
+   "voter_id": null,
+   "voter_name": "Villivalam"
+  },
+  {
+   "id": "4611ba56-6181-4826-a7b8-4f7f3a7be376",
+   "note": "",
+   "option": "no",
+   "vote_event_id": "ocd-vote/a983ea96-8e9b-445a-9e48-3ff297ddd176",
+   "voter_id": "ocd-person/1055f952-0000-4628-9584-c2a3fc9e991c",
+   "voter_name": "Keicher"
+  },
+  {
+   "id": "47eecc17-b522-473c-97d0-0c89a74c2656",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/a983ea96-8e9b-445a-9e48-3ff297ddd176",
+   "voter_id": "ocd-person/01201203-526d-4d02-b6fc-cbe5a749b6ab",
+   "voter_name": "Delgado"
+  },
+  {
+   "id": "487b276c-8a8a-41bd-84f1-bf860b90ffad",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/0000ae67-cbe1-4577-9d8f-05610b10588d",
+   "voter_id": null,
+   "voter_name": "Lightford"
+  },
+  {
+   "id": "488618f8-3d52-4d96-841f-7d4ef36a5b03",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/a983ea96-8e9b-445a-9e48-3ff297ddd176",
+   "voter_id": "ocd-person/500ffee4-de06-4a0b-b4df-f8e6f52c4e96",
+   "voter_name": "Wilhour"
+  },
+  {
+   "id": "4b667b31-6bbe-4c2a-8cdc-af49101a25d5",
+   "note": "",
+   "option": "not voting",
+   "vote_event_id": "ocd-vote/0000ae67-cbe1-4577-9d8f-05610b10588d",
+   "voter_id": null,
+   "voter_name": "DeWitte"
+  },
+  {
+   "id": "4c378d11-830e-448e-97d1-25b5d63c04f7",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/a983ea96-8e9b-445a-9e48-3ff297ddd176",
+   "voter_id": "ocd-person/5da7b2ff-c086-49cd-80bc-9802e426cc00",
+   "voter_name": "Vella"
+  },
+  {
+   "id": "4cbf8200-8960-4fb2-99ad-088af604ed74",
+   "note": "",
+   "option": "absent",
+   "vote_event_id": "ocd-vote/a983ea96-8e9b-445a-9e48-3ff297ddd176",
+   "voter_id": "ocd-person/cb9d1283-1029-46cf-8507-1e7ed6937606",
+   "voter_name": "Mayfield"
+  },
+  {
+   "id": "4df94e66-35bb-4bb9-83e1-c8b15ffe56cf",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/0000ae67-cbe1-4577-9d8f-05610b10588d",
+   "voter_id": null,
+   "voter_name": "Glowiak Hilton"
+  },
+  {
+   "id": "4ecb9474-dbf5-4cb3-9b3a-9e0be02e394b",
+   "note": "",
+   "option": "no",
+   "vote_event_id": "ocd-vote/a983ea96-8e9b-445a-9e48-3ff297ddd176",
+   "voter_id": "ocd-person/ba3dd226-a1c6-47af-917a-e12696d5aae5",
+   "voter_name": "Weber"
+  },
+  {
+   "id": "4f2f5a91-9371-49ec-9efa-11b552d856f2",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/a983ea96-8e9b-445a-9e48-3ff297ddd176",
+   "voter_id": "ocd-person/77906cdf-58a8-4329-bb24-c65e6e38342f",
+   "voter_name": "West"
+  },
+  {
+   "id": "503898ee-c08e-4bac-8d27-dbbcf3f87ea9",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/0000ae67-cbe1-4577-9d8f-05610b10588d",
+   "voter_id": null,
+   "voter_name": "Feigenholtz"
+  },
+  {
+   "id": "50797aad-b82b-4a8c-9c1d-c9d20bca084f",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/0000ae67-cbe1-4577-9d8f-05610b10588d",
+   "voter_id": null,
+   "voter_name": "Loughran Cappel"
+  },
+  {
+   "id": "508a1a58-dc97-4889-96a3-ae9c010e99d1",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/a983ea96-8e9b-445a-9e48-3ff297ddd176",
+   "voter_id": "ocd-person/4101db1f-a913-4d16-88fb-001f120bb092",
+   "voter_name": "Rashid"
+  },
+  {
+   "id": "510709d2-41e5-448b-9e67-4f36b5cc251c",
+   "note": "",
+   "option": "no",
+   "vote_event_id": "ocd-vote/a983ea96-8e9b-445a-9e48-3ff297ddd176",
+   "voter_id": "ocd-person/0069021e-b341-44fd-9d02-d876839c5c23",
+   "voter_name": "Sanalitro"
+  },
+  {
+   "id": "53d4820e-6e67-42d4-a4a5-8bca587f75f1",
+   "note": "",
+   "option": "no",
+   "vote_event_id": "ocd-vote/a983ea96-8e9b-445a-9e48-3ff297ddd176",
+   "voter_id": "ocd-person/139cce29-08b9-4731-a7e9-bdeec8129eaa",
+   "voter_name": "Spain"
+  },
+  {
+   "id": "5b24169e-104e-444d-9cf8-9110b011feca",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/a983ea96-8e9b-445a-9e48-3ff297ddd176",
+   "voter_id": "ocd-person/c7156dc3-31a6-4582-bf3a-b325c9dc868f",
+   "voter_name": "Huynh"
+  },
+  {
+   "id": "5d9cbd8c-553a-423d-a1ba-8057a0236d66",
+   "note": "",
+   "option": "no",
+   "vote_event_id": "ocd-vote/a983ea96-8e9b-445a-9e48-3ff297ddd176",
+   "voter_id": "ocd-person/cbbd1430-7c0b-4be0-9d45-deabdb0c3d0f",
+   "voter_name": "Severin"
+  },
+  {
+   "id": "63f6ede4-acc7-4fb0-ad16-d6c960f38a22",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/0000ae67-cbe1-4577-9d8f-05610b10588d",
+   "voter_id": null,
+   "voter_name": "Syverson"
+  },
+  {
+   "id": "65cecd16-66f9-4cdf-be4f-8be9813d1ad9",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/0000ae67-cbe1-4577-9d8f-05610b10588d",
+   "voter_id": null,
+   "voter_name": "Stadelman"
+  },
+  {
+   "id": "66d72699-041e-4b62-ae16-33912ef080ad",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/0000ae67-cbe1-4577-9d8f-05610b10588d",
+   "voter_id": "ocd-person/26a0642d-d0b6-450f-9438-018a36b04cbf",
+   "voter_name": "Johnson"
+  },
+  {
+   "id": "6a14fabc-cc86-416c-8add-42a57ab2d5d8",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/0000ae67-cbe1-4577-9d8f-05610b10588d",
+   "voter_id": null,
+   "voter_name": "Koehler"
+  },
+  {
+   "id": "6aa9549a-4abd-413c-a357-098dee47238c",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/a983ea96-8e9b-445a-9e48-3ff297ddd176",
+   "voter_id": "ocd-person/4e02286b-b560-4837-8b9c-efa2c679e437",
+   "voter_name": "Evans"
+  },
+  {
+   "id": "6c059b08-b3f6-41a3-a313-aeb835996909",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/0000ae67-cbe1-4577-9d8f-05610b10588d",
+   "voter_id": null,
+   "voter_name": "Villanueva"
+  },
+  {
+   "id": "6c6aabf3-7253-4d64-bfc5-fa99b6dd21fd",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/a983ea96-8e9b-445a-9e48-3ff297ddd176",
+   "voter_id": "ocd-person/968d7e1e-e0e8-47f0-a258-586eb6cfbac9",
+   "voter_name": "Gordon-Booth"
+  },
+  {
+   "id": "6dacf650-5fba-4356-8967-a71bd7c97dd2",
+   "note": "",
+   "option": "no",
+   "vote_event_id": "ocd-vote/a983ea96-8e9b-445a-9e48-3ff297ddd176",
+   "voter_id": "ocd-person/6e9ee3b5-fb44-49f3-81f6-5a470bfaf009",
+   "voter_name": "Swanson"
+  },
+  {
+   "id": "6f89e8ae-b048-40f8-a0cc-faeb7700f991",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/a983ea96-8e9b-445a-9e48-3ff297ddd176",
+   "voter_id": "ocd-person/b79ed17d-30a6-4d03-af90-ad3b34610395",
+   "voter_name": "Williams, Jawaharial"
+  },
+  {
+   "id": "7183e856-ba3b-4a6e-843e-02caceeb3ccf",
+   "note": "",
+   "option": "no",
+   "vote_event_id": "ocd-vote/a983ea96-8e9b-445a-9e48-3ff297ddd176",
+   "voter_id": "ocd-person/63883963-04b0-454c-8d18-81dcca230b55",
+   "voter_name": "Weaver"
+  },
+  {
+   "id": "71b8cbfc-6356-487b-abcf-6d42524e0cd9",
+   "note": "",
+   "option": "excused",
+   "vote_event_id": "ocd-vote/a983ea96-8e9b-445a-9e48-3ff297ddd176",
+   "voter_id": "ocd-person/6471a51f-0707-4966-b122-9597554d3c19",
+   "voter_name": "Sosnowski"
+  },
+  {
+   "id": "7334a068-2554-4bb5-9735-3180822e959e",
+   "note": "",
+   "option": "no",
+   "vote_event_id": "ocd-vote/a983ea96-8e9b-445a-9e48-3ff297ddd176",
+   "voter_id": "ocd-person/cce820c8-7ce2-4b30-8ebd-4734eab16a94",
+   "voter_name": "Hammond"
+  },
+  {
+   "id": "747b1468-54a5-4a68-ac1c-0f6cbda62000",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/a983ea96-8e9b-445a-9e48-3ff297ddd176",
+   "voter_id": "ocd-person/3ce631a4-7a4f-4905-a959-574f1f0d3d6d",
+   "voter_name": "Rita"
+  },
+  {
+   "id": "75997e96-9235-48c1-a6e5-6fc1645aca46",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/0000ae67-cbe1-4577-9d8f-05610b10588d",
+   "voter_id": null,
+   "voter_name": "Wilcox"
+  },
+  {
+   "id": "75d08e90-9e0e-4e60-b34b-d44caed1d177",
+   "note": "",
+   "option": "no",
+   "vote_event_id": "ocd-vote/a965587e-b749-491c-b417-56d6c6e019c8",
+   "voter_id": "ocd-person/63883963-04b0-454c-8d18-81dcca230b55",
+   "voter_name": "Weaver, Travis"
+  },
+  {
+   "id": "78467719-f771-418e-9b7a-dc07e1c1d74d",
+   "note": "",
+   "option": "excused",
+   "vote_event_id": "ocd-vote/a983ea96-8e9b-445a-9e48-3ff297ddd176",
+   "voter_id": "ocd-person/fb6cc95a-0c98-41e3-a481-8d5dc51d6c54",
+   "voter_name": "Hauter"
+  },
+  {
+   "id": "7bb939db-2051-4e05-8bf4-8d03efe06a67",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/a983ea96-8e9b-445a-9e48-3ff297ddd176",
+   "voter_id": "ocd-person/c98bae02-b0dd-40ea-96a8-8a5fa994d211",
+   "voter_name": "Kelly"
+  },
+  {
+   "id": "7c25b391-45b7-4532-aee9-7dc169139e64",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/a983ea96-8e9b-445a-9e48-3ff297ddd176",
+   "voter_id": "ocd-person/21e2f7d1-8073-4ee1-a5b5-b32ccdd321d5",
+   "voter_name": "Hoffman"
+  },
+  {
+   "id": "7c2dba8f-44cb-4d9a-a9f1-c18fca03af9a",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/0000ae67-cbe1-4577-9d8f-05610b10588d",
+   "voter_id": null,
+   "voter_name": "Bennett"
+  },
+  {
+   "id": "7ed49d98-a0d2-45af-900c-63e2afa8b4ec",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/0000ae67-cbe1-4577-9d8f-05610b10588d",
+   "voter_id": null,
+   "voter_name": "Bryant"
+  },
+  {
+   "id": "7f270146-bdbd-4e84-9e28-68ccf5992e3b",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/a983ea96-8e9b-445a-9e48-3ff297ddd176",
+   "voter_id": "ocd-person/aecf9fb4-3e54-4963-941f-8dc6b4658584",
+   "voter_name": "DeLuca"
+  },
+  {
+   "id": "80110e69-b56e-4e6b-91d2-0c83027e9c38",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/0000ae67-cbe1-4577-9d8f-05610b10588d",
+   "voter_id": null,
+   "voter_name": "Porfirio"
+  },
+  {
+   "id": "8012b76d-95f8-48ad-bf51-1256d7b5ffb6",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/a983ea96-8e9b-445a-9e48-3ff297ddd176",
+   "voter_id": "ocd-person/c296134a-f9b3-4c65-9ed5-3ecccde59386",
+   "voter_name": "Slaughter"
+  },
+  {
+   "id": "805c2821-668f-4ef6-bbff-08f55fdcb522",
+   "note": "",
+   "option": "no",
+   "vote_event_id": "ocd-vote/a983ea96-8e9b-445a-9e48-3ff297ddd176",
+   "voter_id": "ocd-person/5a23473f-1af0-4f7d-8b08-cb287d93db6f",
+   "voter_name": "Rosenthal"
+  },
+  {
+   "id": "82016efa-b391-4840-ab6c-5d527723a26d",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/8d87ba56-fb62-478c-a3c5-6e3a7dd60851",
+   "voter_id": "ocd-person/fb481641-3999-4fe4-9bac-878becdde97d",
+   "voter_name": "Hernandez, Barbara"
+  },
+  {
+   "id": "82e1c454-757e-4a4e-87ce-8547f7c70af0",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/f2a3b7dc-eecb-4ab3-944e-8d5ee2084222",
+   "voter_id": null,
+   "voter_name": "Simmons, Mike"
+  },
+  {
+   "id": "82eb1f77-5b09-47c3-af33-e4d5ca3b955a",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/a983ea96-8e9b-445a-9e48-3ff297ddd176",
+   "voter_id": "ocd-person/ceb7f558-3a2c-4041-bf3b-f5a9a511e8b3",
+   "voter_name": "Stuart"
+  },
+  {
+   "id": "853a05f4-42cb-41fd-910d-31b46888fa2c",
+   "note": "",
+   "option": "excused",
+   "vote_event_id": "ocd-vote/a983ea96-8e9b-445a-9e48-3ff297ddd176",
+   "voter_id": "ocd-person/13686ee5-0038-4fba-8161-dd4166b8f540",
+   "voter_name": "Ozinga"
+  },
+  {
+   "id": "856d46b1-4651-4dc7-9e53-10ad4ead0657",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/a983ea96-8e9b-445a-9e48-3ff297ddd176",
+   "voter_id": "ocd-person/37f0e4e6-fd0c-4bae-8def-f0ab80f722ff",
+   "voter_name": "Collins"
+  },
+  {
+   "id": "85ebfa99-07ad-4770-9b46-ff0ecc7c8098",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/0000ae67-cbe1-4577-9d8f-05610b10588d",
+   "voter_id": null,
+   "voter_name": "Belt"
+  },
+  {
+   "id": "8666f1b7-676f-4ddf-a84d-fca80f3dbd83",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/f2a3b7dc-eecb-4ab3-944e-8d5ee2084222",
+   "voter_id": null,
+   "voter_name": "Belt, Christopher"
+  },
+  {
+   "id": "88835163-0606-4adb-bd03-66c1598a1924",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/a983ea96-8e9b-445a-9e48-3ff297ddd176",
+   "voter_id": "ocd-person/96f00b4c-0a56-4fe0-bd59-7d49eb93531c",
+   "voter_name": "Mason"
+  },
+  {
+   "id": "88bef40e-1dac-4f00-9bd0-3404bf61cc03",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/0000ae67-cbe1-4577-9d8f-05610b10588d",
+   "voter_id": null,
+   "voter_name": "McClure"
+  },
+  {
+   "id": "89b1fb97-8bbc-48d0-ae23-104bc31ac3c4",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/a983ea96-8e9b-445a-9e48-3ff297ddd176",
+   "voter_id": "ocd-person/ea4595af-64f9-4d91-9c12-48accdc04ff8",
+   "voter_name": "LaPointe"
+  },
+  {
+   "id": "89c19b8a-0683-4a55-afed-768200739f97",
+   "note": "",
+   "option": "no",
+   "vote_event_id": "ocd-vote/a983ea96-8e9b-445a-9e48-3ff297ddd176",
+   "voter_id": "ocd-person/384c08f3-49fd-45a7-bb7b-5689bdeae7a7",
+   "voter_name": "Davidsmeyer"
+  },
+  {
+   "id": "8acd7bd5-ecae-4197-8c57-2128edc38e2d",
+   "note": "",
+   "option": "not voting",
+   "vote_event_id": "ocd-vote/0000ae67-cbe1-4577-9d8f-05610b10588d",
+   "voter_id": null,
+   "voter_name": "Tracy"
+  },
+  {
+   "id": "8e41033e-6f22-4fdc-80b5-32114c807dff",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/0000ae67-cbe1-4577-9d8f-05610b10588d",
+   "voter_id": null,
+   "voter_name": "Holmes"
+  },
+  {
+   "id": "8f96b2f9-6d8e-4ec5-a86a-121e1d021dd6",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/a965587e-b749-491c-b417-56d6c6e019c8",
+   "voter_id": "ocd-person/5767cad7-5716-4153-bd2c-9b8328b23e77",
+   "voter_name": "Nichols, Cyril"
+  },
+  {
+   "id": "900d5570-37f3-48de-8304-ae6646d3caae",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/f2a3b7dc-eecb-4ab3-944e-8d5ee2084222",
+   "voter_id": null,
+   "voter_name": "Pacione-Zayas, Cristina H"
+  },
+  {
+   "id": "90252901-7a38-4882-9cf4-0479e6c5c2b5",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/a965587e-b749-491c-b417-56d6c6e019c8",
+   "voter_id": null,
+   "voter_name": "Davis, William \"Will\""
+  },
+  {
+   "id": "90ef754a-6729-487c-81ce-4bb745f276c8",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/a983ea96-8e9b-445a-9e48-3ff297ddd176",
+   "voter_id": "ocd-person/8a39d16f-edbf-454b-8a77-33030fa9a8c2",
+   "voter_name": "Harper"
+  },
+  {
+   "id": "93257697-e61b-4b3b-b5cc-63637454ab34",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/a983ea96-8e9b-445a-9e48-3ff297ddd176",
+   "voter_id": "ocd-person/ef519ea9-e143-44e0-95b2-49d37c4ea3c8",
+   "voter_name": "Hirschauer"
+  },
+  {
+   "id": "93fbb260-e093-4a3a-97c5-d036929b84d1",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/0000ae67-cbe1-4577-9d8f-05610b10588d",
+   "voter_id": null,
+   "voter_name": "Harmon"
+  },
+  {
+   "id": "94046288-8f95-430e-a757-cf62e64dcc54",
+   "note": "",
+   "option": "no",
+   "vote_event_id": "ocd-vote/a983ea96-8e9b-445a-9e48-3ff297ddd176",
+   "voter_id": "ocd-person/be767c3e-58d9-41c0-b930-79c0f47b9960",
+   "voter_name": "Fritts"
+  },
+  {
+   "id": "941c3f59-ad5b-4a6d-af52-7ab519d424d2",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/0000ae67-cbe1-4577-9d8f-05610b10588d",
+   "voter_id": null,
+   "voter_name": "Anderson"
+  },
+  {
+   "id": "97e94610-a329-4da4-9e6c-e96857bed5f4",
+   "note": "",
+   "option": "no",
+   "vote_event_id": "ocd-vote/a983ea96-8e9b-445a-9e48-3ff297ddd176",
+   "voter_id": "ocd-person/d6d5becd-7733-4849-b2a2-b543bbfea1ec",
+   "voter_name": "McCombie"
+  },
+  {
+   "id": "983e0b5c-6c91-4a8c-b846-9ecad94de177",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/f2a3b7dc-eecb-4ab3-944e-8d5ee2084222",
+   "voter_id": null,
+   "voter_name": "Bennett, Tom"
+  },
+  {
+   "id": "9c36ee10-5a9c-41c7-88f5-95e0f7e53ff7",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/a983ea96-8e9b-445a-9e48-3ff297ddd176",
+   "voter_id": "ocd-person/b6ebf45f-ac97-423b-b5c3-eba0a5766a8d",
+   "voter_name": "Hernandez, Lisa"
+  },
+  {
+   "id": "9c9275b1-6f23-425b-b741-e83f8027ff65",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/8d87ba56-fb62-478c-a3c5-6e3a7dd60851",
+   "voter_id": null,
+   "voter_name": "Andrade Jr., Jaime M"
+  },
+  {
+   "id": "9efbf098-0bbc-4b73-8b95-f5dd8113389f",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/0000ae67-cbe1-4577-9d8f-05610b10588d",
+   "voter_id": null,
+   "voter_name": "Turner, D."
+  },
+  {
+   "id": "a077ae71-1094-4528-b2dc-dcf907b2f149",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/0000ae67-cbe1-4577-9d8f-05610b10588d",
+   "voter_id": null,
+   "voter_name": "Fine"
+  },
+  {
+   "id": "a07b230d-1873-4c48-9be5-add4de6f2b9c",
+   "note": "",
+   "option": "not voting",
+   "vote_event_id": "ocd-vote/0000ae67-cbe1-4577-9d8f-05610b10588d",
+   "voter_id": null,
+   "voter_name": "Halpin"
+  },
+  {
+   "id": "a108a800-26e6-4233-9bd6-cc402efe4495",
+   "note": "",
+   "option": "absent",
+   "vote_event_id": "ocd-vote/a983ea96-8e9b-445a-9e48-3ff297ddd176",
+   "voter_id": "ocd-person/5f757cd0-f3a7-413d-9235-ea59f63d23c6",
+   "voter_name": "Moylan"
+  },
+  {
+   "id": "a13ef4ea-1888-4033-a5e2-02dff6907ec3",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/a983ea96-8e9b-445a-9e48-3ff297ddd176",
+   "voter_id": "ocd-person/c2c8c6a1-ef1b-4a38-92fa-bde7563b7f23",
+   "voter_name": "Olickal"
+  },
+  {
+   "id": "a1661bd7-7a1b-4869-a441-c88a17f2050f",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/a983ea96-8e9b-445a-9e48-3ff297ddd176",
+   "voter_id": "ocd-person/394eec6a-ad20-447e-b72c-f09d76e66fa2",
+   "voter_name": "Mussman"
+  },
+  {
+   "id": "a3287ea7-f79e-4627-9b35-a0de3e7d0fdb",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/a983ea96-8e9b-445a-9e48-3ff297ddd176",
+   "voter_id": "ocd-person/3115335b-b84e-49e5-b0ed-8ee2ab139784",
+   "voter_name": "Syed"
+  },
+  {
+   "id": "a3b80f2c-1548-4932-97c8-775bdb75ebfd",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/0000ae67-cbe1-4577-9d8f-05610b10588d",
+   "voter_id": null,
+   "voter_name": "Fowler"
+  },
+  {
+   "id": "a50584ed-c54f-474e-ac44-2d1dd2986ddf",
+   "note": "",
+   "option": "no",
+   "vote_event_id": "ocd-vote/8d87ba56-fb62-478c-a3c5-6e3a7dd60851",
+   "voter_id": null,
+   "voter_name": "Ozinga, Tim"
+  },
+  {
+   "id": "a725c3ce-a419-4dd5-9c68-91b85030f814",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/0000ae67-cbe1-4577-9d8f-05610b10588d",
+   "voter_id": null,
+   "voter_name": "McConchie"
+  },
+  {
+   "id": "a777e521-565a-4eda-916a-50950ed14735",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/0000ae67-cbe1-4577-9d8f-05610b10588d",
+   "voter_id": null,
+   "voter_name": "Castro"
+  },
+  {
+   "id": "a83caa68-87d8-44ef-b120-219d1eff43bc",
+   "note": "",
+   "option": "no",
+   "vote_event_id": "ocd-vote/a983ea96-8e9b-445a-9e48-3ff297ddd176",
+   "voter_id": "ocd-person/d11875d1-55ab-43e7-a661-c725443e2b3c",
+   "voter_name": "Egofske"
+  },
+  {
+   "id": "a9f6eac8-463b-4207-abbe-96bea9109f53",
+   "note": "",
+   "option": "no",
+   "vote_event_id": "ocd-vote/a983ea96-8e9b-445a-9e48-3ff297ddd176",
+   "voter_id": "ocd-person/b442db35-fab4-4318-a07b-0e88c314fbaa",
+   "voter_name": "Cabello"
+  },
+  {
+   "id": "aca2daee-d8d0-4bd9-82e6-5703334f62ce",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/a983ea96-8e9b-445a-9e48-3ff297ddd176",
+   "voter_id": "ocd-person/b13c7ff5-806e-426d-afd5-181f53e9fed1",
+   "voter_name": "Elik"
+  },
+  {
+   "id": "b0b7423c-0f20-47cf-9d62-66d4c750988e",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/a983ea96-8e9b-445a-9e48-3ff297ddd176",
+   "voter_id": "ocd-person/7d68f174-3504-4479-80c5-e3fbe69fd354",
+   "voter_name": "Gabel"
+  },
+  {
+   "id": "b12bf99a-299a-4141-a322-f4f4aed9adf0",
+   "note": "",
+   "option": "excused",
+   "vote_event_id": "ocd-vote/a983ea96-8e9b-445a-9e48-3ff297ddd176",
+   "voter_id": "ocd-person/a38c9ab5-48b6-417c-baf1-bae5e8f3b7c0",
+   "voter_name": "Jones"
+  },
+  {
+   "id": "b310df45-53ef-425e-b64e-f45955032c89",
+   "note": "",
+   "option": "no",
+   "vote_event_id": "ocd-vote/a983ea96-8e9b-445a-9e48-3ff297ddd176",
+   "voter_id": "ocd-person/4a588ccf-b32f-4b66-978a-3415f71d2774",
+   "voter_name": "Bunting"
+  },
+  {
+   "id": "b3e44deb-c1ce-43d7-967f-3f3838bd4ea6",
+   "note": "",
+   "option": "no",
+   "vote_event_id": "ocd-vote/a983ea96-8e9b-445a-9e48-3ff297ddd176",
+   "voter_id": "ocd-person/5da74880-f9e4-4c20-bc17-74d88526a7a4",
+   "voter_name": "Haas"
+  },
+  {
+   "id": "b4371001-69b2-4a4d-b410-04686c81f5fc",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/a983ea96-8e9b-445a-9e48-3ff297ddd176",
+   "voter_id": "ocd-person/00cc6415-b2a7-45ab-8f69-be5c3ca6752a",
+   "voter_name": "Welch"
+  },
+  {
+   "id": "b56554c9-65d8-4bbb-bb30-3c004991f897",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/a983ea96-8e9b-445a-9e48-3ff297ddd176",
+   "voter_id": "ocd-person/1574a50f-6d50-4d7d-87ee-db0254e5093e",
+   "voter_name": "Benton"
+  },
+  {
+   "id": "b5dfc638-b697-4485-8d50-8e64aaa2703a",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/f2a3b7dc-eecb-4ab3-944e-8d5ee2084222",
+   "voter_id": null,
+   "voter_name": "Turner, Doris"
+  },
+  {
+   "id": "b6209fae-2fde-4d17-a043-68663c9af0f1",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/a983ea96-8e9b-445a-9e48-3ff297ddd176",
+   "voter_id": "ocd-person/bb07ed41-05af-4e1d-82a3-c9da9f89d71c",
+   "voter_name": "Flowers"
+  },
+  {
+   "id": "b7b47c70-7633-4347-a8c9-5ce98621ea86",
+   "note": "",
+   "option": "no",
+   "vote_event_id": "ocd-vote/a983ea96-8e9b-445a-9e48-3ff297ddd176",
+   "voter_id": "ocd-person/266780c2-6b08-469e-9d78-10d618e16f4e",
+   "voter_name": "Schmidt"
+  },
+  {
+   "id": "b830ad3c-512a-4773-9ce5-2e6122d471f3",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/0000ae67-cbe1-4577-9d8f-05610b10588d",
+   "voter_id": null,
+   "voter_name": "Villa"
+  },
+  {
+   "id": "b8b13d17-0a30-4548-b26c-337ac9cebeb6",
+   "note": "",
+   "option": "no",
+   "vote_event_id": "ocd-vote/a983ea96-8e9b-445a-9e48-3ff297ddd176",
+   "voter_id": "ocd-person/03d72ba7-877c-4f46-9115-14b485978ff6",
+   "voter_name": "Marron"
+  },
+  {
+   "id": "b9ecf448-0bb6-4e10-89d6-1f8122ce1e6c",
+   "note": "",
+   "option": "no",
+   "vote_event_id": "ocd-vote/a983ea96-8e9b-445a-9e48-3ff297ddd176",
+   "voter_id": "ocd-person/f8dc94db-66cf-4d5e-b1af-0b6307140524",
+   "voter_name": "Grant"
+  },
+  {
+   "id": "b9ff1938-17e9-489c-8273-82c4f0284cd0",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/0000ae67-cbe1-4577-9d8f-05610b10588d",
+   "voter_id": null,
+   "voter_name": "Sims"
+  },
+  {
+   "id": "ba688e74-dfe4-4d60-9f09-5411541e5350",
+   "note": "",
+   "option": "no",
+   "vote_event_id": "ocd-vote/a983ea96-8e9b-445a-9e48-3ff297ddd176",
+   "voter_id": "ocd-person/e05f1a87-b75d-450e-9cd1-3b7a66cb703e",
+   "voter_name": "Halbrook"
+  },
+  {
+   "id": "bc03ae06-f955-4c46-a3f6-e5ac5a38c813",
+   "note": "",
+   "option": "not voting",
+   "vote_event_id": "ocd-vote/0000ae67-cbe1-4577-9d8f-05610b10588d",
+   "voter_id": null,
+   "voter_name": "Chesney"
+  },
+  {
+   "id": "bc58df3c-5894-4d39-9ec9-41f35b4f8ffa",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/0000ae67-cbe1-4577-9d8f-05610b10588d",
+   "voter_id": null,
+   "voter_name": "Hunter"
+  },
+  {
+   "id": "bcaecf6f-125b-4054-ae29-b0737616d8cb",
+   "note": "",
+   "option": "excused",
+   "vote_event_id": "ocd-vote/a983ea96-8e9b-445a-9e48-3ff297ddd176",
+   "voter_id": "ocd-person/26a0642d-d0b6-450f-9438-018a36b04cbf",
+   "voter_name": "Johnson"
+  },
+  {
+   "id": "bce13680-d969-477f-9db3-6232bafccb46",
+   "note": "",
+   "option": "absent",
+   "vote_event_id": "ocd-vote/a983ea96-8e9b-445a-9e48-3ff297ddd176",
+   "voter_id": "ocd-person/5e4bc692-b5f5-4fc0-999e-7072f74f5f01",
+   "voter_name": "Burke"
+  },
+  {
+   "id": "bee1bd08-8e90-45fa-abeb-39859b78cbd0",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/a983ea96-8e9b-445a-9e48-3ff297ddd176",
+   "voter_id": "ocd-person/cb40e6c0-da2d-49ef-aa76-e6896644dadf",
+   "voter_name": "Costa Howard"
+  },
+  {
+   "id": "bff0540f-6b83-49e6-9970-61e7449d0141",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/0000ae67-cbe1-4577-9d8f-05610b10588d",
+   "voter_id": null,
+   "voter_name": "Gillespie"
+  },
+  {
+   "id": "c0752156-46b9-40b7-a838-28ff3967c049",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/0000ae67-cbe1-4577-9d8f-05610b10588d",
+   "voter_id": null,
+   "voter_name": "Cervantes"
+  },
+  {
+   "id": "c152139e-16f5-41f1-9c13-abc348df3c9b",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/a983ea96-8e9b-445a-9e48-3ff297ddd176",
+   "voter_id": "ocd-person/a51455ff-b0ae-47f6-b3ee-2722adbe38c2",
+   "voter_name": "Lilly"
+  },
+  {
+   "id": "c17674cb-e448-4801-a2a1-a6287aee1846",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/0000ae67-cbe1-4577-9d8f-05610b10588d",
+   "voter_id": null,
+   "voter_name": "Turner, S."
+  },
+  {
+   "id": "c25ffce9-045c-49c8-932c-a8a3741d27eb",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/0000ae67-cbe1-4577-9d8f-05610b10588d",
+   "voter_id": null,
+   "voter_name": "Joyce"
+  },
+  {
+   "id": "c417dfe5-37ed-4a27-9a99-0c55fd079746",
+   "note": "",
+   "option": "no",
+   "vote_event_id": "ocd-vote/a983ea96-8e9b-445a-9e48-3ff297ddd176",
+   "voter_id": "ocd-person/2febe0de-8b57-43c9-b8cd-a5363af4eae3",
+   "voter_name": "Jacobs"
+  },
+  {
+   "id": "c49237c2-299a-4ef3-9998-071f909281bd",
+   "note": "",
+   "option": "no",
+   "vote_event_id": "ocd-vote/a983ea96-8e9b-445a-9e48-3ff297ddd176",
+   "voter_id": "ocd-person/13dc4688-95d1-4a5d-abc7-fb9a46a432c8",
+   "voter_name": "Tipsword"
+  },
+  {
+   "id": "c4cd201f-c159-4af0-b127-4d2c288535d7",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/a983ea96-8e9b-445a-9e48-3ff297ddd176",
+   "voter_id": "ocd-person/dc08395b-8a74-4795-b104-d7b11c1e42ca",
+   "voter_name": "Yang Rohr"
+  },
+  {
+   "id": "c586f7f1-ad8c-4933-944a-9051d58b14d4",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/a983ea96-8e9b-445a-9e48-3ff297ddd176",
+   "voter_id": "ocd-person/e1652f78-fa2e-46de-8630-f3e1e69040a3",
+   "voter_name": "Cassidy"
+  },
+  {
+   "id": "c769f7b1-dab0-427b-9b4e-6e902eb95a6f",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/0000ae67-cbe1-4577-9d8f-05610b10588d",
+   "voter_id": null,
+   "voter_name": "Murphy"
+  },
+  {
+   "id": "c7e1ef04-b9dd-4d8b-b97b-3ef84f42fe8c",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/a983ea96-8e9b-445a-9e48-3ff297ddd176",
+   "voter_id": "ocd-person/f0ab36db-6498-4d90-9b11-0191637421d2",
+   "voter_name": "Faver Dias"
+  },
+  {
+   "id": "c95f286d-5ea9-4f08-a0d1-2296ed638bd3",
+   "note": "",
+   "option": "absent",
+   "vote_event_id": "ocd-vote/a983ea96-8e9b-445a-9e48-3ff297ddd176",
+   "voter_id": "ocd-person/4bdd4c01-bedd-4e79-8bd6-e0cd2ad6a4b8",
+   "voter_name": "Robinson"
+  },
+  {
+   "id": "ca137d3b-e5bd-4c5c-a8ad-ffff89f34935",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/0000ae67-cbe1-4577-9d8f-05610b10588d",
+   "voter_id": null,
+   "voter_name": "Jones, E."
+  },
+  {
+   "id": "ca9a3b6e-fa9f-4797-baeb-a83f80035072",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/0000ae67-cbe1-4577-9d8f-05610b10588d",
+   "voter_id": null,
+   "voter_name": "Martwick"
+  },
+  {
+   "id": "cba1bfec-d374-4808-afde-b593df9e985b",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/a983ea96-8e9b-445a-9e48-3ff297ddd176",
+   "voter_id": "ocd-person/09e0a21a-a775-4732-a163-a06d7f20a781",
+   "voter_name": "Ladisch Douglass"
+  },
+  {
+   "id": "cd0fab7e-b0be-4296-9f0d-cccc8dc1e847",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/a983ea96-8e9b-445a-9e48-3ff297ddd176",
+   "voter_id": null,
+   "voter_name": "Ortiz"
+  },
+  {
+   "id": "cd7b44e1-7dfd-4996-90a5-84e0f25c20bc",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/a983ea96-8e9b-445a-9e48-3ff297ddd176",
+   "voter_id": "ocd-person/91164a3d-fc17-4252-a31f-a8d0d113b74b",
+   "voter_name": "Ford"
+  },
+  {
+   "id": "d03ac31e-3a70-4e7a-8edd-b39cb33cd6b9",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/a983ea96-8e9b-445a-9e48-3ff297ddd176",
+   "voter_id": "ocd-person/8b2bc102-d62b-47b2-91d8-5f9b3a172cea",
+   "voter_name": "Guerrero-Cuellar"
+  },
+  {
+   "id": "d09f0ec6-c2bd-4b60-a6bc-2d0a356a4f3c",
+   "note": "",
+   "option": "not voting",
+   "vote_event_id": "ocd-vote/0000ae67-cbe1-4577-9d8f-05610b10588d",
+   "voter_id": null,
+   "voter_name": "Ellman"
+  },
+  {
+   "id": "d3ed5d70-c337-4c84-a92c-2c0a79804ee4",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/a983ea96-8e9b-445a-9e48-3ff297ddd176",
+   "voter_id": "ocd-person/c0d481c5-9d31-4780-b2b0-bc5327291d6b",
+   "voter_name": "Andrade"
+  },
+  {
+   "id": "d4224c68-fadd-4c2d-9d87-dec15e55655b",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/a983ea96-8e9b-445a-9e48-3ff297ddd176",
+   "voter_id": "ocd-person/fcc072f5-5cbc-4c8e-bc3d-e70b0e102878",
+   "voter_name": "Davis, Will"
+  },
+  {
+   "id": "d47f4711-c5cd-4ed6-b1e1-3d1de3700dd7",
+   "note": "",
+   "option": "not voting",
+   "vote_event_id": "ocd-vote/f2a3b7dc-eecb-4ab3-944e-8d5ee2084222",
+   "voter_id": null,
+   "voter_name": "Bryant, Terri"
+  },
+  {
+   "id": "d55034f6-e849-49a8-abdc-f6c10507418a",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/a983ea96-8e9b-445a-9e48-3ff297ddd176",
+   "voter_id": "ocd-person/df11068d-eb77-4eb8-90c8-95056891e633",
+   "voter_name": "Guzzardi"
+  },
+  {
+   "id": "d58da9fe-1e06-4fe4-a4cd-d207373a747e",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/0000ae67-cbe1-4577-9d8f-05610b10588d",
+   "voter_id": null,
+   "voter_name": "Curran"
+  },
+  {
+   "id": "d68ea1e9-1025-49f5-ac24-2c6b73f0402d",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/a983ea96-8e9b-445a-9e48-3ff297ddd176",
+   "voter_id": "ocd-person/e9bf3918-daaa-4fa4-b58d-538c147335dd",
+   "voter_name": "Scherer"
+  },
+  {
+   "id": "d897e873-ac44-47ea-9b2e-869120be01ad",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/a965587e-b749-491c-b417-56d6c6e019c8",
+   "voter_id": "ocd-person/dc08395b-8a74-4795-b104-d7b11c1e42ca",
+   "voter_name": "Yang Rohr, Janet"
+  },
+  {
+   "id": "d9f31d19-6f9b-495d-9e84-0e045219c392",
+   "note": "",
+   "option": "excused",
+   "vote_event_id": "ocd-vote/a983ea96-8e9b-445a-9e48-3ff297ddd176",
+   "voter_id": "ocd-person/e6748a56-4a8f-49bf-918c-1b7e08bb4c74",
+   "voter_name": "Carroll"
+  },
+  {
+   "id": "da170f79-fc1b-4461-a348-e3db868e1856",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/0000ae67-cbe1-4577-9d8f-05610b10588d",
+   "voter_id": null,
+   "voter_name": "Aquino"
+  },
+  {
+   "id": "dc18fdcd-26a8-4a1f-8554-e427ad3bd362",
+   "note": "",
+   "option": "no",
+   "vote_event_id": "ocd-vote/a983ea96-8e9b-445a-9e48-3ff297ddd176",
+   "voter_id": "ocd-person/86887625-168f-4937-a32a-836952ae176c",
+   "voter_name": "Caulkins"
+  },
+  {
+   "id": "dd597281-8e60-4185-873e-e891f8bd99ed",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/0000ae67-cbe1-4577-9d8f-05610b10588d",
+   "voter_id": null,
+   "voter_name": "Ventura"
+  },
+  {
+   "id": "dff576eb-bcfd-4917-a454-f9ea8c3d1851",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/0000ae67-cbe1-4577-9d8f-05610b10588d",
+   "voter_id": null,
+   "voter_name": "Hastings"
+  },
+  {
+   "id": "e3a1fe49-72d6-4be4-9bef-eba538a24adf",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/a983ea96-8e9b-445a-9e48-3ff297ddd176",
+   "voter_id": "ocd-person/02f2799d-4633-48e9-b5ab-379d48e70b40",
+   "voter_name": "Williams, Ann"
+  },
+  {
+   "id": "e67e823a-dd2a-4c04-b6aa-5d7e491e8fe2",
+   "note": "",
+   "option": "no",
+   "vote_event_id": "ocd-vote/a983ea96-8e9b-445a-9e48-3ff297ddd176",
+   "voter_id": "ocd-person/abda0ae5-9ecb-4363-9a6a-487f1cf8899e",
+   "voter_name": "Friess"
+  },
+  {
+   "id": "e6967472-242d-49d0-9e3a-b55bd46ab870",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/a983ea96-8e9b-445a-9e48-3ff297ddd176",
+   "voter_id": "ocd-person/e8bba8fb-50a8-4ddd-9bed-785c5f1bb70d",
+   "voter_name": "Gonzalez"
+  },
+  {
+   "id": "ea70d685-b1f3-4ecf-a970-06963d51cf78",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/0000ae67-cbe1-4577-9d8f-05610b10588d",
+   "voter_id": null,
+   "voter_name": "Stoller"
+  },
+  {
+   "id": "ea802ef5-287a-46b4-85a0-e82027124857",
+   "note": "",
+   "option": "no",
+   "vote_event_id": "ocd-vote/a983ea96-8e9b-445a-9e48-3ff297ddd176",
+   "voter_id": "ocd-person/868db7f8-5f9e-48a4-83ba-a5404b87276a",
+   "voter_name": "Coffey"
+  },
+  {
+   "id": "eb070872-3798-43a6-89d7-f1bd9bb84623",
+   "note": "",
+   "option": "no",
+   "vote_event_id": "ocd-vote/a983ea96-8e9b-445a-9e48-3ff297ddd176",
+   "voter_id": "ocd-person/a9c919a3-8fba-4bad-8589-315491cd9b0e",
+   "voter_name": "Davis, Jed"
+  },
+  {
+   "id": "ece0b131-64bc-4405-bd65-c04e7fb54216",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/a983ea96-8e9b-445a-9e48-3ff297ddd176",
+   "voter_id": "ocd-person/9eda7be9-b2c6-45e6-bea6-098bd7f47595",
+   "voter_name": "Walsh"
+  },
+  {
+   "id": "ed699968-e9a3-46c7-afc0-8005ef30e40b",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/0000ae67-cbe1-4577-9d8f-05610b10588d",
+   "voter_id": null,
+   "voter_name": "Harris, N."
+  },
+  {
+   "id": "f1831704-84d8-447f-b1f2-e8a545b50d80",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/a983ea96-8e9b-445a-9e48-3ff297ddd176",
+   "voter_id": "ocd-person/3806ac4f-5290-4eb7-ba30-aa406036dd7a",
+   "voter_name": "Crespo"
+  },
+  {
+   "id": "f2111352-54e8-41c3-ae2e-81708abec7ec",
+   "note": "",
+   "option": "no",
+   "vote_event_id": "ocd-vote/a983ea96-8e9b-445a-9e48-3ff297ddd176",
+   "voter_id": "ocd-person/eb9a9c6e-1173-4c03-848e-167eb2762673",
+   "voter_name": "McLaughlin"
+  },
+  {
+   "id": "f4990a08-de93-4844-b4ab-7db6063cb4ac",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/0000ae67-cbe1-4577-9d8f-05610b10588d",
+   "voter_id": null,
+   "voter_name": "Harriss, E."
+  },
+  {
+   "id": "f5e1a990-a49e-4c08-9c1f-650ff121285f",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/0000ae67-cbe1-4577-9d8f-05610b10588d",
+   "voter_id": null,
+   "voter_name": "Simmons"
+  },
+  {
+   "id": "f5f700b0-ab7b-4670-933e-d048989e83da",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/a983ea96-8e9b-445a-9e48-3ff297ddd176",
+   "voter_id": "ocd-person/68505842-e93c-42ce-adc8-9354f4a0db7a",
+   "voter_name": "Ness"
+  },
+  {
+   "id": "f61faae2-c739-4054-9d15-e51b3526db30",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/a983ea96-8e9b-445a-9e48-3ff297ddd176",
+   "voter_id": "ocd-person/fb481641-3999-4fe4-9bac-878becdde97d",
+   "voter_name": "Hernandez, Barbara"
+  },
+  {
+   "id": "f668894c-a9a5-44a2-b064-54f3be3b400d",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/a983ea96-8e9b-445a-9e48-3ff297ddd176",
+   "voter_id": "ocd-person/8dfe2e37-8a40-4be0-b44d-0bf65861f4e0",
+   "voter_name": "Stava-Murray"
+  },
+  {
+   "id": "f7d7fada-456c-467d-86ac-3021a91580c0",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/a983ea96-8e9b-445a-9e48-3ff297ddd176",
+   "voter_id": "ocd-person/ab6db17a-e7dc-43c8-9770-32c1da1d7f40",
+   "voter_name": "Ugaste"
+  },
+  {
+   "id": "f8335281-f254-4741-b64d-fbbc1edc6dc9",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/a983ea96-8e9b-445a-9e48-3ff297ddd176",
+   "voter_id": "ocd-person/f5a10a95-3160-4cac-9f4e-ba31e5362e7b",
+   "voter_name": "Miller"
+  },
+  {
+   "id": "fa8b95af-e74f-49bb-847d-7782e9f66f33",
+   "note": "",
+   "option": "no",
+   "vote_event_id": "ocd-vote/a983ea96-8e9b-445a-9e48-3ff297ddd176",
+   "voter_id": "ocd-person/b0ffa0e6-91b7-435d-8105-643353fef1c2",
+   "voter_name": "Frese"
+  },
+  {
+   "id": "fb709f90-44fb-44a3-859d-902ed271fa22",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/a983ea96-8e9b-445a-9e48-3ff297ddd176",
+   "voter_id": "ocd-person/95032a7e-18c4-40be-b89f-1f61b132533a",
+   "voter_name": "Chung"
+  },
+  {
+   "id": "fb78b96c-91d1-4dcd-8c51-455bd777e89b",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/a983ea96-8e9b-445a-9e48-3ff297ddd176",
+   "voter_id": "ocd-person/c0d6eed8-422f-4e17-a4df-5e546b704e91",
+   "voter_name": "Hernandez, Norma"
+  },
+  {
+   "id": "fdf84314-053d-43c0-946e-6b05974cdb48",
+   "note": "",
+   "option": "no",
+   "vote_event_id": "ocd-vote/8d87ba56-fb62-478c-a3c5-6e3a7dd60851",
+   "voter_id": null,
+   "voter_name": "Sosnowski, Joe C"
+  },
+  {
+   "id": "fe10e0c5-0341-4a0b-b95b-814fa4714a87",
+   "note": "",
+   "option": "not voting",
+   "vote_event_id": "ocd-vote/0000ae67-cbe1-4577-9d8f-05610b10588d",
+   "voter_id": null,
+   "voter_name": "Van Pelt"
+  },
+  {
+   "id": "ff956750-a4e3-49e7-ba71-728d7d3679a8",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/f2a3b7dc-eecb-4ab3-944e-8d5ee2084222",
+   "voter_id": null,
+   "voter_name": "Johnson, Adriane"
+  },
+  {
+   "id": "fff26972-07fb-4ea4-807b-265466a1af68",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/8d87ba56-fb62-478c-a3c5-6e3a7dd60851",
+   "voter_id": "ocd-person/5767cad7-5716-4153-bd2c-9b8328b23e77",
+   "voter_name": "Nichols, Cyril"
+  },
+  {
+   "id": "fffb7240-e578-46ac-b6dc-7be4a4e1fe7b",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/0000ae67-cbe1-4577-9d8f-05610b10588d",
+   "voter_id": null,
+   "voter_name": "Plummer"
+  }
+ ],
+ "opencivicdata_votecount": [
+  {
+   "id": "14520d4a-ce0e-4bd3-8e24-0ea20c6ee651",
+   "option": "no",
+   "value": 0,
+   "vote_event_id": "ocd-vote/0000ae67-cbe1-4577-9d8f-05610b10588d"
+  },
+  {
+   "id": "1c13cc4b-d834-4b02-92e0-ba783fbcce4c",
+   "option": "other",
+   "value": 0,
+   "vote_event_id": "ocd-vote/8d87ba56-fb62-478c-a3c5-6e3a7dd60851"
+  },
+  {
+   "id": "22fada6c-79fc-4b94-b29d-ee7f49d13aed",
+   "option": "no",
+   "value": 0,
+   "vote_event_id": "ocd-vote/f2a3b7dc-eecb-4ab3-944e-8d5ee2084222"
+  },
+  {
+   "id": "280faa74-890f-4316-95f5-0653befa15f9",
+   "option": "absent",
+   "value": 0,
+   "vote_event_id": "ocd-vote/f2a3b7dc-eecb-4ab3-944e-8d5ee2084222"
+  },
+  {
+   "id": "304b0dc3-4456-40ac-9c62-966d42a5139e",
+   "option": "other",
+   "value": 0,
+   "vote_event_id": "ocd-vote/a965587e-b749-491c-b417-56d6c6e019c8"
+  },
+  {
+   "id": "3853dc8f-55d1-43c7-ae97-6e1ac6feec61",
+   "option": "not voting",
+   "value": 1,
+   "vote_event_id": "ocd-vote/f2a3b7dc-eecb-4ab3-944e-8d5ee2084222"
+  },
+  {
+   "id": "4dd9b569-e65b-4f88-ab16-76cc140827c8",
+   "option": "excused",
+   "value": 0,
+   "vote_event_id": "ocd-vote/f2a3b7dc-eecb-4ab3-944e-8d5ee2084222"
+  },
+  {
+   "id": "524f76e8-b021-4cb4-9148-2f4b1c4dd204",
+   "option": "absent",
+   "value": 0,
+   "vote_event_id": "ocd-vote/a965587e-b749-491c-b417-56d6c6e019c8"
+  },
+  {
+   "id": "53c53ea0-c613-4811-9c22-f0a7aeb016e4",
+   "option": "yes",
+   "value": 6,
+   "vote_event_id": "ocd-vote/8d87ba56-fb62-478c-a3c5-6e3a7dd60851"
+  },
+  {
+   "id": "60652e54-df1b-4ecf-a63f-ac140f021aab",
+   "option": "no",
+   "value": 2,
+   "vote_event_id": "ocd-vote/a965587e-b749-491c-b417-56d6c6e019c8"
+  },
+  {
+   "id": "60d14bae-238d-482d-99ab-f10e3141f18d",
+   "option": "yes",
+   "value": 53,
+   "vote_event_id": "ocd-vote/0000ae67-cbe1-4577-9d8f-05610b10588d"
+  },
+  {
+   "id": "7d6e348d-2e47-42dd-9d56-4aa87dfcdc3f",
+   "option": "yes",
+   "value": 13,
+   "vote_event_id": "ocd-vote/f2a3b7dc-eecb-4ab3-944e-8d5ee2084222"
+  },
+  {
+   "id": "7ecebb3e-6d4c-4032-a044-b63a94cf0dad",
+   "option": "not voting",
+   "value": 0,
+   "vote_event_id": "ocd-vote/a983ea96-8e9b-445a-9e48-3ff297ddd176"
+  },
+  {
+   "id": "809d9200-b5ba-4bbf-9f31-d72a907c39bb",
+   "option": "not voting",
+   "value": 6,
+   "vote_event_id": "ocd-vote/0000ae67-cbe1-4577-9d8f-05610b10588d"
+  },
+  {
+   "id": "81ff71b5-6dfa-4102-8497-3eaefa312a44",
+   "option": "not voting",
+   "value": 0,
+   "vote_event_id": "ocd-vote/8d87ba56-fb62-478c-a3c5-6e3a7dd60851"
+  },
+  {
+   "id": "83edf9a0-756d-48c0-bd10-eca0d5c62b89",
+   "option": "other",
+   "value": 0,
+   "vote_event_id": "ocd-vote/a983ea96-8e9b-445a-9e48-3ff297ddd176"
+  },
+  {
+   "id": "84fa5c37-334f-4252-be97-d75174c93b8a",
+   "option": "excused",
+   "value": 10,
+   "vote_event_id": "ocd-vote/a983ea96-8e9b-445a-9e48-3ff297ddd176"
+  },
+  {
+   "id": "8d87e1c1-2000-4305-b973-05ff49fd3e8f",
+   "option": "no",
+   "value": 32,
+   "vote_event_id": "ocd-vote/a983ea96-8e9b-445a-9e48-3ff297ddd176"
+  },
+  {
+   "id": "969c488f-6764-4cd7-bc3e-e08a654c2d2c",
+   "option": "yes",
+   "value": 6,
+   "vote_event_id": "ocd-vote/a965587e-b749-491c-b417-56d6c6e019c8"
+  },
+  {
+   "id": "972fe2b4-d99a-4050-9217-4af53cc58bc4",
+   "option": "other",
+   "value": 0,
+   "vote_event_id": "ocd-vote/0000ae67-cbe1-4577-9d8f-05610b10588d"
+  },
+  {
+   "id": "a955ece6-95d1-47b5-be41-b9d9dd0e5e15",
+   "option": "excused",
+   "value": 0,
+   "vote_event_id": "ocd-vote/8d87ba56-fb62-478c-a3c5-6e3a7dd60851"
+  },
+  {
+   "id": "b2888ece-9e4b-46c7-a252-62cee60be74c",
+   "option": "not voting",
+   "value": 1,
+   "vote_event_id": "ocd-vote/a965587e-b749-491c-b417-56d6c6e019c8"
+  },
+  {
+   "id": "b5b305a2-5648-40ff-9e3b-e976a639f85e",
+   "option": "absent",
+   "value": 4,
+   "vote_event_id": "ocd-vote/a983ea96-8e9b-445a-9e48-3ff297ddd176"
+  },
+  {
+   "id": "b75d5bb7-b9e5-4658-a81e-9f2087c644d4",
+   "option": "no",
+   "value": 3,
+   "vote_event_id": "ocd-vote/8d87ba56-fb62-478c-a3c5-6e3a7dd60851"
+  },
+  {
+   "id": "e0a98d92-94e5-4abc-b773-00395e07e13e",
+   "option": "yes",
+   "value": 71,
+   "vote_event_id": "ocd-vote/a983ea96-8e9b-445a-9e48-3ff297ddd176"
+  },
+  {
+   "id": "e9454dfa-e3cc-4257-9717-d965bf84060a",
+   "option": "excused",
+   "value": 0,
+   "vote_event_id": "ocd-vote/a965587e-b749-491c-b417-56d6c6e019c8"
+  },
+  {
+   "id": "f0f32b5e-b7c3-4446-a02f-02bd5fc869fb",
+   "option": "absent",
+   "value": 0,
+   "vote_event_id": "ocd-vote/8d87ba56-fb62-478c-a3c5-6e3a7dd60851"
+  },
+  {
+   "id": "f524318f-4859-4ced-9c8f-6c71962357ee",
+   "option": "other",
+   "value": 0,
+   "vote_event_id": "ocd-vote/f2a3b7dc-eecb-4ab3-944e-8d5ee2084222"
+  },
+  {
+   "id": "f8564e76-427e-4ead-bd71-84faad354c14",
+   "option": "excused",
+   "value": 0,
+   "vote_event_id": "ocd-vote/0000ae67-cbe1-4577-9d8f-05610b10588d"
+  },
+  {
+   "id": "faa7cbb5-9bb6-42f6-9dc6-698cda981879",
+   "option": "absent",
+   "value": 0,
+   "vote_event_id": "ocd-vote/0000ae67-cbe1-4577-9d8f-05610b10588d"
+  }
+ ],
+ "opencivicdata_voteevent": [
+  {
+   "bill_action_id": null,
+   "bill_id": "ocd-bill/717fef4a-d60d-491a-98a5-9f947044a212",
+   "created_at": "2024-12-14T18:04:37.503216+00:00",
+   "dedupe_key": "https://beta.ilga.gov/Documents/legislation/votehistory/103/senate/10300HB3402_05042023_061000T.pdf",
+   "extras": {},
+   "id": "ocd-vote/0000ae67-cbe1-4577-9d8f-05610b10588d",
+   "identifier": "",
+   "legislative_session_id": "6f217854-f6b6-4df5-8c6a-a03d26f66b0e",
+   "motion_classification": [],
+   "motion_text": "Third Reading",
+   "order": 0,
+   "organization_id": "ocd-organization/76120f9a-2982-4cc5-a6e2-de7401fa0d38",
+   "result": "pass",
+   "start_date": "2023-05-04",
+   "updated_at": "2024-12-14T18:04:37.50324+00:00"
+  },
+  {
+   "bill_action_id": null,
+   "bill_id": "ocd-bill/717fef4a-d60d-491a-98a5-9f947044a212",
+   "created_at": "2024-12-14T18:04:38.351442+00:00",
+   "dedupe_key": "https://beta.ilga.gov/Documents/legislation/votehistory/103/house/committeevotes/10300HB3402_35690.pdf",
+   "extras": {},
+   "id": "ocd-vote/8d87ba56-fb62-478c-a3c5-6e3a7dd60851",
+   "identifier": "",
+   "legislative_session_id": "6f217854-f6b6-4df5-8c6a-a03d26f66b0e",
+   "motion_classification": [],
+   "motion_text": "Elem Sec Ed: Adm., Lic. & Charter",
+   "order": 0,
+   "organization_id": "ocd-organization/76120f9a-2982-4cc5-a6e2-de7401fa0d38",
+   "result": "pass",
+   "start_date": "2023-03-08",
+   "updated_at": "2024-12-14T18:04:38.351466+00:00"
+  },
+  {
+   "bill_action_id": null,
+   "bill_id": "ocd-bill/717fef4a-d60d-491a-98a5-9f947044a212",
+   "created_at": "2024-12-14T18:04:32.285431+00:00",
+   "dedupe_key": "https://beta.ilga.gov/Documents/legislation/votehistory/103/house/committeevotes/10300HB3402HFA1_36431.pdf",
+   "extras": {},
+   "id": "ocd-vote/a965587e-b749-491c-b417-56d6c6e019c8",
+   "identifier": "",
+   "legislative_session_id": "6f217854-f6b6-4df5-8c6a-a03d26f66b0e",
+   "motion_classification": [],
+   "motion_text": "Elem Sec Ed: Adm., Lic. & Charter, Amendment 1",
+   "order": 0,
+   "organization_id": "ocd-organization/76120f9a-2982-4cc5-a6e2-de7401fa0d38",
+   "result": "pass",
+   "start_date": "2023-03-23",
+   "updated_at": "2024-12-14T18:04:32.285455+00:00"
+  },
+  {
+   "bill_action_id": null,
+   "bill_id": "ocd-bill/717fef4a-d60d-491a-98a5-9f947044a212",
+   "created_at": "2024-12-14T18:04:39.639347+00:00",
+   "dedupe_key": "https://beta.ilga.gov/Documents/legislation/votehistory/103/house/10300HB3402_03242023_085000T.pdf",
+   "extras": {},
+   "id": "ocd-vote/a983ea96-8e9b-445a-9e48-3ff297ddd176",
+   "identifier": "",
+   "legislative_session_id": "6f217854-f6b6-4df5-8c6a-a03d26f66b0e",
+   "motion_classification": [],
+   "motion_text": "Third Reading",
+   "order": 0,
+   "organization_id": "ocd-organization/76120f9a-2982-4cc5-a6e2-de7401fa0d38",
+   "result": "pass",
+   "start_date": "2023-03-24",
+   "updated_at": "2024-12-14T18:04:39.63937+00:00"
+  },
+  {
+   "bill_action_id": null,
+   "bill_id": "ocd-bill/717fef4a-d60d-491a-98a5-9f947044a212",
+   "created_at": "2024-12-14T18:04:34.935313+00:00",
+   "dedupe_key": "https://beta.ilga.gov/Documents/legislation/votehistory/103/senate/committeevotes/10300HB3402_37024.pdf",
+   "extras": {},
+   "id": "ocd-vote/f2a3b7dc-eecb-4ab3-944e-8d5ee2084222",
+   "identifier": "",
+   "legislative_session_id": "6f217854-f6b6-4df5-8c6a-a03d26f66b0e",
+   "motion_classification": [],
+   "motion_text": "Education",
+   "order": 0,
+   "organization_id": "ocd-organization/76120f9a-2982-4cc5-a6e2-de7401fa0d38",
+   "result": "pass",
+   "start_date": "2023-04-25",
+   "updated_at": "2024-12-14T18:04:34.935336+00:00"
+  }
+ ]
+}

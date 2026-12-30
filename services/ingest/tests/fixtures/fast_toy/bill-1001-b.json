@@ -1,0 +1,3 @@
+{"number": 1001, "title": "Concerning school safety.", "introduced": "2026-01-12",
+ "actions": [{"on": "2026-01-12", "chamber": "wa-lower", "text": "First reading, referred to Education.", "kinds": ["introduction", "referral-committee"]},
+             {"on": "2026-02-11", "chamber": "wa-lower", "text": "EDU - Majority; do pass.", "kinds": ["committee-passage"], "actor": "committee"}]}

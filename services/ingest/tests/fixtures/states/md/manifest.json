@@ -1,0 +1,10 @@
+{
+  "000.gz": "https://lobby-ethics.maryland.gov/public_access",
+  "001.gz": "https://ethics.maryland.gov/lobbyists/lobbying-report-totals/",
+  "002.gz": "https://ethics.maryland.gov/wp-content/uploads/filebase/Employer%20Expenditures%2011-1-25%20to%204-30-26.pdf",
+  "003.gz": "https://ethics.maryland.gov/wp-content/uploads/filebase/Employer%20Expenditures%205-1-25%20to%2010-31-25.pdf",
+  "004.gz": "https://ethics.maryland.gov/wp-content/uploads/filebase/Employer%20Expenditures%20LY%202025.pdf",
+  "005.gz": "https://ethics.maryland.gov/wp-content/uploads/filebase/Employer_Expenditures_11_1_24_4-30-25.pdf",
+  "006.gz": "https://lobby-ethics.maryland.gov/public_access?export=true&filters%5Breport_type%5D=Lobbying+Registrations&filters%5Bdate_selection%5D=Lobbying+Year&filters%5Bregistration_lobbying_year%5D=2024",
+  "007.gz": "https://lobby-ethics.maryland.gov/public_access?export=true&filters%5Breport_type%5D=Lobbying+Registrations&filters%5Bdate_selection%5D=Lobbying+Year&filters%5Bregistration_lobbying_year%5D=2025"
+}

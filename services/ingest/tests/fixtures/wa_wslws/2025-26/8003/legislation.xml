@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfLegislation xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://WSLWebServices.leg.wa.gov/">
+  <Legislation>
+    <Biennium>2025-26</Biennium>
+    <BillId>SJM 8003</BillId>
+    <BillNumber>8003</BillNumber>
+    <SubstituteVersion>0</SubstituteVersion>
+    <EngrossedVersion>0</EngrossedVersion>
+    <ShortLegislationType>
+      <ShortLegislationType>JM</ShortLegislationType>
+      <LongLegislationType>Joint Memorial</LongLegislationType>
+    </ShortLegislationType>
+    <OriginalAgency>Senate</OriginalAgency>
+    <Active>false</Active>
+    <StateFiscalNote>true</StateFiscalNote>
+    <LocalFiscalNote>false</LocalFiscalNote>
+    <Appropriations>false</Appropriations>
+    <RequestedByGovernor>false</RequestedByGovernor>
+    <RequestedByBudgetCommittee>false</RequestedByBudgetCommittee>
+    <RequestedByDepartment>false</RequestedByDepartment>
+    <RequestedByOther>false</RequestedByOther>
+    <ShortDescription>I-82/Charles Frank Noble, Jr</ShortDescription>
+    <Request>S-0415.1</Request>
+    <IntroducedDate>2025-01-13T00:00:00</IntroducedDate>
+    <CurrentStatus>
+      <BillId>SJM 8003</BillId>
+      <HistoryLine>1st substitute bill substituted.</HistoryLine>
+      <ActionDate>2025-02-25T00:00:00</ActionDate>
+      <AmendedByOppositeBody>false</AmendedByOppositeBody>
+      <PartialVeto>false</PartialVeto>
+      <Veto>false</Veto>
+      <AmendmentsExist>false</AmendmentsExist>
+      <Status>S subst for</Status>
+    </CurrentStatus>
+    <Sponsor>(Torres)</Sponsor>
+    <PrimeSponsorID>34047</PrimeSponsorID>
+    <LongDescription>Requesting the transportation commission to designate a section of Interstate 82 as the Washington state patrol trooper Charles Frank Noble, Jr. memorial highway.</LongDescription>
+    <LegalTitle />
+    <Companions />
+  </Legislation>
+  <Legislation>
+    <Biennium>2025-26</Biennium>
+    <BillId>SSJM 8003</BillId>
+    <BillNumber>8003</BillNumber>
+    <SubstituteVersion>1</SubstituteVersion>
+    <EngrossedVersion>0</EngrossedVersion>
+    <ShortLegislationType>
+      <ShortLegislationType>JM</ShortLegislationType>
+      <LongLegislationType>Joint Memorial</LongLegislationType>
+    </ShortLegislationType>
+    <OriginalAgency>Senate</OriginalAgency>
+    <Active>true</Active>
+    <StateFiscalNote>false</StateFiscalNote>
+    <LocalFiscalNote>false</LocalFiscalNote>
+    <Appropriations>false</Appropriations>
+    <RequestedByGovernor>false</RequestedByGovernor>
+    <RequestedByBudgetCommittee>false</RequestedByBudgetCommittee>
+    <RequestedByDepartment>false</RequestedByDepartment>
+    <RequestedByOther>false</RequestedByOther>
+    <ShortDescription>I-82/Charles Frank Noble, Jr</ShortDescription>
+    <Request>S-1338.1</Request>
+    <IntroducedDate>2025-02-13T00:00:00</IntroducedDate>
+    <CurrentStatus>
+      <BillId>SSJM 8003</BillId>
+      <HistoryLine>Senate Rules "X" file.</HistoryLine>
+      <ActionDate>2026-02-26T00:00:00</ActionDate>
+      <AmendedByOppositeBody>false</AmendedByOppositeBody>
+      <PartialVeto>false</PartialVeto>
+      <Veto>false</Veto>
+      <AmendmentsExist>true</AmendmentsExist>
+      <Status>S Rules X</Status>
+    </CurrentStatus>
+    <Sponsor>TRAN(Torres)</Sponsor>
+    <PrimeSponsorID>34047</PrimeSponsorID>
+    <LongDescription>Requesting the transportation commission to designate the overpass over Interstate 82 as the Washington state patrol trooper Charles Frank Noble, Jr. memorial overpass.</LongDescription>
+    <LegalTitle />
+    <Companions />
+  </Legislation>
+</ArrayOfLegislation>

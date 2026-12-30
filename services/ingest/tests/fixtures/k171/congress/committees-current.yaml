@@ -1,0 +1,188 @@
+- type: house
+  name: House Committee on the Budget
+  url: https://budget.house.gov/
+  minority_url: https://democrats-budget.house.gov/
+  thomas_id: HSBU
+  house_committee_id: BU
+  address: 204 CHOB; Washington, DC 20515-6065
+  phone: (202) 226-7270
+  rss_url: https://budget.house.gov/news/rss.aspx
+  minority_rss_url: https://democrats-budget.house.gov/rss.xml
+  jurisdiction: The House Committee on the Budget is responsible for drafting a concurrent
+    resolution on the budget for congressional action on spending, revenue, and debt-limit
+    legislation. The Budget Resolution must be jointly agreed to by both the House
+    and the Senate, but does not need to be signed by the President. The Committee
+    is also responsible for enforcing the Budget Resolution by informing representatives
+    of violations to the budget, and by working with other committees, such as the
+    Committee on Appropriations, to prevent potential violations.
+  jurisdiction_source: https://budget.house.gov/about/
+  youtube_id: UCwzia2rpHJkowAXK-IF9E0w
+- type: house
+  name: House Committee on Natural Resources
+  url: https://naturalresources.house.gov/
+  minority_url: https://republicans-naturalresources.house.gov/
+  thomas_id: HSII
+  house_committee_id: II
+  subcommittees:
+  - name: Energy and Mineral Resources
+    thomas_id: '06'
+    address: 1333 LHOB; Washington, DC 20515
+    phone: (202) 225-9297
+  - name: Federal Lands
+    thomas_id: '10'
+    address: 1329 LHOB; Washington, DC 20515
+    phone: (202) 226-7736
+  - name: Water, Wildlife and Fisheries
+    thomas_id: '13'
+    address: 1522 LHOB; Washington, DC 20515
+    phone: (202) 225-8331
+  - name: Indian and Insular Affairs
+    thomas_id: '24'
+    address: 1328 LHOB; Washington, DC 20515
+    phone: (202) 226-9725
+  - name: Oversight and Investigations
+    thomas_id: '15'
+    address: 1330 LHOB; Washington, DC 20515
+    phone: (202) 225-0500
+  address: 1324A LHOB; Washington, DC 20515-6201
+  phone: (202) 225-2761
+  jurisdiction: The House Committee on Natural Resources considers legislation about
+    American energy production, mineral lands and mining, fisheries and wildlife,
+    public lands, oceans, Native Americans, irrigation and reclamation.
+  jurisdiction_source: https://naturalresources.house.gov/about/
+  youtube_id: UCB6LGE5-_i-xxtZxk1_SeTg
+- type: house
+  name: House Committee on Rules
+  url: https://rules.house.gov/
+  minority_url: https://republicans-rules.house.gov/
+  thomas_id: HSRU
+  house_committee_id: RU
+  subcommittees:
+  - name: Legislative and Budget Process
+    thomas_id: '02'
+    address: H312 CAPITOL; Washington, DC 20515
+    phone: (202) 225-9191
+  - name: Rules and Organization of the House
+    thomas_id: '04'
+    address: H312 CAPITOL; Washington, DC 20515
+    phone: (202) 225-9191
+  address: H312 CAPITOL; Washington, DC 20515-6269
+  phone: (202) 225-9191
+  jurisdiction: The House Committee on Rules is commonly known as “The Speaker’s Committee”
+    because it is the mechanism that the Speaker uses to maintain control of the House
+    Floor. Because of the vast power wielded by the Rules Committee, its ratio has
+    traditionally been weighted in favor of the majority party. The Committee provides
+    the terms and conditions of debate on any measure or matter through Special Rules.
+    The Committee also considers original jurisdiction measures, which commonly represent
+    changes to the standing rules of the House, or measures that contain special rules,
+    such as the expedited procedures in trade legislation.
+  jurisdiction_source: https://rules.house.gov/about
+  youtube_id: UC3LTS2HRaURCmt_kkWorvFw
+- type: joint
+  name: Joint Committee on Taxation
+  url: https://www.jct.gov
+  thomas_id: JSTX
+  house_committee_id: IT
+  senate_committee_id: JSTX
+  wikipedia: United States Congress Joint Committee on Taxation
+  address: 502 FHOB; Washington, DC 20515-6453
+  phone: (202) 225-3621
+- type: senate
+  name: Senate Committee on Appropriations
+  url: http://www.appropriations.senate.gov/
+  thomas_id: SSAP
+  senate_committee_id: SSAP
+  subcommittees:
+  - name: Commerce, Justice, Science, and Related Agencies
+    thomas_id: '16'
+    wikipedia: United States Senate Appropriations Subcommittee on Commerce, Justice,
+      Science, and Related Agencies
+  - name: Energy and Water Development
+    thomas_id: '22'
+    wikipedia: United States Senate Appropriations Subcommittee on Financial Services
+      and General Government
+  - name: Financial Services and General Government
+    thomas_id: '23'
+    wikipedia: United States Senate Appropriations Subcommittee on Financial Services
+      and General Government
+  - name: Department of Homeland Security
+    thomas_id: '14'
+    wikipedia: United States Senate Appropriations Subcommittee on Homeland Security
+  - name: Department of Interior, Environment, and Related Agencies
+    thomas_id: '17'
+    wikipedia: United States Senate Appropriations Subcommittee on Interior, Environment,
+      and Related Agencies
+  - name: Departments of Labor, Health and Human Services, and Education, and Related
+      Agencies
+    thomas_id: '18'
+    wikipedia: United States Senate Appropriations Subcommittee on Labor, Health and
+      Human Services, Education, and Related Agencies
+  - name: Military Construction, Veterans Affairs, and Related Agencies
+    thomas_id: '19'
+    wikipedia: United States Senate Appropriations Subcommittee on Military Construction,
+      Veterans Affairs, and Related Agencies
+  - name: State, Foreign Operations, and Related Programs
+    thomas_id: '20'
+    wikipedia: United States Senate Appropriations Subcommittee on the Department
+      of State, Foreign Operations, and Related Programs
+  - name: Transportation, Housing and Urban Development, and Related Agencies
+    thomas_id: '24'
+    wikipedia: United States Senate Appropriations Subcommittee on Transportation,
+      Housing and Urban Development, and Related Agencies
+  - name: Agriculture, Rural Development, Food and Drug Administration, and Related
+      Agencies
+    thomas_id: '01'
+    wikipedia: United States Senate Appropriations Subcommittee on Agriculture, Rural
+      Development, Food and Drug Administration, and Related Agencies
+  - name: Department of Defense
+    thomas_id: '02'
+    wikipedia: United States Senate Appropriations Subcommittee on Defense
+  - name: Legislative Branch
+    thomas_id: '08'
+    wikipedia: United States Senate Appropriations Subcommittee on Legislative Branch
+  wikipedia: United States Senate Committee on Appropriations
+  jurisdiction: The Senate Committee on Appropriations is responsible for legislation
+    allocating federal funds prior to expenditure from the treasury. Appropriations
+    are generally limited to the levels set by the Budget Resolution drafted by the
+    Senate Committee on the Budget. The Committee is also responsible for supplemental
+    spending bills, which are sometimes needed in the middle of a fiscal year to compensate
+    for emergency expenses.
+  jurisdiction_source: https://www.appropriations.senate.gov/about/jurisdiction
+- type: senate
+  name: Senate Committee on Finance
+  url: http://www.finance.senate.gov/
+  thomas_id: SSFI
+  senate_committee_id: SSFI
+  subcommittees:
+  - name: Energy, Natural Resources, and Infrastructure
+    thomas_id: '12'
+    wikipedia: United States Senate Finance Subcommittee on Energy, Natural Resources,
+      and Infrastructure
+  - name: Health Care
+    thomas_id: '10'
+    wikipedia: United States Senate Finance Subcommittee on Health Care
+  - name: International Trade, Customs, and Global Competitiveness
+    thomas_id: '13'
+    wikipedia: United States Senate Finance Subcommittee on International Trade, Customs,
+      and Global Competitiveness
+  - name: Fiscal Responsibility and Economic Growth
+    thomas_id: '14'
+    wikipedia: United States Senate Finance Subcommittee on Fiscal Responsibility
+      and Economic Growth
+  - name: Taxation and IRS Oversight
+    thomas_id: '11'
+    wikipedia: United States Senate Finance Subcommittee on Taxation and IRS Oversight
+  - name: Social Security, Pensions, and Family Policy
+    thomas_id: '02'
+    wikipedia: United States Senate Finance Subcommittee on Social Security, Pensions,
+      and Family Policy
+  rss_url: http://www.finance.senate.gov/rss/feed/chair/
+  minority_rss_url: http://www.finance.senate.gov/rss/feed/ranking/
+  wikipedia: United States Senate Committee on Finance
+  jurisdiction: The Senate Committee on Finance has legislative jurisdiction on matters
+    relating to taxation, debt, customs, foreign trade, and health programs under
+    the Social Security Act such as Medicare, Medicaid, the Children's Health Insurance
+    Program (CHIP), Temporary Assistance to Needy Families (TANF) and other health
+    and human services programs financed by a specific tax or trust fund.
+  jurisdiction_source: https://www.ethics.senate.gov/public/index.cfm/jurisdiction
+  youtube_id: UCqy51oGHjollKBBWV4_iRgQ

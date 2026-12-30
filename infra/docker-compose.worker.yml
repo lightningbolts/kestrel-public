@@ -1,0 +1,62 @@
+# Containers on the worker server (K-06, docs/decisions/0014-k06-openstates-runner.md).
+# infra/worker/deploy.sh builds the images. Cron starts each scraper run through
+# infra/openstates/scheduled-run.sh, which loads /etc/kestrel/worker.env first. The staging
+# database is started by hand for the K-03 restore (decision 0034).
+name: kestrel-worker
+services:
+  # Open States scrapers (GPL-3.0), one state per run. Writes only the os schema.
+  openstates-scraper:
+    build:
+      context: ./openstates
+      args:
+        KESTREL_VERSION: ${KESTREL_VERSION:-0.0.0}
+    image: kestrel-openstates:latest
+    # The host's deploy user, so the normalizer can read and replace the scrape output.
+    user: "${KESTREL_UID:-10001}:${KESTREL_GID:-10001}"
+    # Only what the scraper needs, not all of worker.env. The entrypoint and the wrapper refuse
+    # to start without the database URL and the bot identity (AGENTS.md rule 13).
+    environment:
+      DATABASE_URL: ${KESTREL_SCRAPER_DATABASE_URL:-}
+      KESTREL_BOT_DOMAIN: ${KESTREL_BOT_DOMAIN:-}
+      SCRAPER_CONTACT_EMAIL: ${SCRAPER_CONTACT_EMAIL:-}
+      KESTREL_ROBOTS_EXCEPTIONS: ${KESTREL_ROBOTS_EXCEPTIONS:-}
+    # The legislature-issued API keys (decision 0045), under the names the scrapers read
+    # (DC_API_KEY, INDIANA_API_KEY, NEW_YORK_API_KEY, VA_API_KEY). The deploy workflow writes
+    # the file, mode 600, with only the keys it has. Only this service reads it. A missing file
+    # is no error: scheduled-all.sh then skips the keyed states.
+    env_file:
+      - path: ${OPENSTATES_KEYS_FILE:-/var/lib/kestrel/openstates-keys.env}
+        required: false
+    volumes:
+      - ${OPENSTATES_SCRAPE_DIR:-/var/lib/kestrel/openstates-scrape}:/var/lib/kestrel/openstates
+      # Supabase's root CA at the same path as on the host, so the URL's sslrootcert works in
+      # both (decision 0032).
+      - ./certs:/srv/kestrel/infra/certs:ro
+    # For a Postgres on the worker host itself (KESTREL_SCRAPER_DATABASE_URL at
+    # host.docker.internal). A hosted database needs nothing here.
+    extra_hosts:
+      - host.docker.internal:host-gateway
+  # Staging copy of the Open States dump for the K-03 restore and backfill (decision 0034).
+  # Never production: it holds only the os tables, on this host, reachable only from it.
+  # Start with: docker compose --env-file /etc/kestrel/worker.env \
+  #   -f infra/docker-compose.worker.yml --profile staging up -d --wait staging
+  staging:
+    profiles: ["staging"]
+    # PostGIS: Open States tables have geometry columns. Same base as infra/postgres.
+    image: postgis/postgis:17-3.6
+    environment:
+      POSTGRES_USER: kestrel
+      # From worker.env. Empty is refused by the image itself; `:?` here would break every other
+      # compose command, which reads this file too.
+      POSTGRES_PASSWORD: ${STAGING_POSTGRES_PASSWORD:-}
+      POSTGRES_DB: openstates
+    ports:
+      - "127.0.0.1:5433:5432"
+    volumes:
+      - ${STAGING_PG_DIR:-/var/lib/kestrel/staging-pg}:/var/lib/postgresql/data
+    shm_size: 1g
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -h 127.0.0.1 -U kestrel -d openstates"]
+      interval: 5s
+      timeout: 3s
+      retries: 30

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfSponsor xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://WSLWebServices.leg.wa.gov/">
+  <Sponsor>
+    <Id>18265</Id>
+    <Name>Robinson</Name>
+    <LongName>Senator Robinson</LongName>
+    <Agency>Senate</Agency>
+    <Acronym>ROBI</Acronym>
+    <Type>Primary</Type>
+    <Order>0</Order>
+    <Phone>(360) 786-7674</Phone>
+    <Email>june.robinson@leg.wa.gov</Email>
+    <FirstName>June</FirstName>
+    <LastName>Robinson</LastName>
+  </Sponsor>
+  <Sponsor>
+    <Id>15809</Id>
+    <Name>Stanford</Name>
+    <LongName>Senator Stanford</LongName>
+    <Agency>Senate</Agency>
+    <Acronym>STAN</Acronym>
+    <Type>Secondary</Type>
+    <Order>1</Order>
+    <Phone>(360) 786-7600</Phone>
+    <Email>derek.stanford@leg.wa.gov</Email>
+    <FirstName>Derek</FirstName>
+    <LastName>Stanford</LastName>
+  </Sponsor>
+  <Sponsor>
+    <Id>28022</Id>
+    <Name>Dhingra</Name>
+    <LongName>Senator Dhingra</LongName>
+    <Agency>Senate</Agency>
+    <Acronym>DHIN</Acronym>
+    <Type>Secondary</Type>
+    <Order>2</Order>
+    <Phone>(360) 786-7672</Phone>
+    <Email>manka.dhingra@leg.wa.gov</Email>
+    <FirstName>Manka</FirstName>
+    <LastName>Dhingra</LastName>
+  </Sponsor>
+</ArrayOfSponsor>

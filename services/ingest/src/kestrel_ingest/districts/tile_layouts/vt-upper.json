@@ -1,0 +1,27 @@
+{
+ "_note": "Built by kestrel_ingest.districts.tiles from the file named in source; checked_by is empty until a person reviews the layout.",
+ "chamber_id": "vt-upper",
+ "plan_year": 2026,
+ "source": "tl_2026_50_sldu.zip",
+ "cols": 4,
+ "rows": 6,
+ "checked_by": null,
+ "tiles": {
+  "ADD": [0, 3],
+  "BEN": [1, 5],
+  "CAL": [3, 2],
+  "CHC": [0, 2],
+  "CHN": [1, 1],
+  "CHS": [1, 2],
+  "ESX": [3, 1],
+  "FRA": [1, 0],
+  "GRI": [0, 1],
+  "LAM": [2, 1],
+  "ORA": [2, 3],
+  "ORL": [2, 0],
+  "RUT": [1, 4],
+  "WAS": [2, 2],
+  "WDH": [2, 5],
+  "WSR": [2, 4]
+ }
+}

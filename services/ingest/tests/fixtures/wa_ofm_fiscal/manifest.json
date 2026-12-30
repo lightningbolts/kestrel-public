@@ -1,0 +1,21 @@
+{
+  "list-2025-26.json.gz": {
+    "body": "SessionYear=69&BillNumber=&BillTitle=&RequestType=bill",
+    "url": "https://fnspublic.ofm.wa.gov/fnspublicsearch/dosearch"
+  },
+  "package-71639.pdf.gz": {
+    "url": "https://fnspublic.ofm.wa.gov/FNSPublicSearch/GetPDF?packageID=71639"
+  },
+  "package-73576.pdf.gz": {
+    "url": "https://fnspublic.ofm.wa.gov/FNSPublicSearch/GetPDF?packageID=73576"
+  },
+  "package-73811.pdf.gz": {
+    "url": "https://fnspublic.ofm.wa.gov/FNSPublicSearch/GetPDF?packageID=73811"
+  },
+  "package-76669.pdf.gz": {
+    "url": "https://fnspublic.ofm.wa.gov/FNSPublicSearch/GetPDF?packageID=76669"
+  },
+  "package-77398.pdf.gz": {
+    "url": "https://fnspublic.ofm.wa.gov/FNSPublicSearch/GetPDF?packageID=77398"
+  }
+}

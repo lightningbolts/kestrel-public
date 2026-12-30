@@ -1,0 +1,15 @@
+{
+  "success": true,
+  "message": "",
+  "responseType": "update-token list",
+  "total": 0,
+  "offsetStart": 1,
+  "offsetEnd": 0,
+  "limit": 1000,
+  "result": {
+    "items": [],
+    "size": 0
+  },
+  "fromDateTime": "",
+  "toDateTime": ""
+}

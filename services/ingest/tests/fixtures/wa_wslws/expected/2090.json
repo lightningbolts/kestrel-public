@@ -1,0 +1,357 @@
+{
+ "actions": [
+  {
+   "acted_on": "2025-12-02",
+   "actor": "chamber",
+   "chamber_id": "wa-lower",
+   "classification": [
+    "filing"
+   ],
+   "committee_source_key": null,
+   "description": "Prefiled for introduction."
+  },
+  {
+   "acted_on": "2026-01-12",
+   "actor": "chamber",
+   "chamber_id": "wa-lower",
+   "classification": [
+    "introduction",
+    "reading-1",
+    "referral-committee"
+   ],
+   "committee_ref": "Environment & Energy",
+   "committee_source_key": null,
+   "description": "First reading, referred to Environment & Energy."
+  }
+ ],
+ "base_number": 2090,
+ "bill_type": "HB",
+ "classification": [
+  "bill"
+ ],
+ "committees": [],
+ "description": "AN ACT Relating to integrating advanced nuclear energy into the state energy strategy;",
+ "effective_on": null,
+ "hearings": [
+  {
+   "agenda_url": null,
+   "chamber_id": "wa-lower",
+   "committee_name": "House Environment & Energy",
+   "committee_source_key": "wa-wslws:committee:31642",
+   "items": [
+    {
+     "description": "Integrating advanced nuclear energy into the state energy strategy. (Remote Testimony Available).",
+     "item_kind": "public_hearing"
+    }
+   ],
+   "kind": "committee",
+   "location": "House Hearing Rm B and Virtual, John L. O'Brien Building",
+   "source_key": "wa-wslws:agenda:33571",
+   "starts_at": "2026-01-13T16:00:00-08:00",
+   "status": "scheduled"
+  }
+ ],
+ "identifier": "HB 2090",
+ "introduced_on": "2026-01-12",
+ "jurisdiction_id": "ocd-jurisdiction/country:us/state:wa/government",
+ "origin_chamber_id": "wa-lower",
+ "other_source_keys": [],
+ "session_ended": false,
+ "session_identifier": "2025-2026",
+ "session_law_cite": null,
+ "short_title": "Advanced nuclear energy",
+ "simple_resolution": false,
+ "source": "wa-wslws",
+ "source_key": "2025-26/HB 2090",
+ "sponsors": [
+  {
+   "added_on": null,
+   "chamber_id": "wa-lower",
+   "kind": "primary",
+   "name_raw": "Barnard",
+   "ocd_person_id": null,
+   "ordinal": 0,
+   "person_id": null,
+   "removed_on": null,
+   "source_member_id": "34025"
+  },
+  {
+   "added_on": null,
+   "chamber_id": "wa-lower",
+   "kind": "cosponsor",
+   "name_raw": "Fitzgibbon",
+   "ocd_person_id": null,
+   "ordinal": 1,
+   "person_id": null,
+   "removed_on": null,
+   "source_member_id": "13198"
+  },
+  {
+   "added_on": null,
+   "chamber_id": "wa-lower",
+   "kind": "cosponsor",
+   "name_raw": "Reed",
+   "ocd_person_id": null,
+   "ordinal": 2,
+   "person_id": null,
+   "removed_on": null,
+   "source_member_id": "34033"
+  },
+  {
+   "added_on": null,
+   "chamber_id": "wa-lower",
+   "kind": "cosponsor",
+   "name_raw": "Leavitt",
+   "ocd_person_id": null,
+   "ordinal": 3,
+   "person_id": null,
+   "removed_on": null,
+   "source_member_id": "29102"
+  },
+  {
+   "added_on": null,
+   "chamber_id": "wa-lower",
+   "kind": "cosponsor",
+   "name_raw": "Parshley",
+   "ocd_person_id": null,
+   "ordinal": 4,
+   "person_id": null,
+   "removed_on": null,
+   "source_member_id": "35415"
+  },
+  {
+   "added_on": null,
+   "chamber_id": "wa-lower",
+   "kind": "cosponsor",
+   "name_raw": "Zahn",
+   "ocd_person_id": null,
+   "ordinal": 5,
+   "person_id": null,
+   "removed_on": null,
+   "source_member_id": "35736"
+  },
+  {
+   "added_on": null,
+   "chamber_id": "wa-lower",
+   "kind": "cosponsor",
+   "name_raw": "Hall",
+   "ocd_person_id": null,
+   "ordinal": 6,
+   "person_id": null,
+   "removed_on": null,
+   "source_member_id": "27391"
+  },
+  {
+   "added_on": null,
+   "chamber_id": "wa-lower",
+   "kind": "cosponsor",
+   "name_raw": "Ley",
+   "ocd_person_id": null,
+   "ordinal": 7,
+   "person_id": null,
+   "removed_on": null,
+   "source_member_id": "35422"
+  },
+  {
+   "added_on": null,
+   "chamber_id": "wa-lower",
+   "kind": "cosponsor",
+   "name_raw": "Simmons",
+   "ocd_person_id": null,
+   "ordinal": 8,
+   "person_id": null,
+   "removed_on": null,
+   "source_member_id": "31527"
+  },
+  {
+   "added_on": null,
+   "chamber_id": "wa-lower",
+   "kind": "cosponsor",
+   "name_raw": "Connors",
+   "ocd_person_id": null,
+   "ordinal": 9,
+   "person_id": null,
+   "removed_on": null,
+   "source_member_id": "34027"
+  },
+  {
+   "added_on": null,
+   "chamber_id": "wa-lower",
+   "kind": "cosponsor",
+   "name_raw": "Berry",
+   "ocd_person_id": null,
+   "ordinal": 10,
+   "person_id": null,
+   "removed_on": null,
+   "source_member_id": "31531"
+  },
+  {
+   "added_on": null,
+   "chamber_id": "wa-lower",
+   "kind": "cosponsor",
+   "name_raw": "Keaton",
+   "ocd_person_id": null,
+   "ordinal": 11,
+   "person_id": null,
+   "removed_on": null,
+   "source_member_id": "35411"
+  },
+  {
+   "added_on": null,
+   "chamber_id": "wa-lower",
+   "kind": "cosponsor",
+   "name_raw": "Schmidt",
+   "ocd_person_id": null,
+   "ordinal": 12,
+   "person_id": null,
+   "removed_on": null,
+   "source_member_id": "34035"
+  },
+  {
+   "added_on": null,
+   "chamber_id": "wa-lower",
+   "kind": "cosponsor",
+   "name_raw": "Cortes",
+   "ocd_person_id": null,
+   "ordinal": 13,
+   "person_id": null,
+   "removed_on": null,
+   "source_member_id": "34028"
+  },
+  {
+   "added_on": null,
+   "chamber_id": "wa-lower",
+   "kind": "cosponsor",
+   "name_raw": "Rule",
+   "ocd_person_id": null,
+   "ordinal": 14,
+   "person_id": null,
+   "removed_on": null,
+   "source_member_id": "31533"
+  },
+  {
+   "added_on": null,
+   "chamber_id": "wa-lower",
+   "kind": "cosponsor",
+   "name_raw": "Bronoske",
+   "ocd_person_id": null,
+   "ordinal": 15,
+   "person_id": null,
+   "removed_on": null,
+   "source_member_id": "31529"
+  },
+  {
+   "added_on": null,
+   "chamber_id": "wa-lower",
+   "kind": "cosponsor",
+   "name_raw": "Street",
+   "ocd_person_id": null,
+   "ordinal": 16,
+   "person_id": null,
+   "removed_on": null,
+   "source_member_id": "34036"
+  },
+  {
+   "added_on": null,
+   "chamber_id": "wa-lower",
+   "kind": "cosponsor",
+   "name_raw": "Duerr",
+   "ocd_person_id": null,
+   "ordinal": 17,
+   "person_id": null,
+   "removed_on": null,
+   "source_member_id": "29877"
+  },
+  {
+   "added_on": null,
+   "chamber_id": "wa-lower",
+   "kind": "cosponsor",
+   "name_raw": "Gregerson",
+   "ocd_person_id": null,
+   "ordinal": 18,
+   "person_id": null,
+   "removed_on": null,
+   "source_member_id": "18264"
+  },
+  {
+   "added_on": null,
+   "chamber_id": "wa-lower",
+   "kind": "cosponsor",
+   "name_raw": "Berg",
+   "ocd_person_id": null,
+   "ordinal": 19,
+   "person_id": null,
+   "removed_on": null,
+   "source_member_id": "31534"
+  },
+  {
+   "added_on": null,
+   "chamber_id": "wa-lower",
+   "kind": "cosponsor",
+   "name_raw": "Dye",
+   "ocd_person_id": null,
+   "ordinal": 20,
+   "person_id": null,
+   "removed_on": null,
+   "source_member_id": "21490"
+  },
+  {
+   "added_on": null,
+   "chamber_id": "wa-lower",
+   "kind": "cosponsor",
+   "name_raw": "Griffey",
+   "ocd_person_id": null,
+   "ordinal": 21,
+   "person_id": null,
+   "removed_on": null,
+   "source_member_id": "20752"
+  },
+  {
+   "added_on": null,
+   "chamber_id": "wa-lower",
+   "kind": "cosponsor",
+   "name_raw": "Dent",
+   "ocd_person_id": null,
+   "ordinal": 22,
+   "person_id": null,
+   "removed_on": null,
+   "source_member_id": "20761"
+  },
+  {
+   "added_on": null,
+   "chamber_id": "wa-lower",
+   "kind": "cosponsor",
+   "name_raw": "Graham",
+   "ocd_person_id": null,
+   "ordinal": 23,
+   "person_id": null,
+   "removed_on": null,
+   "source_member_id": "29093"
+  },
+  {
+   "added_on": null,
+   "chamber_id": "wa-lower",
+   "kind": "cosponsor",
+   "name_raw": "Salahuddin",
+   "ocd_person_id": null,
+   "ordinal": 24,
+   "person_id": null,
+   "removed_on": null,
+   "source_member_id": "35655"
+  }
+ ],
+ "subjects": [],
+ "title": "Integrating advanced nuclear energy into the state energy strategy.",
+ "unicameral": false,
+ "versions": [
+  {
+   "media_type": "application/pdf",
+   "note": "House Bill 2090",
+   "source_version_key": "2090",
+   "url": "http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/House Bills/2090.pdf",
+   "version_date": "2025-12-02",
+   "version_label": "Original Bill"
+  }
+ ],
+ "votes": []
+}

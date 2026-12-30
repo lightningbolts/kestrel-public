@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /
+
+# All REST API requests are throttled to prevent abuse and to ensure stability.
+# Our API is rate limited depending the type of authentication option you choose:
+# - API Key (Registered): 120/minute
+# - Unauthenticated (Anonymous): 15/minute
+User-agent: *
+Allow: /api/v1/
+Crawl-delay: 4  # 60 seconds / 4 seconds = 15/minute

@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfLegislativeStatus xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://WSLWebServices.leg.wa.gov/">
+  <LegislativeStatus>
+    <BillId>HCR 4409</BillId>
+    <HistoryLine>Read first time, rules suspended, and placed on second reading calendar.</HistoryLine>
+    <ActionDate>2026-03-12T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>HFiled Sec/St  </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>HCR 4409</BillId>
+    <HistoryLine>Third reading, adopted.</HistoryLine>
+    <ActionDate>2026-03-12T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>HFiled Sec/St  </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>HCR 4409</BillId>
+    <HistoryLine>Read first time, rules suspended, and placed on second reading calendar.</HistoryLine>
+    <ActionDate>2026-03-12T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>HFiled Sec/St  </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>HCR 4409</BillId>
+    <HistoryLine>Third reading, adopted.</HistoryLine>
+    <ActionDate>2026-03-12T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>HFiled Sec/St  </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>HCR 4409</BillId>
+    <HistoryLine>Speaker signed.</HistoryLine>
+    <ActionDate>2026-03-12T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>HFiled Sec/St  </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>HCR 4409</BillId>
+    <HistoryLine>President signed.</HistoryLine>
+    <ActionDate>2026-03-12T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>HFiled Sec/St  </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>HCR 4409</BillId>
+    <HistoryLine>Filed with Secretary of State.</HistoryLine>
+    <ActionDate>2026-03-12T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>HFiled Sec/St  </Status>
+  </LegislativeStatus>
+</ArrayOfLegislativeStatus>

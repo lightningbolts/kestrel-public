@@ -1,0 +1,221 @@
+/* People, legislators, the district finder, civic tools, compare, and committees (K-377). */
+/* Each legislator in its own box (K-181, decision 0269). */
+.reps3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.rep-card { background: var(--surface); border: 1px solid var(--line); padding: 16px 20px; }
+.rep-card .role { font-size: var(--text-small); font-weight: 600; color: var(--muted); }
+.rep-card .name { font: 600 24px/1.2 var(--serif); margin: 4px 0; }
+.rep-card .name a, .person-link { color: var(--ink); text-decoration-color: var(--line-strong); }
+.person-link:hover { color: var(--navy); }
+.rep-card ul { list-style: none; padding: 0; margin: 6px 0; font-size: var(--text-row); }
+.rep-card li { padding: 2px 0; }
+/* K-407 (decision 0465): each card spans four of the grid's rows and shares them through subgrid, so
+   in a row of cards the heads, the Committees headings, the Recent votes headings, and the buttons each
+   start on one line however long a name or a committee list runs. The cards stretch to one height, and
+   the buttons sit in the last row, full width, one under the other in the same order on every card. */
+.reps3 > article.rep-card { display: grid; grid-row: span 4; grid-template-rows: subgrid; row-gap: 16px; align-content: start; }
+article.rep-card > * { min-width: 0; }
+.rep-card .rep-head .meta { margin: 8px 0 0; }
+.rep-card .rep-part h4 { margin: 0; }
+.rep-card .rep-part ul { margin: 8px 0 0; }
+.rep-card .rep-part > .note { margin: 8px 0 0; }
+.rep-card .rep-actions { display: flex; flex-direction: column; gap: 8px; align-self: start; padding-top: 8px; }
+.rep-actions > :is(.btn, .pick), .rep-actions .pick > .btn { width: 100%; }
+/* A long label ("Call the office" and the number) wraps inside its button rather than out of a narrow card. */
+.rep-actions .btn { height: auto; min-height: var(--control-h); padding-top: 8px; padding-bottom: 8px; white-space: normal; text-align: center; }
+.photo { width: 96px; height: 120px; object-fit: cover; background: var(--sunk); border: 1px solid var(--line); }
+.t.people-list .col-member { width: 14rem; }
+.t.people-list .col-district { width: 7rem; }
+.t.people-list .col-where { width: 11rem; }
+.t.people-list .col-tenure { width: 9rem; }
+.t.people-list .col-bills { width: 10rem; }
+/* Between phone and desktop widths the people and order tables keep room for their wide column
+   and scroll sideways in their box; the bill list narrows its set columns instead, and up to
+   820 px stacks each bill, so Title and Last action never shrink to a few letters (K-330). */
+@media (max-width: 1024px) and (min-width: 641px) {
+  .t.people-list { min-width: 64rem; }
+}
+.filter-row { display: flex; flex-wrap: wrap; gap: 12px 24px; align-items: center; }
+.filter-row > .sel, .filter-row > .menu { margin-right: 12px; }
+.filter { display: inline-flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+/* K-183: the label that starts each filter line has one width, so every line's first control
+   starts at the same place; the menus have fixed widths, so no legislature or committee name
+   moves the controls after them. */
+/* The party suffix wraps whole, after the name. Not an inline-block: that drops the space the
+   suffix starts with, and the name touches it (K-931). The zero-width space is the break point. */
+.people-list .col-name :is(.dem, .rep, .ind),
+.seat-delegates :is(.dem, .rep, .ind) { white-space: nowrap; }
+.people-list .col-name :is(.dem, .rep, .ind)::before,
+.seat-delegates :is(.dem, .rep, .ind)::before { content: "\200B"; white-space: normal; }
+.people-filters .filter-row { column-gap: 12px; min-height: var(--control-h); }
+.people-filters .filter-row > .sel, .people-filters .filter-row > .menu { margin-right: 0; }
+.people-filters .label-inline.lead { flex: 0 0 6rem; }
+.people-filters .sel > button { width: 20rem; max-width: 100%; }
+/* The committee menu fits a 375 px screen: its form may narrow, and the button with it (K-330). */
+.seat-controls .menu-form { min-width: 0; max-width: 100%; }
+.seat-controls .sel > button { width: min(20rem, 100%); max-width: 100%; }
+.people-filters .sel-sizer, .seat-controls .sel-sizer { display: grid; grid-template-columns: minmax(0, 1fr); width: 100%; }
+/* Each switch segment is as wide as its label, at every width, as on the bill filters: an equal share
+   left "All" in a pill as wide as "Independents and others" (K-635). */
+.people-filters .seg { grid-auto-columns: auto; }
+@media (max-width: 640px) { .people-filters .label-inline.lead { flex-basis: 100%; } }
+.record-stats { font: 17px/1.5 var(--serif); margin: 0 0 16px; }
+.record-controls { display: flex; flex-wrap: wrap; gap: 12px 24px; align-items: center; justify-content: space-between; margin-bottom: 12px; }
+.t .col-date { width: 112px; }
+.t .col-vote { width: 176px; }
+.t .col-result { width: 136px; }
+.t .col-district { width: 112px; }
+.t .col-tenure { width: 144px; }
+.t .col-name { min-width: 200px; }
+@media (max-width: 640px) {
+  .record-controls { justify-content: flex-start; }
+}
+
+/* The Person and Civic boards (K-380, decision 0447): the people, legislator, your-legislators,
+   committee, finder, and civic pages. Sections are told apart by space and a white band, not boxes;
+   tables lose their outer box; every value and control is the same as before. */
+/* A section: 80 px above and below (48 at 900 px and below). */
+.pp-sec { padding-top: var(--section-gap); padding-bottom: var(--section-gap); }
+/* A white band the full width of the window. The page column stays the content's width; a border
+   image of the band's own flat color, drawn out sideways only, carries the white out to both edges
+   without widening the page, so nothing scrolls sideways, and nothing clips a menu that opens past
+   the band (K-414). */
+.pp-band { background: var(--raised); border-image: linear-gradient(var(--raised) 0 0) fill 0 / 0 / 0 100vmax; }
+/* The first section after the head starts 64 px under it (the head keeps 24 px of that), as on the
+   boards; the last plain section ends on the page's own 40 px and the footer's 40. */
+.page > .head + .pp-sec.pp-band { margin-top: 40px; }
+.page > .head + .pp-sec:not(.pp-band) { padding-top: 40px; }
+.page > .pp-sec:last-child:not(.pp-band) { padding-bottom: 0; }
+.pp-sec > .section-head, .pp-sec .pp-sub > .section-head { margin-bottom: 24px; }
+.pp-sec > .source, .pp-sub > .source { margin-top: 20px; }
+/* A second section inside a column: 80 px above it, no band. */
+.pp-sub + .pp-sub { margin-top: var(--section-gap); }
+/* Tables without a box: 1 px rules between rows, 14 px above and below each cell. */
+.pp-flat > table.t { font-size: var(--text-body); }
+.pp-flat .t th { padding: 0 20px 10px 0; border-bottom: 0; white-space: nowrap; }
+.pp-flat .t td { padding: 14px 20px 14px 0; border-top: 1px solid var(--line); border-bottom: 0; }
+.pp-flat .t tr:last-child td { border-bottom: 1px solid var(--line); }
+.pp-flat .t :is(th, td):last-child { padding-right: 0; }
+/* The voting record (K-428, decision 0486): every row keeps a 12 px gutter at its left, so every
+   date starts at the same x and a row that broke with its party carries its 3 px mark there, 9 px
+   clear of the text. The bill number and title read as one line: the number at the title's size,
+   its underline under each word's characters only, never across the space. */
+.pp-flat .t.vote-rows :is(th, td):first-child { padding-left: 12px; }
+.vote-rows .vr-bill { font-size: var(--text-small); }
+.vote-rows .vr-bill .bill-no { font-size: 0.93em; letter-spacing: -0.03em; }
+.vote-rows a.bill-no { text-decoration: none; }
+.vote-rows a.bill-no > span { text-decoration: underline 1px var(--line-strong); }
+.vote-rows a.bill-no:hover > span { text-decoration: underline 2px currentColor; }
+/* An empty panel is a rounded outline on the page, not a filled box. */
+.pp-sec .empty.box, .pp-empty { background: transparent; border: 1px solid var(--line); border-radius: 14px; padding: 20px 24px; color: var(--ink-2); max-width: 760px; }
+/* A paragraph at the board's reading size. */
+.pp-p { margin: 0; font-size: var(--text-lede); line-height: 1.55; color: var(--ink-2); max-width: 44em; }
+/* Main column and a 300 px aside, 72 px apart; one column at 900 px and below. */
+.aside-layout.pp-cols { grid-template-columns: minmax(0, 1fr) 300px; gap: 72px; }
+.pp-cols > .pp-ai { grid-column: 1 / -1; }
+.pp-cols .aside { display: flex; flex-direction: column; }
+.pp-cols .aside h3 { margin: 0 0 12px; padding-bottom: 8px; border-bottom: 1px solid var(--ink); font-size: var(--text-lede); }
+.pp-cols .aside h3:not(:first-child) { margin-top: 40px; }
+.pp-cols .aside li { padding: 4px 0; }
+
+/* The legislator's head: a 112 by 140 px photo with rounded corners, the party and district line in
+   the second ink at body size, contact links as pills, and the alert form as a rounded card. */
+.head.top { gap: 24px; }
+.head.top .photo { width: 112px; height: 140px; border: 0; border-radius: 12px; }
+.head.top .meta:not(.eyebrow) { margin-top: 10px; font-size: var(--text-body); color: var(--ink-2); }
+.head.top .eyebrow { font-size: var(--text-control); }
+.pp-contact { margin: 28px 0 1em; gap: 10px; }
+.pp-contact > .btn:not(.primary), .pp-contact > .pick .btn:not(.primary) { color: var(--navy); }
+.head .source { margin-top: 20px; }
+
+/* Scores: four figures in a row, two at 900 px and below; each a 44 px serif figure over its label. */
+.pp-stats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 40px; margin-top: 36px; }
+.pp-stats b { display: block; font: 600 var(--text-display)/1 var(--serif); letter-spacing: -0.01em; font-variant-numeric: tabular-nums; }
+.pp-stats b a { color: var(--ink); text-decoration-color: var(--line-strong); text-underline-offset: 4px; text-decoration-thickness: 1px; }
+.pp-stats b a:hover { color: var(--navy); text-decoration-color: var(--navy); }
+.pp-stats span { display: block; margin-top: 10px; font-size: var(--text-body); color: var(--ink-2); }
+.pp-stats + .source { margin-top: 32px; }
+
+/* The voting record's search sits on its own line under the filters, at most 480 px wide. */
+.pp-cols .record-controls { justify-content: flex-start; margin: 0 0 24px; }
+.pp-cols .record-controls > .menu-form[role="search"] { flex: 1 1 100%; max-width: 480px; flex-wrap: nowrap; }
+.pp-cols .record-controls > .menu-form[role="search"] input { flex: 1 1 auto; min-width: 0; width: auto; }
+.pp-cols .record-controls > .menu-form[role="search"] label { flex: none; }
+
+/* Your legislators: each member a rounded card on the page, three across. */
+.pp-sec .rep-card { background: var(--raised); border: 1px solid var(--line); border-radius: 14px; padding: 20px 24px; }
+.pp-band .rep-card { background: var(--surface); }
+
+/* The people list's filters: a rounded card, not a square box. */
+.pp-sec .list-head { align-items: center; min-height: 44px; }
+.pp-sec .list-summary { display: flex; flex-wrap: wrap; align-items: center; align-content: center; gap: 0 0.35em; min-height: 2lh; line-height: 1.45; }
+
+/* Civic tools: term and value rows with hairlines between them, and the stages in four columns, each
+   numbered over its own stage bar. */
+.pp-dl { margin: 0; max-width: 860px; }
+.pp-dl > div { display: grid; grid-template-columns: minmax(0, 300px) minmax(0, 1fr); gap: 8px 32px; padding: 16px 0; border-top: 1px solid var(--line); }
+.pp-dl > div:last-child { border-bottom: 1px solid var(--line); }
+.pp-dl dt { font-weight: 500; color: var(--ink); }
+.pp-dl dd { margin: 0; color: var(--ink-2); }
+.pp-dl .note { display: block; margin-top: 2px; }
+.pp-steps { list-style: none; margin: 24px 0 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px 28px; max-width: 1000px; counter-reset: pp-step; }
+.pp-steps li { counter-increment: pp-step; font-size: var(--text-body); color: var(--ink); }
+.pp-steps li::before { content: counter(pp-step); display: block; margin-bottom: 6px; font-size: var(--text-small); font-weight: 600; color: var(--muted); }
+.pp-steps .pips { display: flex; margin-bottom: 10px; }
+.pp-p + .pp-dl, .pp-p + .pp-empty, .pp-p + .pp-flat { margin-top: 24px; }
+.section-head + .pp-p { margin-top: 0; }
+
+/* The Compare page's bill search (audit 2026-12-06, finding 19): a labelled GET form and a ruled
+   list of matches, each with an Add link, that work with scripts off. */
+.compare-search { margin-top: 24px; }
+.compare-search-form { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+.compare-search-form label { font-size: var(--text-small); font-weight: 500; color: var(--ink-2); }
+.compare-search-form input[type="search"] { flex: 1 1 320px; min-width: 0; }
+.compare-results { list-style: none; margin: 20px 0 0; padding: 0; }
+.compare-results li { padding: 12px 0; border-top: 1px solid var(--line); }
+.compare-results li:last-child { border-bottom: 1px solid var(--line); }
+.compare-results a { font-weight: 600; color: var(--navy); }
+/* A phone stacks each bill as its own block, so a comparison never reads as one bill (F2), and
+   the text fallback sits side by side on a wide page (F32). */
+.compare-glance-cards { display: none; }
+.compare-text { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 32px; margin-top: 24px; }
+.compare-bill-block { min-width: 0; }
+.compare-bill-block h3 { margin: 0; font: 600 var(--text-sub)/1.25 var(--serif); }
+.compare-bill-block > .note { margin: 4px 0 0; }
+.compare-bill-block .facts { grid-template-columns: minmax(0, 7rem) minmax(0, 1fr); margin: 16px 0 0; }
+.compare-bill-block .facts > div { display: contents; }
+/* K-946: on a phone a stage bar wraps inside its value column, never widening the page. */
+.compare-bill-block .facts dd { min-width: 0; overflow-wrap: anywhere; }
+.compare-bill-block .stage { flex-wrap: wrap; white-space: normal; gap: 4px 8px; max-width: 100%; }
+.compare-bill-block .bill-body p { margin: 0 0 12px; }
+/* An executive order's facts are a ruled definition list, with no box around them (F36). */
+.facts.eo-facts { grid-template-columns: max-content minmax(0, 1fr); gap: 0 32px; margin: 0; }
+.facts.eo-facts dt, .facts.eo-facts dd { margin: 0; padding: 12px 0; border-top: 1px solid var(--line); }
+.facts.eo-facts dt { color: var(--muted); }
+.facts.eo-facts dd { overflow-wrap: anywhere; }
+.eo-text { max-width: 760px; }
+
+@media (max-width: 900px) {
+  .aside-layout.pp-cols { grid-template-columns: minmax(0, 1fr); gap: 48px; }
+  .head.top .photo { width: 84px; height: 105px; }
+  .pp-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px; }
+  .pp-dl > div { grid-template-columns: minmax(0, 1fr); gap: 4px; }
+  .pp-steps { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .page > .head + .pp-sec.pp-band { margin-top: 24px; }
+  .page > .head + .pp-sec:not(.pp-band) { padding-top: 24px; }
+}
+@media (max-width: 640px) {
+  /* On a phone each switch fills the width, and each segment is as wide as its label needs, not an
+     equal share: "Independents and others" would overrun an equal quarter while "All" sat in a wide
+     pill (K-628). The small size and a 52 px floor keep every segment a whole tap target. */
+  .people-filters .seg { width: 100%; grid-auto-columns: auto; }
+  .people-filters .seg > :is(a, button) { min-width: 52px; padding-left: 10px; padding-right: 10px; font-size: var(--text-small); }
+  .pp-flat .t.stack tr { padding: 12px 0; border-bottom: 0; border-top: 1px solid var(--line); }
+  .pp-flat .t.stack tr:last-child { border-bottom: 1px solid var(--line); }
+  .pp-flat .t.stack td, .pp-flat .t.stack tr:last-child td { padding: 4px 0; border: 0; }
+  .pp-flat .t.stack.vote-rows tr { padding-left: 12px; }
+  .pp-flat .t.stack.vote-rows td:first-child { padding-left: 0; }
+  .pp-cols .record-controls > .menu-form[role="search"] { flex-wrap: wrap; }
+  .compare-glance { display: none; }
+  .compare-glance-cards { display: grid; gap: 32px; }
+  .compare-text { grid-template-columns: minmax(0, 1fr); gap: 32px; }
+}

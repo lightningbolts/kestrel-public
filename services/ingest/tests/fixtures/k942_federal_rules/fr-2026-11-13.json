@@ -1,0 +1,54 @@
+{
+ "description": "Documents published from 11/13/2026 to 11/13/2026 and of type Rule, Proposed Rule, and Notice",
+ "count": 1,
+ "total_pages": 1,
+ "results": [
+  {
+   "document_number": "2026-23123",
+   "title": "Common Crop Insurance Regulations; Apple Crop Insurance Provisions; Withdrawal",
+   "type": "Proposed Rule",
+   "action": "Notice of withdrawal of proposed rule.",
+   "abstract": "This action informs the public that the Federal Crop Insurance Corporation (FCIC) is withdrawing a notice of proposed rulemaking with request for comments published in the Federal Register on December 16, 2021, titled Common Crop Insurance Regulations, Apple Crop Insurance Provisions. FCIC has determined that rulemaking is not necessary or appropriate at this time based on comments received in response to the proposed changes. If FCIC decides to pursue future regulatory action on this topic, it will issue a new proposed rule.",
+   "agencies": [
+    {
+     "raw_name": "DEPARTMENT OF AGRICULTURE",
+     "name": "Agriculture Department",
+     "id": 12,
+     "url": "https://www.federalregister.gov/agencies/agriculture-department",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/12",
+     "parent_id": null,
+     "slug": "agriculture-department"
+    },
+    {
+     "raw_name": "Federal Crop Insurance Corporation",
+     "name": "Federal Crop Insurance Corporation",
+     "id": 163,
+     "url": "https://www.federalregister.gov/agencies/federal-crop-insurance-corporation",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/163",
+     "parent_id": 12,
+     "slug": "federal-crop-insurance-corporation"
+    }
+   ],
+   "comments_close_on": null,
+   "cfr_references": [
+    {
+     "chapter": null,
+     "citation_url": null,
+     "part": "457",
+     "title": 7
+    }
+   ],
+   "docket_ids": [
+    "Docket ID FCIC-21-0007"
+   ],
+   "regulation_id_numbers": [
+    "0563-AC75"
+   ],
+   "publication_date": "2026-11-13",
+   "effective_on": null,
+   "comment_url": null,
+   "html_url": "https://www.federalregister.gov/documents/2026/11/13/2026-23123/common-crop-insurance-regulations-apple-crop-insurance-provisions-withdrawal",
+   "full_text_xml_url": "https://www.federalregister.gov/documents/full_text/xml/2026/11/13/2026-23123.xml"
+  }
+ ]
+}

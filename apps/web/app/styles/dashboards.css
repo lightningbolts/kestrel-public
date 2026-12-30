@@ -1,0 +1,609 @@
+/* Dashboards, the map, and executive orders (K-377). */
+.figures { display: flex; flex-wrap: wrap; border-top: 1px solid var(--line-strong); border-bottom: 1px solid var(--line-strong); margin: 16px 0; }
+.figures div { padding: 12px 24px 12px 0; margin-right: 24px; border-right: 1px solid var(--line); }
+.figures div:last-child { border-right: 0; }
+.figures b { display: block; font: 600 24px/1.2 var(--serif); }
+.figures span { font-size: var(--text-small); color: var(--muted); }
+/* A sub-heading inside a dashboard panel: 24 px above, 12 px to what it heads (K-321). */
+.panel h3 { margin: 24px 0 12px; }
+.panel h3:first-child { margin-top: 0; }
+/* The seats by party under the dashboards table (K-163). */
+.kmap-seats-table { margin-top: 16px; }
+.kmap-seats-table > summary { margin-bottom: 12px; }
+/* The map's fixed-size skeleton: the frame already keeps one height (map.css); this fills it with
+   the page's sunk tone while the tiles load, so "Loading map." never sits on an empty area (audit
+   2026-12-06, finding 24). */
+.kmap-frame[aria-busy="true"]::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: var(--sunk);
+}
+/* The Every legislature table's five key columns: Legislature, Bills, Enacted, Acted on last 7
+   days, and Session. "More columns" shows the rest (audit 2026-12-06, finding 24). */
+.dash-table-five [data-legislatures] :is(th, td):nth-child(n + 4):not(:nth-child(5)) { display: none; }
+.dash-table-five [data-legislatures] :is(th, td):nth-child(17) { display: table-cell; }
+/* At a phone the Every legislature table stacks: the name on its own line, then the three key
+   figures on one row. Before this, a hidden column set the row's height and each row stood about
+   239 px tall (audit 2026-12-06, finding 28). */
+@media (max-width: 640px) {
+  .dash-table-five [data-legislatures].t.stack tbody tr {
+    display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 12px; padding: 12px 0;
+  }
+  .dash-table-five [data-legislatures].t.stack td { display: block; width: auto; min-width: 0; padding: 0; border: 0; }
+  .dash-table-five [data-legislatures].t.stack td:first-child { position: static; grid-column: 1 / -1; margin-bottom: 4px; font-weight: 600; }
+  /* The columns hidden at this width stay hidden after the stack rules above. */
+  .dash-table-five [data-legislatures] :is(th, td):nth-child(n + 4):not(:nth-child(5)) { display: none; }
+  .dash-table-five [data-legislatures] :is(th, td):nth-child(17) { display: none; }
+  .dash-table-five [data-legislatures] td[data-label]:not([data-label=""]) { display: block; }
+  .dash-table-five [data-legislatures] td[data-label]:not([data-label=""])::before {
+    content: attr(data-label) " "; display: inline; width: auto; padding: 0; white-space: normal;
+    font-size: var(--text-small); font-weight: 500;
+  }
+}
+/* The wide dashboards tables keep their name column in view while the figures scroll (K-321). */
+/* Its fill is a color only, so the focused row's rounded shade (--row-shade, globals.css) still paints
+   over it (K-330, K-473). */
+.t:is([data-legislatures], [data-districts]) :is(th, td):first-child { position: sticky; left: 0; z-index: 1; background-color: var(--bg); }
+.fig { color: var(--navy); font-weight: 600; }
+/* On the dashboards a figure reads as the State board's number: ink, with a gray underline that turns
+   navy under the pointer (K-378). */
+.dash .fig { color: var(--ink); text-decoration-color: var(--line-strong); text-underline-offset: 3px; }
+.dash .fig:hover { color: var(--navy); text-decoration-color: currentColor; }
+.chart { margin: 0; container-type: inline-size; }
+.chart svg { display: block; overflow: visible; }
+/* Bar chart (Dashboard.tsx), the State board's bars (K-378): a 190 px label column, the bar, and its
+   linked value in a right-aligned column of its own. The bars are navy, rounded, 18 px. When the chart
+   itself is narrow (a phone) each label sits over its bar, so the text never shrinks and the bar
+   always has room. */
+.bars { list-style: none; margin: 0; padding: 0; font-size: var(--text-row); }
+.bar-row {
+  display: grid; grid-template-columns: minmax(0, 190px) minmax(0, 1fr); gap: 4px 16px; align-items: center; min-height: 32px;
+}
+.bar-label { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.bar-track { display: grid; grid-template-columns: minmax(0, 1fr) 56px; align-items: center; gap: 16px; min-width: 0; }
+.bar { height: 18px; width: calc(100% * var(--w)); border-radius: 3px; background: var(--navy); }
+.bar-value { font-weight: 600; white-space: nowrap; text-align: right; }
+/* The pipeline over time (K-242): one stacked column a day, the sequential scale by stage group. */
+.trend-cols { list-style: none; margin: 0; padding: 0; display: flex; align-items: flex-end; gap: 2px; height: 160px; }
+.trend-col { flex: 1 1 0; min-width: 0; height: 100%; display: flex; flex-direction: column-reverse; }
+.trend-seg { display: block; height: calc(100% * var(--h)); }
+.ts1 { background: var(--s1); box-shadow: inset 0 0 0 1px var(--s3); }
+.ts2 { background: var(--s2); }
+.ts3 { background: var(--s3); }
+.ts4 { background: var(--s4); }
+.trend-axis { display: flex; justify-content: space-between; margin: 4px 0 8px; }
+@container (max-width: 560px) {
+  .bar-row { grid-template-columns: minmax(0, 1fr); padding: 4px 0; }
+}
+/* A chamber's seats by party as one stacked bar (K-163): party colors only, a mark at half the seats. */
+.seatbar { margin: 4px 0 8px; min-width: 0; }
+/* No overflow clip: the half mark stands 2 px above and below the track (K-321). */
+.seatbar-track { position: relative; display: flex; height: 16px; border-radius: 8px; background: var(--sunk); }
+.seatbar-part { display: block; height: 100%; flex: none; }
+.seatbar-part:first-child { border-radius: 8px 0 0 8px; }
+.seatbar-part:last-of-type { border-top-right-radius: 8px; border-bottom-right-radius: 8px; }
+.seatbar-part + .seatbar-part { box-shadow: inset 1px 0 0 var(--surface); }
+.seatbar-part.party-dem { background: var(--dem); }
+.seatbar-part.party-rep { background: var(--rep); }
+.seatbar-part.party-ind { background: var(--ind); }
+.seatbar-half { position: absolute; left: 50%; top: -2px; bottom: -2px; width: 2px; margin-left: -1px; background: var(--ink); }
+.seatbar-key { display: flex; flex-wrap: wrap; gap: 2px 14px; margin: 4px 0 0; font-size: var(--text-small); }
+.seatbar-item { display: inline-flex; align-items: center; gap: 4px; white-space: nowrap; }
+.seatbar-item .swatch { width: 10px; height: 10px; display: inline-block; }
+.seats-chamber { margin: 0 0 10px; min-width: 220px; }
+.seats-chamber:last-child { margin-bottom: 0; }
+.seats-chamber-name { font-size: var(--text-small); font-weight: 600; }
+/* Two charts or tables side by side, one per chamber (the State board's two columns, K-378): two
+   columns on a wide page, one under 900 px, a third group (joint committees) on its own row. */
+.pace, .dash-cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(400px, 100%), 1fr)); gap: 48px 64px; }
+.dash-cols > * { min-width: 0; }
+.map-controls { display: flex; gap: 12px; flex-wrap: wrap; }
+.map { margin: 0 0 16px; }
+.map-district { stroke: var(--surface); stroke-width: 1; }
+.map a:hover .map-district { stroke: var(--ink); stroke-width: 2; }
+.map-vacant { fill: var(--sunk); }
+.map-plain { fill: var(--s1); }
+.map-split { fill: url(#map-split); }
+.map-s1 { fill: var(--s1); }
+.map-s2 { fill: var(--s2); }
+.map-s3 { fill: var(--s3); }
+.map-s4 { fill: var(--s4); }
+.map-legend { display: flex; flex-wrap: wrap; gap: 16px; font-size: var(--text-small); color: var(--muted); margin-top: 8px; }
+.legend-item { display: inline-flex; align-items: center; gap: 6px; }
+.swatch { display: inline-block; width: 12px; height: 12px; border: 1px solid var(--line); }
+.swatch.party-dem { background: var(--dem); }
+.swatch.party-rep { background: var(--rep); }
+.swatch.party-ind { background: var(--ind); }
+.swatch.map-vacant { background: var(--sunk); }
+.swatch.map-s1 { background: var(--s1); }
+.swatch.map-s2 { background: var(--s2); }
+.swatch.map-s3 { background: var(--s3); }
+.swatch.map-s4 { background: var(--s4); }
+svg.swatch { padding: 0; }
+.map > svg { max-width: 760px; }
+.t.order-list .col-order { width: 8rem; }
+.t.order-list .col-title { min-width: 0; }
+.t.order-list .col-issuer { width: 12rem; }
+.t.order-list .col-signed { width: 8rem; }
+.t.order-list .col-status { width: 10rem; }
+@media (max-width: 1024px) and (min-width: 641px) {
+  .t.order-list { min-width: 48rem; }
+}
+
+/* K-51 national tile map (components/NationalMap.tsx): one square per state on the --s1 to --s4
+   scale; unshaded squares use --sunk, and a dashed outline marks a state that is not current. */
+.tilemap { margin: 0 0 16px; }
+.tilemap svg { display: block; margin: 0 auto; }
+.tile { stroke: var(--surface); stroke-width: 1; }
+.tile-empty { fill: var(--sunk); }
+.tile-stale { stroke: var(--ink); stroke-width: 1.5; stroke-dasharray: 4 3; }
+.tilemap a:hover .tile, .tilemap a:focus .tile { stroke: var(--ink); stroke-width: 2; stroke-dasharray: none; }
+.tile-label { font-size: 13px; font-weight: 600; fill: var(--ink); pointer-events: none; }
+/* A label on the scale's two strongest steps: the surface color reads on them in both themes. */
+.tile-label.on-dark { fill: var(--surface); }
+.swatch.tile-empty { background: var(--sunk); }
+.swatch.tile-stale { background: transparent; border: 1.5px dashed var(--ink); }
+.figures-line { font-size: var(--text-lede); line-height: 1.6; margin: 0 0 8px; }
+.not-current { color: var(--ink); }
+
+/* The dashboards on the approved State board (K-378, decision 0449). Every page in the area sits in
+   .dash: tables without boxes, rules between rows; empty notes in a rounded outline; figures as
+   ink numbers. A legislature's dashboard (.dash-bands) gives each section the frame's band spacing and
+   puts every other one on a white band that runs the window's width (drawn by a border image drawn
+   out sideways only, so the page never scrolls sideways and no menu is clipped, K-414). */
+/* The workspace Dashboard's filters (K-1075): one row under the title, from the left, so a choice moves
+   neither. The legislature menu holds one width, since each client's own list of legislatures would
+   size it differently. */
+.head .dash-filters { margin: 16px 0 14px; }
+.dash-filters [data-legislature-filter] { width: 260px; max-width: 100%; }
+.dash-filters [data-legislature-filter] :is(.sel, .sel > button) { width: 100%; }
+.head + .dash > .section:first-child, .head + .dash > section:first-child { margin-top: 0; }
+/* No dashboard panel makes its page scroll sideways at 375 px (audit 2026-12-06, finding 1). */
+.dash, .dash .panel, .dash-bands > section { max-width: 100%; min-width: 0; box-sizing: border-box; }
+.dash .k-head { margin-bottom: 32px; }
+.dash .k-head h2 { margin: 0; }
+.dash-bands > section { margin: 0; padding: var(--section-gap) 0; }
+.dash-bands > section:first-of-type { padding-top: 16px; }
+.dash-bands > section:nth-of-type(even) { background: var(--raised); border-image: linear-gradient(var(--raised) 0 0) fill 0 / 0 / 0 100vmax; }
+/* The sticky name column takes the band's color on a band. */
+.dash-bands > section:nth-of-type(even) .t:is([data-legislatures], [data-districts]) :is(th, td):first-child { background-color: var(--raised); }
+.dash .panel h3 { margin: 0 0 16px; }
+.dash .panel :is(.dash-cols, .pace) + :is(.dash-cols, h3, .box) { margin-top: 56px; }
+.dash .panel > .box + h3, .dash .panel > .chart + h3, .dash .panel > .phone-rows + h3 { margin-top: 56px; }
+.dash .panel > p.note, .dash .panel > .phone-rows > div > p.note { margin: 20px 0 0; max-width: 760px; color: var(--ink-2); }
+.dash .panel > .source, .dash-bands > section > .source { margin-top: 28px; }
+.dash :is(.box.scroll-x, .chart.box, .makeup-chamber > .box) { background: none; border: 0; border-radius: 0; }
+.dash .chart.box.pad { padding: 0; }
+.dash .makeup-chamber > .box > .pad { padding: 0 0 20px; }
+.dash .makeup-chamber > .note { margin: 14px 0 0; color: var(--ink-2); font-size: var(--text-row); }
+.dash .empty.box { color: var(--ink-2); max-width: 760px; }
+/* This session's three figures (the State board's stats), then the rest of the summary line. */
+.k-three { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 40px; }
+.k-stat b .fig { color: inherit; }
+.k-three + .figures-line { margin: 32px 0 0; max-width: 820px; }
+.dash .k-links { gap: 12px; font-size: var(--text-body); }
+/* Tables without boxes (the board's table), on the dashboards and the home page: muted heads, a rule
+   above each row and under the last, no side padding, figures right-aligned. */
+:is(.home, .dash) .t th { padding: 0 20px 10px 0; }
+:is(.home, .dash) .t thead th { border-bottom: 0; }
+:is(.home, .dash) .t td { padding: 14px 20px 14px 0; border-bottom: 0; border-top: 1px solid var(--line); }
+:is(.home, .dash) .t tr:last-child td { border-bottom: 1px solid var(--line); }
+:is(.home, .dash) .t :is(th, td):last-child { padding-right: 0; }
+@media (max-width: 900px) {
+  .k-three { grid-template-columns: minmax(0, 1fr); gap: 28px; }
+  .dash .k-links { gap: 0; }
+  .dash .k-links a, .home-more a { display: inline-flex; align-items: center; min-height: 44px; }
+}
+/* At phone width a stacked or dated table is blocks; each block takes the rule above it, edge to edge. */
+@media (max-width: 640px) {
+  :is(.home, .dash) :is(.t.stack, .t.log) tr { padding: 12px 0; border-bottom: 0; border-top: 1px solid var(--line); }
+  :is(.home, .dash) :is(.t.stack, .t.log) tr:last-child { border-bottom: 1px solid var(--line); }
+  /* The last row by name too: its rule above is more specific than a plain td here (K-1110). */
+  :is(.home, .dash) :is(.t.log, .t.stack) td, :is(.home, .dash) :is(.t.log, .t.stack) tr:last-child td { border: 0; }
+  :is(.home, .dash) .t.stack td { padding: 4px 0; }
+  :is(.home, .dash) .t.log td { padding: 0; }
+}
+
+/* On the dashboards the "Beyond legislation" kicker reads as a sentence-case label, never small
+   all caps (design spec section 2; audit 2026-12-06, finding 6 correction). */
+.dash .law-hub-kicker { text-transform: none; letter-spacing: 0; }
+
+/* Law outline rows and the dashboard date picker are touch-sized at 900 px and below (design spec
+   section 4; audit 2026-12-06, finding 22). */
+@media (max-width: 900px) {
+  .law-outline-row { min-height: var(--control-h); align-items: center; }
+}
+
+/* Below 640 px a law drawing is too small to read, so a reader who has not chosen a view gets
+   the same level's paged outline instead (decision 0632; K-755, decision 0719). */
+.law-phone-only { display: none; }
+@media (max-width: 640px) {
+  .law-wide-only { display: none; }
+  .law-phone-only { display: block; }
+  .law-switch-wide { display: none; }
+}
+@media (min-width: 641px) {
+  .law-switch-phone { display: none; }
+}
+
+/* The Law hub's four kinds (audit 2026-12-06, finding 6): a 22 px serif heading, one line of
+   description, and up to three 44 px serif figures over captions, told apart by rules and space,
+   with no boxes or all-caps labels. */
+.law-kinds { display: grid; gap: 0; }
+.law-kind { padding: 28px 0; border-top: 1px solid var(--line); }
+.law-kind:last-child { border-bottom: 1px solid var(--line); }
+.law-kind h3 { margin: 0; font: 600 var(--text-sub)/1.25 var(--serif); }
+.law-kind h3 a { color: var(--ink); text-decoration-color: var(--line-strong); text-underline-offset: 4px; }
+.law-kind h3 a:hover { color: var(--navy); }
+.law-kind > p { margin: 8px 0 0; font-size: var(--text-body); line-height: 1.5; color: var(--ink-2); max-width: 44em; }
+.law-figures { display: flex; flex-wrap: wrap; gap: 24px 56px; margin-top: 20px; }
+.law-figures b { display: block; font: 600 var(--text-display)/1 var(--serif); letter-spacing: -0.01em; font-variant-numeric: tabular-nums; }
+.law-figures b a { color: var(--ink); text-decoration-color: var(--line-strong); text-underline-offset: 4px; }
+.law-figures b a:hover { color: var(--navy); }
+.law-figures span { display: block; margin-top: 8px; font-size: var(--text-body); color: var(--ink-2); }
+
+/* The law explorer (K-562): the tree map, icicle, outline, web, and the "My bills" overlay. */.law-toolbar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 24px; margin-top: 16px; }
+.law-search-results { margin: 16px 0 0; }
+.law-search-results li { padding: 10px 0; border-top: 1px solid var(--line); }
+.law-search-results li:last-child { border-bottom: 1px solid var(--line); }
+.law-view-switch { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+.law-mine { display: inline-flex; align-items: center; gap: 8px; min-height: var(--control-h-sm); padding: 4px 12px; border: 1px solid var(--line-strong); border-radius: 999px; font: 500 var(--text-control)/1.2 var(--sans); color: var(--ink); text-decoration: none; }
+.law-mine:hover { color: var(--navy); border-color: var(--navy); }
+.law-mine:focus-visible { outline: 2px solid var(--navy); outline-offset: 2px; }
+.law-mine.on { background: var(--sunk); border-color: var(--navy); }
+.law-mine-ws { color: var(--muted); font-size: var(--text-small); }
+
+/* The tree map and the icicle are SVG drawn on the server: no script, no canvas. */
+.law-treemap, .law-icicle { margin-top: 8px; }
+.law-treemap-svg, .law-icicle-svg { display: block; width: 100%; height: auto; background: var(--raised); border: 1px solid var(--line); border-radius: 10px; }
+.law-block rect, .law-band rect { stroke: var(--raised); stroke-width: 1.5; transition: opacity 120ms var(--ease); }
+/* A line wider than the band would paint over it (K-1234). */
+.law-band-thin rect { stroke: none; }
+.law-block:hover rect, .law-band:hover rect { opacity: 0.88; }
+.law-block:focus-visible rect, .law-band:focus-visible rect { stroke: var(--navy); stroke-width: 2.5; }
+.law-block text, .law-band text { pointer-events: none; font-family: var(--sans); }
+.law-block-label { font-size: var(--text-small); font-weight: 600; fill: var(--ink); }
+.law-block-count { font-size: var(--text-small); fill: var(--ink-2); }
+/* The dark steps and the position fills take the raised ink, which is white in light and dark ink
+   in the dark theme, so every label keeps its contrast on both sides (design spec section 3). */
+.law-on-dark .law-block-label, .law-on-dark .law-block-count { fill: var(--raised); }
+
+/* The one "how much" scale: --s1 to --s4. Never red or blue outside party meaning. */
+.law-shade-0 { fill: color-mix(in srgb, var(--sunk) 78%, var(--line-strong) 22%); background: color-mix(in srgb, var(--sunk) 78%, var(--line-strong) 22%); }
+.law-shade-1 { fill: var(--s1); background: var(--s1); }
+.law-shade-2 { fill: var(--s2); background: var(--s2); }
+.law-shade-3 { fill: var(--s3); background: var(--s3); }
+.law-shade-4 { fill: var(--s4); background: var(--s4); }
+
+/* "My bills": navy support, amber oppose, pale blue no position (design spec section 3). */
+.law-pos-support { fill: var(--navy); background: var(--navy); }
+.law-pos-oppose { fill: var(--amber); background: var(--amber); }
+.law-pos-none { fill: var(--s1); background: var(--s1); }
+
+.law-legend { margin-top: 12px; }
+.law-legend-scale { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 18px; font-size: var(--text-small); color: var(--ink-2); }
+.law-legend-scale li { display: flex; align-items: center; gap: 6px; }
+.law-legend-scale a { color: var(--navy); }
+.law-swatch { display: inline-block; width: 14px; height: 14px; border-radius: 3px; border: 1px solid var(--line); }
+.law-legend-note { margin: 6px 0 0; font-size: var(--text-small); color: var(--muted); }
+.law-under-twenty { margin-top: 8px; }
+
+.law-outline ul { list-style: none; margin: 0; padding: 0 0 0 18px; }
+.law-outline > ul, .law-outline > .phone-rows > div > ul { padding-left: 0; }
+.law-outline li { margin: 4px 0; }
+.law-outline-row { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; font-size: var(--text-row); }
+.law-outline summary { cursor: pointer; }
+.law-outline-count { color: var(--muted); font-size: var(--text-small); }
+
+.law-web-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px; margin: 8px 0 10px; }
+.law-web-expand-group { display: inline-flex; align-items: center; gap: 6px; }
+.law-bills-toggle { display: inline-flex; align-items: center; gap: 8px; min-height: var(--control-h-sm); font-size: var(--text-control); color: var(--ink-2); cursor: pointer; }
+.law-web-stage { position: relative; contain: layout paint style; }
+.law-web-stage.fullscreen { position: fixed; inset: 16px; z-index: 90; contain: none; border-radius: 12px; box-shadow: 0 12px 40px color-mix(in srgb, var(--ink) 22%, transparent); }
+.law-web-stage.fullscreen .law-web-svg { height: 100%; }
+/* The web fills a generous fixed-height stage so wheel, drag and pinch move the drawing, not the page (K-616, K-632). */
+.law-web-svg { display: block; width: 100%; height: clamp(560px, 80vh, 960px); background-color: var(--surface); background-image: radial-gradient(color-mix(in srgb, var(--line-strong) 38%, transparent) 1px, transparent 1px); background-size: 24px 24px; border: 1px solid var(--line); border-radius: 10px; touch-action: none; cursor: grab; user-select: none; -webkit-user-select: none; }
+.bill-graph-canvas { height: clamp(480px, 72vh, 840px); }
+/* The frame is on the page before the drawing, so nothing moves when it starts (K-1234). A quick start shows no words. */
+.law-web-wait { position: absolute; inset: 0; display: grid; place-items: center; margin: 0; pointer-events: none; animation: law-web-wait 200ms var(--ease) 400ms both; }
+@keyframes law-web-wait { from { opacity: 0; } }
+@media (scripting: none) { .law-web > :not(noscript) { display: none; } }
+.law-web-svg:active { cursor: grabbing; }
+.law-web-svg:focus-visible { outline: 2px solid var(--navy); outline-offset: 2px; }
+.law-web-zoom { position: absolute; top: 12px; right: 12px; display: inline-flex; align-items: center; padding: 2px; gap: 2px; background: var(--raised); border: 1px solid var(--line); border-radius: 999px; box-shadow: 0 2px 8px color-mix(in srgb, var(--ink) 8%, transparent); }
+.law-web-zoom-btn { appearance: none; border: 0; border-radius: 999px; background: transparent; color: var(--ink); font: 500 var(--text-control)/1 var(--sans); min-width: 32px; height: 32px; padding: 0 10px; cursor: pointer; display: inline-flex; align-items: center; justify-content: center; transition: background 120ms, color 120ms; }
+.law-web-zoom-btn:hover { background: var(--sunk); color: var(--navy); }
+.law-web-zoom-btn:disabled { color: var(--muted); cursor: default; }
+.law-web-zoom-btn:disabled:hover { background: transparent; color: var(--muted); }
+.law-web-zoom-btn:focus-visible { outline: 2px solid var(--navy); outline-offset: -2px; }
+.law-web-zoom-fit { padding: 0 12px; }
+.law-web-zoom-pct { font-size: var(--text-small); color: var(--muted); font-variant-numeric: tabular-nums; min-width: 44px; text-align: center; padding: 0 4px; border-left: 1px solid var(--line); border-right: 1px solid var(--line); line-height: 22px; }
+.law-web-key { position: absolute; left: 12px; bottom: 12px; display: inline-flex; flex-wrap: wrap; align-items: center; gap: 6px 14px; padding: 6px 12px; border-radius: 999px; background: color-mix(in srgb, var(--raised) 90%, transparent); border: 1px solid var(--line); font-size: var(--text-small); color: var(--ink-2); pointer-events: none; }
+.law-web-key-item { display: inline-flex; align-items: center; gap: 6px; }
+.law-web-key-line { display: inline-block; width: 14px; height: 2px; border-radius: 1px; background: var(--line-strong); }
+.law-web-key-ref { background: var(--s3); }
+.law-web-key-bill { height: 0; background: transparent; border-top: 2px dashed var(--muted); }
+.law-web-cite { font-weight: 600; }
+.law-web-sub { fill: var(--ink-2); }
+/* The chosen part's line under the web: one fixed height, so choosing parts never moves the page. */
+.law-web-detail { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px; min-height: 92px; padding: 14px 0; border-bottom: 1px solid var(--line); }
+@media (max-width: 640px) { .law-web-detail { min-height: 144px; align-content: flex-start; } }
+.law-web-detail-name { display: flex; flex-direction: column; gap: 2px; min-width: 0; flex: 1 1 320px; }
+.law-web-card-cite { font-weight: 600; font-variant-numeric: tabular-nums; }
+.law-web-card-heading { color: var(--ink-2); }
+.law-web-detail .note { margin: 0; }
+.law-web-detail-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+.law-web-help { margin: 0 0 10px; }
+.law-web-fallback { margin-top: 8px; }
+
+/* A question's name wraps in its own column (K-1209): on one line, five of them ran over each other at
+   768 px. On a phone it stands over its answer: beside it, a long one left the answer a few letters wide. */
+[data-topic-policies] th { white-space: normal; vertical-align: bottom; line-height: 1.35; }
+@media (min-width: 641px) { [data-topic-policies] :is(th, td):not(:first-child) { min-width: 112px; } }
+@media (max-width: 640px) {
+  .t.stack[data-topic-policies] td[data-label]:not([data-label=""]) { display: block; padding: 6px 0; }
+  .t.stack[data-topic-policies] td[data-label]:not([data-label=""])::before { display: block; width: auto; padding: 0 0 2px; white-space: normal; }
+}
+
+.law-every > summary { margin-left: -12px; }
+.law-every-table { margin-top: 8px; }
+.law-every-table .law-every-cite { white-space: nowrap; width: 1%; padding-right: 24px; font-variant-numeric: tabular-nums; }
+.law-every-table td.num, .law-every-table th.num { width: 1%; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.law-cites { list-style: none; margin: 8px 0 0; padding: 0; columns: 2; column-gap: 32px; }
+.law-cites li { break-inside: avoid; margin: 0 0 6px; font-size: var(--text-row); }
+.law-cites { columns: 3; }
+.law-changes { display: grid; gap: 16px; }
+.law-change-group h3 { margin: 0; font-size: var(--text-row); font-weight: 600; }
+.law-change-group h3 .note { font-weight: 400; margin-left: 4px; }
+.law-change-group details.more { margin-top: 4px; }
+@media (max-width: 900px) { .law-cites { columns: 2; } }
+@media (max-width: 900px) {
+  .law-mine, .law-bills-toggle { min-height: var(--control-h); }
+  .law-web-zoom-btn { min-width: var(--control-h); height: var(--control-h); }
+  .law-web-zoom-pct { line-height: var(--control-h); }
+}
+/* A phone is narrower than the zoom controls in one row, so they wrap inside the graph (K-927). */
+@media (max-width: 640px) {
+  .law-web-zoom { left: 12px; flex-wrap: wrap; justify-content: flex-end; border-radius: 22px; }
+}
+@media (max-width: 640px) {
+  .law-cites { columns: 1; }
+}
+
+/* Universal Connections Web & Tree Explorer (K-884, decision 0787). */
+.conn-explorer { display: flex; flex-direction: column; gap: 16px; }
+.conn-controls { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) auto; gap: 16px; align-items: end; }
+/* With no button after them, the two fields end where the row below them ends (K-1035). */
+.conn-controls:has(> .conn-actions:empty) { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+.conn-controls > .conn-actions:empty { display: none; }
+.conn-picker { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.conn-picker-wrap { position: relative; }
+.conn-picker-wrap input { width: 100%; }
+/* The list card (K-1031, decision 0902): the menus' card, motion and highlight. RecordPicker sets its
+   height, so results that arrive change it smoothly, and the inside scrolls. */
+.conn-suggest {
+  position: absolute; top: 100%; left: 0; right: 0; z-index: 20; margin: 8px 0 0; box-sizing: border-box;
+  background: var(--raised); border: 1px solid var(--line); border-radius: 14px;
+  box-shadow: var(--shadow-menu); overflow: hidden auto; overscroll-behavior: contain;
+  animation: drop 120ms var(--ease); transition: height 200ms var(--ease);
+}
+.conn-suggest[data-up] { top: auto; bottom: 100%; margin: 0 0 8px; }
+.conn-suggest[data-still] { transition: none; }
+.conn-suggest[data-closing] { animation: drop-out 120ms var(--ease) forwards; pointer-events: none; }
+.conn-suggest-in { padding: 6px; }
+.conn-suggest-list { position: relative; isolation: isolate; transition: opacity 120ms var(--ease); }
+.conn-suggest-list[aria-busy="true"] { opacity: 0.7; }
+.conn-suggest-list::before {
+  content: ""; position: absolute; top: 0; left: 0; z-index: -1; width: var(--glide-w, 0); height: var(--glide-h, 0);
+  transform: translate(var(--glide-x, 0), var(--glide-y, 0)); border-radius: 9px; background: var(--sunk); pointer-events: none; opacity: 0;
+  transition: transform 200ms var(--ease), width 200ms var(--ease), height 200ms var(--ease), opacity 120ms var(--ease);
+}
+.conn-suggest-list[data-glide="on"]::before { opacity: 1; }
+.conn-suggest-list[data-glide-still]::before { transition: opacity 120ms var(--ease); }
+/* The kind sits in a column of one width, so every name starts at the same place. */
+.conn-opt {
+  display: grid; grid-template-columns: 116px minmax(0, 1fr); column-gap: 10px; align-items: baseline; box-sizing: border-box;
+  padding: 8px 10px; border-radius: 9px; color: var(--ink); font: 400 var(--text-row)/1.35 var(--sans); cursor: pointer;
+  animation: conn-row-in 160ms var(--ease);
+}
+.conn-opt[aria-disabled="true"] { cursor: default; }
+.conn-suggest-note { margin: 0; padding: 8px 10px; color: var(--muted); font: 400 var(--text-small)/1.4 var(--sans); overflow-wrap: anywhere; animation: conn-row-in 160ms var(--ease); }
+@keyframes conn-row-in { from { opacity: 0; } }
+.search-shimmer-row { display: grid; grid-template-columns: 116px minmax(0, 1fr); column-gap: 10px; align-items: center; min-height: 56px; box-sizing: border-box; padding: 8px 10px; }
+.search-shimmer-row .sk { height: 12px; }
+.search-shimmer-row .sk:first-child { width: 72px; }
+.search-shimmer-row:nth-child(2) .sk:last-child { width: 72%; }
+.search-shimmer-row:nth-child(3) .sk:last-child { width: 86%; }
+@media (max-width: 640px) { .conn-opt, .search-shimmer-row { grid-template-columns: 88px minmax(0, 1fr); } }
+@media (max-width: 900px), (pointer: coarse) { .conn-opt { min-height: 44px; align-content: center; } }
+/* The spinner and the clear button keep their places, so the typed text never moves. */
+.conn-field-end { position: absolute; top: 0; right: 6px; height: 100%; display: flex; align-items: center; justify-content: flex-end; gap: 4px; pointer-events: none; }
+.conn-picker-wrap > input { padding-right: 64px; scroll-margin-top: var(--sticky-top); }
+.field-clear {
+  display: inline-grid; place-items: center; width: 28px; height: 28px; padding: 0; border: 0; border-radius: 999px;
+  background: transparent; color: var(--muted); cursor: pointer; pointer-events: auto; transition: background-color 120ms var(--ease), color 120ms var(--ease);
+}
+.field-clear:hover { background: var(--sunk); color: var(--ink); }
+.field-clear:focus-visible { outline: 2px solid var(--navy); outline-offset: -2px; }
+@media (max-width: 900px), (pointer: coarse) { .field-clear { width: 44px; height: 44px; margin-right: -6px; } .conn-picker-wrap > input { padding-right: 72px; } }
+.conn-kind { font-size: var(--text-small); font-weight: 600; color: var(--muted); white-space: nowrap; }
+.conn-opt-label { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.conn-actions { display: flex; gap: 8px; align-items: center; }
+.conn-picker-wrap, .conn-opt-label { min-width: 0; }
+.conn-context, .conn-suggest-heading {
+  display: block; color: var(--muted); font: 400 var(--text-small)/1.4 var(--sans);
+}
+.conn-context { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.conn-picker > .conn-context { height: 1.4em; }
+.conn-actions { margin-bottom: calc(1.4 * var(--text-small) + 6px); flex-wrap: wrap; }
+.conn-suggest-heading { padding: 6px 10px; }
+.conn-suggest-heading { font-weight: 600; }
+.conn-toolbar { display: flex; flex-direction: column; gap: 12px; }
+.conn-toolbar-row { display: flex; flex-wrap: wrap; gap: 12px 20px; align-items: center; }
+.conn-filters { display: flex; flex-wrap: wrap; gap: 8px; }
+/* The connection-type filter chips double as the line legend (K-892, decision 0795): a swatch of the
+   edge kind's stroke and dash, its label, a count, and a check whose width is reserved so toggling
+   never changes the chip's size. */
+.conn-chip {
+  display: inline-flex; align-items: center; gap: 6px;
+  box-sizing: border-box; height: var(--control-h-sm);
+  padding: 0 10px 0 12px; border-radius: 999px;
+  border: 1px solid var(--line-strong);
+  background: transparent; color: var(--ink-2);
+  font: 500 var(--text-small)/1 var(--sans);
+  cursor: pointer;
+  transition: background-color 120ms var(--ease), color 120ms var(--ease), border-color 120ms var(--ease), box-shadow 120ms var(--ease);
+}
+.conn-chip[hidden] { display: none; }
+.conn-chip:hover { border-color: var(--navy); }
+.conn-chip:is([aria-pressed="true"], [aria-pressed="mixed"]) { background: var(--raised); color: var(--ink); box-shadow: var(--shadow-raise); }
+.conn-chip:focus-visible { outline: 2px solid var(--navy); }
+.conn-chip-swatch { flex: none; }
+.conn-chip-label { white-space: nowrap; }
+.conn-chip-count { font-variant-numeric: tabular-nums; }
+.conn-chip-check { width: 12px; text-align: center; visibility: hidden; }
+.conn-chip:is([aria-pressed="true"], [aria-pressed="mixed"]) .conn-chip-check { visibility: inherit; }
+/* K-958 (decision 0860): one row of questions beside the view switch, right above the graph. The row
+   keeps one height and scrolls sideways when it is wider than the screen, so asking never moves the
+   page. The mark on the current question is a tint and a ring, not a wider border. */
+.conn-ask-row { display: flex; align-items: center; gap: 12px 20px; min-width: 0; }
+.conn-ask-row > :is(.conn-asks, .conn-path) { flex: 1 1 0; min-width: 0; }
+.conn-view { flex: none; }
+.conn-asks { display: flex; gap: 8px; min-height: var(--control-h); align-items: center; overflow-x: auto; scrollbar-width: none; padding: 2px 0; margin: -2px 0; }
+.conn-asks::-webkit-scrollbar { display: none; }
+/* Drawn inside, because the scrolling row would cut a ring outside the first question. */
+.conn-asks .conn-ask:focus-visible { outline-offset: -2px; }
+.conn-ask {
+  flex: none; display: inline-flex; align-items: center; min-height: var(--control-h-sm); padding: 0 14px;
+  border: 1px solid var(--line-strong); border-radius: 999px; color: var(--ink-2); white-space: nowrap;
+  font: 500 var(--text-control)/1 var(--sans); text-decoration: none;
+}
+.conn-ask:hover { border-color: var(--navy); color: var(--ink); text-decoration: none; }
+.conn-ask[aria-current="true"] { background: var(--sunk); border-color: var(--ink-2); color: var(--ink); box-shadow: inset 0 0 0 1px var(--ink-2); }
+.conn-ask:focus-visible { outline: 2px solid var(--navy); outline-offset: 0; }
+/* K-1031: the row's sliding highlight (GlideGroup) is the hover shade; it never covers a chosen chip. */
+.conn-chip:is([aria-pressed="true"], [aria-pressed="mixed"]):hover { border-color: var(--navy); }
+.conn-stage-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; min-height: 52px; padding: 7px 12px; border-top: 1px solid var(--line); }
+/* The zoom buttons sit in the toolbar, under the graph, so they never cover a name. */
+.conn-stage-bar .law-web-zoom { position: static; margin-left: auto; box-shadow: none; }
+.conn-stage-bar .btn { flex: none; }
+.conn-stage.fullscreen { display: flex; flex-direction: column; }
+.conn-stage.fullscreen .conn-canvas { flex: 1 1 0; min-height: 0; }
+.conn-under { display: flex; flex-direction: column; gap: 10px; }
+.conn-under > :is(.source, .note, .law-web-help) { margin: 0; }
+.conn-filter-links > summary { display: inline-flex; align-items: center; gap: 8px; min-height: var(--control-h-sm); padding: 0 12px 0 0; color: var(--navy); font: 500 var(--text-control)/1 var(--sans); list-style: none; cursor: pointer; }
+.conn-filter-links > summary::-webkit-details-marker { display: none; }
+.conn-filter-links > summary::before { content: ""; width: 10px; height: 10px; background: var(--caret) no-repeat center / 10px 10px; transform: rotate(-90deg); }
+.conn-filter-links[open] > summary::before { transform: none; }
+.conn-filter-links > .conn-filters { margin-top: 8px; }
+.conn-legend-line { flex: none; }
+.conn-group-row > th { padding-top: 14px; font-weight: 600; text-align: left; color: var(--ink); }
+/* The table view, and a phone before the reader chooses: the list comes first, what explains it after. */
+.conn-explorer[data-view="table"] > .conn-under { order: 2; }
+@media (max-width: 640px) {
+  .conn-explorer { gap: 12px; }
+  .conn-explorer[data-view="auto"] > .conn-stage-row,
+  .conn-explorer[data-view="auto"] .conn-legend,
+  .conn-explorer[data-view="auto"] .conn-canvas-help { display: none; }
+  .conn-explorer[data-view="auto"] > .conn-under { order: 2; }
+  .conn-ask-row { flex-direction: column; align-items: stretch; }
+  .conn-ask-row > :is(.conn-asks, .conn-path) { flex: none; }
+  .conn-view { align-self: flex-start; }
+  .conn-ask { min-height: var(--control-h); }
+  .conn-chip { min-height: var(--control-h); }
+  .conn-stage-bar .law-web-zoom { margin-left: 0; justify-content: flex-start; }
+  /* The as-of line that follows the list says the same, so the first row comes up. */
+  .conn-table .conn-table-head .source { display: none; }
+  /* Every row starts at the same record, named above; the row's title is the record it leads to. */
+  .conn-table .t.stack .conn-from-center { display: none; }
+  .conn-table .t.stack td[data-label="Connected record"] { display: block; font-weight: 600; }
+  .conn-table .t.stack td[data-label="Connected record"]::before { content: none; }
+  .conn-table .t.stack td[data-label="Connected record"] .note { font-weight: 400; }
+  .conn-table .t.stack tr { position: relative; }
+  /* K-1046: the row's first cell, when it shows (a row that starts away from the centre record), is
+     the one under the Explore button: it leaves the button's room too. */
+  .conn-table .t.stack td[data-label="Connected record"], .conn-table .t.stack tr > td:first-child:not(.conn-from-center) { padding-right: 76px; }
+  .conn-table .t.stack td[data-label=""] { position: absolute; top: 4px; right: 0; padding: 0; }
+  .conn-table .t.stack td[data-label="Type"] { display: none; }
+  .conn-table .t.stack td[data-label^="Relationship"] { display: block; }
+  .conn-table .t.stack td[data-label^="Relationship"]::before { content: none; }
+  .conn-table .t.stack .conn-group-row { padding: 12px 0 4px; border-bottom: 0; background: none; }
+  .conn-table .t.stack .conn-group-row > th { display: block; padding: 0; }
+}
+/* The node legend: one quiet line of dots in the exact canvas colors (K-892). Wraps on phones. */
+.conn-legend { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 14px; margin: 0; font-size: var(--text-small); color: var(--muted); }
+/* The legislator key is wider than a phone, so an item's words wrap rather than widen the page (K-927). */
+.conn-legend-item { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 5px; }
+.conn-legend-dot { display: inline-block; width: 9px; height: 9px; border-radius: 50%; }
+.conn-legend-note { color: var(--muted); }
+/* K-943: the new kinds' shapes in the legend, a line's proof, and plain notes such as an empty table. */
+.conn-legend-shape { flex: none; display: inline-block; }
+.conn-proof { color: var(--muted); }
+.conn-notes { margin: 4px 0 0; }
+/* The empty-state line sits over the canvas (which keeps its height) and never pushes the page. */
+.conn-empty {
+  /* Under the record, which stands alone at the center with its name beside or below it. */
+  position: absolute; left: 0; right: 0; top: calc(var(--conn-canvas-h, clamp(480px, 72vh, 840px)) * 0.7); margin: 0;
+  text-align: center; padding: 0 16px;
+  font-size: var(--text-body); color: var(--ink-2); pointer-events: none;
+}
+.conn-stage.fullscreen .conn-empty { top: 68%; }
+/* The side-panel toggles render both labels in one grid cell, so the wider label reserves the
+   width and toggling never shifts the row (design spec "Stable layout"). */
+.conn-toggle { display: inline-grid; grid-template: auto / auto; }
+.conn-toggle .conn-toggle-item { grid-area: 1 / 1; visibility: hidden; }
+.conn-toggle .conn-toggle-item[data-visible] { visibility: inherit; }
+.conn-trail { display: flex; flex-wrap: wrap; gap: 6px 12px; align-items: center; }
+.conn-stage-row { --conn-canvas-h: clamp(480px, 72vh, 840px); display: flex; gap: 16px; align-items: stretch; }
+.conn-stage-row .conn-stage { flex: 1 1 auto; min-width: 0; }
+.conn-stage { border: 1px solid var(--line); border-radius: 14px; background: var(--raised); overflow: hidden; }
+/* The connections canvas keeps the law web's flat surface but drops its decorative dot grid. */
+.conn-canvas { display: block; width: 100%; height: var(--conn-canvas-h, clamp(480px, 72vh, 840px)); background: var(--surface); border: 0; border-radius: 0; }
+/* A fixed-height side panel beside the canvas (below on phones), so expanding or filtering never
+   moves the page or the footer: the inspector scrolls internally instead of growing. */
+.conn-inspector {
+  flex: 0 0 300px; min-width: 240px; max-width: 360px;
+  display: flex; flex-direction: column; gap: 10px;
+  padding: 12px 16px; border: 1px solid var(--line); border-radius: 14px; background: var(--raised);
+  overflow-y: auto; contain: layout paint style;
+  /* Never taller than the stage (canvas plus its 1px borders), so new edges scroll inside it. */
+  max-height: calc(var(--conn-canvas-h) + 2px);
+}
+.conn-inspector-main { min-width: 0; }
+.conn-inspector-actions { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.conn-inspector-edges { display: grid; gap: 10px; border-top: 1px solid var(--line); padding-top: 10px; }
+.conn-inspector .source { margin: auto 0 0; }
+.conn-edge-group { display: grid; gap: 2px; }
+.conn-edge-group-label { font-size: var(--text-small); font-weight: 600; color: var(--muted); }
+.conn-edge-group ul { margin: 2px 0 0; padding: 0; list-style: none; display: grid; gap: 2px; font-size: var(--text-row); }
+/* K-1035: each record is a row, as in the table: its name, then what links them, then the proof. */
+.conn-edge-group > ul { gap: 0; }
+.conn-edge-group > ul > li { display: grid; gap: 2px; padding: 8px 0; overflow-wrap: anywhere; }
+.conn-edge-group > ul > li + li { border-top: 1px solid var(--line); }
+.conn-edge-group li .note { margin: 0; }
+.conn-edge-vote { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 10px; font-size: var(--text-small); }
+/* K-1031: each vote where a member broke with their party, and the bill's own votes, one link a line. */
+.conn-vote-list, .conn-edge-group ul.conn-vote-list { display: grid; gap: 2px; margin: 2px 0 0; padding: 0; list-style: none; font-size: var(--text-small); }
+.conn-votes-note { display: grid; gap: 4px; }
+.conn-votes-note p { margin: 0; }
+.conn-path { padding: 14px 16px; border: 1px solid var(--line); border-radius: 12px; background: var(--raised); }
+.conn-path-steps { margin: 0; padding-left: 20px; display: grid; gap: 8px; }
+.conn-path .source { margin: 10px 0 0; }
+.conn-path-link { margin-top: 4px; }
+.conn-path .conn-proof { font-size: var(--text-small); }
+.conn-via { display: inline-block; margin-right: 8px; padding: 2px 8px; border-radius: 999px; background: var(--sunk); font-size: var(--text-small); color: var(--ink-2); }
+.conn-table { display: flex; flex-direction: column; gap: 10px; }
+.conn-table-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 16px; }
+.conn-table-head .source { margin: 0; }
+.conn-table-count { color: var(--muted); font-size: var(--text-small); }
+.conn-pager { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+.conn-pager .note { margin: 0; }
+@media (max-width: 820px) {
+  .conn-controls, .conn-controls:has(> .conn-actions:empty) { grid-template-columns: minmax(0, 1fr); }
+  .conn-actions { margin-bottom: 0; }
+  .conn-actions:empty { display: none; }
+  .conn-stage-row { --conn-canvas-h: clamp(360px, 60vh, 600px); }
+  .conn-stage-row { flex-direction: column; }
+  .conn-inspector { flex: none; width: auto; max-width: none; height: 340px; max-height: none; }
+}

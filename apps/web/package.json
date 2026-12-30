@@ -1,0 +1,49 @@
+{
+  "name": "@kestrel/web",
+  "private": true,
+  "license": "UNLICENSED",
+  "type": "module",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "preview": "KESTREL_PRELOAD=hot opennextjs-cloudflare build && node scripts/preload-hot-routes.mjs && node scripts/dedupe-manifests.mjs && node scripts/check-worker-size.mjs && opennextjs-cloudflare preview",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "build:worker": "KESTREL_PRELOAD=hot opennextjs-cloudflare build && node scripts/preload-hot-routes.mjs && node scripts/dedupe-manifests.mjs && node scripts/check-worker-size.mjs",
+    "cold-start": "node scripts/k937-cold-start.mjs",
+    "deploy": "KESTREL_PRELOAD=hot opennextjs-cloudflare build && node scripts/preload-hot-routes.mjs && node scripts/dedupe-manifests.mjs && node scripts/check-worker-size.mjs && opennextjs-cloudflare deploy",
+    "billing:pilot": "node --experimental-strip-types scripts/pilot-invoice.ts",
+    "carryover:move-app-rows": "node --experimental-strip-types scripts/move-carryover-app-rows.ts"
+  },
+  "dependencies": {
+    "@cloudflare/workers-oauth-provider": "1.4.0",
+    "@jitl/quickjs-wasmfile-release-sync": "0.32.0",
+    "@kestrel/schema": "workspace:*",
+    "@opennextjs/cloudflare": "1.21.2",
+    "@supabase/ssr": "0.12.7",
+    "@supabase/supabase-js": "2.119.0",
+    "drizzle-orm": "0.45.4",
+    "maplibre-gl": "6.17.0",
+    "marked": "18.2.0",
+    "next": "15.5.31",
+    "pdfjs-dist": "^6.5.438",
+    "pg": "8.23.1",
+    "pmtiles": "4.5.0",
+    "quickjs-emscripten-core": "0.32.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@eslint/eslintrc": "3.3.7",
+    "@types/node": "24.19.2",
+    "@types/pg": "8.23.1",
+    "@types/react": "19.3.0",
+    "@types/react-dom": "19.3.0",
+    "eslint": "9.39.5",
+    "eslint-config-next": "15.5.31",
+    "typescript": "5.9.3",
+    "vitest": "4.1.12",
+    "wrangler": "4.165.0"
+  }
+}

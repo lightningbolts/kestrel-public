@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfLegislativeDocument xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://WSLWebServices.leg.wa.gov/">
+  <LegislativeDocument>
+    <Name>2426</Name>
+    <ShortFriendlyName>Original Bill</ShortFriendlyName>
+    <Biennium>2025-26</Biennium>
+    <LongFriendlyName>House Bill 2426</LongFriendlyName>
+    <Description />
+    <Type>House Bills</Type>
+    <Class>Bills</Class>
+    <HtmUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bills/House Bills/2426.htm</HtmUrl>
+    <HtmCreateDate>2026-01-12T10:02:29.273</HtmCreateDate>
+    <HtmLastModifiedDate>2026-01-12T10:02:29.273</HtmLastModifiedDate>
+    <PdfUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/House Bills/2426.pdf</PdfUrl>
+    <PdfCreateDate>2026-01-12T10:02:29.493</PdfCreateDate>
+    <PdfLastModifiedDate>2026-01-12T10:02:29.493</PdfLastModifiedDate>
+    <BillId>HB 2426</BillId>
+  </LegislativeDocument>
+  <LegislativeDocument>
+    <Name>2426.PL</Name>
+    <ShortFriendlyName>Bill as Passed Legislature</ShortFriendlyName>
+    <Biennium>2025-26</Biennium>
+    <LongFriendlyName>House Bill 2426 - as passed by the Legislature</LongFriendlyName>
+    <Description />
+    <Type>House Passed Legislature</Type>
+    <Class>Bills</Class>
+    <HtmUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bills/House Passed Legislature/2426.PL.htm</HtmUrl>
+    <HtmCreateDate>2026-03-16T13:05:31.093</HtmCreateDate>
+    <HtmLastModifiedDate>2026-03-16T13:05:31.093</HtmLastModifiedDate>
+    <PdfUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/House Passed Legislature/2426.PL.pdf</PdfUrl>
+    <PdfCreateDate>2026-03-16T13:05:31.313</PdfCreateDate>
+    <PdfLastModifiedDate>2026-03-16T13:05:31.313</PdfLastModifiedDate>
+    <BillId>HB 2426</BillId>
+  </LegislativeDocument>
+  <LegislativeDocument>
+    <Name>2426.SL</Name>
+    <ShortFriendlyName>Session Law</ShortFriendlyName>
+    <Biennium>2025-26</Biennium>
+    <LongFriendlyName>House Bill 2426 - Session Law Chapter 098 Year 2026</LongFriendlyName>
+    <Description>C 098 L 26</Description>
+    <Type>Session Laws</Type>
+    <Class>Bills</Class>
+    <HtmUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bills/Session Laws/House/2426.SL.htm</HtmUrl>
+    <HtmCreateDate>2026-03-23T11:16:59.75</HtmCreateDate>
+    <HtmLastModifiedDate>2026-03-23T11:16:59.75</HtmLastModifiedDate>
+    <PdfUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/Session Laws/House/2426.SL.pdf</PdfUrl>
+    <PdfCreateDate>2026-03-23T11:16:59.89</PdfCreateDate>
+    <PdfLastModifiedDate>2026-03-23T11:16:59.89</PdfLastModifiedDate>
+    <BillId>HB 2426</BillId>
+  </LegislativeDocument>
+</ArrayOfLegislativeDocument>

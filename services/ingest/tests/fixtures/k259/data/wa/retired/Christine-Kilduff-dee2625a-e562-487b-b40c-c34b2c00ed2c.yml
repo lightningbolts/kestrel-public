@@ -1,0 +1,19 @@
+id: ocd-person/dee2625a-e562-487b-b40c-c34b2c00ed2c
+name: Christine Kilduff
+given_name: Christine
+family_name: Kilduff
+email: Christine.Kilduff@leg.wa.gov
+party:
+- name: Democratic
+roles:
+- end_date: '2020-12-31'
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:wa/government
+  district: '28'
+links:
+- url: http://www.leg.wa.gov/house/representatives/Pages/default.aspx
+other_identifiers:
+- scheme: legacy_openstates
+  identifier: WAL000221
+sources:
+- url: http://www.leg.wa.gov/house/representatives/Pages/default.aspx

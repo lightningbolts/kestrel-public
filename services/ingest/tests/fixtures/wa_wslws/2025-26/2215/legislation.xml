@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfLegislation xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://WSLWebServices.leg.wa.gov/">
+  <Legislation>
+    <Biennium>2025-26</Biennium>
+    <BillId>HB 2215</BillId>
+    <BillNumber>2215</BillNumber>
+    <SubstituteVersion>0</SubstituteVersion>
+    <EngrossedVersion>0</EngrossedVersion>
+    <ShortLegislationType>
+      <ShortLegislationType>B</ShortLegislationType>
+      <LongLegislationType>Bill</LongLegislationType>
+    </ShortLegislationType>
+    <OriginalAgency>House</OriginalAgency>
+    <Active>false</Active>
+    <StateFiscalNote>true</StateFiscalNote>
+    <LocalFiscalNote>false</LocalFiscalNote>
+    <Appropriations>false</Appropriations>
+    <RequestedByGovernor>false</RequestedByGovernor>
+    <RequestedByBudgetCommittee>false</RequestedByBudgetCommittee>
+    <RequestedByDepartment>false</RequestedByDepartment>
+    <RequestedByOther>false</RequestedByOther>
+    <ShortDescription>Fuels/climate commitment act</ShortDescription>
+    <Request>H-2649.2</Request>
+    <IntroducedDate>2026-01-12T00:00:00</IntroducedDate>
+    <CurrentStatus>
+      <BillId>HB 2215</BillId>
+      <HistoryLine>2nd substitute bill substituted.</HistoryLine>
+      <ActionDate>2026-02-12T00:00:00</ActionDate>
+      <AmendedByOppositeBody>false</AmendedByOppositeBody>
+      <PartialVeto>false</PartialVeto>
+      <Veto>false</Veto>
+      <AmendmentsExist>false</AmendmentsExist>
+      <Status>H subst for</Status>
+    </CurrentStatus>
+    <Sponsor>(Fitzgibbon)</Sponsor>
+    <PrimeSponsorID>13198</PrimeSponsorID>
+    <LongDescription>Concerning climate commitment act compliance obligations for fuels supplied or otherwise sold into Washington.</LongDescription>
+    <LegalTitle>AN ACT Relating to climate commitment act compliance obligations for fuels supplied or otherwise sold into Washington;</LegalTitle>
+    <Companions />
+  </Legislation>
+  <Legislation>
+    <Biennium>2025-26</Biennium>
+    <BillId>SHB 2215</BillId>
+    <BillNumber>2215</BillNumber>
+    <SubstituteVersion>1</SubstituteVersion>
+    <EngrossedVersion>0</EngrossedVersion>
+    <ShortLegislationType>
+      <ShortLegislationType>B</ShortLegislationType>
+      <LongLegislationType>Bill</LongLegislationType>
+    </ShortLegislationType>
+    <OriginalAgency>House</OriginalAgency>
+    <Active>false</Active>
+    <StateFiscalNote>true</StateFiscalNote>
+    <LocalFiscalNote>false</LocalFiscalNote>
+    <Appropriations>false</Appropriations>
+    <RequestedByGovernor>false</RequestedByGovernor>
+    <RequestedByBudgetCommittee>false</RequestedByBudgetCommittee>
+    <RequestedByDepartment>false</RequestedByDepartment>
+    <RequestedByOther>false</RequestedByOther>
+    <ShortDescription>Fuels/climate commitment act</ShortDescription>
+    <Request>H-3273.2</Request>
+    <IntroducedDate>2026-01-29T00:00:00</IntroducedDate>
+    <CurrentStatus>
+      <BillId>SHB 2215</BillId>
+      <HistoryLine>2nd substitute bill substituted.</HistoryLine>
+      <ActionDate>2026-02-12T00:00:00</ActionDate>
+      <AmendedByOppositeBody>false</AmendedByOppositeBody>
+      <PartialVeto>false</PartialVeto>
+      <Veto>false</Veto>
+      <AmendmentsExist>false</AmendmentsExist>
+      <Status>H subst for</Status>
+    </CurrentStatus>
+    <Sponsor>ENVI(Fitzgibbon)</Sponsor>
+    <PrimeSponsorID>13198</PrimeSponsorID>
+    <LongDescription>Concerning climate commitment act compliance obligations for fuels supplied or otherwise sold into Washington.</LongDescription>
+    <LegalTitle>AN ACT Relating to climate commitment act compliance obligations for fuels supplied or otherwise sold into Washington;</LegalTitle>
+    <Companions />
+  </Legislation>
+  <Legislation>
+    <Biennium>2025-26</Biennium>
+    <BillId>E2SHB 2215</BillId>
+    <BillNumber>2215</BillNumber>
+    <SubstituteVersion>2</SubstituteVersion>
+    <EngrossedVersion>1</EngrossedVersion>
+    <ShortLegislationType>
+      <ShortLegislationType>B</ShortLegislationType>
+      <LongLegislationType>Bill</LongLegislationType>
+    </ShortLegislationType>
+    <OriginalAgency>House</OriginalAgency>
+    <Active>true</Active>
+    <StateFiscalNote>true</StateFiscalNote>
+    <LocalFiscalNote>false</LocalFiscalNote>
+    <Appropriations>false</Appropriations>
+    <RequestedByGovernor>false</RequestedByGovernor>
+    <RequestedByBudgetCommittee>false</RequestedByBudgetCommittee>
+    <RequestedByDepartment>false</RequestedByDepartment>
+    <RequestedByOther>false</RequestedByOther>
+    <ShortDescription>Fuels/climate commitment act</ShortDescription>
+    <Request>H-3500.1</Request>
+    <IntroducedDate>2026-02-07T00:00:00</IntroducedDate>
+    <CurrentStatus>
+      <BillId>E2SHB 2215</BillId>
+      <HistoryLine>Effective date 6/11/2026.</HistoryLine>
+      <ActionDate>2026-03-30T00:00:00</ActionDate>
+      <AmendedByOppositeBody>true</AmendedByOppositeBody>
+      <PartialVeto>true</PartialVeto>
+      <Veto>false</Veto>
+      <AmendmentsExist>true</AmendmentsExist>
+      <Status>C 251 L 26</Status>
+    </CurrentStatus>
+    <Sponsor>APP(Fitzgibbon)</Sponsor>
+    <PrimeSponsorID>13198</PrimeSponsorID>
+    <LongDescription>Concerning climate commitment act compliance obligations for fuels supplied or otherwise sold into Washington.</LongDescription>
+    <LegalTitle>AN ACT Relating to climate commitment act compliance obligations for fuels supplied or otherwise sold into Washington;</LegalTitle>
+    <Companions />
+  </Legislation>
+  <Legislation>
+    <Biennium>2025-26</Biennium>
+    <BillId>2SHB 2215</BillId>
+    <BillNumber>2215</BillNumber>
+    <SubstituteVersion>2</SubstituteVersion>
+    <EngrossedVersion>0</EngrossedVersion>
+    <ShortLegislationType>
+      <ShortLegislationType>B</ShortLegislationType>
+      <LongLegislationType>Bill</LongLegislationType>
+    </ShortLegislationType>
+    <OriginalAgency>House</OriginalAgency>
+    <Active>false</Active>
+    <StateFiscalNote>true</StateFiscalNote>
+    <LocalFiscalNote>false</LocalFiscalNote>
+    <Appropriations>false</Appropriations>
+    <RequestedByGovernor>false</RequestedByGovernor>
+    <RequestedByBudgetCommittee>false</RequestedByBudgetCommittee>
+    <RequestedByDepartment>false</RequestedByDepartment>
+    <RequestedByOther>false</RequestedByOther>
+    <ShortDescription>Fuels/climate commitment act</ShortDescription>
+    <IntroducedDate>2026-02-07T00:00:00</IntroducedDate>
+    <CurrentStatus>
+      <BillId>2SHB 2215</BillId>
+      <ActionDate>0001-01-01T00:00:00</ActionDate>
+      <AmendedByOppositeBody>false</AmendedByOppositeBody>
+      <PartialVeto>false</PartialVeto>
+      <Veto>false</Veto>
+      <AmendmentsExist>false</AmendmentsExist>
+      <Status>H subst for</Status>
+    </CurrentStatus>
+    <Sponsor>APP(Fitzgibbon)</Sponsor>
+    <PrimeSponsorID>13198</PrimeSponsorID>
+    <LongDescription>Concerning climate commitment act compliance obligations for fuels supplied or otherwise sold into Washington.</LongDescription>
+    <LegalTitle>AN ACT Relating to climate commitment act compliance obligations for fuels supplied or otherwise sold into Washington;</LegalTitle>
+    <Companions />
+  </Legislation>
+</ArrayOfLegislation>

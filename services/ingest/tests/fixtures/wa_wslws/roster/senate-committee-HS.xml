@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfMember xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://WSLWebServices.leg.wa.gov/">
+  <Member>
+    <Id>29090</Id>
+    <Name>Claire Wilson</Name>
+    <LongName>Senator Wilson</LongName>
+    <Agency>Senate</Agency>
+    <Acronym>WICL</Acronym>
+    <Party>Democrat</Party>
+    <District>30</District>
+    <Phone>(360) 786-7658</Phone>
+    <Email>claire.wilson@leg.wa.gov</Email>
+    <FirstName>Claire</FirstName>
+    <LastName>Wilson</LastName>
+  </Member>
+  <Member>
+    <Id>23902</Id>
+    <Name>Noel Frame</Name>
+    <LongName>Senator Frame</LongName>
+    <Agency>Senate</Agency>
+    <Acronym>FRAM</Acronym>
+    <Party>Democrat</Party>
+    <District>36</District>
+    <Phone>(360) 786-7670</Phone>
+    <Email>noel.frame@leg.wa.gov</Email>
+    <FirstName>Noel</FirstName>
+    <LastName>Frame</LastName>
+  </Member>
+  <Member>
+    <Id>18458</Id>
+    <Name>Leonard Christian</Name>
+    <LongName>Senator Christian</LongName>
+    <Agency>Senate</Agency>
+    <Acronym>CHRI</Acronym>
+    <Party>Republican</Party>
+    <District>4</District>
+    <Phone>(360) 786-7606</Phone>
+    <Email>leonard.christian@leg.wa.gov</Email>
+    <FirstName>Leonard</FirstName>
+    <LastName>Christian</LastName>
+  </Member>
+  <Member>
+    <Id>14205</Id>
+    <Name>Tina Orwall</Name>
+    <LongName>Senator Orwall</LongName>
+    <Agency>Senate</Agency>
+    <Acronym>ORWA</Acronym>
+    <Party>Democrat</Party>
+    <District>33</District>
+    <Phone>(360) 786-7664</Phone>
+    <Email>tina.orwall@leg.wa.gov</Email>
+    <FirstName>Tina</FirstName>
+    <LastName>Orwall</LastName>
+  </Member>
+  <Member>
+    <Id>12084</Id>
+    <Name>Judy Warnick</Name>
+    <LongName>Senator Warnick</LongName>
+    <Agency>Senate</Agency>
+    <Acronym>WARN</Acronym>
+    <Party>Republican</Party>
+    <District>13</District>
+    <Phone>(360) 786-7624</Phone>
+    <Email>judith.warnick@leg.wa.gov</Email>
+    <FirstName>Judy</FirstName>
+    <LastName>Warnick</LastName>
+  </Member>
+</ArrayOfMember>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfSponsor xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://WSLWebServices.leg.wa.gov/">
+  <Sponsor>
+    <Id>3474</Id>
+    <Name>Fortunato</Name>
+    <LongName>Senator Fortunato</LongName>
+    <Agency>Senate</Agency>
+    <Acronym>FORT</Acronym>
+    <Type>Primary</Type>
+    <Order>0</Order>
+    <Phone>(360) 786-7660</Phone>
+    <Email>phil.fortunato@leg.wa.gov</Email>
+    <FirstName>Phil</FirstName>
+    <LastName>Fortunato</LastName>
+  </Sponsor>
+  <Sponsor>
+    <Id>2584</Id>
+    <Name>McCune</Name>
+    <LongName>Senator McCune</LongName>
+    <Agency>Senate</Agency>
+    <Acronym>MCCU</Acronym>
+    <Type>Secondary</Type>
+    <Order>1</Order>
+    <Phone>(360) 786-7602</Phone>
+    <Email>jim.mccune@leg.wa.gov</Email>
+    <FirstName>Jim</FirstName>
+    <LastName>McCune</LastName>
+  </Sponsor>
+</ArrayOfSponsor>

@@ -1,0 +1,15 @@
+# Reviews that GitHub requests automatically (decision 0776). The owner turns on "Require review
+# from Code Owners" in branch protection to make them required.
+
+# Rules for people and agents, and the sources of truth above them (AGENTS.md section 2)
+/AGENTS.md                @lightningbolts
+/docs/spec/               @lightningbolts
+
+# Schema, migrations, roles, grants, and row-level security (AGENTS.md rules 15, 23)
+/packages/schema/         @lightningbolts
+
+# CI, deploys, and worker jobs (AGENTS.md rule 21: secrets live only in GitHub Actions)
+/.github/                 @lightningbolts
+
+# The GPL boundary (AGENTS.md rule 22)
+/infra/openstates/        @lightningbolts

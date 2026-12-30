@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfLegislativeStatus xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://WSLWebServices.leg.wa.gov/">
+  <LegislativeStatus>
+    <BillId>SB 5002</BillId>
+    <HistoryLine>First reading, referred to Law &amp; Justice.</HistoryLine>
+    <ActionDate>2025-01-13T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>SLaw &amp; Justice </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>SB 5002</BillId>
+    <HistoryLine>By resolution, reintroduced and retained in present status.</HistoryLine>
+    <ActionDate>2026-01-12T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>SLaw &amp; Justice </Status>
+  </LegislativeStatus>
+</ArrayOfLegislativeStatus>

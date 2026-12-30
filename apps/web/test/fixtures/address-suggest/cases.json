@@ -1,0 +1,11 @@
+[
+  { "id": "photon-capitol-partial", "source": "photon", "line": "416 Sid Snyder", "state": "wa" },
+  { "id": "photon-city-hall-street", "source": "photon", "line": "600 4th Ave", "state": "wa" },
+  { "id": "photon-street-only", "source": "photon", "line": "9999 Sid Snyder Ave", "state": "wa" },
+  { "id": "photon-no-state", "source": "photon", "line": "1600 Pennsylvania Ave", "state": null },
+  { "id": "photon-city-hall-name", "source": "photon", "line": "Seattle City Hall", "state": "wa" },
+  { "id": "photon-nothing", "source": "photon", "line": "qqqq zzzz xxxx", "state": "wa" },
+  { "id": "nominatim-city-hall-name", "source": "nominatim", "line": "Seattle City Hall", "state": "wa" },
+  { "id": "nominatim-city-hall-street", "source": "nominatim", "line": "600 4th Ave", "state": "wa" },
+  { "id": "nominatim-nothing", "source": "nominatim", "line": "qqqq zzzz xxxx", "state": "wa" }
+]

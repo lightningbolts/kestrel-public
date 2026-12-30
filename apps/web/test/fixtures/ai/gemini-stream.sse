@@ -1,0 +1,4 @@
+data: {"candidates": [{"content": {"parts": [{"text": "The bill"}],"role": "model"},"index": 0}],"usageMetadata": {"promptTokenCount": 1100,"totalTokenCount": 1100,"promptTokensDetails": [{"modality": "TEXT","tokenCount": 1100}]},"modelVersion": "gemini-3.5-flash-lite","responseId": "K691a"}
+
+data: {"candidates": [{"content": {"parts": [{"text": " sets a $2,500 fee."}],"role": "model"},"finishReason": "STOP","index": 0}],"usageMetadata": {"promptTokenCount": 1100,"candidatesTokenCount": 9,"totalTokenCount": 1109,"promptTokensDetails": [{"modality": "TEXT","tokenCount": 1100}]},"modelVersion": "gemini-3.5-flash-lite","responseId": "K691a"}
+

@@ -1,0 +1,50 @@
+id: ocd-organization/3d02f195-8fb9-5d24-b6ed-4f664a1cc78a
+jurisdiction: ocd-jurisdiction/country:us/government
+classification: subcommittee
+name: Permanent Select Committee on Intelligence Central Intelligence Agency
+chamber: lower
+sources:
+- url: https://intelligence.house.gov/subcommittees/central-intelligence-agency-subcommittee.htm
+- url: https://theunitedstates.io
+- url: https://unitedstates.github.io/
+parent: ocd-organization/113271fd-136d-5783-88ed-1f32a955b3ec
+links:
+- url: https://intelligence.house.gov/subcommittees/central-intelligence-agency-subcommittee.htm
+- url: https://theunitedstates.io
+- url: https://unitedstates.github.io
+members:
+- name: Jim Himes
+  role: ex officio
+  person_id: ocd-person/e1a8d4da-7cbd-571e-817d-774ff06bb342
+- name: Rick Crawford
+  role: ex officio
+  person_id: ocd-person/9a89c225-65e9-5680-a780-9802c17cb7c4
+- name: Austin Scott
+  role: member
+  person_id: ocd-person/20c33933-79f5-58d1-834c-60779932257e
+- name: Darin LaHood
+  role: member
+  person_id: ocd-person/a7bc3999-648e-58ed-b606-f387e825427c
+- name: Jason Crow
+  role: member
+  person_id: ocd-person/fb2f7d0c-f39b-50a6-8bdc-8bdc181683bc
+- name: Joaquin Castro
+  role: member
+  person_id: ocd-person/d0fe7bc7-b883-5485-814f-f7cee999e409
+- name: Ronny Jackson
+  role: member
+  person_id: ocd-person/417128fd-ee37-5676-988d-263b908aa027
+- name: Trent Kelly
+  role: member
+  person_id: ocd-person/c495bde9-29b3-5e71-ab0e-dedff0de9a84
+other_names:
+- name: Central Intelligence Agency
+- name: House Permanent Select Committee on Intelligence Central Intelligence Agency
+- name: House Permanent Select Committee on Intelligence Central Intelligence Agency
+    Subcommittee
+- name: House Subcommittee on Permanent Select Committee on Intelligence Central Intelligence
+    Agency
+extras:
+  address: HVC304 CAPITOL; Washington, DC 20515
+  phone: (202) 225-4121
+  type: house

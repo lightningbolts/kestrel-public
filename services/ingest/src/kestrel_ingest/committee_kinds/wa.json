@@ -1,0 +1,15 @@
+{
+ "_note": "core.committees.kind for Washington (spec section 15), by chamber and WSLWS acronym. Fiscal committees are the ones the cutoff calendar treats as fiscal. A committee not listed is policy.",
+ "wa-lower": {
+  "APP": "fiscal",
+  "CB": "fiscal",
+  "FIN": "fiscal",
+  "TR": "fiscal",
+  "RUL": "rules"
+ },
+ "wa-upper": {
+  "WM": "fiscal",
+  "TRAN": "fiscal",
+  "RULE": "rules"
+ }
+}

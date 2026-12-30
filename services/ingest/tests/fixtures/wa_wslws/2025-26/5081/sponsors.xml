@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfSponsor xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://WSLWebServices.leg.wa.gov/">
+  <Sponsor>
+    <Id>3474</Id>
+    <Name>Fortunato</Name>
+    <LongName>Senator Fortunato</LongName>
+    <Agency>Senate</Agency>
+    <Acronym>FORT</Acronym>
+    <Type>Primary</Type>
+    <Order>0</Order>
+    <Phone>(360) 786-7660</Phone>
+    <Email>phil.fortunato@leg.wa.gov</Email>
+    <FirstName>Phil</FirstName>
+    <LastName>Fortunato</LastName>
+  </Sponsor>
+  <Sponsor>
+    <Id>3474</Id>
+    <Name>Fortunato</Name>
+    <LongName>Senator Fortunato</LongName>
+    <Agency>Senate</Agency>
+    <Acronym>FORT</Acronym>
+    <Type>Primary</Type>
+    <Order>0</Order>
+    <Phone>(360) 786-7660</Phone>
+    <Email>phil.fortunato@leg.wa.gov</Email>
+    <FirstName>Phil</FirstName>
+    <LastName>Fortunato</LastName>
+  </Sponsor>
+  <Sponsor>
+    <Id>18458</Id>
+    <Name>Christian</Name>
+    <LongName>Senator Christian</LongName>
+    <Agency>Senate</Agency>
+    <Acronym>CHRI</Acronym>
+    <Type>Secondary</Type>
+    <Order>1</Order>
+    <Phone>(360) 786-7606</Phone>
+    <Email>leonard.christian@leg.wa.gov</Email>
+    <FirstName>Leonard</FirstName>
+    <LastName>Christian</LastName>
+  </Sponsor>
+  <Sponsor>
+    <Id>18458</Id>
+    <Name>Christian</Name>
+    <LongName>Senator Christian</LongName>
+    <Agency>Senate</Agency>
+    <Acronym>CHRI</Acronym>
+    <Type>Secondary</Type>
+    <Order>1</Order>
+    <Phone>(360) 786-7606</Phone>
+    <Email>leonard.christian@leg.wa.gov</Email>
+    <FirstName>Leonard</FirstName>
+    <LastName>Christian</LastName>
+  </Sponsor>
+  <Sponsor>
+    <Id>2584</Id>
+    <Name>McCune</Name>
+    <LongName>Senator McCune</LongName>
+    <Agency>Senate</Agency>
+    <Acronym>MCCU</Acronym>
+    <Type>Secondary</Type>
+    <Order>2</Order>
+    <Phone>(360) 786-7602</Phone>
+    <Email>jim.mccune@leg.wa.gov</Email>
+    <FirstName>Jim</FirstName>
+    <LastName>McCune</LastName>
+  </Sponsor>
+  <Sponsor>
+    <Id>2584</Id>
+    <Name>McCune</Name>
+    <LongName>Senator McCune</LongName>
+    <Agency>Senate</Agency>
+    <Acronym>MCCU</Acronym>
+    <Type>Secondary</Type>
+    <Order>2</Order>
+    <Phone>(360) 786-7602</Phone>
+    <Email>jim.mccune@leg.wa.gov</Email>
+    <FirstName>Jim</FirstName>
+    <LastName>McCune</LastName>
+  </Sponsor>
+  <Sponsor>
+    <Id>31537</Id>
+    <Name>J. Wilson</Name>
+    <LongName>Senator J. Wilson</LongName>
+    <Agency>Senate</Agency>
+    <Acronym>WILJ</Acronym>
+    <Type>Secondary</Type>
+    <Order>3</Order>
+    <Phone>(360) 786-7636</Phone>
+    <Email>Jeff.Wilson@leg.wa.gov</Email>
+    <FirstName>Jeff</FirstName>
+    <LastName>Wilson</LastName>
+  </Sponsor>
+  <Sponsor>
+    <Id>31537</Id>
+    <Name>J. Wilson</Name>
+    <LongName>Senator J. Wilson</LongName>
+    <Agency>Senate</Agency>
+    <Acronym>WILJ</Acronym>
+    <Type>Secondary</Type>
+    <Order>3</Order>
+    <Phone>(360) 786-7636</Phone>
+    <Email>Jeff.Wilson@leg.wa.gov</Email>
+    <FirstName>Jeff</FirstName>
+    <LastName>Wilson</LastName>
+  </Sponsor>
+</ArrayOfSponsor>

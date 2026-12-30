@@ -1,0 +1,53 @@
+Kestrel patch to the pinned openstates-scrapers (GPL-3.0), applied in the scraper image only
+(infra/openstates/Dockerfile, decision 0045). It changes nothing outside scrapers/ny/.
+
+From 2026-12-01 the NY Senate's Open Legislation API rejects `full=true` on bill listings.
+The New York scraper set it in two places: the session list (one listing per biennium,
+limit 1) and the bills listing. Both now use the default listing, and the bills scraper
+fetches each listed bill on its own, the way its update-window branch already does.
+
+diff --git a/scrapers/ny/__init__.py b/scrapers/ny/__init__.py
+index c0c2709..26b0895 100644
+--- a/scrapers/ny/__init__.py
++++ b/scrapers/ny/__init__.py
+@@ -102,7 +102,7 @@ class NewYork(State):
+         for start_year in range(2007, end_year + 1, 2):
+             try:
+                 response = scraper.get(
+-                    f"https://legislation.nysenate.gov/api/3/bills/{start_year}?limit=1&offset=1&full=True&sort=",
++                    f"https://legislation.nysenate.gov/api/3/bills/{start_year}?limit=1&offset=1&sort=",
+                     params=params,
+                     timeout=60,
+                 )
+diff --git a/scrapers/ny/bills.py b/scrapers/ny/bills.py
+index d137d26..77df371 100644
+--- a/scrapers/ny/bills.py
++++ b/scrapers/ny/bills.py
+@@ -186,8 +186,9 @@ class NYBillScraper(Scraper):
+         # 1000 is the current maximum returned record limit for all Open
+         # Legislature API calls that use the parameter.
+         limit = 1000
+-        # Flag whether to retrieve full bill data.
+-        full = True
++        # Kestrel: the API rejects full=true on bill listings from 2026-12-01. List
++        # without it and fetch each bill individually (infra/openstates/patches).
++        full = False
+         while True:
+             # Updating the offset before the page matters here.
+             offset = limit * page + 1
+@@ -250,6 +251,15 @@ class NYBillScraper(Scraper):
+                         detail=True,
+                     )
+                     bill = resp["result"]
++                else:
++                    resp = self.api_client.get(
++                        "bill",
++                        session_year=start_year,
++                        bill_id=bill["basePrintNo"],
++                        summary=False,
++                        detail=True,
++                    )
++                    bill = resp["result"]
+                 yield bill
+
+     def _scrape_bill(self, session, bill_data):

@@ -1,0 +1,514 @@
+{
+ "2026RS/HB0001/details.html.gz": {
+  "url": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/hb0001?ys=2026RS",
+  "fetched_at": "2026-11-27T06:56:17+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "e6aa9bc219e54f6d0255c9b054ea17de0b07bf8c3afd1accd8cbff029f668073"
+ },
+ "2026RS/HB0007/details.html.gz": {
+  "url": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/hb0007?ys=2026RS",
+  "fetched_at": "2026-11-27T06:56:27+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "f13f855dc4cf02d7898ecd792dfdd6cf78ec47d99eada468d3711efc91b160db"
+ },
+ "2026RS/HB0014/details.html.gz": {
+  "url": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/hb0014?ys=2026RS",
+  "fetched_at": "2026-11-27T06:56:58+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "b8b4aa597621228acf37bb08419617c9754d28be81ce409534d29d7090b0b3a4"
+ },
+ "2026RS/HB0039/details.html.gz": {
+  "url": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/hb0039?ys=2026RS",
+  "fetched_at": "2026-11-27T06:57:20+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "ff74a6a900aa2114d47936be7da3446e7dc1bd7378056ae63322cdc96427e4a7"
+ },
+ "2026RS/HB0107/details.html.gz": {
+  "url": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/hb0107?ys=2026RS",
+  "fetched_at": "2026-11-27T06:57:05+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "213dd3d43edc69bf3fef018245254cb2ac95a01d479a687cc850523647ae63c4"
+ },
+ "2026RS/HB0344/details.html.gz": {
+  "url": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/hb0344?ys=2026RS",
+  "fetched_at": "2026-11-27T06:57:18+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "03c64543978bc34caa38b417cb44c1dccdd4b1477aac348c2ec43182cf898187"
+ },
+ "2026RS/HB0390/details.html.gz": {
+  "url": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/hb0390?ys=2026RS",
+  "fetched_at": "2026-11-27T06:57:22+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "f866890805f258d701d168b05be0c88bd65e0227b72835ee1c0dfa9bb5dc3871"
+ },
+ "2026RS/HB0862/details.html.gz": {
+  "url": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/hb0862?ys=2026RS",
+  "fetched_at": "2026-11-27T06:57:12+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "528419c36ce4a32ae5526c2235d297246e0adb6aa9d4dccae2bf96e709416fbe"
+ },
+ "2026RS/HJ0005/details.html.gz": {
+  "url": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/hj0005?ys=2026RS",
+  "fetched_at": "2026-11-27T06:57:37+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "c6c72d9878e78c0ba3e7ca2545e1a4ecf1d856f523f137cbcc659c5d6c4896ba"
+ },
+ "2026RS/HS0002/details.html.gz": {
+  "url": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/hs0002?ys=2026RS",
+  "fetched_at": "2026-11-27T06:57:38+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "19fc28e5f9d2c1ec1d458f76ecc46cbfc9acded7a6c209ab98c6eeed8a0d8a40"
+ },
+ "2026RS/SB0001/details.html.gz": {
+  "url": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/sb0001?ys=2026RS",
+  "fetched_at": "2026-11-27T06:57:25+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "d04bcc42ce5f5830d0b38f7218d15166264e8917006e09f2431c2269a0469d79"
+ },
+ "2026RS/SB0002/details.html.gz": {
+  "url": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/sb0002?ys=2026RS",
+  "fetched_at": "2026-11-27T06:56:26+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "5ab47f07ff413e58935ecbaaee41f132803eb8b4fbcc53e7fd8e4ce72610020f"
+ },
+ "2026RS/SJ0005/details.html.gz": {
+  "url": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/sj0005?ys=2026RS",
+  "fetched_at": "2026-11-27T06:57:40+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "64fdf5ca7fa718e1ff1a0bfd57a9af61380dca9d445113b12a02aa16b6d6b6a0"
+ },
+ "2026RS/legislation.json.xz": {
+  "url": "https://mgaleg.maryland.gov/2026RS/misc/billsmasterlist/legislation.json",
+  "fetched_at": "2026-11-27T06:56:14+00:00",
+  "http_status": 200,
+  "media_type": "application/json",
+  "sha256": "298f663d179169f28681d0a3e3d450c8cc8b07f71d5d8e7868381d34ea18908a",
+  "etag": "\"bd5c4189073dd1:0\"",
+  "last_modified": "Fri, 13 Nov 2026 16:57:41 GMT"
+ },
+ "2026RS/votes/house/0052.pdf.xz": {
+  "url": "https://mgaleg.maryland.gov/2026RS/votes/house/0052.pdf",
+  "fetched_at": "2026-11-27T06:56:47+00:00",
+  "http_status": 200,
+  "media_type": "application/pdf",
+  "sha256": "40bee5a7177dd87ff2607dca2a2fb584709150cfcf9db218ffde74dc4d1ac7d8",
+  "etag": "\"cfe8dbe5e995dc1:0\"",
+  "last_modified": "Wed, 04 Feb 2026 15:21:13 GMT"
+ },
+ "2026RS/votes/house/0053.pdf.xz": {
+  "url": "https://mgaleg.maryland.gov/2026RS/votes/house/0053.pdf",
+  "fetched_at": "2026-11-27T06:56:48+00:00",
+  "http_status": 200,
+  "media_type": "application/pdf",
+  "sha256": "d5956e4695cf9a4e20df1842535e9d1a7859817e5971f2aa32ee73cc9d98f6f2",
+  "etag": "\"80f1f79aea95dc1:0\"",
+  "last_modified": "Wed, 04 Feb 2026 15:26:16 GMT"
+ },
+ "2026RS/votes/house/0056.pdf.xz": {
+  "url": "https://mgaleg.maryland.gov/2026RS/votes/house/0056.pdf",
+  "fetched_at": "2026-11-27T06:56:49+00:00",
+  "http_status": 200,
+  "media_type": "application/pdf",
+  "sha256": "903a72a7fad352680d75b4393df8fca66361ded60185a2cae1f854ed0c34f47c",
+  "etag": "\"aa6a2f35dc96dc1:0\"",
+  "last_modified": "Thu, 05 Feb 2026 20:15:44 GMT"
+ },
+ "2026RS/votes/house/0057.pdf.xz": {
+  "url": "https://mgaleg.maryland.gov/2026RS/votes/house/0057.pdf",
+  "fetched_at": "2026-11-27T06:56:50+00:00",
+  "http_status": 200,
+  "media_type": "application/pdf",
+  "sha256": "47122f318f9e7e24e054957941f571ec064ac10f38683cbdfbe1e1aaae62c370",
+  "etag": "\"0d5b65ab996dc1:0\"",
+  "last_modified": "Thu, 05 Feb 2026 16:06:14 GMT"
+ },
+ "2026RS/votes/house/0058.pdf.xz": {
+  "url": "https://mgaleg.maryland.gov/2026RS/votes/house/0058.pdf",
+  "fetched_at": "2026-11-27T06:56:51+00:00",
+  "http_status": 200,
+  "media_type": "application/pdf",
+  "sha256": "04f0c7b676e3943d4b9de541654e9e2ff1a60a1b5988f40d7c7d3cedaaae3e10",
+  "etag": "\"9db886c3b996dc1:0\"",
+  "last_modified": "Thu, 05 Feb 2026 16:09:10 GMT"
+ },
+ "2026RS/votes/house/0062.pdf.xz": {
+  "url": "https://mgaleg.maryland.gov/2026RS/votes/house/0062.pdf",
+  "fetched_at": "2026-11-27T06:56:52+00:00",
+  "http_status": 200,
+  "media_type": "application/pdf",
+  "sha256": "5c76712d3840852b47e49d2e853c978e9f653c2b853139b85b18d50a5d7d5b9b",
+  "etag": "\"ac273a3e8e97dc1:0\"",
+  "last_modified": "Fri, 06 Feb 2026 17:30:09 GMT"
+ },
+ "2026RS/votes/house/0100.pdf.xz": {
+  "url": "https://mgaleg.maryland.gov/2026RS/votes/house/0100.pdf",
+  "fetched_at": "2026-11-27T06:56:54+00:00",
+  "http_status": 200,
+  "media_type": "application/pdf",
+  "sha256": "0253024631c66fbd4aed8de137ca7bfe69490f6836bc4951bc5eec58ac686a79",
+  "etag": "\"6724629bda1dc1:0\"",
+  "last_modified": "Thu, 19 Feb 2026 16:31:12 GMT"
+ },
+ "2026RS/votes/house/0226.pdf.xz": {
+  "url": "https://mgaleg.maryland.gov/2026RS/votes/house/0226.pdf",
+  "fetched_at": "2026-11-27T06:57:06+00:00",
+  "http_status": 200,
+  "media_type": "application/pdf",
+  "sha256": "2d16dab3c90884117f8e98b0decfd37012b46008d5021eeaff79dfa5a2d9b0b3",
+  "etag": "\"4dd27cfeeeabdc1:0\"",
+  "last_modified": "Wed, 04 Mar 2026 15:53:07 GMT"
+ },
+ "2026RS/votes/house/0295.pdf.xz": {
+  "url": "https://mgaleg.maryland.gov/2026RS/votes/house/0295.pdf",
+  "fetched_at": "2026-11-27T06:57:14+00:00",
+  "http_status": 200,
+  "media_type": "application/pdf",
+  "sha256": "c8cd7bd1fbaed64518dd669df4d9301c9d93a212b3135934bda1a350a7ca1bff",
+  "etag": "\"75913f696b1dc1:0\"",
+  "last_modified": "Wed, 11 Mar 2026 20:38:04 GMT"
+ },
+ "2026RS/votes/house/0713.pdf.xz": {
+  "url": "https://mgaleg.maryland.gov/2026RS/votes/house/0713.pdf",
+  "fetched_at": "2026-11-27T06:57:00+00:00",
+  "http_status": 200,
+  "media_type": "application/pdf",
+  "sha256": "f18547d18f56cd85686ee220e4ef94d3b5f0d81463c06c5be650b70d28c0c9a6",
+  "etag": "\"2137bde06eb9dc1:0\"",
+  "last_modified": "Sat, 21 Mar 2026 20:11:18 GMT"
+ },
+ "2026RS/votes/house/1039.pdf.xz": {
+  "url": "https://mgaleg.maryland.gov/2026RS/votes/house/1039.pdf",
+  "fetched_at": "2026-11-27T06:57:39+00:00",
+  "http_status": 200,
+  "media_type": "application/pdf",
+  "sha256": "8a737874f1618bc316defabf9a08538fbe098e95504ff976968b446c115ec7d9",
+  "etag": "\"76726e25afc3dc1:0\"",
+  "last_modified": "Fri, 03 Apr 2026 21:16:32 GMT"
+ },
+ "2026RS/votes/house/1485.pdf.xz": {
+  "url": "https://mgaleg.maryland.gov/2026RS/votes/house/1485.pdf",
+  "fetched_at": "2026-11-27T06:57:10+00:00",
+  "http_status": 200,
+  "media_type": "application/pdf",
+  "sha256": "9436dec7d35965af9e46a3cc5b3b29a4fea79c24cd603b948250d0abfb5faca4",
+  "etag": "\"fa7418762cbdc1:0\"",
+  "last_modified": "Mon, 13 Apr 2026 16:28:15 GMT"
+ },
+ "2026RS/votes/house/1581.pdf.xz": {
+  "url": "https://mgaleg.maryland.gov/2026RS/votes/house/1581.pdf",
+  "fetched_at": "2026-11-27T06:57:34+00:00",
+  "http_status": 200,
+  "media_type": "application/pdf",
+  "sha256": "d216a0adf8bcf475c0136035b24f85953a5877d8c0cfdeff94fe0a40c24114d4",
+  "etag": "\"785771296cbdc1:0\"",
+  "last_modified": "Mon, 13 Apr 2026 22:37:12 GMT"
+ },
+ "2026RS/votes/house/1646.pdf.xz": {
+  "url": "https://mgaleg.maryland.gov/2026RS/votes/house/1646.pdf",
+  "fetched_at": "2026-11-27T06:57:03+00:00",
+  "http_status": 200,
+  "media_type": "application/pdf",
+  "sha256": "a39e04d1954088cf26eccbfab0329edb9e60f6b1f6ac276f6ac8fcf0d92e37d1",
+  "etag": "\"49fbd4d2accbdc1:0\"",
+  "last_modified": "Tue, 14 Apr 2026 01:20:04 GMT"
+ },
+ "2026RS/votes/house/1727.pdf.xz": {
+  "url": "https://mgaleg.maryland.gov/2026RS/votes/house/1727.pdf",
+  "fetched_at": "2026-11-27T06:57:17+00:00",
+  "http_status": 200,
+  "media_type": "application/pdf",
+  "sha256": "7cfe8f07e1bc83839c1acb1073b8bf5a43bff2208a411db752b6666d4aa50e08",
+  "etag": "\"6477df2b7e23dd1:0\"",
+  "last_modified": "Mon, 03 Aug 2026 19:27:49 GMT"
+ },
+ "2026RS/votes/senate/0034.pdf.xz": {
+  "url": "https://mgaleg.maryland.gov/2026RS/votes/senate/0034.pdf",
+  "fetched_at": "2026-11-27T06:57:27+00:00",
+  "http_status": 200,
+  "media_type": "application/pdf",
+  "sha256": "d4198551c1c03296bc5878aa99836a99c7dd88ecc0ccf6172d00de56faecc149",
+  "etag": "\"b29840843c91dc1:0\"",
+  "last_modified": "Thu, 29 Jan 2026 16:30:01 GMT"
+ },
+ "2026RS/votes/senate/0035.pdf.xz": {
+  "url": "https://mgaleg.maryland.gov/2026RS/votes/senate/0035.pdf",
+  "fetched_at": "2026-11-27T06:57:28+00:00",
+  "http_status": 200,
+  "media_type": "application/pdf",
+  "sha256": "a260f66da60ab28973122b5aeac88a144e953d9d6f8f11d89d0b7521cfee0e18",
+  "etag": "\"e5b237d3f91dc1:0\"",
+  "last_modified": "Thu, 29 Jan 2026 16:48:10 GMT"
+ },
+ "2026RS/votes/senate/0036.pdf.xz": {
+  "url": "https://mgaleg.maryland.gov/2026RS/votes/senate/0036.pdf",
+  "fetched_at": "2026-11-27T06:57:29+00:00",
+  "http_status": 200,
+  "media_type": "application/pdf",
+  "sha256": "764b7f2909dd7e7adaf7ac1a073bdee703b61f53d42b92dc6ce923dd0b3b7eaa",
+  "etag": "\"e9ff0893f91dc1:0\"",
+  "last_modified": "Thu, 29 Jan 2026 16:51:39 GMT"
+ },
+ "2026RS/votes/senate/0037.pdf.xz": {
+  "url": "https://mgaleg.maryland.gov/2026RS/votes/senate/0037.pdf",
+  "fetched_at": "2026-11-27T06:57:30+00:00",
+  "http_status": 200,
+  "media_type": "application/pdf",
+  "sha256": "b2f0cb7142e59e4e2d2a33eb39bbf4e02f152f3e3bc5792ff366d459094a1794",
+  "etag": "\"a16f814091dc1:0\"",
+  "last_modified": "Thu, 29 Jan 2026 16:55:01 GMT"
+ },
+ "2026RS/votes/senate/0038.pdf.xz": {
+  "url": "https://mgaleg.maryland.gov/2026RS/votes/senate/0038.pdf",
+  "fetched_at": "2026-11-27T06:57:31+00:00",
+  "http_status": 200,
+  "media_type": "application/pdf",
+  "sha256": "0b12ef9a3b1274fc2bbd41a99b815e1df7867a1ac8917baefb2af579526d0b80",
+  "etag": "\"cc8ce8724191dc1:0\"",
+  "last_modified": "Thu, 29 Jan 2026 17:05:20 GMT"
+ },
+ "2026RS/votes/senate/0058.pdf.xz": {
+  "url": "https://mgaleg.maryland.gov/2026RS/votes/senate/0058.pdf",
+  "fetched_at": "2026-11-27T06:57:32+00:00",
+  "http_status": 200,
+  "media_type": "application/pdf",
+  "sha256": "9463713009662445091fcefdf27bdaa272d68f59df78cf319fa646fdb1d46c29",
+  "etag": "\"51b18819e196dc1:0\"",
+  "last_modified": "Thu, 05 Feb 2026 20:50:45 GMT"
+ },
+ "2026RS/votes/senate/0804.pdf.xz": {
+  "url": "https://mgaleg.maryland.gov/2026RS/votes/senate/0804.pdf",
+  "fetched_at": "2026-11-27T06:56:56+00:00",
+  "http_status": 200,
+  "media_type": "application/pdf",
+  "sha256": "3754eb1d929a7f360f31b5b9574d05bb526476f699064d518171ae38dc6b9472",
+  "etag": "\"50376738ec6dc1:0\"",
+  "last_modified": "Mon, 06 Apr 2026 21:42:09 GMT"
+ },
+ "2026RS/votes/senate/0991.pdf.xz": {
+  "url": "https://mgaleg.maryland.gov/2026RS/votes/senate/0991.pdf",
+  "fetched_at": "2026-11-27T06:57:08+00:00",
+  "http_status": 200,
+  "media_type": "application/pdf",
+  "sha256": "da76063ed21a8bb9fc94533c07ddda901efadc3b9cf2d63016c5ff762e5329fa",
+  "etag": "\"a915e5df65c8dc1:0\"",
+  "last_modified": "Thu, 09 Apr 2026 21:14:38 GMT"
+ },
+ "2026RS/votes/senate/1042.pdf.xz": {
+  "url": "https://mgaleg.maryland.gov/2026RS/votes/senate/1042.pdf",
+  "fetched_at": "2026-11-27T06:57:15+00:00",
+  "http_status": 200,
+  "media_type": "application/pdf",
+  "sha256": "eac0cf4de4c9541cc7eede04a4f6620db03f06b3510de9ae636e00511f4467a2",
+  "etag": "\"dad0d3627ec8dc1:0\"",
+  "last_modified": "Fri, 10 Apr 2026 00:10:06 GMT"
+ },
+ "2026RS/votes/senate/1155.pdf.xz": {
+  "url": "https://mgaleg.maryland.gov/2026RS/votes/senate/1155.pdf",
+  "fetched_at": "2026-11-27T06:57:02+00:00",
+  "http_status": 200,
+  "media_type": "application/pdf",
+  "sha256": "3037bf5bb45ba38df51db2bfde67461abf6052638d891c152bdffc14257e3c0a",
+  "etag": "\"4d51506d59c9dc1:0\"",
+  "last_modified": "Sat, 11 Apr 2026 02:18:03 GMT"
+ },
+ "2026RS/votes/senate/1216.pdf.xz": {
+  "url": "https://mgaleg.maryland.gov/2026RS/votes/senate/1216.pdf",
+  "fetched_at": "2026-11-27T06:57:11+00:00",
+  "http_status": 200,
+  "media_type": "application/pdf",
+  "sha256": "b250b602fcac04b50b61434c5827a953a6e4ba31ade729d44dec3642a79051af",
+  "etag": "\"a2acd55b6acbdc1:0\"",
+  "last_modified": "Mon, 13 Apr 2026 17:24:18 GMT"
+ },
+ "2026RS/votes/senate/1318.pdf.xz": {
+  "url": "https://mgaleg.maryland.gov/2026RS/votes/senate/1318.pdf",
+  "fetched_at": "2026-11-27T06:57:35+00:00",
+  "http_status": 200,
+  "media_type": "application/pdf",
+  "sha256": "8a0fbe7dc0178ce653af1fc1807c8777ee9aed5c8b100b78d50707ff2da1ebb5",
+  "etag": "\"782e86c8b6cbdc1:0\"",
+  "last_modified": "Tue, 14 Apr 2026 02:31:22 GMT"
+ },
+ "2026RS/votes/senate/1319.pdf.xz": {
+  "url": "https://mgaleg.maryland.gov/2026RS/votes/senate/1319.pdf",
+  "fetched_at": "2026-11-27T06:57:36+00:00",
+  "http_status": 200,
+  "media_type": "application/pdf",
+  "sha256": "ee1a694845619b367f5f2b8a309c8600b19509b59ba463bd0b5c1a45c2fee3a5",
+  "etag": "\"4291e4acb7cbdc1:0\"",
+  "last_modified": "Tue, 14 Apr 2026 02:37:45 GMT"
+ },
+ "2026RS/votes/senate/1337.pdf.xz": {
+  "url": "https://mgaleg.maryland.gov/2026RS/votes/senate/1337.pdf",
+  "fetched_at": "2026-11-27T06:57:04+00:00",
+  "http_status": 200,
+  "media_type": "application/pdf",
+  "sha256": "9eb312d5de4ddf190a91becc993486e14d6e298b732475da685a7973436968e7",
+  "etag": "\"294861cbecbdc1:0\"",
+  "last_modified": "Tue, 14 Apr 2026 03:23:22 GMT"
+ },
+ "2026RS/votes/senate/1393.pdf.xz": {
+  "url": "https://mgaleg.maryland.gov/2026RS/votes/senate/1393.pdf",
+  "fetched_at": "2026-11-27T06:57:17+00:00",
+  "http_status": 200,
+  "media_type": "application/pdf",
+  "sha256": "8d06b861c29f3e0dae8400be652fe05edf77d619c61a82cee37c471987a80da2",
+  "etag": "\"49353c1d5723dd1:0\"",
+  "last_modified": "Mon, 03 Aug 2026 14:48:15 GMT"
+ },
+ "2026RS/votes_comm/hb0001_ent.pdf.xz": {
+  "url": "https://mgaleg.maryland.gov/2026RS/votes_comm/hb0001_ent.pdf",
+  "fetched_at": "2026-11-27T06:56:46+00:00",
+  "http_status": 200,
+  "media_type": "application/pdf",
+  "sha256": "3f20b8d9eb4d1fac27054f38dbd842b884e27eb1f23cadccafd7f27e2514e092",
+  "etag": "\"7a1425552492dc1:0\"",
+  "last_modified": "Fri, 30 Jan 2026 20:09:25 GMT"
+ },
+ "2026RS/votes_comm/hb0007_fin.pdf.xz": {
+  "url": "https://mgaleg.maryland.gov/2026RS/votes_comm/hb0007_fin.pdf",
+  "fetched_at": "2026-11-27T06:56:55+00:00",
+  "http_status": 200,
+  "media_type": "application/pdf",
+  "sha256": "706b3c3e96b9be5b7aca1748f3f58eccf81292bd4a5939395df15fc3c8ce2dbd",
+  "etag": "\"378cd63657bddc1:0\"",
+  "last_modified": "Thu, 26 Mar 2026 19:31:59 GMT"
+ },
+ "2026RS/votes_comm/hb0007_hlt.pdf.xz": {
+  "url": "https://mgaleg.maryland.gov/2026RS/votes_comm/hb0007_hlt.pdf",
+  "fetched_at": "2026-11-27T06:56:53+00:00",
+  "http_status": 200,
+  "media_type": "application/pdf",
+  "sha256": "046149a18905616b3294368c874f1d4c42d514e9ef7524bb4cef0963ca7dc704",
+  "etag": "\"c0d51fa2e9ddc1:0\"",
+  "last_modified": "Fri, 13 Feb 2026 21:16:37 GMT"
+ },
+ "2026RS/votes_comm/hb0014_eee.pdf.xz": {
+  "url": "https://mgaleg.maryland.gov/2026RS/votes_comm/hb0014_eee.pdf",
+  "fetched_at": "2026-11-27T06:57:00+00:00",
+  "http_status": 200,
+  "media_type": "application/pdf",
+  "sha256": "36c8d85156b77f9ab4a087a97697eda2ef33ef22b27222ea0c2b8c65bfff4da1",
+  "etag": "\"b42ead8029c8dc1:0\"",
+  "last_modified": "Thu, 09 Apr 2026 14:02:29 GMT"
+ },
+ "2026RS/votes_comm/hb0014_w&m.pdf.xz": {
+  "url": "https://mgaleg.maryland.gov/2026RS/votes_comm/hb0014_w&m.pdf",
+  "fetched_at": "2026-11-27T06:56:58+00:00",
+  "http_status": 200,
+  "media_type": "application/pdf",
+  "sha256": "943896bc919567cbc2ed5ce54bfd1aaf93408691f98b60687a83015f010eb0be",
+  "etag": "\"b215c2addeb7dc1:0\"",
+  "last_modified": "Thu, 19 Mar 2026 20:26:34 GMT"
+ },
+ "2026RS/votes_comm/hb0039_ent.pdf.xz": {
+  "url": "https://mgaleg.maryland.gov/2026RS/votes_comm/hb0039_ent.pdf",
+  "fetched_at": "2026-11-27T06:57:21+00:00",
+  "http_status": 200,
+  "media_type": "application/pdf",
+  "sha256": "532dc17f83fc9ac9c63885ff3ab2fc5b894686734f0aa4e4c9867358b37bd33d",
+  "etag": "\"89423ff5d9ddc1:0\"",
+  "last_modified": "Fri, 13 Feb 2026 17:26:58 GMT"
+ },
+ "2026RS/votes_comm/hb0107_ent.pdf.xz": {
+  "url": "https://mgaleg.maryland.gov/2026RS/votes_comm/hb0107_ent.pdf",
+  "fetched_at": "2026-11-27T06:57:05+00:00",
+  "http_status": 200,
+  "media_type": "application/pdf",
+  "sha256": "810a623622fbdaa3e29c6d1db85e840ef72deeb8edef8bb765f5b04b0bbb0c12",
+  "etag": "\"a1e1c6da19a8dc1:0\"",
+  "last_modified": "Fri, 27 Feb 2026 18:49:51 GMT"
+ },
+ "2026RS/votes_comm/hb0107_jpr.pdf.xz": {
+  "url": "https://mgaleg.maryland.gov/2026RS/votes_comm/hb0107_jpr.pdf",
+  "fetched_at": "2026-11-27T06:57:07+00:00",
+  "http_status": 200,
+  "media_type": "application/pdf",
+  "sha256": "fb34617011d4d131be308fc15a0c4be955e21e65bd25090dba36926a9cb0bf81",
+  "etag": "\"37e073ff98c7dc1:0\"",
+  "last_modified": "Wed, 08 Apr 2026 20:48:04 GMT"
+ },
+ "2026RS/votes_comm/hb0344_ecm.pdf.xz": {
+  "url": "https://mgaleg.maryland.gov/2026RS/votes_comm/hb0344_ecm.pdf",
+  "fetched_at": "2026-11-27T06:57:19+00:00",
+  "http_status": 200,
+  "media_type": "application/pdf",
+  "sha256": "45d8f32359ba0ef8c74ea753c3bdd8484eaaec3a017bc77ce8d1e7904e74af9b",
+  "etag": "\"4bf0fff8a3a2dc1:0\"",
+  "last_modified": "Fri, 20 Feb 2026 20:03:25 GMT"
+ },
+ "2026RS/votes_comm/hb0862_ent.pdf.xz": {
+  "url": "https://mgaleg.maryland.gov/2026RS/votes_comm/hb0862_ent.pdf",
+  "fetched_at": "2026-11-27T06:57:12+00:00",
+  "http_status": 200,
+  "media_type": "application/pdf",
+  "sha256": "1748f08f87e5dd9b7cbd8f98ccd627208cb9dba1ca68818edd3718f34375ba84",
+  "etag": "\"f4299277a2addc1:0\"",
+  "last_modified": "Fri, 06 Mar 2026 19:50:21 GMT"
+ },
+ "2026RS/votes_comm/hb0862_fin.pdf.xz": {
+  "url": "https://mgaleg.maryland.gov/2026RS/votes_comm/hb0862_fin.pdf",
+  "fetched_at": "2026-11-27T06:57:14+00:00",
+  "http_status": 200,
+  "media_type": "application/pdf",
+  "sha256": "bdc356bc3e9e5b35ecdb660d9ca4f2ef828bc0f0789fe09aa9de69dd4e4e4048",
+  "etag": "\"a8c8f3fd9c6dc1:0\"",
+  "last_modified": "Tue, 07 Apr 2026 21:54:09 GMT"
+ },
+ "2026RS/votes_comm/sb0001_jpr.pdf.xz": {
+  "url": "https://mgaleg.maryland.gov/2026RS/votes_comm/sb0001_jpr.pdf",
+  "fetched_at": "2026-11-27T06:57:25+00:00",
+  "http_status": 200,
+  "media_type": "application/pdf",
+  "sha256": "06afa63fc24ba117ae028c48869cfa01efb580b77846472d500e3a0922f4945b",
+  "etag": "\"7254b314eb8fdc1:0\"",
+  "last_modified": "Wed, 28 Jan 2026 00:14:34 GMT"
+ },
+ "2026RS/votes_comm/sb0001_jud.pdf.xz": {
+  "url": "https://mgaleg.maryland.gov/2026RS/votes_comm/sb0001_jud.pdf",
+  "fetched_at": "2026-11-27T06:57:32+00:00",
+  "http_status": 200,
+  "media_type": "application/pdf",
+  "sha256": "4f5833dd60b39df79ff94e713ddbca64b4e4002324faf5b70057552259a83687",
+  "etag": "\"59e6c42befc9dc1:0\"",
+  "last_modified": "Sat, 11 Apr 2026 20:09:58 GMT"
+ },
+ "2027RS/legislation.json": {
+  "url": "https://mgaleg.maryland.gov/2027RS/misc/billsmasterlist/legislation.json",
+  "fetched_at": "2026-11-27T06:56:14+00:00",
+  "http_status": 200,
+  "media_type": "application/json",
+  "sha256": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+  "etag": "\"b02b2fb2217edd1:0\"",
+  "last_modified": "Fri, 27 Nov 2026 03:45:07 GMT"
+ },
+ "floor/check-house.json": {
+  "url": "https://mgaleg.maryland.gov/mgawebsite/FloorActions/CheckProceedingsChanged",
+  "fetched_at": "2026-11-27T06:56:15+00:00",
+  "http_status": 200,
+  "media_type": "application/json",
+  "sha256": "247ed76a3d710283c211f79215a1e0d1310bdfffa7988e4122381a41f7f8fed0",
+  "post": "{\"id\": \"house\", \"viewPage\": \"FollowBothChambers\"}"
+ },
+ "floor/check-senate.json": {
+  "url": "https://mgaleg.maryland.gov/mgawebsite/FloorActions/CheckProceedingsChanged",
+  "fetched_at": "2026-11-27T06:56:16+00:00",
+  "http_status": 200,
+  "media_type": "application/json",
+  "sha256": "247ed76a3d710283c211f79215a1e0d1310bdfffa7988e4122381a41f7f8fed0",
+  "post": "{\"id\": \"senate\", \"viewPage\": \"FollowBothChambers\"}"
+ }
+}

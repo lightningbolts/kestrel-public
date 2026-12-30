@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfSponsor xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://WSLWebServices.leg.wa.gov/">
+  <Sponsor>
+    <Id>34240</Id>
+    <Name>Bernbaum</Name>
+    <LongName>Representative Bernbaum</LongName>
+    <Agency>House</Agency>
+    <Acronym>BERN</Acronym>
+    <Type>Primary</Type>
+    <Order>0</Order>
+    <Phone>(360) 786-7916</Phone>
+    <Email>BERNBAUM_AD@leg.wa.gov</Email>
+    <FirstName>Adam</FirstName>
+    <LastName>Bernbaum</LastName>
+  </Sponsor>
+  <Sponsor>
+    <Id>34033</Id>
+    <Name>Reed</Name>
+    <LongName>Representative Reed</LongName>
+    <Agency>House</Agency>
+    <Acronym>REED</Acronym>
+    <Type>Secondary</Type>
+    <Order>1</Order>
+    <Phone>(360) 786-7814</Phone>
+    <Email>Julia.Reed@leg.wa.gov</Email>
+    <FirstName>Julia</FirstName>
+    <LastName>Reed</LastName>
+  </Sponsor>
+  <Sponsor>
+    <Id>35415</Id>
+    <Name>Parshley</Name>
+    <LongName>Representative Parshley</LongName>
+    <Agency>House</Agency>
+    <Acronym>PARS</Acronym>
+    <Type>Secondary</Type>
+    <Order>2</Order>
+    <Phone>(360) 786-7992</Phone>
+    <Email>Lisa.Parshley@leg.wa.gov</Email>
+    <FirstName>Lisa</FirstName>
+    <LastName>Parshley</LastName>
+  </Sponsor>
+  <Sponsor>
+    <Id>31525</Id>
+    <Name>McEntire</Name>
+    <LongName>Representative McEntire</LongName>
+    <Agency>House</Agency>
+    <Acronym>MCEN</Acronym>
+    <Type>Secondary</Type>
+    <Order>3</Order>
+    <Phone>(360) 786-7870</Phone>
+    <Email>Joel.McEntire@leg.wa.gov</Email>
+    <FirstName>Joel</FirstName>
+    <LastName>McEntire</LastName>
+  </Sponsor>
+  <Sponsor>
+    <Id>35430</Id>
+    <Name>Scott</Name>
+    <LongName>Representative Scott</LongName>
+    <Agency>House</Agency>
+    <Acronym>SCOT</Acronym>
+    <Type>Secondary</Type>
+    <Order>4</Order>
+    <Phone>(360) 786-7920</Phone>
+    <Email>Shaun.Scott@leg.wa.gov</Email>
+    <FirstName>Shaun</FirstName>
+    <LastName>Scott</LastName>
+  </Sponsor>
+</ArrayOfSponsor>

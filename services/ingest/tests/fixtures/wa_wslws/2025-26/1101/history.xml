@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfLegislativeStatus xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://WSLWebServices.leg.wa.gov/">
+  <LegislativeStatus>
+    <BillId>HB 1101</BillId>
+    <HistoryLine>First reading, referred to Community Safety.</HistoryLine>
+    <ActionDate>2025-01-13T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>HRules R       </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>HB 1101</BillId>
+    <HistoryLine>CS - Executive action taken by committee.</HistoryLine>
+    <ActionDate>2025-01-30T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>HRules R       </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>HB 1101</BillId>
+    <HistoryLine>CS - Majority; 1st substitute bill be substituted, do pass.</HistoryLine>
+    <ActionDate>2025-01-30T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>HRules R       </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>HB 1101</BillId>
+    <HistoryLine>Referred to Appropriations.</HistoryLine>
+    <ActionDate>2025-02-03T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>HRules R       </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>HB 1101</BillId>
+    <HistoryLine>By resolution, reintroduced and retained in present status.</HistoryLine>
+    <ActionDate>2026-01-12T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>HRules R       </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>HB 1101</BillId>
+    <HistoryLine>Committee relieved of further consideration.</HistoryLine>
+    <ActionDate>2026-01-30T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>HRules R       </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>HB 1101</BillId>
+    <HistoryLine>Referred to Rules 2 Review.</HistoryLine>
+    <ActionDate>2026-01-30T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>HRules R       </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>SHB 1101</BillId>
+    <HistoryLine>CS - Majority; 1st substitute bill be substituted, do pass.</HistoryLine>
+    <ActionDate>2025-01-30T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>HRules R       </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>SHB 1101</BillId>
+    <HistoryLine>Referred to Appropriations.</HistoryLine>
+    <ActionDate>2025-02-03T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>HRules R       </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>SHB 1101</BillId>
+    <HistoryLine>By resolution, reintroduced and retained in present status.</HistoryLine>
+    <ActionDate>2026-01-12T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>HRules R       </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>SHB 1101</BillId>
+    <HistoryLine>Committee relieved of further consideration.</HistoryLine>
+    <ActionDate>2026-01-30T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>HRules R       </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>SHB 1101</BillId>
+    <HistoryLine>Referred to Rules 2 Review.</HistoryLine>
+    <ActionDate>2026-01-30T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>HRules R       </Status>
+  </LegislativeStatus>
+</ArrayOfLegislativeStatus>

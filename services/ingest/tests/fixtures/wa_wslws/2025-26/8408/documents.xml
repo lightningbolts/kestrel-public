@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfLegislativeDocument xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://WSLWebServices.leg.wa.gov/">
+  <LegislativeDocument>
+    <Name>8408</Name>
+    <ShortFriendlyName>Original Bill</ShortFriendlyName>
+    <Biennium>2025-26</Biennium>
+    <LongFriendlyName>Senate Concurrent Resolution 8408</LongFriendlyName>
+    <Description />
+    <Type>Senate Concurrent Resolutions</Type>
+    <Class>Bills</Class>
+    <HtmUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bills/Senate Concurrent Resolutions/8408.htm</HtmUrl>
+    <HtmCreateDate>2026-01-07T14:01:29.86</HtmCreateDate>
+    <HtmLastModifiedDate>2026-01-07T14:01:29.86</HtmLastModifiedDate>
+    <PdfUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/Senate Concurrent Resolutions/8408.pdf</PdfUrl>
+    <PdfCreateDate>2026-01-07T14:01:40.067</PdfCreateDate>
+    <PdfLastModifiedDate>2026-01-07T14:01:40.067</PdfLastModifiedDate>
+    <BillId>SCR 8408</BillId>
+  </LegislativeDocument>
+</ArrayOfLegislativeDocument>

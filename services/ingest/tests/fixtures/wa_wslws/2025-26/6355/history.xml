@@ -1,0 +1,353 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfLegislativeStatus xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://WSLWebServices.leg.wa.gov/">
+  <LegislativeStatus>
+    <BillId>SB 6355</BillId>
+    <HistoryLine>First Reading.</HistoryLine>
+    <ActionDate>2026-02-24T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>Ssubst for     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>SB 6355</BillId>
+    <HistoryLine>Held at the Desk.</HistoryLine>
+    <ActionDate>2026-02-24T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>Ssubst for     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>SB 6355</BillId>
+    <HistoryLine>On motion, referred to Ways &amp; Means.</HistoryLine>
+    <ActionDate>2026-02-26T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>Ssubst for     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>SB 6355</BillId>
+    <HistoryLine>WM - Majority; 1st substitute bill be substituted, do pass.</HistoryLine>
+    <ActionDate>2026-03-02T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>Ssubst for     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>SB 6355</BillId>
+    <HistoryLine>Minority; do not pass.</HistoryLine>
+    <ActionDate>2026-03-02T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>Ssubst for     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>SB 6355</BillId>
+    <HistoryLine>Minority; without recommendation.</HistoryLine>
+    <ActionDate>2026-03-02T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>Ssubst for     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>SB 6355</BillId>
+    <HistoryLine>Passed to Rules Committee for second reading.</HistoryLine>
+    <ActionDate>2026-03-02T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>Ssubst for     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>SB 6355</BillId>
+    <HistoryLine>Placed on second reading by Rules Committee.</HistoryLine>
+    <ActionDate>2026-03-03T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>Ssubst for     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>SB 6355</BillId>
+    <HistoryLine>1st substitute bill substituted.</HistoryLine>
+    <ActionDate>2026-03-03T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>Ssubst for     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>SSB 6355</BillId>
+    <HistoryLine>WM - Majority; 1st substitute bill be substituted, do pass.</HistoryLine>
+    <ActionDate>2026-03-02T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 249 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>SSB 6355</BillId>
+    <HistoryLine>Minority; do not pass.</HistoryLine>
+    <ActionDate>2026-03-02T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 249 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>SSB 6355</BillId>
+    <HistoryLine>Minority; without recommendation.</HistoryLine>
+    <ActionDate>2026-03-02T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 249 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>SSB 6355</BillId>
+    <HistoryLine>Passed to Rules Committee for second reading.</HistoryLine>
+    <ActionDate>2026-03-02T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 249 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>SSB 6355</BillId>
+    <HistoryLine>Placed on second reading by Rules Committee.</HistoryLine>
+    <ActionDate>2026-03-03T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 249 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>SSB 6355</BillId>
+    <HistoryLine>1st substitute bill substituted.</HistoryLine>
+    <ActionDate>2026-03-03T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 249 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>SSB 6355</BillId>
+    <HistoryLine>Rules suspended.  Placed on Third Reading.</HistoryLine>
+    <ActionDate>2026-03-03T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 249 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>SSB 6355</BillId>
+    <HistoryLine>Third reading, passed; yeas, 30; nays, 19; absent, 0; excused, 0.</HistoryLine>
+    <ActionDate>2026-03-03T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 249 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>SSB 6355</BillId>
+    <HistoryLine>First reading, referred to Appropriations.</HistoryLine>
+    <ActionDate>2026-03-04T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 249 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>SSB 6355</BillId>
+    <HistoryLine>APP - Executive action taken by committee.</HistoryLine>
+    <ActionDate>2026-03-09T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 249 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>SSB 6355</BillId>
+    <HistoryLine>APP - Majority; do pass with amendment(s).</HistoryLine>
+    <ActionDate>2026-03-09T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 249 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>SSB 6355</BillId>
+    <HistoryLine>Minority; do not pass.</HistoryLine>
+    <ActionDate>2026-03-09T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 249 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>SSB 6355</BillId>
+    <HistoryLine>Referred to Rules 2 Review.</HistoryLine>
+    <ActionDate>2026-03-09T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 249 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>SSB 6355</BillId>
+    <HistoryLine>Rules Committee relieved of further consideration.  Placed on second reading.</HistoryLine>
+    <ActionDate>2026-03-09T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 249 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>SSB 6355</BillId>
+    <HistoryLine>Committee amendment not adopted.</HistoryLine>
+    <ActionDate>2026-03-11T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 249 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>SSB 6355</BillId>
+    <HistoryLine>Floor amendment(s) adopted.</HistoryLine>
+    <ActionDate>2026-03-11T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 249 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>SSB 6355</BillId>
+    <HistoryLine>Rules suspended.  Placed on Third Reading.</HistoryLine>
+    <ActionDate>2026-03-11T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 249 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>SSB 6355</BillId>
+    <HistoryLine>Third reading, passed; yeas, 66; nays, 27; absent, 0; excused, 5.</HistoryLine>
+    <ActionDate>2026-03-11T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 249 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>SSB 6355</BillId>
+    <HistoryLine>Senate concurred in House amendments.</HistoryLine>
+    <ActionDate>2026-03-12T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 249 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>SSB 6355</BillId>
+    <HistoryLine>Passed final passage; yeas, 32; nays, 17; absent, 0; excused, 0.</HistoryLine>
+    <ActionDate>2026-03-12T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 249 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>SSB 6355</BillId>
+    <HistoryLine>President signed.</HistoryLine>
+    <ActionDate>2026-03-12T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 249 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>SSB 6355</BillId>
+    <HistoryLine>Speaker signed.</HistoryLine>
+    <ActionDate>2026-03-12T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 249 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>SSB 6355</BillId>
+    <HistoryLine>Delivered to Governor.</HistoryLine>
+    <ActionDate>2026-03-13T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 249 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>SSB 6355</BillId>
+    <HistoryLine>Governor signed.</HistoryLine>
+    <ActionDate>2026-03-30T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 249 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>SSB 6355</BillId>
+    <HistoryLine>Chapter 249, 2026 Laws.</HistoryLine>
+    <ActionDate>2026-03-30T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 249 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>SSB 6355</BillId>
+    <HistoryLine>Effective date 6/11/2026*.</HistoryLine>
+    <ActionDate>2026-03-30T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 249 L 26     </Status>
+  </LegislativeStatus>
+</ArrayOfLegislativeStatus>

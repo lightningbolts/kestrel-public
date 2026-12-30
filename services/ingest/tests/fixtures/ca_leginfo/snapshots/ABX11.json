@@ -1,0 +1,137 @@
+{
+ "actions": [
+  {
+   "acted_on": "2024-12-02",
+   "actor": "chamber",
+   "chamber_id": "ca-lower",
+   "classification": [
+    "reading-1"
+   ],
+   "committee_source_key": null,
+   "description": "Read first time. To print."
+  },
+  {
+   "acted_on": "2024-12-03",
+   "actor": "chamber",
+   "chamber_id": "ca-lower",
+   "classification": [],
+   "committee_source_key": null,
+   "description": "From printer."
+  },
+  {
+   "acted_on": "2025-01-09",
+   "actor": "chamber",
+   "chamber_id": "ca-lower",
+   "classification": [
+    "referral-committee"
+   ],
+   "committee_ref": "Budget",
+   "committee_source_key": null,
+   "description": "Referred to Com. on BUDGET."
+  },
+  {
+   "acted_on": "2025-01-09",
+   "actor": "chamber",
+   "chamber_id": "ca-lower",
+   "classification": [],
+   "committee_source_key": null,
+   "description": "(Ayes 48. Noes 17. Page 20.)"
+  },
+  {
+   "acted_on": "2025-01-10",
+   "actor": "chamber",
+   "chamber_id": "ca-lower",
+   "classification": [
+    "reading-2"
+   ],
+   "committee_source_key": null,
+   "description": "From committee chair, with author's amendments: Amend, and re-refer to Com. on BUDGET. Read second time and amended."
+  },
+  {
+   "acted_on": "2025-01-13",
+   "actor": "chamber",
+   "chamber_id": "ca-lower",
+   "classification": [
+    "referral-committee"
+   ],
+   "committee_ref": "Budget",
+   "committee_source_key": null,
+   "description": "Re-referred to Com. on BUDGET."
+  },
+  {
+   "acted_on": "2025-02-03",
+   "actor": "chamber",
+   "chamber_id": "ca-lower",
+   "classification": [],
+   "committee_source_key": null,
+   "description": "From committee without further action."
+  }
+ ],
+ "base_number": 1,
+ "bill_type": "ABX1",
+ "classification": [
+  "bill"
+ ],
+ "committees": [],
+ "description": null,
+ "effective_on": null,
+ "hearings": [],
+ "identifier": "ABX1 1",
+ "introduced_on": "2024-12-02",
+ "jurisdiction_id": "ocd-jurisdiction/country:us/state:ca/government",
+ "origin_chamber_id": "ca-lower",
+ "other_source_keys": [],
+ "session_ended": false,
+ "session_identifier": "20252026 Special Session 1",
+ "session_law_cite": null,
+ "short_title": null,
+ "simple_resolution": false,
+ "source": "ca-leginfo",
+ "source_key": "202520261AB1",
+ "sponsors": [
+  {
+   "added_on": null,
+   "chamber_id": "ca-lower",
+   "kind": "primary",
+   "name_raw": "Gabriel",
+   "ocd_person_id": null,
+   "ordinal": 1,
+   "person_id": null,
+   "removed_on": null,
+   "source_member_id": null
+  },
+  {
+   "added_on": null,
+   "chamber_id": "ca-upper",
+   "kind": "primary",
+   "name_raw": "Wiener",
+   "ocd_person_id": null,
+   "ordinal": 2,
+   "person_id": null,
+   "removed_on": null,
+   "source_member_id": null
+  }
+ ],
+ "subjects": [],
+ "title": "Budget Act of 2024.",
+ "unicameral": false,
+ "versions": [
+  {
+   "media_type": "application/pdf",
+   "note": null,
+   "source_version_key": "20251AB199INT",
+   "url": "https://leginfo.legislature.ca.gov/faces/billPdf.xhtml?bill_id=202520261AB1&version=20251AB199INT",
+   "version_date": "2024-12-02",
+   "version_label": "Introduced"
+  },
+  {
+   "media_type": "application/pdf",
+   "note": null,
+   "source_version_key": "20251AB198AMD",
+   "url": "https://leginfo.legislature.ca.gov/faces/billPdf.xhtml?bill_id=202520261AB1&version=20251AB198AMD",
+   "version_date": "2025-01-10",
+   "version_label": "Amended Assembly"
+  }
+ ],
+ "votes": []
+}

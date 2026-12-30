@@ -1,0 +1,56 @@
+{
+  "success" : true,
+  "message" : "Law document for location 40-C in CVR law.",
+  "responseType" : "law-doc-info-detail",
+  "result" : {
+    "lawId" : "CVR",
+    "lawName" : "Civil Rights",
+    "locationId" : "40-C",
+    "title" : "Discrimination",
+    "docType" : "SECTION",
+    "publishedDates" : [ "2014-09-22", "2019-02-01", "2019-03-01" ],
+    "docLevelId" : "40-C",
+    "activeDate" : "2019-03-01",
+    "text" : "  § 40-c. Discrimination. 1. All persons within the jurisdiction of this\\nstate shall be entitled to the equal protection of the laws of this\\nstate or any subdivision thereof.\\n  2. No person shall, because of race, creed, color, national origin,\\nsex, marital status, sexual orientation, gender identity or expression,\\nor disability, as such term is defined in section two hundred ninety-two\\nof the executive law, be subjected to any discrimination in his or her\\ncivil rights, or to any harassment, as defined in section 240.25 of the\\npenal law, in the exercise thereof, by any other person or by any firm,\\ncorporation or institution, or by the state or any agency or subdivision\\nof the state.\\n",
+    "parentLocationIds" : [ "-CH6", "A4" ],
+    "parents" : [ {
+      "lawId" : "CVR",
+      "lawName" : "Civil Rights",
+      "locationId" : "-CH6",
+      "title" : "Civil Rights",
+      "docType" : "CHAPTER",
+      "publishedDates" : [ "2014-09-22", "2017-08-25", "2019-07-26", "2019-09-20", "2020-06-19", "2020-12-04", "2021-07-02", "2022-04-22", "2023-01-06", "2026-05-29" ],
+      "docLevelId" : "6",
+      "activeDate" : "2026-05-29"
+    }, {
+      "lawId" : "CVR",
+      "lawName" : "Civil Rights",
+      "locationId" : "A4",
+      "title" : "Equal Rights In Places of Public Accommodation and Amusement",
+      "docType" : "ARTICLE",
+      "publishedDates" : [ "2014-09-22" ],
+      "docLevelId" : "4",
+      "activeDate" : "2014-09-22"
+    } ],
+    "prevSibling" : {
+      "lawId" : "CVR",
+      "lawName" : "Civil Rights",
+      "locationId" : "40-B",
+      "title" : "Wrongful refusal of admission to and ejection from places of public entertainment and amusement",
+      "docType" : "SECTION",
+      "publishedDates" : [ "2014-09-22" ],
+      "docLevelId" : "40-B",
+      "activeDate" : "2014-09-22"
+    },
+    "nextSibling" : {
+      "lawId" : "CVR",
+      "lawName" : "Civil Rights",
+      "locationId" : "40-D",
+      "title" : "Penalty for violation",
+      "docType" : "SECTION",
+      "publishedDates" : [ "2014-09-22" ],
+      "docLevelId" : "40-D",
+      "activeDate" : "2014-09-22"
+    }
+  }
+}

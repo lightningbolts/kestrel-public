@@ -1,0 +1,161 @@
+{
+ "actions": [
+  {
+   "acted_on": "2025-01-13",
+   "actor": "chamber",
+   "chamber_id": "wa-upper",
+   "classification": [
+    "introduction",
+    "reading-1",
+    "referral-committee"
+   ],
+   "committee_ref": "State Government, Tribal Affairs & Elections",
+   "committee_source_key": null,
+   "description": "First reading, referred to State Government, Tribal Affairs & Elections."
+  },
+  {
+   "acted_on": "2026-01-12",
+   "actor": "chamber",
+   "chamber_id": "wa-upper",
+   "classification": [],
+   "committee_source_key": null,
+   "description": "By resolution, reintroduced and retained in present status."
+  }
+ ],
+ "base_number": 5001,
+ "bill_type": "SB",
+ "classification": [
+  "bill"
+ ],
+ "committees": [],
+ "description": "AN ACT Relating to exempting the state of Washington from daylight saving time by implementing year-round Pacific standard time;",
+ "effective_on": null,
+ "hearings": [],
+ "identifier": "SB 5001",
+ "introduced_on": "2025-01-13",
+ "jurisdiction_id": "ocd-jurisdiction/country:us/state:wa/government",
+ "origin_chamber_id": "wa-upper",
+ "other_source_keys": [],
+ "session_ended": false,
+ "session_identifier": "2025-2026",
+ "session_law_cite": null,
+ "short_title": "Year-round Pacific std. time",
+ "simple_resolution": false,
+ "source": "wa-wslws",
+ "source_key": "2025-26/SB 5001",
+ "sponsors": [
+  {
+   "added_on": null,
+   "chamber_id": "wa-upper",
+   "kind": "primary",
+   "name_raw": "J. Wilson",
+   "ocd_person_id": null,
+   "ordinal": 0,
+   "person_id": null,
+   "removed_on": null,
+   "source_member_id": "31537"
+  },
+  {
+   "added_on": null,
+   "chamber_id": "wa-upper",
+   "kind": "cosponsor",
+   "name_raw": "Dhingra",
+   "ocd_person_id": null,
+   "ordinal": 1,
+   "person_id": null,
+   "removed_on": null,
+   "source_member_id": "28022"
+  },
+  {
+   "added_on": null,
+   "chamber_id": "wa-upper",
+   "kind": "cosponsor",
+   "name_raw": "Chapman",
+   "ocd_person_id": null,
+   "ordinal": 2,
+   "person_id": null,
+   "removed_on": null,
+   "source_member_id": "26176"
+  },
+  {
+   "added_on": null,
+   "chamber_id": "wa-upper",
+   "kind": "cosponsor",
+   "name_raw": "Conway",
+   "ocd_person_id": null,
+   "ordinal": 3,
+   "person_id": null,
+   "removed_on": null,
+   "source_member_id": "972"
+  },
+  {
+   "added_on": null,
+   "chamber_id": "wa-upper",
+   "kind": "cosponsor",
+   "name_raw": "Fortunato",
+   "ocd_person_id": null,
+   "ordinal": 4,
+   "person_id": null,
+   "removed_on": null,
+   "source_member_id": "3474"
+  },
+  {
+   "added_on": null,
+   "chamber_id": "wa-upper",
+   "kind": "cosponsor",
+   "name_raw": "McCune",
+   "ocd_person_id": null,
+   "ordinal": 5,
+   "person_id": null,
+   "removed_on": null,
+   "source_member_id": "2584"
+  },
+  {
+   "added_on": null,
+   "chamber_id": "wa-upper",
+   "kind": "cosponsor",
+   "name_raw": "Nobles",
+   "ocd_person_id": null,
+   "ordinal": 6,
+   "person_id": null,
+   "removed_on": null,
+   "source_member_id": "31536"
+  },
+  {
+   "added_on": null,
+   "chamber_id": "wa-upper",
+   "kind": "cosponsor",
+   "name_raw": "Saldaña",
+   "ocd_person_id": null,
+   "ordinal": 7,
+   "person_id": null,
+   "removed_on": null,
+   "source_member_id": "27290"
+  },
+  {
+   "added_on": null,
+   "chamber_id": "wa-upper",
+   "kind": "cosponsor",
+   "name_raw": "Warnick",
+   "ocd_person_id": null,
+   "ordinal": 8,
+   "person_id": null,
+   "removed_on": null,
+   "source_member_id": "12084"
+  }
+ ],
+ "subjects": [],
+ "title": "Implementing year-round Pacific standard time.",
+ "unicameral": false,
+ "versions": [
+  {
+   "media_type": "application/pdf",
+   "note": "Senate Bill 5001",
+   "source_version_key": "5001",
+   "url": "http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/Senate Bills/5001.pdf",
+   "version_date": "2024-12-02",
+   "version_label": "Original Bill"
+  }
+ ],
+ "votes": []
+}

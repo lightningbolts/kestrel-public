@@ -1,0 +1,22 @@
+{
+  "name": "kestrel",
+  "private": true,
+  "license": "UNLICENSED",
+  "packageManager": "pnpm@9.15.0",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "lint": "pnpm -r lint",
+    "typecheck": "pnpm -r typecheck",
+    "test": "pnpm -r test"
+  },
+  "pnpm": {
+    "overrides": {
+      "sharp": "-"
+    },
+    "patchedDependencies": {
+      "next@15.5.31": "patches/next@15.5.31.patch"
+    }
+  }
+}

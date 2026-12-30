@@ -1,0 +1,326 @@
+{
+  "success": true,
+  "message": "Data for bill A3005-2025",
+  "responseType": "bill",
+  "result": {
+    "basePrintNo": "A3005",
+    "session": 2025,
+    "printNo": "A3005C",
+    "billType": {
+      "chamber": "ASSEMBLY",
+      "desc": "Assembly",
+      "resolution": false
+    },
+    "title": "Enacts into law major components of legislation necessary to implement the state public protection and general government budget",
+    "activeVersion": "C",
+    "year": 2025,
+    "publishedDateTime": "2025-01-22T10:36:22",
+    "substitutedBy": null,
+    "sponsor": {
+      "member": null,
+      "budget": true,
+      "rules": false
+    },
+    "summary": "Enacts into law major components of legislation necessary to implement the state public protection and general government budget for the 2025-2026 state fiscal year.",
+    "signed": false,
+    "status": {
+      "statusType": "IN_SENATE_COMM",
+      "statusDesc": "",
+      "actionDate": "2025-05-07",
+      "committeeName": null,
+      "billCalNo": null
+    },
+    "milestones": {
+      "items": [],
+      "size": 0
+    },
+    "programInfo": null,
+    "amendments": {
+      "items": {
+        "": {
+          "basePrintNo": "A3005",
+          "session": 2025,
+          "basePrintNoStr": "A3005-2025",
+          "printNo": "A3005",
+          "version": "",
+          "publishDate": "2025-01-22",
+          "sameAs": {
+            "items": [],
+            "size": 0
+          },
+          "memo": "",
+          "lawSection": "Various Laws",
+          "lawCode": "",
+          "actClause": "AN ACT to amend",
+          "fullTextFormats": [
+            "PLAIN"
+          ],
+          "fullText": "",
+          "fullTextHtml": null,
+          "fullTextTemplate": null,
+          "coSponsors": {
+            "items": [],
+            "size": 0
+          },
+          "multiSponsors": {
+            "items": [],
+            "size": 0
+          },
+          "uniBill": false,
+          "stricken": false
+        },
+        "A": {
+          "basePrintNo": "A3005",
+          "session": 2025,
+          "basePrintNoStr": "A3005-2025",
+          "printNo": "A3005A",
+          "version": "A",
+          "publishDate": "2025-02-14",
+          "sameAs": {
+            "items": [],
+            "size": 0
+          },
+          "memo": "",
+          "lawSection": "Various Laws",
+          "lawCode": "",
+          "actClause": "AN ACT to amend",
+          "fullTextFormats": [
+            "PLAIN"
+          ],
+          "fullText": "",
+          "fullTextHtml": null,
+          "fullTextTemplate": null,
+          "coSponsors": {
+            "items": [],
+            "size": 0
+          },
+          "multiSponsors": {
+            "items": [],
+            "size": 0
+          },
+          "uniBill": false,
+          "stricken": false
+        },
+        "B": {
+          "basePrintNo": "A3005",
+          "session": 2025,
+          "basePrintNoStr": "A3005-2025",
+          "printNo": "A3005B",
+          "version": "B",
+          "publishDate": "2025-04-29",
+          "sameAs": {
+            "items": [],
+            "size": 0
+          },
+          "memo": "",
+          "lawSection": "Various Laws",
+          "lawCode": "",
+          "actClause": "AN ACT to amend",
+          "fullTextFormats": [
+            "PLAIN"
+          ],
+          "fullText": "",
+          "fullTextHtml": null,
+          "fullTextTemplate": null,
+          "coSponsors": {
+            "items": [],
+            "size": 0
+          },
+          "multiSponsors": {
+            "items": [],
+            "size": 0
+          },
+          "uniBill": false,
+          "stricken": false
+        },
+        "C": {
+          "basePrintNo": "A3005",
+          "session": 2025,
+          "basePrintNoStr": "A3005-2025",
+          "printNo": "A3005C",
+          "version": "C",
+          "publishDate": "2025-05-06",
+          "sameAs": {
+            "items": [],
+            "size": 0
+          },
+          "memo": "",
+          "lawSection": "Various Laws",
+          "lawCode": "",
+          "actClause": "AN ACT to amend",
+          "fullTextFormats": [
+            "PLAIN"
+          ],
+          "fullText": "",
+          "fullTextHtml": null,
+          "fullTextTemplate": null,
+          "coSponsors": {
+            "items": [],
+            "size": 0
+          },
+          "multiSponsors": {
+            "items": [],
+            "size": 0
+          },
+          "uniBill": false,
+          "stricken": false
+        }
+      },
+      "size": 4
+    },
+    "votes": {
+      "items": [],
+      "size": 0
+    },
+    "vetoMessages": {
+      "items": [],
+      "size": 0
+    },
+    "approvalMessage": null,
+    "additionalSponsors": {
+      "items": [],
+      "size": 0
+    },
+    "pastCommittees": {
+      "items": [],
+      "size": 0
+    },
+    "actions": {
+      "items": [
+        {
+          "billId": {
+            "basePrintNo": "A3005",
+            "session": 2025,
+            "printNo": "A3005",
+            "version": ""
+          },
+          "date": "2025-01-22",
+          "chamber": "ASSEMBLY",
+          "sequenceNo": 1,
+          "text": "REFERRED TO WAYS AND MEANS"
+        },
+        {
+          "billId": {
+            "basePrintNo": "A3005",
+            "session": 2025,
+            "printNo": "A3005A",
+            "version": "A"
+          },
+          "date": "2025-02-14",
+          "chamber": "ASSEMBLY",
+          "sequenceNo": 2,
+          "text": "AMEND (T) AND RECOMMIT TO WAYS AND MEANS"
+        },
+        {
+          "billId": {
+            "basePrintNo": "A3005",
+            "session": 2025,
+            "printNo": "A3005B",
+            "version": "B"
+          },
+          "date": "2025-04-29",
+          "chamber": "ASSEMBLY",
+          "sequenceNo": 3,
+          "text": "AMEND (T) AND RECOMMIT TO WAYS AND MEANS"
+        },
+        {
+          "billId": {
+            "basePrintNo": "A3005",
+            "session": 2025,
+            "printNo": "A3005C",
+            "version": "C"
+          },
+          "date": "2025-05-06",
+          "chamber": "ASSEMBLY",
+          "sequenceNo": 4,
+          "text": "AMEND (T) AND RECOMMIT TO WAYS AND MEANS"
+        },
+        {
+          "billId": {
+            "basePrintNo": "A3005",
+            "session": 2025,
+            "printNo": "A3005C",
+            "version": "C"
+          },
+          "date": "2025-05-07",
+          "chamber": "ASSEMBLY",
+          "sequenceNo": 5,
+          "text": "REPORTED REFERRED TO RULES"
+        },
+        {
+          "billId": {
+            "basePrintNo": "A3005",
+            "session": 2025,
+            "printNo": "A3005C",
+            "version": "C"
+          },
+          "date": "2025-05-07",
+          "chamber": "ASSEMBLY",
+          "sequenceNo": 6,
+          "text": "REPORTED"
+        },
+        {
+          "billId": {
+            "basePrintNo": "A3005",
+            "session": 2025,
+            "printNo": "A3005C",
+            "version": "C"
+          },
+          "date": "2025-05-07",
+          "chamber": "ASSEMBLY",
+          "sequenceNo": 7,
+          "text": "RULES REPORT CAL.120"
+        },
+        {
+          "billId": {
+            "basePrintNo": "A3005",
+            "session": 2025,
+            "printNo": "A3005C",
+            "version": "C"
+          },
+          "date": "2025-05-07",
+          "chamber": "ASSEMBLY",
+          "sequenceNo": 8,
+          "text": "ORDERED TO THIRD READING RULES CAL.120"
+        },
+        {
+          "billId": {
+            "basePrintNo": "A3005",
+            "session": 2025,
+            "printNo": "A3005C",
+            "version": "C"
+          },
+          "date": "2025-05-07",
+          "chamber": "ASSEMBLY",
+          "sequenceNo": 9,
+          "text": "PASSED ASSEMBLY"
+        },
+        {
+          "billId": {
+            "basePrintNo": "A3005",
+            "session": 2025,
+            "printNo": "A3005C",
+            "version": "C"
+          },
+          "date": "2025-05-07",
+          "chamber": "ASSEMBLY",
+          "sequenceNo": 10,
+          "text": "DELIVERED TO SENATE"
+        }
+      ],
+      "size": 10
+    },
+    "previousVersions": {
+      "items": [],
+      "size": 0
+    },
+    "committeeAgendas": {
+      "items": [],
+      "size": 0
+    },
+    "calendars": {
+      "items": [],
+      "size": 0
+    }
+  }
+}

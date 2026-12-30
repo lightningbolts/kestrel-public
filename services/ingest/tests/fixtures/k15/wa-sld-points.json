@@ -1,0 +1,254 @@
+{
+ "_note": "TIGER internal points of the Washington legislative districts, taken from tl_2026_53_sldu.zip (Census TIGER/Line 2026). The full file is 1.9 MB, over the repo limit.",
+ "source": "tl_2026_53_sldu.zip",
+ "plan_year": 2026,
+ "points": {
+  "1": [
+   -122.2007441,
+   47.772805
+  ],
+  "2": [
+   -122.1931472,
+   46.88801
+  ],
+  "3": [
+   -117.412729,
+   47.6548071
+  ],
+  "4": [
+   -117.1973395,
+   47.8427422
+  ],
+  "5": [
+   -121.7784551,
+   47.3291114
+  ],
+  "6": [
+   -117.6116379,
+   47.7361082
+  ],
+  "7": [
+   -118.8945333,
+   48.4199482
+  ],
+  "8": [
+   -119.4711239,
+   46.1378861
+  ],
+  "9": [
+   -117.9443865,
+   46.9700469
+  ],
+  "10": [
+   -122.5154223,
+   48.2046087
+  ],
+  "11": [
+   -122.2066722,
+   47.4702727
+  ],
+  "12": [
+   -120.8975704,
+   47.8029945
+  ],
+  "13": [
+   -119.9896578,
+   47.139403
+  ],
+  "14": [
+   -120.5414629,
+   46.100943
+  ],
+  "15": [
+   -120.6389853,
+   46.641855
+  ],
+  "16": [
+   -118.8882672,
+   46.4112917
+  ],
+  "17": [
+   -121.769367,
+   46.0218568
+  ],
+  "18": [
+   -122.5922641,
+   45.7420655
+  ],
+  "19": [
+   -123.505609,
+   46.5906907
+  ],
+  "20": [
+   -122.3268405,
+   46.380905
+  ],
+  "21": [
+   -122.3235416,
+   47.8677509
+  ],
+  "22": [
+   -122.8613465,
+   47.0766139
+  ],
+  "23": [
+   -122.5753082,
+   47.7425865
+  ],
+  "24": [
+   -123.8137926,
+   47.8235763
+  ],
+  "25": [
+   -122.3166834,
+   47.1538978
+  ],
+  "26": [
+   -122.6623197,
+   47.3882583
+  ],
+  "27": [
+   -122.4489225,
+   47.267529
+  ],
+  "28": [
+   -122.5746694,
+   47.1189207
+  ],
+  "29": [
+   -122.4393202,
+   47.1650744
+  ],
+  "30": [
+   -122.3205705,
+   47.3118033
+  ],
+  "31": [
+   -121.8577138,
+   47.0880441
+  ],
+  "32": [
+   -122.3547724,
+   47.7759577
+  ],
+  "33": [
+   -122.3057053,
+   47.4194183
+  ],
+  "34": [
+   -122.4363322,
+   47.4669023
+  ],
+  "35": [
+   -123.096488,
+   47.2913215
+  ],
+  "36": [
+   -122.4030638,
+   47.6629506
+  ],
+  "37": [
+   -122.2768337,
+   47.5522938
+  ],
+  "38": [
+   -122.2422636,
+   48.036082
+  ],
+  "39": [
+   -121.6035283,
+   48.3353478
+  ],
+  "40": [
+   -122.7658662,
+   48.545938
+  ],
+  "41": [
+   -122.1377585,
+   47.5730432
+  ],
+  "42": [
+   -121.8364325,
+   48.8426531
+  ],
+  "43": [
+   -122.3067926,
+   47.634791
+  ],
+  "44": [
+   -122.0961288,
+   47.8770763
+  ],
+  "45": [
+   -122.0519136,
+   47.6963813
+  ],
+  "46": [
+   -122.2973517,
+   47.693493
+  ],
+  "47": [
+   -122.1521195,
+   47.3590727
+  ],
+  "48": [
+   -122.1669295,
+   47.6448217
+  ],
+  "49": [
+   -122.6505258,
+   45.6590169
+  ]
+ },
+ "names": {
+  "1": "Washington Legislative (Senate) District 1",
+  "2": "Washington Legislative (Senate) District 2",
+  "3": "Washington Legislative (Senate) District 3",
+  "4": "Washington Legislative (Senate) District 4",
+  "5": "Washington Legislative (Senate) District 5",
+  "6": "Washington Legislative (Senate) District 6",
+  "7": "Washington Legislative (Senate) District 7",
+  "8": "Washington Legislative (Senate) District 8",
+  "9": "Washington Legislative (Senate) District 9",
+  "10": "Washington Legislative (Senate) District 10",
+  "11": "Washington Legislative (Senate) District 11",
+  "12": "Washington Legislative (Senate) District 12",
+  "13": "Washington Legislative (Senate) District 13",
+  "14": "Washington Legislative (Senate) District 14",
+  "15": "Washington Legislative (Senate) District 15",
+  "16": "Washington Legislative (Senate) District 16",
+  "17": "Washington Legislative (Senate) District 17",
+  "18": "Washington Legislative (Senate) District 18",
+  "19": "Washington Legislative (Senate) District 19",
+  "20": "Washington Legislative (Senate) District 20",
+  "21": "Washington Legislative (Senate) District 21",
+  "22": "Washington Legislative (Senate) District 22",
+  "23": "Washington Legislative (Senate) District 23",
+  "24": "Washington Legislative (Senate) District 24",
+  "25": "Washington Legislative (Senate) District 25",
+  "26": "Washington Legislative (Senate) District 26",
+  "27": "Washington Legislative (Senate) District 27",
+  "28": "Washington Legislative (Senate) District 28",
+  "29": "Washington Legislative (Senate) District 29",
+  "30": "Washington Legislative (Senate) District 30",
+  "31": "Washington Legislative (Senate) District 31",
+  "32": "Washington Legislative (Senate) District 32",
+  "33": "Washington Legislative (Senate) District 33",
+  "34": "Washington Legislative (Senate) District 34",
+  "35": "Washington Legislative (Senate) District 35",
+  "36": "Washington Legislative (Senate) District 36",
+  "37": "Washington Legislative (Senate) District 37",
+  "38": "Washington Legislative (Senate) District 38",
+  "39": "Washington Legislative (Senate) District 39",
+  "40": "Washington Legislative (Senate) District 40",
+  "41": "Washington Legislative (Senate) District 41",
+  "42": "Washington Legislative (Senate) District 42",
+  "43": "Washington Legislative (Senate) District 43",
+  "44": "Washington Legislative (Senate) District 44",
+  "45": "Washington Legislative (Senate) District 45",
+  "46": "Washington Legislative (Senate) District 46",
+  "47": "Washington Legislative (Senate) District 47",
+  "48": "Washington Legislative (Senate) District 48",
+  "49": "Washington Legislative (Senate) District 49"
+ }
+}

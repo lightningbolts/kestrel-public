@@ -1,0 +1,1051 @@
+/* The workspace, everything under /w (K-377). */
+/* Workspace (K-382, the Workspace boards): a 256 px folder tree on the surface tone (design spec
+   section 7), then the view, both under the account bar. Folders are rounded rows; the open one is a
+   tint of the segment track, never a weight change (design spec section 10, "Stable layout"). */
+/* The workspace shell sits centered inside the same 1,240 px width as the public header and
+   pages so the nav bar never shifts horizontally and reading stays focused on wide monitors. */
+.ws { display: grid; grid-template-columns: 228px minmax(0, 1fr); min-height: calc(100vh - var(--ws-bar-h)); max-width: 1240px; width: 100%; margin: 0 auto; }
+.tree { position: relative; border-right: 1px solid var(--line); background: transparent; padding: 24px 16px 24px calc(var(--gutter) - 8px); font-size: var(--text-row); }
+.tree a { color: var(--ink); text-decoration: none; }
+.tree .item { display: flex; justify-content: space-between; align-items: center; gap: 8px; padding: 8px; border-radius: 8px; transition: background-color 120ms var(--ease); }
+.tree .item:hover { background: var(--sunk); }
+.tree .item[aria-current="page"] { background: var(--track); }
+/* Two rows in a row keep a 4 px gap, so the open folder's shade and the hovered row's never touch
+   and read as one block (K-463, decision 0516). */
+.tree .item + .item { margin-top: 4px; }
+/* The hover shade is one highlight that slides from row to row (K-463), as in the menus: the tree's
+   ::before, placed by lib/glide.ts under the rows. It passes under the open folder, whose own shade
+   stays on top. A touch never places it, so on a phone each row keeps its own :hover shade. */
+.tree::before, .menu .drop::before { content: ""; position: absolute; top: 0; left: 0; z-index: -1; width: var(--glide-w, 0); height: var(--glide-h, 0); transform: translate(var(--glide-x, 0), var(--glide-y, 0)); border-radius: 8px; background: var(--sunk); pointer-events: none; opacity: 0; transition: transform 200ms cubic-bezier(0.32, 0.72, 0, 1), width 200ms cubic-bezier(0.32, 0.72, 0, 1), height 200ms cubic-bezier(0.32, 0.72, 0, 1), opacity 120ms ease-out; }
+.tree[data-glide="on"]::before, .menu .drop[data-glide="on"]::before { opacity: 1; }
+.tree[data-glide-still]::before, .menu .drop[data-glide-still]::before { transition: opacity 120ms ease-out; }
+.tree[data-glide] .item:not([aria-current="page"]):hover { background: transparent; }
+.menu .drop[data-glide] a:hover { background: transparent; }
+@media (prefers-reduced-motion: reduce) {
+  .tree::before, .menu .drop::before { transition: none; }
+}
+.tree .count { color: var(--muted); }
+/* A dot is read after the frame is on screen (K-1238): it opens from nothing, so the name slides over
+   and never jumps. */
+@keyframes dot-late { from { width: 0; margin-right: 0; border-width: 0; opacity: 0; } }
+.tree .dot-late { animation: dot-late 220ms var(--ease) backwards; }
+@media (prefers-reduced-motion: reduce) { .tree .dot-late { animation: none; } }
+/* A page opened directly streams its outline first and its content after, hidden at the end of the
+   document until a script puts it in place (K-1238, decision 1005). Without scripts the content
+   shows by itself: beside the tree, or under it where the tree is stacked, and the outline goes. */
+@media (scripting: none) {
+  .ws main[data-skeleton], .ws:has(main[data-skeleton]) .site-foot { display: none; }
+  body:has(.ws main[data-skeleton]) > div[hidden][id^="S:"] { display: block; box-sizing: border-box; width: 100%; max-width: 1240px; margin: 0 auto; }
+}
+/* The content can come in more than one piece: they stack in the view's column, and the last row takes
+   what is left of the tree's height, so no piece is pushed down. */
+@media (scripting: none) and (min-width: 901px) {
+  body:has(.ws main[data-skeleton]) { display: grid; grid-template-columns: 1fr 228px minmax(0, 1012px) 1fr; grid-template-rows: auto repeat(12, auto) 1fr; }
+  body:has(.ws main[data-skeleton]) > * { grid-column: 1 / -1; }
+  body:has(.ws main[data-skeleton]) > .ws { grid-area: 2 / 2 / -1 / 3; grid-template-columns: 228px; }
+  body:has(.ws main[data-skeleton]) > div[hidden][id^="S:"] { grid-column: 3; margin: 0; }
+}
+.tree .group { margin: 22px 0 6px; padding: 0 8px; font-size: var(--text-small); font-weight: 500; color: var(--muted); }
+/* New list (K-434): the field, the List for menu and the button each take the tree's width, and a
+   long holder name wraps inside the menu instead of being cut off. */
+.tree form { display: flex; flex-direction: column; align-items: stretch; gap: 8px; padding: 12px 8px; }
+/* New list stays closed until asked for (K-927). */
+.tree .new-list { padding: 12px 8px; }
+.tree .new-list > summary { width: 100%; box-sizing: border-box; }
+.tree .new-list > form { padding: 12px 0 0; }
+.tree form label { font-size: var(--text-small); font-weight: 500; color: var(--ink-2); }
+.tree input[type="text"] { width: 100%; box-sizing: border-box; margin: 0; }
+.tree form .sel, .tree form .sel-sizer, .tree form .sel > button, .tree form .btn { width: 100%; box-sizing: border-box; }
+.tree form .sel-sizer { grid-template-columns: minmax(0, 1fr); }
+.tree form .sel-sizer > span { white-space: normal; overflow: visible; }
+.tree form .sel > button { height: auto; min-height: var(--control-h); border-radius: 18px; padding: 8px 34px 8px 14px; line-height: 1.3; text-align: left; }
+.tree form .btn { justify-content: center; }
+.menu { position: relative; padding: 0 8px 8px; }
+.menu summary { list-style: none; cursor: pointer; }
+.menu summary::-webkit-details-marker { display: none; }
+.menu .ws-name { font: 600 var(--text-lede)/1.3 var(--serif); }
+.menu .ws-role { font-size: var(--text-small); color: var(--muted); }
+.menu .drop {
+  position: absolute; z-index: 10; left: 0; right: -120px; top: 100%; margin-top: 4px;
+  background: var(--raised); border: 1px solid var(--line); border-radius: 14px; box-shadow: var(--shadow-menu);
+  padding: 8px; animation: drop 120ms var(--ease);
+}
+/* A closing menu leaves the way it came (K-473): lib/menuExit.ts plays this on an inert copy. */
+.menu .drop a, .menu .drop .label { display: block; padding: 9px 12px; border-radius: 8px; transition: background-color 120ms var(--ease); }
+.menu .drop a:hover { background: var(--sunk); }
+.menu .drop .sub { font-size: var(--text-small); color: var(--muted); }
+.menu .drop hr { border: 0; border-top: 1px solid var(--line); margin: 6px 4px; }
+.view { min-width: 0; }
+
+/* Board: one column per stage, each a 2 px ink rule over cards. */
+/* K-98 (decision 0142): a stage column's width follows its share of the cards (flex-grow is set
+   from the count), and its cards flow into side-by-side runs, so a busy stage spreads across the
+   board. Stages with no bills are named in one line above it. Heads stay in view while the page
+   scrolls. */
+/* K-382 (the WorkspaceBoard board): each column's name sits over a 2 px ink rule with its count in
+   the muted ink beside it, and each card is a rounded white card whose rim turns navy under the pointer. */
+.board-empty { margin: 0 0 16px; }
+.board { display: flex; gap: 12px; overflow-x: auto; padding-bottom: 12px; }
+.board .col { flex: 1 1 0; min-width: 180px; }
+.col h3 { font: 600 var(--text-control) var(--sans); border-bottom: 2px solid var(--ink); padding: 8px 0; margin: 0 0 12px; display: flex; justify-content: flex-start; gap: 6px; position: sticky; top: 0; z-index: 1; background: var(--bg); }
+.col h3 .count { color: var(--muted); font-weight: 400; }
+.board .cards { column-width: 216px; column-gap: 8px; }
+.board.compact .cards { column-width: 192px; }
+.card { min-width: 0; overflow: hidden; background: var(--raised); border: 1px solid var(--line); border-radius: 12px; padding: 12px; margin-bottom: 8px; font-size: var(--text-small); break-inside: avoid; transition: border-color 120ms var(--ease); }
+.card:has(a:hover) { border-color: var(--navy); }
+.card .t1, .card .t2 { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; min-width: 0; color: var(--muted); white-space: nowrap; }
+/* K-949: a long owner name wraps inside the card, never past its edge. K-946: a position grade wraps
+   inside its card too, never running into the next column. */
+.card .t1:has(.card-owner), .card .t2:has(.card-owner) { flex-wrap: wrap; white-space: normal; row-gap: 2px; }
+.card .t1:has(.pos-mark) { flex-wrap: wrap; white-space: normal; row-gap: 2px; }
+.card .pos-mark { white-space: normal; overflow-wrap: anywhere; }
+.card .card-owner { min-width: 0; max-width: 100%; margin-left: auto; overflow-wrap: anywhere; text-align: right; }
+.card a { color: var(--ink); text-decoration: none; }
+.card .card-title { margin: 8px 0; line-height: 1.35; color: var(--ink); }
+.board.compact .card { padding: 6px 10px; margin-bottom: 4px; border-radius: 8px; }
+.board.compact .card .t1 { flex-wrap: wrap; gap: 2px 8px; font-variant-numeric: tabular-nums; }
+/* Two lines, with the full title on hover, then the position under it (W10). */
+.board.compact .card-title { margin: 0 0 4px; min-width: 0; overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; line-height: 1.35; color: var(--ink); }
+.board.compact .card-pos { display: block; white-space: normal; }
+@media (max-width: 640px) {
+  .board { flex-direction: column; gap: 12px; overflow-x: visible; }
+    .board .col { flex: none; min-width: 0; }
+    .board .cards { column-width: 160px; }
+}
+
+/* Amendment drafting (design spec section 8). */
+.draft-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; }
+.draft-sec { margin-bottom: 24px; }
+.draft-sec-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; font-size: var(--text-row); margin-bottom: 6px; }
+.draft-sec-head label { font-weight: 600; margin: 0; }
+.draft-sec-card {
+  background: var(--raised); border: 1px solid var(--line-strong); border-radius: 14px; overflow: hidden;
+  transition: border-color 120ms var(--ease), box-shadow 120ms var(--ease);
+}
+.draft-sec-card:hover { border-color: var(--muted); }
+.draft-sec-card:focus-within { border-color: var(--navy); box-shadow: 0 0 0 3px var(--ring); }
+.draft-sec-card > .draft-sec-head {
+  margin: 0; padding: 8px 14px; background: var(--surface); border-bottom: 1px solid var(--line);
+}
+.draft-sec-card textarea.bill-text {
+  display: block; width: 100%; border: 0; border-radius: 0; background: transparent; box-shadow: none;
+  padding: 12px 14px; font: 17px/1.7 var(--serif); resize: none; field-sizing: content;
+}
+.draft-sec-card textarea.bill-text:hover,
+.draft-sec-card textarea.bill-text:focus-visible { border-color: transparent; box-shadow: none; outline-color: transparent; }
+.conflict { margin-top: 8px; padding: 12px 14px; border: 1px solid var(--line-strong); background: var(--surface); font-size: var(--text-row); }
+.amend-lines { font: 17px/1.6 var(--serif); padding-left: 28px; margin: 0 0 12px; }
+.amend-lines li { padding: 6px 0; white-space: pre-wrap; }
+
+/* The folder sheet at 900 px and below (WorkspaceFrame, decisions 0083 and 0492), opened from the
+   account bar's Workspace button. Without scripts the tree stays stacked under the bar. */
+.tree-open, .tree-scrim, .tree-close { display: none; }
+@media (max-width: 900px) and (scripting: enabled) {
+  .tree-open { display: inline-flex; }
+    .tree-close { display: flex; justify-content: flex-end; padding: 0 16px 8px; }
+    /* Close folders takes the panel's full width and its fields' 44 px height (K-773). */
+    .tree-close .btn { width: 100%; }
+    .ws .tree {
+      position: fixed; inset: 0 auto 0 0; z-index: 40; width: min(320px, 85vw);
+      background: var(--surface); padding: 24px 16px;
+      overflow-y: auto; overscroll-behavior: contain;
+      border-right: 1px solid var(--line); border-bottom: 0; transform: translateX(-100%); visibility: hidden;
+      transition: transform 160ms ease-out, visibility 160ms;
+    }
+    .ws[data-drawer="open"] .tree { transform: none; visibility: inherit; box-shadow: var(--shadow-menu); }
+    .ws[data-drawer="open"] .tree-scrim {
+      display: block; position: fixed; inset: 0; z-index: 39; background: var(--scrim);
+    }
+    html.drawer-open { overflow: hidden; }
+}
+/* Above the sheet width the tree stays in view under the bar while a long page scrolls, and scrolls
+   on its own when it is taller than the window (K-441, decision 0499). It is a scroll box there, so
+   the workspace menu opens within the tree's width instead of past its right edge. */
+@media (min-width: 901px) {
+  .ws > .tree {
+      position: sticky; top: var(--sticky-top); box-sizing: border-box; height: calc(100vh - var(--sticky-top));
+      overflow-y: auto; overscroll-behavior: contain;
+    }
+    .ws > .tree .menu .drop { right: 0; }
+}
+@media (max-width: 900px) {
+  .ws { grid-template-columns: 1fr; }
+    .tree { border-right: 0; border-bottom: 1px solid var(--line); }
+    .draft-cols { grid-template-columns: 1fr; }
+    .menu .drop { right: 12px; }
+}
+.day-rule { font-size: var(--text-sub); padding-bottom: 12px; margin-bottom: 0; }
+.menu summary { font-weight: inherit; }
+.tree-note { padding: 0 8px; }
+/* The account bar (K-382, K-434): the header's 56 px band across the top of every workspace page, links
+   in ink that turn navy. It stays at the top at every width on the solid page color, never a blur, so
+   no title shows through or runs under it (owner, 2026-12-03; decision 0492), and its height is
+   --ws-bar-h, which sets --sticky-top for every sticky block under it and the scroll padding. At
+   900 px and below the Workspace button opens the folder sheet; at phone width the bar is one row:
+   the button, the brand, Search, the capsule and the avatar (K-768). */
+html:has(.ws-bar) { --ws-bar-h: 57px; --sticky-top: var(--ws-bar-h); }
+@media (max-width: 900px) {
+  html:has(.ws-bar) { --ws-bar-h: 61px; }
+}
+.ws-bar {
+  position: sticky; top: 0; z-index: 30; box-sizing: border-box; height: var(--ws-bar-h);
+  display: flex; flex-wrap: nowrap; justify-content: flex-end; align-items: center; gap: 28px; padding: 0 var(--gutter);
+  font-size: var(--text-control); line-height: 1.4;
+  background: var(--bg); border-bottom: 1px solid var(--header-line);
+}
+/* The bar's own links and buttons hold one line; the bell's panel and the search dialog inside it wrap. */
+.ws-bar > :is(a, form, button) { white-space: nowrap; }
+.ws-bar form { display: inline-flex; margin: 0; }
+.ws-bar > a:not(.ws-bar-brand) { color: var(--ink); text-decoration: none; transition: color 120ms var(--ease); }
+.ws-bar > a:not(.ws-bar-brand):hover { color: var(--navy); }
+/* Sign out is a form button, so it takes the links' type and line, or it sits lower than they do (K-198). */
+.ws-bar .btn.link { font: inherit; font-weight: 500; line-height: inherit; color: var(--ink); text-decoration: none; transition: color 120ms var(--ease); }
+/* The search dialog's Close sits inside the bar; controls.css used to win this tie by loading later (K-940). */
+.ws-bar .search-close.btn.link { font: 600 var(--text-row) var(--sans); }
+.ws-bar .btn.link:hover { color: var(--navy); }
+/* The bar names the site on the left, as the public site's bar does (K-198), after the Workspace button. */
+.ws-bar > .ws-bar-brand { margin-right: auto; }
+.ws-bar-links { display: inline-flex; align-items: center; gap: 16px; margin-right: auto; min-width: 0; }
+.ws-bar-links a { color: var(--ink-2); text-decoration: none; white-space: nowrap; transition: color 120ms var(--ease); }
+.ws-bar-links a:hover { color: var(--navy); }
+.ws-bar-crumb { color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 96px; max-width: 240px; }
+/* Align the account bar's inner edges with the 1,240 px public header container on every route
+   (/w, /account, and /w/[ws]), so Kestrel, Search, Bell, and Avatar never shift horizontally. */
+html .ws-bar { padding-inline: max(var(--gutter), calc((100% - 1240px) / 2 + var(--gutter))); }
+/* K-1067 (owner's decision, decision 0931, which replaces 0912's line): at desktop widths a page's
+   content starts where the top bar's "Kestrel" starts, and the sidebar's rule stands one gutter to
+   the left of both, so the view has that gutter more room. --ws-edge is the public header's side
+   margin (the 1,240 px frame plus the gutter); the brand always sits on it, and where it
+   is narrower than the 228 px sidebar the content starts under the bar's first link (K-1083). The view ends on the bar's right edge. The pages that share the bar without a sidebar (/w, the
+   account pages) start their frame on the same line, and the full Ask Kestrel page puts its own
+   sidebar there, so the brand never jumps between them. A percentage in --ws-edge is read
+   where it is used, against the window's width less the scrollbar. Public pages and the phone sheet
+   keep their frame. */
+@media (min-width: 901px) {
+  html:has(.ws-bar) {
+      --ws-side: 228px;
+      --ws-edge: max(var(--gutter), calc((100% - 1240px) / 2 + var(--gutter)));
+      /* The wordmark's edge where the sidebar fits left of it; else the bar's first link, which stands
+         just past the wordmark (--brand-step), or past the sidebar where that is further. The last
+         term is zero or less once the wordmark's edge clears the sidebar. */
+      --ws-line: max(calc(var(--ws-side) + var(--gutter)), var(--ws-edge), min(calc(var(--ws-edge) + var(--brand-step)), calc((var(--ws-side) + var(--gutter) - var(--ws-edge)) * 1000)));
+    }
+    /* The wordmark never moves between the public site and a workspace (K-1083, decision 0941). Where
+       the sidebar leaves no room for a page to start under it, the bar's links start on the page's line. */
+    html .ws-bar { padding-inline: var(--ws-edge); }
+    .ws-bar > .ws-bar-links { position: absolute; left: max(var(--ws-line), calc(var(--ws-edge) + var(--brand-step))); }
+    html:has(.ws-bar) :is(.ws, .ask-full) {
+      max-width: none; margin: 0; box-sizing: border-box;
+      padding-left: calc(var(--ws-line) - var(--gutter) - var(--ws-side));
+      padding-right: calc(var(--ws-edge) - var(--gutter));
+    }
+    html:has(.ws-bar) .ws { grid-template-columns: var(--ws-side) minmax(0, 1fr); }
+    /* The footer's band and its line run on to the window's right edge (K-1073). A border image is
+       paint only, so it adds no width to scroll. */
+    html:has(.ws-bar) .ws .site-foot { border-image: linear-gradient(var(--line) 1px, var(--surface) 1px) 0 fill / 0 / 0 100vw 0 0; }
+    html:has(.ws-bar) .ask-full .ask-dialog { grid-template-columns: var(--ws-side) minmax(0, 1fr); }
+    html:has(.ws-bar):not(:has(.ws)) .page:not(.page-reading, .page-form) {
+      max-width: none; margin-left: 0; margin-right: 0;
+      padding-left: var(--ws-edge); padding-right: var(--ws-edge);
+    }
+}
+@media (max-width: 1239px) { .ws-bar { gap: 12px; } .ws-bar-crumb { max-width: 150px; } }
+/* Match the public header's 36 px raised Search pill inside the account bar. */
+.ws-bar .search-btn {
+  height: var(--control-h-sm); padding: 0 14px; border: 1px solid var(--line); border-radius: 999px;
+  background: var(--raised); color: var(--ink-2); font: 400 var(--text-control) var(--sans);
+}
+.ws-bar .search-btn:hover { border-color: var(--line-strong); color: var(--ink); }
+/* A narrow desktop window holds the links and the buttons without the key hint or the crumb, which the
+   tree's own title repeats (K-1067). */
+.ws-bar .search-btn kbd { margin-left: 4px; padding: 0 6px; border-width: 1px; border-color: var(--line); border-radius: 5px; font: 500 11.5px/18px var(--mono); }
+@media (max-width: 1023px) { .ws-bar .search-btn kbd, .ws-bar .ws-bar-crumb { display: none; } }
+
+/* The workspace picker (K-198): one card per workspace, each a link that opens it. */
+.ws-cards { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 16px; }
+.ws-card {
+  display: flex; flex-direction: column; gap: 4px; min-height: 120px; padding: 20px 22px; box-sizing: border-box; height: 100%;
+  background: var(--raised); border: 1px solid var(--line); border-radius: 14px; color: var(--ink); text-decoration: none;
+  transition: border-color 120ms var(--ease), background-color 120ms var(--ease);
+}
+.ws-card:hover { border-color: var(--navy); }
+.ws-card-name { font: 600 var(--text-sub)/1.25 var(--serif); }
+.ws-card:hover .ws-card-name { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.18em; }
+.ws-card-meta { font-size: var(--text-small); color: var(--muted); }
+/* The count and the address (K-434): the count never breaks inside, and the address wraps at its
+   slashes and hyphens onto its own line when the card is narrow, never cut off mid-word. */
+.ws-card-foot { margin-top: auto; padding-top: 12px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 4px 16px; font-size: var(--text-small); }
+.ws-card-count { white-space: nowrap; }
+.ws-card-path { font-family: var(--mono); color: var(--muted); min-width: 0; overflow-wrap: anywhere; }
+/* At 900 px and below the gaps close up; at phone width Search drops to its icon and the bar holds
+   one fixed row, so nothing runs off a phone screen (K-321, K-768) and its height never changes. */
+@media (max-width: 900px) {
+    /* The Workspace button joins the bar here, so the name steps aside before it shrinks to "/ ."; the
+       page's breadcrumbs carry it (K-922). */
+    .ws-bar-crumb { display: none; }
+}
+/* The links would run under Search; the avatar menu holds both (K-922). */
+@media (max-width: 800px) {
+  .ws-bar > .ws-bar-links { display: none; }
+}
+@media (max-width: 640px) {
+  .ws-bar { flex-wrap: wrap; align-content: center; gap: 0 12px; padding-top: 6px; padding-bottom: 6px; }
+    .ws-bar::after { content: ""; order: 4; flex-basis: 100%; }
+    .ws-bar > .ws-bar-brand { order: 0; }
+    .ws-bar > .tree-open { order: 1; }
+    .ws-bar > .search-btn { order: 2; }
+    .ws-bar > .bell { order: 3; }
+    .ws-bar > .ask-capsule { order: 3; }
+    .ws-bar > .avatar-menu { order: 3; }
+    .ws-bar > .ws-bar-links { order: 5; margin-right: 0; min-height: 32px; }
+    .ws-bar > :is(a:not(.ws-bar-brand), form) { order: 5; display: inline-flex; align-items: center; min-height: 32px; }
+    .ws-bar .search-btn span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+    /* Search drops to its icon: a round 44 px target like the bell, never an oval (K-465). */
+    .ws-bar .search-btn { justify-content: center; box-sizing: border-box; width: 44px; height: 44px; padding: 0; }
+    /* One row, as on the public phone header (owner, 2026-12-11; K-768): the button, the brand,
+       Search, the capsule and the avatar. The second row's links (Public site, Workspaces) live in the
+       avatar menu, and the workspace's name in the page's breadcrumbs, so that row steps aside. The
+       Workspace button drops to a folders icon; its text stays as its accessible name. */
+    .ws-bar { gap: 0 8px; }
+    .ws-bar::after, .ws-bar > .ws-bar-links { display: none; }
+    .ws-bar > :is(.tree-open, .search-btn, .ask-capsule, .avatar-menu) { flex: none; }
+    /* The folders button is exactly Search's box at phone width (K-773): 44x44, centered on the row,
+       with Search's rim and radius. At 360 px and below it narrows to 40 px with Search. */
+    .ws-bar > .tree-open {
+      justify-content: center; align-self: center; box-sizing: border-box; width: 44px; height: var(--control-h);
+      padding: 0; font-size: 0; border: 1px solid var(--line); border-radius: 999px; background: var(--raised);
+    }
+    .ws-bar > .tree-open::before {
+      content: ""; width: 18px; height: 18px; background: currentColor;
+      -webkit-mask: var(--icon-folders) center / contain no-repeat; mask: var(--icon-folders) center / contain no-repeat;
+    }
+}
+/* At 360 px and below (a 320 px phone) every control takes 40 px and the gaps 6 px, so the row
+   still fits (K-768). Each control keeps its 44 px height. */
+@media (max-width: 360px) {
+  .ws-bar { gap: 0 6px; }
+    .ws-bar > .tree-open, .ws-bar .search-btn { width: 40px; }
+}
+/* A 320 px window that also gives 15 px to a scrollbar: the avatar no longer drops to a second line (K-1046). */
+@media (max-width: 340px) { .ws-bar { gap: 0 4px; } }
+:root {
+  --icon-folders: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linejoin='round'%3E%3Cpath d='M3.5 6.5a1 1 0 0 1 1-1h5l2 2h8a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1h-15a1 1 0 0 1-1-1z'/%3E%3C/svg%3E");
+}
+/* The lobbying log's "Add an entry", collapsed under a button (K-241). */
+details.add-entry > summary { list-style: none; display: inline-flex; }
+details.add-entry > summary::-webkit-details-marker { display: none; }
+details.add-entry[open] > summary { margin-bottom: 12px; }
+
+/* A folder's toolbar (K-382): one row of controls, each with its name above it; Share and Export sit
+   in the page head. A segmented control keeps its one row of equal segments at every width: the
+   control shrinks and a label wraps inside its segment (decision 0447). At phone width each control
+   takes the full width. */
+/* K-465 (decision 0518): one toolbar pattern. Groups in a row are --space-5 apart and rows are --space-4
+   apart; a .folder-tools-row is a row of its own. A segmented group is as wide as its labels, never
+   stretched across the row, and a search field keeps its Find button --space-2 after it, as a field
+   row does (decision 0511), inside .find-field so the two never part (K-927). */
+.folder-tools { display: flex; flex-wrap: wrap; align-items: flex-end; gap: var(--space-4) var(--space-5); margin: 0 0 var(--space-6); }
+.folder-tools-row { display: flex; flex-wrap: wrap; align-items: flex-end; gap: var(--space-4) var(--space-5); flex: 1 1 100%; min-width: 0; }
+.folder-tools .menu-form { display: flex; flex-wrap: wrap; align-items: flex-end; gap: var(--space-4) var(--space-5); min-width: 0; }
+.folder-tools .menu-form[role="search"] { align-items: center; gap: var(--space-2); }
+.folder-tools .menu-form[role="search"] input[type="search"] { margin: 0; min-width: 0; }
+/* The folder's filters are named groups like the toolbar above them, with its gaps and baseline; the
+   search field and Find are one of those groups (K-927). */
+.folder-tools .folder-filters .menu-form[role="search"] { display: grid; grid-template-columns: minmax(0, 1fr); width: 100%; gap: 0; }
+/* K-1063 (decision 0927): Find, Filters, and Clear filters share one line. Filters opens in place, and
+   its menus take the full width under that line, so nothing already on screen moves sideways. The
+   fold and the field share one grid cell; the field sits over the empty start of the fold's line. */
+.folder-filters .menu-form > * { grid-area: 1 / 1; }
+.folder-filters .menu-form > .tool { z-index: 1; align-self: start; }
+@media (min-width: 641px) { .folder-filters .menu-form > .tool { width: 360px; } }
+.folder-filters .menu-form > .clear-filters { justify-self: end; align-self: start; z-index: 1; }
+.folder-filters .more-filters > summary { margin-left: calc(360px + var(--space-3)); }
+.folder-filters .more-filters-row .tool { width: 100%; }
+.folder-filters .more-filters-row .sel { width: 100%; max-width: 100%; min-width: 0; }
+.folder-filters .more-filters-row .sel > button { width: 100%; max-width: 100%; }
+.folder-filters .menu-form .sel-sizer { grid-template-columns: minmax(0, 1fr); }
+.folder-filters .menu-form .find-field { width: 100%; }
+.folder-filters .menu-form .find-field input { flex: 1 1 auto; min-width: 0; width: 100%; }
+.find-field { display: flex; align-items: center; gap: var(--space-2); max-width: 100%; }
+.find-field .btn { flex: none; }
+.ws-area .seg { grid-auto-columns: auto; }
+/* At phone width a group fills its row in equal segments again (design spec section 4). */
+@media (max-width: 640px) {
+  .ws-area .seg { grid-auto-columns: minmax(0, 1fr); }
+}
+.folder-tools .tool { display: flex; flex-direction: column; align-items: flex-start; gap: 6px; min-width: 0; max-width: 100%; }
+.folder-tools .label-inline { font-size: var(--text-small); font-weight: 500; color: var(--ink-2); }
+/* The box is never wider than its button, so the space between two menus is the same (K-927). */
+.folder-tools .sel { min-width: 148px; max-width: 240px; }
+.folder-tools .sel > button { width: 100%; max-width: 240px; white-space: nowrap; }
+/* K-405 (decision 0463): while a toolbar change loads, the folder below stays in place, dimmed, as
+   the public lists do (bills.css .list-panel); the toast is not part of the folder. */
+.folder-tools ~ :not(.toast) { transition: opacity 120ms; }
+.folder-tools[data-pending] ~ :not(.toast) { opacity: 0.55; }
+div.folder-tools[data-pending] ~ :not(.toast) { transition-delay: 150ms; }
+@media (prefers-reduced-motion: reduce) {
+  div.folder-tools[data-pending]:not(:has([data-slow])) ~ :not(.toast) { opacity: 1; }
+}
+@media (max-width: 640px) {
+  .folder-tools, .folder-tools-row, .folder-tools .menu-form { flex-direction: column; align-items: stretch; }
+    .folder-tools .folder-filters .menu-form[role="search"] { display: flex; flex-direction: row; flex-wrap: wrap; gap: var(--space-3); }
+    .folder-filters .menu-form > .more-filters { flex: 1 1 100%; }
+    .folder-filters .more-filters > summary { margin-left: 0; }
+    /* A search keeps its field and Find on one line; the field takes the room left. */
+    .folder-tools .menu-form[role="search"] { flex-direction: row; flex-wrap: wrap; }
+    .folder-tools .menu-form[role="search"] > .sel { flex: 1 1 100%; }
+    .folder-tools .menu-form[role="search"] input[type="search"] { flex: 1 1 8rem; width: auto; }
+    .folder-tools .menu-form[role="search"] .btn { flex: none; }
+    .folder-tools .folder-filters .menu-form[role="search"] > .tool { flex: 1 1 100%; }
+    .folder-tools .sel { max-width: none; }
+    .folder-tools .sel > button { max-width: none; }
+    .folder-tools-row > details { align-self: flex-start; }
+    .folder-tools .tool { align-items: stretch; }
+    .folder-tools .seg { display: grid; width: 100%; }
+    .folder-tools .sel, .folder-tools .sel > button { width: 100%; }
+}
+/* Share's member initials: small overlapping rounds, each ringed in the white of the page. */
+.initials { display: inline-flex; margin-left: 10px; }
+.initials span { display: inline-grid; place-items: center; width: 26px; height: 26px; margin-left: -4px; box-sizing: border-box; overflow: hidden; border-radius: 50%; border: 2px solid var(--raised); background: var(--track); color: var(--ink); font: 600 var(--text-small)/1 var(--sans); }
+.initials span img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.initials span:first-child { margin-left: 0; }
+/* Three neutral tones, one per circle, so two members with the same initials never look the same
+   (K-441, decision 0499). No red or blue: those mean party (AGENTS.md section 8). */
+.initials span[data-tone="1"] { background: var(--line-strong); }
+.initials span[data-tone="2"] { background: var(--ink); color: var(--raised); }
+.timeline-legend { display: flex; flex-wrap: wrap; gap: 6px 16px; margin-top: 8px; }
+.timeline-legend span { display: inline-flex; align-items: center; gap: 4px; }
+
+/* K-98 (decision 0142): the folder Gantt (components/FolderTimeline.tsx) is HTML, so its text keeps
+   its real size. It scrolls its rows inside its box, capped to the window, with the axis pinned to
+   the top and the bill labels at the left. --gl is the label column, --gr the row height, --gb the
+   bar height; the density classes set them.
+   K-467 (decision 0520): the chart pans and zooms (components/GanttView.tsx). Time never scrolls
+   natively: the axis and the plot each hold one .gantt-world, which the script widens to zoom and
+   moves with a transform to pan, so the labels and the axis stay put. */
+.gantt-box { --gl: 264px; --gr: 40px; --gb: 14px; padding: 0; background: var(--raised); border-radius: 14px; overflow: hidden; }
+.gantt-box.compact { --gl: 216px; --gr: 20px; --gb: 8px; }
+.gantt-tools { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; padding: 10px 16px; border-bottom: 1px solid var(--line); }
+/* The controls work only with scripts: until then they hold their place but do not show. */
+.gantt-tools:not([data-ready]) { visibility: hidden; }
+.gantt-tools .seg button { min-height: calc(var(--control-h-sm) - 2px); padding: 0 12px; }
+.gantt-zoom { display: inline-flex; gap: 4px; }
+.gantt-zoom .btn { width: var(--control-h-sm); padding: 0; }
+.gantt-scroll { overflow: auto; overflow-x: hidden; max-height: max(420px, calc(100vh - 120px)); overscroll-behavior: contain; }
+.gantt-scroll:focus-visible { outline: 2px solid var(--navy); outline-offset: -2px; }
+.gantt { position: relative; font-size: var(--text-small); }
+.gantt-head, .gantt-body { display: flex; }
+.gantt-label { flex: none; width: var(--gl); box-sizing: border-box; padding: 0 12px 0 16px; background: var(--raised);
+  display: flex; align-items: center; gap: 8px; min-width: 0; border-right: 1px solid var(--line); }
+.gantt-head { position: sticky; top: 0; z-index: 3; height: 56px; background: var(--raised); border-bottom: 1px solid var(--line); color: var(--muted); }
+.gantt-head .gantt-label { font-weight: 600; }
+/* The axis and the plot: the same width and left edge, each clipping its moving world. */
+.gantt-axis, .gantt-plot { flex: 1; min-width: 0; position: relative; overflow: hidden; touch-action: pan-y; user-select: none; -webkit-user-select: none; cursor: grab; }
+.gantt-scroll.dragging, .gantt-scroll.dragging * { cursor: grabbing; }
+.gantt-world { position: absolute; top: 0; bottom: 0; left: 0; will-change: transform; }
+.gantt-plot > .gantt-world { position: relative; bottom: auto; }
+/* A tick label sits over the cutoff flags' dashed lines, on the header's own shade (K-472). */
+.gantt-tick { position: absolute; bottom: 2px; z-index: 2; padding: 0 4px; white-space: nowrap; line-height: 1.2; background: var(--raised); }
+/* K-946: a tick label at the right edge ends at its tick instead of being clipped by the axis. */
+.gantt-tick.end { transform: translateX(-100%); }
+/* January's year on its own line under the month, so it never runs into the next tick (W11). */
+.gantt-tick-year { display: block; font-size: var(--text-small); color: var(--muted); }
+/* The larger period at the left edge: "March 2026" over day and week ticks, the year over months. */
+.gantt-ctx { position: absolute; left: 0; top: 4px; z-index: 2; padding: 0 6px; font-size: var(--text-small); line-height: 16px; color: var(--muted); background: var(--raised); pointer-events: none; }
+.gantt-ctx:empty { display: none; }
+/* Today: a small ink tab over the Today line, after it, or before it near the right edge. */
+.gantt-today-flag { position: absolute; top: 2px; z-index: 3; margin-left: 8px; padding: 1px 6px; border-radius: 3px; font-weight: 600; color: var(--bg); background: var(--ink); white-space: nowrap; line-height: 1.4; }
+/* The flag sits beside its line, so it covers no tick label; near the right edge it sits before it. */
+.gantt-today-flag.end { transform: translateX(calc(-100% - 8px)); margin-left: 0; }
+.gantt-cut-flag { position: absolute; top: 4px; bottom: 0; border-left: 1px dashed var(--ink); width: 6px; }
+.gantt-body { position: relative; }
+.gantt-labels { flex: none; position: relative; z-index: 1; }
+.gantt-labels .gantt-label { height: var(--gr); box-shadow: inset 0 1px 0 var(--sunk); white-space: nowrap; background: transparent; }
+.gantt-labels .gantt-label:first-child { box-shadow: none; }
+/* One rule between rows across the whole plot, so it runs on past the ends of the data. */
+.gantt-plot { background: repeating-linear-gradient(to bottom, transparent 0 calc(var(--gr) - 1px), var(--sunk) calc(var(--gr) - 1px) var(--gr)); }
+.gantt-lane { position: relative; z-index: 2; height: var(--gr); content-visibility: auto; contain-intrinsic-size: auto var(--gr); }
+/* The row under the pointer, across the labels and the plot: one rounded shade that slides from row to
+   row (K-473, decision 0525), as in the folder tree, 2 px inside the row and 4 px inside the box. The
+   host covers the rows; its ::before is the shade, placed by lib/glide.ts. */
+.gantt-hl { position: absolute; inset: 0; z-index: 0; pointer-events: none; }
+.gantt-hl::before { content: ""; position: absolute; top: 0; left: 0; width: max(0px, calc(var(--glide-w, 0px) - 8px)); height: max(0px, calc(var(--glide-h, 0px) - 4px)); transform: translate(calc(var(--glide-x, 0px) + 4px), calc(var(--glide-y, 0px) + 2px)); border-radius: 8px; background: var(--sunk); opacity: 0; transition: transform 200ms var(--ease), width 200ms var(--ease), height 200ms var(--ease), opacity 120ms var(--ease); }
+.gantt-hl[data-glide="on"]::before { opacity: 1; }
+.gantt-hl[data-glide-still]::before { transition: opacity 120ms var(--ease); }
+.gantt-title { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; color: var(--muted); }
+.gantt-box.comfortable .gantt-title { font-size: var(--text-row); color: var(--ink-2); }
+.gantt-lines { position: absolute; top: 0; bottom: 0; left: 0; right: 0; z-index: 1; pointer-events: none; }
+.gantt-mline, .gantt-cut, .gantt-today { position: absolute; top: 0; bottom: 0; }
+.gantt-mline { border-left: 1px solid var(--line); }
+.gantt-cut { border-left: 1px dashed var(--ink); }
+.gantt-today { border-left: 2px solid var(--ink); transform: translateX(-1px); z-index: 3; }
+/* The hover tip: the mark's stage and dates, then the bill's latest action. */
+.gantt-tip { position: fixed; left: 0; top: 0; z-index: 60; max-width: min(360px, calc(100vw - 16px)); padding: 8px 10px; border-radius: 8px; pointer-events: none;
+  background: var(--raised); color: var(--ink); border: 1px solid var(--line-strong); box-shadow: var(--shadow-menu); font-size: var(--text-small); line-height: 1.4; }
+.gantt-tip span { display: block; }
+.gantt-tip[hidden] { display: none; }
+.gantt-bar { position: absolute; top: calc((var(--gr) - var(--gb)) / 2); height: var(--gb); border-radius: 2px; }
+.gs2 { background: var(--s2); }
+.gs3 { background: var(--s3); }
+.gs4 { background: var(--s4); }
+.gantt-vote { position: absolute; top: 9px; bottom: 9px; border-left: 1.5px solid var(--ink); z-index: 1; padding-right: 3px; }
+.gantt-hearing { position: absolute; top: calc(var(--gr) / 2 - 5px); width: 10px; height: 10px; margin-left: -5px; z-index: 1; box-sizing: border-box;
+  background: var(--raised); border: 1.5px solid var(--ink); transform: rotate(45deg) scale(0.9); }
+/* With bills from several legislatures, a cutoff is a tick on its own legislature's rows (W4). */
+.gantt-cut-row { position: absolute; top: 5px; bottom: 5px; z-index: 1; border-left: 1px dashed var(--ink); }
+.gantt-box.compact .gantt-vote { top: 3px; bottom: 3px; }
+.gantt-box.compact .gantt-hearing { transform: rotate(45deg) scale(0.65); }
+.gantt-box .timeline-legend { margin: 0; padding: 12px 16px; border-top: 1px solid var(--line); gap: 8px 20px; color: var(--ink-2); }
+.legend-bar { display: inline-block; width: 18px; height: 10px; border-radius: 2px; }
+.legend-hearing { display: inline-block; width: 8px; height: 8px; margin: 0 2px; background: var(--raised); border: 1px solid var(--ink); transform: rotate(45deg); }
+.legend-line { display: inline-block; height: 12px; width: 0; border-left: 1px solid var(--ink); margin: 0 2px; }
+.legend-line.today { border-left-width: 2px; }
+.legend-line.cut { border-left-style: dashed; }
+@media (max-width: 640px) {
+  .gantt-box, .gantt-box.compact { --gl: 104px; }
+    .gantt-box .gantt-title { display: none; }
+    .gantt-label { padding: 0 8px; }
+    .gantt-tools { padding: 8px; gap: 6px; }
+    .gantt-tools .seg button { padding: 0 9px; }
+}
+
+/* Recently viewed (K-159, decision 0155): the history page, the home strip, and Clear history. */
+.vh-figures b a { color: var(--ink); text-decoration: none; }
+.vh-figures b a:hover { text-decoration: underline; text-decoration-color: var(--line-strong); }
+.vh-search input[type="search"] { width: 240px; max-width: 100%; }
+.vh-day { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; font-family: var(--serif); }
+.vh-day .note { font-family: var(--sans); }
+.vh-table td { vertical-align: top; }
+.vh-table .col-bill { width: 112px; white-space: nowrap; }
+.vh-abbr { margin-top: 2px; letter-spacing: 0.04em; }
+.vh-title { min-width: 240px; }
+.vh-title-link { color: var(--ink); font-weight: 600; text-decoration: none; }
+.vh-title-link:hover { text-decoration: underline; text-decoration-color: var(--line-strong); }
+.vh-stage { width: 170px; white-space: nowrap; }
+.vh-since { width: 128px; white-space: nowrap; }
+.vh-new { color: var(--ink); font-weight: 600; }
+.vh-visits { width: 112px; white-space: nowrap; }
+.vh-count { font-variant-numeric: tabular-nums; }
+.vh-when { width: 128px; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.vh-who { margin: 0 0 4px; }
+.vh-remove { width: 1%; white-space: nowrap; text-align: right; }
+.vh-clear { margin: 0; }
+/* K-716 (decision 0696): the alert history. */
+.ah-table td { vertical-align: top; }
+.ah-table .col-bill { width: 112px; white-space: nowrap; }
+/* A rulemaking's number or an organization's name, which may be long (K-944). */
+.ws-area .t.ah-table .ah-other { white-space: normal; overflow-wrap: break-word; }
+@media (min-width: 1280px) { .ws-area .t.ah-table td.ah-other { min-width: 180px; } }
+@media (max-width: 900px) {
+  .ah-table .ah-rules a, .ah-table .col-bill a { display: inline-flex; align-items: center; min-height: 44px; }
+}
+.ah-what { min-width: 220px; }
+.ah-text { font-weight: 600; }
+.ah-title { display: -webkit-box; -webkit-line-clamp: 1; -webkit-box-orient: vertical; overflow: hidden; }
+.ah-when { width: 190px; font-variant-numeric: tabular-nums; }
+/* K-931: each date stays on one line. */
+.ws-area .t.ah-table td.ah-when { white-space: nowrap; }
+.ah-channels { width: 140px; white-space: nowrap; }
+.ah-failed { color: var(--bad); }
+.ah-rules { min-width: 200px; }
+.ah-rules > div + div { margin-top: 4px; }
+.ah-bill { margin: 0; }
+.ah-settings { margin-left: auto; }
+/* Five columns do not fit a tablet either (K-944), so the cards start at 900 px. */
+@media (max-width: 900px) {
+  .ah-settings { margin-left: 0; }
+    /* On a phone each alert is a card: bill, what happened, then when and how in two columns, then
+       the settings that sent it. The column headings stay for screen readers. */
+    .ah-table, .ah-table tbody { display: block; }
+    .ah-table thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+    .ah-table tr { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 6px 12px; padding: 14px 0; border-top: 1px solid var(--line); }
+    .ah-table tr:last-child { border-bottom: 1px solid var(--line); }
+    .ws-area .t.ah-table td, .ws-area .t.ah-table tr:last-child td { display: block; padding: 0; border: 0; width: auto; min-width: 0; white-space: normal; }
+    .ah-table .col-bill { grid-column: 1 / -1; gap: 12px; align-items: center; }
+    .ws-area .t.ah-table td.col-bill { display: flex; flex-wrap: wrap; }
+    .ah-table .col-bill .note { margin: 0; }
+    .ah-what, .ah-when, .ah-rules { grid-column: 1 / -1; }
+    .ws-area .t.ah-table td.ah-when { white-space: nowrap; }
+}
+@media (max-width: 640px) {
+    .vh-search input[type="search"] { width: 100%; }
+}
+
+/* K-382 (decision 0453): the workspace home, a list, a client, a bill, and the picker in the redesign's
+   look (the Workspace, WorkspaceTable, WorkspaceBoard, WorkspaceTimeline and WorkspaceClient boards).
+   Their content sits in .ws-area. Borders become spacing and tone: a table loses its outer box and takes
+   a rule above each row; forms, the Gantt, and the text comparison keep their frames. Only the theme
+   tokens are used, so the dark theme follows. */
+/* The shared frame's gutter (--gutter, 28 px and 16 px at 900 px and below) and its 24 px top, as on
+   the public pages (K-434, decision 0492); only the foot keeps the workspace's longer run-out. */
+.page:has(> .ws-area) { padding: 24px var(--gutter) 80px; }
+.page:has(> .ws-area) .head { margin: 20px 0 28px; }
+.page:has(> .ws-area) .head h1 { font-size: min(48px, var(--text-title)); }
+.page:has(> .ws-area) .head .meta { margin-top: 8px; font-size: var(--text-body); color: var(--ink-2); }
+.page:has(> .ws-area) .head .actions { gap: 10px; align-items: center; }
+.page:has(> .ws-area) .head .actions > :is(form, .seg, .sel) { margin: 0; }
+/* K-949: an offer band inside a workspace area keeps the frame's band gap below it. */
+.ws-area > .band { margin: 0 0 var(--section-gap); }
+.ws-area :is(.box.scroll-x, .box.empty) { background: transparent; border: 0; }
+/* A disclosure in the workspace is flat like its tables: the toggle lines up with the table's
+   first column, with no box around it and no shaded hover. */
+.ws-area details.more > summary { padding: 12px 0; }
+.ws-area details.more > summary:hover { background: transparent; text-decoration: underline; }
+.ws-area .box.empty { padding: 0; }
+/* One empty-state pattern (K-465, decision 0518): an empty line stands --space-5 above a form or
+   control that follows it, so the two never touch. A source note under it stays close. */
+.ws-area .empty + :is(form, .field-row, .form-row, details, .btn, .folder-tools) { margin-top: var(--space-5); }
+.ws-area .t { font-size: var(--text-row); }
+.ws-area .t th { padding: 0 14px 10px 0; }
+.ws-area .t td { padding: 14px 14px 14px 0; border-bottom: 0; border-top: 1px solid var(--line); }
+.ws-area .t thead th { border-bottom: 0; }
+.ws-area .t tbody th { border-bottom: 0; border-top: 1px solid var(--line); padding: 14px 14px 14px 0; }
+.ws-area .t tr:last-child :is(td, tbody th) { border-bottom: 1px solid var(--line); }
+.ws-area .t :is(th, td):last-child { padding-right: 12px; }
+/* K-1067 (decision 0931): the rules and the row's shade run the table's full width, and the text
+   stands 12 px inside them, so the shade holds the whole row and never cuts its first word. */
+.ws-area .t :is(th, td):first-child:not(.col-pick) { padding-left: 12px; }
+/* Stacked on a phone, every line of a row starts on the page's own edge. */
+@media (max-width: 640px) { .ws-area .t.stack :is(th, td):is(:first-child, :last-child) { padding-left: 0; padding-right: 0; } }
+.ws-area .t .col-title { min-width: 160px; }
+.ws-area .t .col-action { min-width: 140px; }
+.ws-area .t .col-client { width: auto; max-width: 140px; }
+.ws-area .t td .note { color: var(--ink-2); margin-top: 4px; }
+/* A bill table beside the tree (tracked bills, a list, a client): the stage name wraps under its pips,
+   as the public bill list does between phone and desktop widths, so every column, Client last, fits
+   at 1,280 px instead of being cut at the box's edge (K-434). */
+.ws-area .t td > .stage { flex-wrap: wrap; white-space: normal; gap: 4px 8px; min-width: 96px; }
+/* A position menu in a table row keeps the width of its longest grade (design spec section 4, Select),
+   never shrinking to its first letter when the table is tight. */
+.ws-area .t td .sel-sizer { grid-template-columns: max-content; }
+/* Match small table row buttons (36 px) so Position dropdowns and Remove buttons share one height. */
+.ws-area .t td .sel > button { height: var(--control-h-sm); }
+/* The workspace bill table gives its title and last action real width, a fixed position column that
+   fits the longest grade, and a name whose party suffix never splits (W9). */
+/* K-922: a fixed layout takes any shortfall from the title, so the least width is the fixed columns
+   plus the title's least width, and each optional column adds its own; past that the box scrolls.
+   K-1044 review: the sponsor sits under the title, and Stage, Last action, Position, and Owner are
+   tighter, so the list with the pick, Owner, and Remove columns (932 px at least) fits the workspace
+   view from 1280 px (941 px) with the title at 180 px or more. */
+.ws-area .t.bill-table { table-layout: fixed; width: 100%; min-width: calc(720px + var(--w-lead, 0px) + var(--w-pick, 0px) + var(--w-owner, 0px) + var(--w-client, 0px) + var(--w-remove, 0px)); }
+/* With no pick column the bill number is first and starts the row, 8 px wider. */
+.ws-area .t.bill-table:not(:has(.col-pick)) { --w-lead: 8px; }
+.ws-area .t.bill-table:has(.col-pick) { --w-pick: 48px; }
+.ws-area .t.bill-table:has(.col-owner) { --w-owner: 104px; }
+.ws-area .t.bill-table:has(.col-client) { --w-client: 104px; }
+.ws-area .t.bill-table:has(.col-remove) { --w-remove: 96px; }
+.ws-area .t.bill-table .col-bill { width: 96px; min-width: 0; white-space: nowrap; }
+.ws-area .t.bill-table .col-bill:first-child { width: 104px; }
+/* K-1044: the title takes the spare width, at least 180 px (688 less the fixed columns), and shows
+   three lines at most, with the sponsor on a line under it; the optional columns widen the table
+   rather than narrow the title. */
+.ws-area .t.bill-table .col-title { min-width: 0; }
+.ws-area .t.bill-table .bill-sponsor { margin-top: 4px; }
+.ws-area .t.bill-table .col-stage { width: 112px; min-width: 0; }
+.ws-area .t.bill-table .bill-place { margin-top: 4px; white-space: normal; font-size: var(--text-small); }
+/* Eight pips take 94 px of the column's 98 inside its padding, so they never reach the next column (K-922). */
+.ws-area .t.bill-table .pips { gap: 2px; }
+.ws-area .t.bill-table .pip { width: 10px; }
+.ws-area .t.bill-table .col-action { width: 144px; min-width: 0; }
+.ws-area .t.bill-table .col-position { width: 188px; min-width: 0; }
+.ws-area .t.bill-table .col-client { width: 104px; min-width: 0; max-width: none; }
+/* The Remove button needs its whole label; 44 px clipped it at the edge of the box. */
+.ws-area .t.bill-table .col-remove { width: 96px; }
+/* K-916 (decision 0817): the owner column, and the row checkboxes of a list's bulk bar. The label
+   fills its cell, so a click beside the 16 px box ticks it and never opens the side panel; at
+   900 px and below, and on any touch screen, the target is 44 px (design spec section 4). */
+.ws-area .t.bill-table .col-owner { width: 104px; min-width: 0; }
+/* K-1044 review: an owner's name is one line; a long one ends in an ellipsis, and its tooltip (the
+   title, shown only when the name is cut) gives the whole name. */
+.ws-area .t.bill-table .owner-name { display: block; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+/* K-1046: a client's name takes two lines at most, then an ellipsis, with the whole name in its
+   tooltip; a word breaks only when it is wider than the column. */
+.ws-area .t.bill-table .client-name { display: -webkit-box; -webkit-line-clamp: 2; line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; overflow-wrap: break-word; }
+/* K-1046: a list with Owner and Client columns has every optional column (1,036 px at least), which
+   scrolled inside its box below about 1,520 px. From 901 to 1,519 px the client's name is a second
+   line in the Owner cell (one line, ellipsis, tooltip), under "Client" in the heading, and the
+   Client column goes, so the least width is 932 px and the list fits the view from 1280 px. */
+.ws-area .t.bill-table .stack-client { display: none; }
+@media screen and (min-width: 901px) and (max-width: 1519px) {
+  .ws-area .t.bill-table:has(.col-client):has(.col-owner) { --w-client: 0px; }
+    .ws-area .t.bill-table:has(.col-owner) :is(th, td).col-client { display: none; }
+    .ws-area .t.bill-table .stack-client { display: block; }
+    .ws-area .t.bill-table th.col-owner[data-stack]::after { content: attr(data-stack); display: block; }
+    .ws-area .t.bill-table td .stack-client { margin-top: 2px; color: var(--muted); font-size: var(--text-small); }
+}
+/* The pick column itself is in globals.css (K-1044); the bill table names its width here beside
+   --w-pick, the table's least width, so the two never drift apart. */
+.ws-area .t.bill-table .col-pick { width: 48px; }
+@media (max-width: 900px), (pointer: coarse) {
+  .ws-area .t.bill-table .col-pick { width: 52px; }
+    .ws-area .t.bill-table:has(.col-pick) { --w-pick: 52px; }
+}
+/* The bulk bar: under the table without scripts; with them it floats at the foot of the window,
+   raised and calm, and only while a bill is ticked. */
+.bulk-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: var(--space-4) 0; padding: 10px 12px; border: 1px solid var(--line); border-radius: 14px; background: var(--raised); color: var(--ink); }
+.bulk-bar[data-floating] { position: sticky; bottom: 16px; z-index: 5; box-shadow: var(--shadow-raise); }
+/* K-946: with nothing ticked the bar keeps its box and is only hidden (and unreachable), so ticking a
+   bill never moves the page (design spec 10). With scripts the bar floats inside .bulk-dock, a box that
+   starts under the column headings and ends the bar's room past the table (--bulk-room, K-1044)
+   (BulkBar measures both). A sticky bar cannot leave its block, so it never rides up over the filters,
+   Saved views, or the headings; it covers only rows, as decision 0817 says. */
+.bulk-bar[data-empty] { visibility: hidden; pointer-events: none; }
+/* K-1044: the floating bar fades and rises 8 px in, and sinks out, on the shared curve; visibility
+   waits for the fade, and every part inherits it (no rule says `visibility: visible`), so with
+   nothing ticked no label paints and nothing takes focus or a click. BulkBar sets data-motion two
+   frames after hydration, so the first paint never fades. Reduced motion: no transition. */
+.bulk-bar[data-floating][data-motion] { transition: opacity 200ms var(--ease), translate 200ms var(--ease), visibility 200ms; }
+.bulk-bar[data-floating][data-empty] { opacity: 0; translate: 0 8px; }
+/* K-1044 review: the zone keeps no blank room under the table; the dock reaches the bar's room
+   (--bulk-room) past the table's end instead, so at the end of the list the bar rests below the last
+   row, over the source line, and ticking a bill moves nothing. */
+.bulk-zone { position: relative; }
+.bulk-dock[data-floating] { position: absolute; left: 0; right: 0; bottom: calc(-1 * var(--bulk-room, 0px)); top: var(--bulk-head, 3rem); display: flex; flex-direction: column; justify-content: flex-end; pointer-events: none; }
+.bulk-dock[data-floating] > .bulk-bar { margin: 0; pointer-events: auto; }
+.bulk-dock[data-floating] > .bulk-bar[data-empty] { pointer-events: none; }
+/* K-946: the controls sit in two balanced rows at desktop width; a row has no lone tail control. */
+.bulk-bar .bulk-row { display: flex; flex: 1 1 100%; flex-wrap: wrap; align-items: center; gap: 8px; min-width: 0; }
+.bulk-bar .btn.small { padding-left: 10px; padding-right: 10px; }
+.bulk-bar .bulk-count { font-weight: 600; font-variant-numeric: tabular-nums; }
+/* K-1046: a menu never parts from its button, and a menu is at most 160 px: a long list or client
+   name ends in an ellipsis on the button and shows whole in the open menu. The bar's buttons take
+   10 px a side, so the first row fits the view at 1280 px with a four-digit count. */
+.bulk-bar .bulk-group { display: inline-flex; flex: none; flex-wrap: nowrap; align-items: center; gap: 8px; max-width: 100%; }
+.bulk-bar .sel { min-width: 0; max-width: 160px; }
+.bulk-bar > .bulk-row > .btn { flex: none; }
+@media (min-width: 641px) and (max-width: 1279px) {
+  /* Below 1280 px the two rows flow as one wrapped line, so the bar takes as few lines as it can. */
+  .bulk-bar .bulk-row { display: contents; }
+}
+.bulk-bar .confirm { justify-content: flex-start; }
+.bulk-confirm { display: flex; flex-direction: column; align-items: flex-start; gap: var(--space-2); margin: 0 0 var(--space-5); padding: 16px; }
+.folder-filters .clear-filters { display: inline-flex; align-items: center; min-height: var(--control-h); font-size: var(--text-small); }
+@media (max-width: 640px) {
+  /* K-949: on a phone the bar is one compact row that scrolls sideways, under the table rather
+     than floating over the selected row. */
+  .bulk-bar { flex-wrap: nowrap; overflow-x: auto; gap: 8px; padding: 8px 12px; max-width: 100%; }
+    .bulk-bar[data-floating] { position: static; bottom: auto; box-shadow: none; }
+    .bulk-dock[data-floating] { position: static; display: block; }
+    .bulk-dock[data-floating] > .bulk-bar { margin: var(--space-4) 0; }
+    .bulk-zone { padding-bottom: 0; }
+    .bulk-bar > * { flex: none; }
+    .bulk-bar .bulk-row { display: contents; }
+    .bulk-bar .bulk-group { width: auto; flex-wrap: nowrap; }
+    .bulk-bar .sel { min-width: 0; }
+    .bulk-bar .confirm { flex-wrap: nowrap; }
+}
+/* The position control fills its column and wraps a long grade ("Oppose unless amended") onto a
+   second line instead of running under its arrow and the Remove button. */
+.ws-area .t.bill-table .col-position .sel { width: 100%; max-width: 100%; }
+.ws-area .t.bill-table .col-position .sel > button { width: 100%; height: auto; min-height: var(--control-h-sm); padding-top: calc((var(--control-h-sm) - 1.25em) / 2 - 1px); padding-bottom: calc((var(--control-h-sm) - 1.25em) / 2 - 1px); line-height: 1.25; border-radius: 18px; }
+/* The column fixes the width, so only the chosen grade is drawn (the hidden longest option would
+   otherwise hold the track at one line), and it may wrap. */
+.ws-area .t.bill-table .col-position .sel > button,
+.ws-area .t.bill-table .col-position .mark { white-space: normal; }
+.ws-area .t.bill-table .col-position .sel-sizer { width: 100%; grid-template-columns: minmax(0, 1fr); }
+.ws-area .t.bill-table .col-position .sel-sizer > span:not(.sel-current) { display: none; }
+.ws-area .t.bill-table .col-position .sel-sizer > .sel-current { overflow: visible; text-overflow: clip; white-space: normal; }
+.ws-area .t.bill-table .col-position .mark { align-items: flex-start; }
+.ws-area .t.bill-table .col-position .sel > button { padding-left: 12px; padding-right: 32px; }
+.ws-area .t.bill-table .party-suffix { white-space: nowrap; }
+/* A board of five stages still fits beside the tree at 1,280 px. */
+.ws-area .board .col { min-width: 168px; }
+.ws-area .note + .box, .ws-area .box + .note { margin-top: 16px; }
+.ws-area .note + .phone-rows > div > .box, .ws-area .phone-rows + .note { margin-top: 16px; }
+
+/* Pick up where you left off: three bills under a 2 px ink rule, no boxes (home.css draws the cards
+   elsewhere, so these rules carry the frame's class to win). */
+.ws .recent { margin: 0 0 48px; }
+.ws .recent-head { margin-bottom: 16px; }
+.ws .recent-head h2 { font: 600 var(--text-sub)/1.25 var(--serif); }
+.ws .recent-head a { font-size: var(--text-body); font-weight: 500; text-decoration: none; }
+.ws .recent-head a:hover { text-decoration: underline; }
+.ws .recent-cards { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px; }
+.ws .recent-card { gap: 6px; padding: 14px 0 0; background: transparent; border: 0; border-top: 2px solid var(--ink); }
+.ws .recent-card:hover { background: transparent; border-color: var(--ink); }
+.ws .recent-card:hover .recent-title { color: var(--navy); }
+.ws .recent-title { font: var(--text-body)/1.4 var(--sans); }
+.ws .recent-meta { margin-top: 0; justify-content: flex-start; gap: 6px 12px; flex-wrap: wrap; }
+
+/* The Activity view: one table with a day header row, so every day uses the same columns; Alerted
+   is a small tag on its own line under the bill number (owner, 2026-12-02; W5). */
+.t.feed { table-layout: fixed; width: 100%; }
+.t.feed .col-bill { width: 128px; }
+.t.feed .col-action { width: auto; min-width: 0; }
+.t.feed .col-title { width: 24%; min-width: 0; color: var(--ink-2); }
+/* K-946: a graded position shows whole in the feed, wrapping if its column is narrow. */
+.t.feed .col-position { width: 200px; }
+.t.feed .col-position .pos-mark { white-space: normal; overflow-wrap: anywhere; }
+.t.feed .col-client { width: 120px; }
+.t.feed .feed-day-head th { padding: 28px 0 10px; text-align: left; }
+.t.feed .feed-day:first-child .feed-day-head th { padding-top: 0; }
+.t.feed .feed-day-head .day-rule { margin: 0; padding: 0 0 12px; }
+.t.feed .feed-title { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.t.feed tr:last-child td { border-bottom: 0; }
+.t.feed .col-action a { color: var(--ink); text-decoration-color: var(--line-strong); text-underline-offset: 3px; }
+.t.feed .col-action a:hover { color: var(--navy); text-decoration-color: var(--navy); }
+/* The feed's foot: the source line on the left, Older activity on the right, over one rule. */
+.feed-foot { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 24px; margin-top: 24px; padding-top: 16px; border-top: 1px solid var(--line); }
+.feed-foot .source, .ws-area .feed-foot .pager { margin: 0; }
+.ws-area .board + .source, .ws-area .scroll-x + .source, .ws-area .phone-rows + .source { margin-top: 24px; }
+.ws-area .pager + .source { margin-top: 16px; }
+/* Under a pager the source line keeps one height whether it names one source (plain text) or
+   several (with its "View all" button), so paging between the two moves nothing below it (K-614). */
+.ws-area .pager + .source { display: flex; align-items: center; min-height: 28px; }
+
+/* The Timeline view: the table's note, and Session cutoffs as a heading over dated lines. */
+.ws-area .cutoffs { margin-top: 48px; }
+.ws-area .cutoffs h2 { font-size: var(--text-sub); line-height: 1.25; }
+.ws-area .cutoffs h3 { font-size: var(--text-row); margin: 20px 0 8px; }
+.cutoff-group:first-of-type h3 { margin-top: 8px; }
+.cutoff-list { display: grid; gap: 8px; font-size: var(--text-row); }
+.cutoff-list .num { margin-right: 4px; font: 600 0.93em var(--mono); letter-spacing: -0.03em; }
+
+@media (max-width: 900px) {
+  .page:has(> .ws-area) { padding-bottom: 56px; }
+    .ws .recent-cards { grid-template-columns: minmax(0, 1fr); gap: 16px; }
+    .tree .item { min-height: 44px; }
+    .menu .drop a { min-height: 44px; display: flex; flex-direction: column; justify-content: center; }
+}
+/* At phone width the feed's rows become blocks: the row carries the rule and the column heads are
+   kept only for screen readers. A log or stack table does the same. */
+@media (max-width: 640px) {
+  .t.feed thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+    .t.feed { table-layout: auto; }
+    .t.feed, .t.feed tbody, .t.feed tr, .t.feed :is(td, th) { display: block; width: auto; }
+    /* K-949: the column widths are for the wide table only; on a phone the title takes the row. */
+    .t.feed col { width: auto !important; }
+    .t.feed :is(th, td):is(.col-bill, .col-action, .col-title, .col-position, .col-client) { width: auto; min-width: 0; }
+    .t.feed tr { padding: 14px 0; border-top: 1px solid var(--line); }
+    .ws-area .t.feed td, .ws-area .t.feed tr:last-child td { padding: 2px 0; border: 0; }
+    .ws-area .t.feed :is(th, td):is(:first-child, :last-child) { padding-left: 0; padding-right: 0; }
+    .t.feed .feed-day-head { padding: 24px 0 4px; border: 0; }
+    .t.feed .feed-day-head > th { padding: 0; }
+    .t.feed .feed-day:first-child .feed-day-head { padding-top: 0; }
+    .ws-area :is(.t.log, .t.stack) tr { padding: 12px 0; border-bottom: 0; border-top: 1px solid var(--line); }
+    .ws-area :is(.t.log, .t.stack) tr:last-child { border-bottom: 1px solid var(--line); }
+    .ws-area :is(.t.log, .t.stack) td, .ws-area :is(.t.log, .t.stack) tr:last-child td { border: 0; }
+    .ws-area .t.log td { padding: 0; }
+    .ws-area .t.stack td { padding: 4px 0; }
+}
+
+/* K-63: the lobbying report prints as a plain form. Only the page head and the report print;
+   the folder tree, the account bar, the footer, and anything marked .no-print stay off paper. */
+@media print {
+  .tree, .tree-open, .tree-scrim, .ws-bar, footer, .no-print { display: none !important; }
+    .ws { display: block; }
+    .print-report .box { border: 0; }
+    .print-report .scroll-x { overflow: visible; }
+    .print-report .t { font-size: 9pt; }
+}
+
+/* K-949: printing a workspace folder keeps the whole table, every position as plain text, and no
+   filter labels or list settings. */
+.ws-area .t.bill-table .print-position { display: none; }
+@media print {
+  .ws-area .folder-tools, .ws-area .saved-views, .ws-area .bulk-bar, .ws-area .list-settings,
+  .ws-area .t.bill-table .sel, .ws-area .t.bill-table .col-pick, .ws-area .t.bill-table .col-remove,
+  .folder-tools, .saved-views, .bulk-bar, .bulk-confirm, .list-settings,
+  .ws-reports #save-report, .ws-reports > .note, .ws-reports [data-upgrade],
+  .ws-reports .head .actions, .ws-reports .row-forms { display: none !important; }
+  .ws-area .t.bill-table { table-layout: auto !important; min-width: 0 !important; width: 100% !important; font-size: 8pt; }
+  .ws-area .t.bill-table :is(th, td) { width: auto !important; min-width: 0 !important; padding: 4pt !important; white-space: normal !important; overflow-wrap: break-word; }
+  /* Column heads stay whole words, so "Sponsor" never splits into letters. */
+  .ws-area .t.bill-table th { overflow-wrap: normal; word-break: normal; }
+  .ws-area .t.bill-table .print-position { display: inline !important; }
+  /* K-1044 review: on paper a title and an owner's name are whole, never clamped or cut. */
+  .ws-area .t.bill-table :is(.col-title .clamp-3, .client-name) { display: block !important; -webkit-line-clamp: none !important; line-clamp: none !important; overflow: visible !important; }
+  .ws-area .t.bill-table .owner-name { white-space: normal !important; overflow: visible !important; text-overflow: clip !important; }
+}
+
+/* K-383 (decision 0454): the workspace's other pages (dashboard, drafts, settings, reports, lobbying,
+   conflicts, Recently viewed, followed legislators, a chamber, a vote) in the same area look. They have
+   no board of their own, so they take the Workspace boards' frame: sections told apart by space, heads
+   at the sub size with their note or count on the right, tables without boxes, forms and the plan in
+   raised rounded cards. The dashboard's panels keep the section size, as the State board's do. */
+.ws-area .section { margin-top: 56px; }
+.ws-area > .section:first-child, .ws-area > :is(.settings-tabs, .note, .error) + .section { margin-top: 32px; }
+.ws-area > .section:first-child { margin-top: 0; }
+/* controls.css used to load after this file and set the first section under the settings tabs and a note flush (K-940: this file now loads after it, so the tie is settled here). */
+.ws-area > .settings-tabs + .note + .section { margin-top: 0; }
+.ws-area .section-head { margin-bottom: 16px; }
+.ws-area .section-head .note { color: var(--ink-2); }
+.ws-area :is(.section-head, .section) > h2 { font-size: var(--text-sub); line-height: 1.25; letter-spacing: 0; }
+.ws-area .panel > .section-head > h2 { font-size: var(--text-section); line-height: 1.1; letter-spacing: -0.015em; }
+.ws-insights .panel { margin-top: 72px; }
+.ws-insights > .panel:first-child { margin-top: 0; }
+.ws-insights .panel > .section-head { margin-bottom: 24px; }
+.ws-area .panel > .source:first-of-type { margin-top: 20px; }
+.ws-area .panel h3 { margin: 32px 0 12px; }
+.ws-area .panel > .section-head + * h3:first-child, .ws-area .panel > .section-head + h3 { margin-top: 0; }
+/* A chart's frame and a figure strip lose their box, as on the State board. */
+.ws-area .chart.box { background: transparent; border: 0; border-radius: 0; }
+.ws-area .chart.box.pad { padding: 0; }
+/* K-946: on a phone the "Show" filter of Recently viewed is two rows of two, so no label breaks into more than two lines. */
+@media (max-width: 640px) {
+  .ws-history .seg[aria-label="Show"] { grid-auto-flow: row; grid-template-columns: repeat(2, minmax(0, 1fr)); grid-auto-columns: auto; }
+}
+.ws-area .figures { border-top-color: var(--line); border-bottom-color: var(--line); margin: 0 0 32px; }
+/* K-946: on a phone the figures sit two to a row; wrapped flex items left a divider hanging at the end of each row. */
+@media (max-width: 640px) {
+  .ws-area .figures { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .ws-area .figures div { margin-right: 0; padding-right: 12px; border-right: 0; }
+}
+/* The settings tabs sit over the page's first section. */
+.ws-area > .settings-tabs { margin-bottom: 32px; }
+/* A table's own form row (New client): flush with the table, which already ends on a rule. */
+.ws-area .box.scroll-x > .box-foot { padding: 16px 0 0; border-top: 0; }
+.ws-area .box.scroll-x > .empty + .box-foot { padding-top: 12px; }
+/* At phone width (K-465, decision 0518): a panel's note goes under its title, never squeezed to the
+   right of it; a table too wide for the screen scrolls from screen edge to screen edge, so it is cut
+   at the glass, not in the middle of the gutter; cells sit 12 px apart; and a table's first column
+   (a bill or a name) keeps room for a few words a line. */
+@media (max-width: 640px) {
+  .ws-area .section-head:has(> h2 + .note:last-child) { flex-direction: column; align-items: flex-start; gap: var(--space-1); }
+    .ws-area .scroll-x:has(> table.t:not(.stack)) { margin-inline: calc(-1 * var(--gutter)); padding-inline: var(--gutter); }
+    .ws-area .t:not(.stack) :is(th, td) { padding-right: var(--space-3); }
+    .ws-area .scroll-x > .t:not(.stack) tbody > tr > :first-child:not(.col-pick) { min-width: 8.5rem; }
+    /* A .stack table (the dashboard's bill and count tables) becomes one block a row: the row's title,
+       then each cell under its column name. In the workspace it keeps the flat frame: no box inset, a
+       rule between rows, the gutter as its edge. */
+    .ws-area .t.stack tr { padding: var(--space-3) 0; border-top: 1px solid var(--line); border-bottom: 0; }
+    .ws-area .t.stack tr:last-child { border-bottom: 1px solid var(--line); }
+    /* Under a table that already ends on a rule (a panel's counts over its bill rows), one rule, not two. */
+    .ws-area .scroll-x:has(> .t) + .scroll-x > .t.stack tbody > tr:first-child { border-top: 0; }
+    .ws-area .t.stack :is(td, tbody th) { padding: var(--space-1) 0; border: 0; }
+    .ws-area .t.stack tr > :first-child { padding-bottom: var(--space-2); }
+}
+/* The plan, the alert rows, and a menu's drop: raised rounded cards. */
+.ws-area .plan-name { font: 600 var(--text-lede)/1.3 var(--serif); }
+.ws-area .box.alert-rows { background: transparent; border: 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); border-radius: 0; }
+.ws-area .alert-rows .follow-alert-row { padding: 14px 0; }
+/* An aside's heads, as on the workspace bill page: the lede size over a 1 px ink rule. */
+.ws-area .aside h3 { font-size: var(--text-lede); line-height: 1.3; border-bottom: 1px solid var(--ink); padding-bottom: 8px; }
+.ws-area .aside h3:not(:first-child) { margin-top: 32px; }
+/* The amendment editor: the conflict note is a rounded card; the comment box keeps its frame. */
+.ws-area .conflict { border-radius: 12px; border-color: var(--line); background: var(--raised); }
+/* Recently viewed: the columns size to their words, so the table fits beside the tree at 1,280 px. */
+.ws-area .vh-table :is(th, td) { padding-right: 16px; }
+.ws-area .vh-table :is(.vh-stage, .vh-since, .vh-visits, .vh-when) { width: auto; }
+.ws-area .vh-title { min-width: 200px; }
+.ws-area .vh-stage { min-width: 132px; }
+.ws-area .vh-stage .stage { flex-wrap: wrap; white-space: normal; gap: 4px 8px; }
+@media (max-width: 900px) {
+  .ws-area .section { margin-top: 40px; }
+    .ws-insights .panel { margin-top: 48px; }
+}
+
+/* The workspace bill detail page: aligned with the redesigned public bill page (unboxed tables,
+   baseline source lines, generous spacing, unclipped timeline, and raised aside cards). */
+.ws-bill .stage-track { margin-top: 32px; }
+.ws-bill .aside-layout { grid-template-columns: minmax(0, 1fr) 296px; gap: 44px; margin-top: 40px; }
+.ws-bill .section-head { justify-content: flex-start; gap: 8px 12px; }
+.ws-bill .section-head .source { margin: 0; }
+.ws-bill .section-head > :has(+ .source) { margin-right: auto; }
+.ws-bill .btl-box { border: 0; border-radius: 0; background: transparent; padding: 8px 0 4px; }
+.ws-bill .btl { min-width: 0; }
+.ws-bill .tabs [role="tabpanel"] { padding-top: 20px; }
+.ws-bill .aside.cards { display: flex; flex-direction: column; gap: 16px; }
+.ws-bill-card { padding: 18px 20px; background: var(--raised); border: 1px solid var(--line); border-radius: 14px; }
+.ws-bill-card .box { background: transparent; border: 0; border-radius: 0; padding: 0; }
+.ws-bill-related > .box.pad { padding: 18px 20px; background: var(--raised); border: 1px solid var(--line); border-radius: 14px; }
+.ws-bill-related > .source { margin: 8px 4px 0; }
+.ws-bill-related h4 { margin: 16px 0 6px; font-size: var(--text-small); font-weight: 600; color: var(--ink-2); }
+.ws-bill .aside h3 { font: 600 var(--text-row)/1.3 var(--serif); border-bottom: 1px solid var(--line); padding-bottom: 8px; margin: 0 0 12px; color: var(--ink); }
+.ws-bill .aside h3:not(:first-child) { margin-top: 22px; }
+.ws-bill-positions > li + li { margin-top: 14px; padding-top: 14px; border-top: 1px solid var(--line); }
+.ws-bill .aside details > summary { list-style: none; display: inline-flex; align-items: center; gap: 6px; padding: 6px 0; font-size: var(--text-small); font-weight: 500; color: var(--navy); cursor: pointer; transition: color 120ms var(--ease); }
+.ws-bill .aside details > summary::-webkit-details-marker { display: none; }
+.ws-bill .aside details > summary::after { content: ""; flex: none; width: 10px; height: 10px; background: var(--caret) no-repeat center / 10px 10px; transition: transform 140ms var(--ease); }
+.ws-bill .aside details[open] > summary::after { transform: rotate(180deg); }
+/* K-946: the Show all fold and the source list draw their own caret, so the aside adds none. */
+.ws-bill .aside details.more > summary::after,
+.ws-bill .aside details.source-disclosure > summary::after { content: none; display: none; }
+.ws-bill .aside details > summary:hover { color: var(--navy-hover); }
+@media (max-width: 640px) {
+  .ws-bill .section-head .source { flex-basis: 100%; }
+}
+@media (max-width: 1080px) {
+  .ws-bill .aside-layout { grid-template-columns: minmax(0, 1fr); gap: 36px; }
+}
+/* The bill page's list of what changed since the reader last looked. */
+/* "Changed since your last visit" (K-757): one rounded card, like the site's other boxes,
+   with each change in plain weight (not one bold run-on line) and a muted time. */
+.since-visit:not(#_) { border: 1px solid var(--line); border-radius: 14px; background: var(--raised); padding: 18px 22px; margin: 0 0 24px; }
+.since-visit .section-head { margin-bottom: 6px; }
+.since-list { display: grid; gap: 0; margin: 0; }
+.since-list li { display: grid; gap: 4px; padding: 12px 0; border-top: 1px solid var(--line); }
+.since-list li:first-child { border-top: 0; padding-top: 4px; }
+.since-list li:last-child { padding-bottom: 0; }
+.since-text { font-weight: 400; color: var(--ink); line-height: 1.45; overflow-wrap: anywhere; }
+.since-visit .since-alert-note { margin: 12px 0 0; }
+.since-visit .since-next { margin: 12px 0 0; font-size: var(--text-row); }
+
+/* Saved views of a list (K-940, decision 0841): one quiet fold under the filter row. */
+.saved-views { margin: 0 0 16px; font-size: var(--text-row); }
+.saved-views > summary { cursor: pointer; color: var(--muted); min-height: 32px; display: flex; align-items: center; }
+@media (max-width: 900px) { .saved-views > summary { min-height: 44px; } }
+.saved-view-list { list-style: none; margin: 8px 0; padding: 0; display: grid; gap: 6px; }
+.saved-view-list li { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; }
+.saved-view-list a[aria-current="true"] { background: var(--track); border-radius: 4px; }
+.saved-view-edit > summary { cursor: pointer; color: var(--muted); font-size: var(--text-small); }
+.saved-view-form { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; margin: 8px 0; }
+.saved-view-form input[name="name"] { min-height: 36px; max-width: 100%; }
+.saved-view-buttons { display: inline-flex; gap: 8px; }
+.saved-view-delete { margin: 8px 0 0; }
+
+/* K-949: rename and archive on a list's own page, and archived lists in the folder tree. */
+.list-settings { position: relative; }
+.list-settings > summary { list-style: none; cursor: pointer; }
+.list-settings > summary::-webkit-details-marker { display: none; }
+.list-settings-panel {
+  position: absolute; left: 0; top: calc(100% + 6px); z-index: 20; width: min(320px, calc(100vw - 32px));
+  display: flex; flex-direction: column; gap: 12px; padding: 14px; text-align: left;
+  background: var(--raised); border: 1px solid var(--line); border-radius: 14px; box-shadow: var(--shadow-menu);
+}
+.list-rename-form { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 8px; }
+.list-rename-form label { display: flex; flex: 1 1 160px; flex-direction: column; gap: 6px; min-width: 0; margin: 0; font-size: var(--text-small); font-weight: 500; color: var(--ink-2); }
+.list-rename-form input { width: 100%; min-width: 0; }
+.list-archive-form { display: flex; justify-content: flex-start; }
+/* K-949, K-1046: the panel opens from the button's left edge (where the button starts a row, hung from
+   its right edge it ran off the window at 768 px). Where that would pass the page's right edge (the
+   button ends a row), anchor positioning flips it to hang from the button's right edge. The list
+   settings box is then not the panel's containing block, so the flip is judged against the page. */
+.list-settings > summary { anchor-name: --list-settings; }
+@supports (position-try-fallbacks: flip-inline) {
+  .list-settings { position: static; }
+    .list-settings-panel { position-anchor: --list-settings; left: anchor(left); right: auto; top: calc(anchor(bottom) + 6px); position-try-fallbacks: flip-inline; }
+}
+.archived-lists { margin: 8px 0 0; font-size: var(--text-small); }
+.archived-lists ul { list-style: none; margin: 0; padding: 0 8px; display: grid; gap: 6px; }
+.archived-lists li { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px; min-width: 0; }
+.archived-lists li > span { min-width: 0; overflow-wrap: anywhere; }
+.archived-lists .archived-restore { display: inline-flex; flex-direction: row; width: auto; margin: 0; padding: 0; }
+.archived-lists .btn { width: auto; }
+
+/* K-1063 (decision 0927). */
+/* Review position is a line of its own under the menu, never touching it. */
+.ws-area .t.bill-table .col-position .pos-review { margin: 8px 0 0; }
+/* K-1067 (decision 0931): every cell of a row starts on one line. Cells sit at the top, and a control
+   taller than a line of text (the box, the position, Remove) is lifted by half the difference, so
+   its first line's middle is the text's, whatever wraps under it. */
+.ws-area .t.bill-table tbody :is(td, th) { vertical-align: top; padding-top: 18px; padding-bottom: 16px; }
+.ws-area .t.bill-table td > :is(.note, .bill-place):first-child { margin-top: 0; line-height: calc(1.45 * var(--text-row)); }
+.ws-area .t.bill-table td .bulk-pick { margin: calc((1.45em - 36px) / 2) 0; }
+.ws-area .t.bill-table .col-position .sel { margin-top: calc((1.45 * var(--text-row) - var(--control-h-sm)) / 2); }
+.ws-area .t.bill-table .col-remove .btn { margin-top: calc((1.45 * var(--text-row) - var(--control-h-sm)) / 2); vertical-align: top; }
+.ws-area .t.bill-table td > .stage > .pips { min-height: 1.45em; align-items: center; position: relative; top: -2px; }
+@media (max-width: 900px), (pointer: coarse) {
+  .ws-area .t.bill-table td .bulk-pick { margin: calc((1.45em - 44px) / 2) 0; }
+}
+/* Add bills on a list that already has some is one line until opened. */
+.ws-area .add-bills { border-top: 0; }
+.ws-area .add-bills > summary { padding: 8px 0; width: fit-content; }
+.ws-area .since-more { margin-top: 8px; }
+/* The dashboard's empty panels, a line each. */
+.quiet-list { display: grid; gap: 8px; margin: 0; }
+.quiet-list > div { display: grid; grid-template-columns: 200px minmax(0, 1fr); gap: 4px 16px; }
+.quiet-list dt { font-weight: 500; color: var(--ink); }
+.quiet-list dd { margin: 0; color: var(--ink-2); }
+@media (max-width: 640px) { .quiet-list > div { grid-template-columns: minmax(0, 1fr); } }
+.states-map { margin-top: 28px; }

@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfHearing xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://WSLWebServices.leg.wa.gov/">
+  <Hearing>
+    <BillId>HB 1101</BillId>
+    <Biennium>2025-26</Biennium>
+    <CommitteeMeeting>
+      <AgendaId>32450</AgendaId>
+      <Agency>House</Agency>
+      <Committees>
+        <Committee>
+          <Id>31647</Id>
+          <Name>Community Safety</Name>
+          <LongName>House Community Safety</LongName>
+          <Agency>House</Agency>
+          <Acronym>CS</Acronym>
+          <Phone />
+        </Committee>
+      </Committees>
+      <Room>House Hearing Rm D and Virtual</Room>
+      <Building>John L. O'Brien Building</Building>
+      <Address>Olympia, WA</Address>
+      <City>Olympia</City>
+      <State>WA</State>
+      <ZipCode>0</ZipCode>
+      <Date>2025-01-21T16:00:00</Date>
+      <Cancelled>false</Cancelled>
+      <RevisedDate>0001-01-01T00:00:00</RevisedDate>
+      <ContactInformation />
+      <CommitteeType>Full Committee</CommitteeType>
+      <Notes>See https://app.leg.wa.gov/csi/house for information about viewing and providing public testimony at committee meetings.
+
+To view committee meetings or access the committee meeting documents, visit the Legislature's committee schedules, agendas, and documents website:  https://app.leg.wa.gov/committeeschedules</Notes>
+    </CommitteeMeeting>
+    <HearingType>Public</HearingType>
+    <HearingTypeDescription>Concerning vehicular homicide offenses. (Remote Testimony Available).</HearingTypeDescription>
+  </Hearing>
+  <Hearing>
+    <BillId>HB 1101</BillId>
+    <Biennium>2025-26</Biennium>
+    <CommitteeMeeting>
+      <AgendaId>32555</AgendaId>
+      <Agency>House</Agency>
+      <Committees>
+        <Committee>
+          <Id>31647</Id>
+          <Name>Community Safety</Name>
+          <LongName>House Community Safety</LongName>
+          <Agency>House</Agency>
+          <Acronym>CS</Acronym>
+          <Phone />
+        </Committee>
+      </Committees>
+      <Room>House Hearing Rm D and Virtual</Room>
+      <Building>John L. O'Brien Building</Building>
+      <Address>Olympia, WA</Address>
+      <City>Olympia</City>
+      <State>WA</State>
+      <ZipCode>0</ZipCode>
+      <Date>2025-01-30T08:00:00</Date>
+      <Cancelled>false</Cancelled>
+      <RevisedDate>2025-01-27T16:55:36.607</RevisedDate>
+      <ContactInformation />
+      <CommitteeType>Full Committee</CommitteeType>
+      <Notes>See https://app.leg.wa.gov/csi/house for information about viewing and providing public testimony at committee meetings.
+
+To view committee meetings or access the committee meeting documents, visit the Legislature's committee schedules, agendas, and documents website:  https://app.leg.wa.gov/committeeschedules</Notes>
+    </CommitteeMeeting>
+    <HearingType>Executive</HearingType>
+    <HearingTypeDescription>Concerning vehicular homicide offenses.</HearingTypeDescription>
+  </Hearing>
+</ArrayOfHearing>

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfLegislation xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://WSLWebServices.leg.wa.gov/">
+  <Legislation>
+    <Biennium>2025-26</Biennium>
+    <BillId>SB 5963</BillId>
+    <BillNumber>5963</BillNumber>
+    <SubstituteVersion>0</SubstituteVersion>
+    <EngrossedVersion>0</EngrossedVersion>
+    <ShortLegislationType>
+      <ShortLegislationType>B</ShortLegislationType>
+      <LongLegislationType>Bill</LongLegislationType>
+    </ShortLegislationType>
+    <OriginalAgency>Senate</OriginalAgency>
+    <Active>true</Active>
+    <StateFiscalNote>true</StateFiscalNote>
+    <LocalFiscalNote>false</LocalFiscalNote>
+    <Appropriations>false</Appropriations>
+    <RequestedByGovernor>false</RequestedByGovernor>
+    <RequestedByBudgetCommittee>false</RequestedByBudgetCommittee>
+    <RequestedByDepartment>false</RequestedByDepartment>
+    <RequestedByOther>true</RequestedByOther>
+    <ShortDescription>Passport to careers program</ShortDescription>
+    <Request>Z-0567.1</Request>
+    <IntroducedDate>2026-01-12T00:00:00</IntroducedDate>
+    <CurrentStatus>
+      <BillId>SB 5963</BillId>
+      <HistoryLine>Effective date 6/11/2026.</HistoryLine>
+      <ActionDate>2026-03-14T00:00:00</ActionDate>
+      <AmendedByOppositeBody>false</AmendedByOppositeBody>
+      <PartialVeto>false</PartialVeto>
+      <Veto>false</Veto>
+      <AmendmentsExist>false</AmendmentsExist>
+      <Status>C 44 L 26</Status>
+    </CurrentStatus>
+    <Sponsor>(Nobles)</Sponsor>
+    <PrimeSponsorID>31536</PrimeSponsorID>
+    <LongDescription>Modifying funding for the passport to careers program and eligibility for the Washington college grant.</LongDescription>
+    <LegalTitle>AN ACT Relating to modifying funding for the passport to careers program, and permitting students eligible for the passport to careers program to automatically qualify as income-eligible for the purpose of receiving the Washington college grant;</LegalTitle>
+    <Companions>
+      <Companion>
+        <Biennium>2025-26</Biennium>
+        <BillId>HB 2586</BillId>
+        <Status>HRules R</Status>
+      </Companion>
+    </Companions>
+  </Legislation>
+</ArrayOfLegislation>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfHearing xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://WSLWebServices.leg.wa.gov/">
+  <Hearing>
+    <BillId>SB 5251</BillId>
+    <Biennium>2025-26</Biennium>
+    <CommitteeMeeting>
+      <AgendaId>32437</AgendaId>
+      <Agency>Senate</Agency>
+      <Committees>
+        <Committee>
+          <Id>29195</Id>
+          <Name>Business, Trade &amp; Economic Development</Name>
+          <LongName>Senate Business, Trade &amp; Economic Development</LongName>
+          <Agency>Senate</Agency>
+          <Acronym>BTE</Acronym>
+          <Phone />
+        </Committee>
+      </Committees>
+      <Room>Senate Hearing Rm 2 and Virtual</Room>
+      <Building>J.A. Cherberg</Building>
+      <Address>Olympia, WA</Address>
+      <City>Olympia</City>
+      <State>WA</State>
+      <ZipCode>0</ZipCode>
+      <Date>2025-01-23T08:00:00</Date>
+      <Cancelled>false</Cancelled>
+      <RevisedDate>2025-01-17T16:41:20.61</RevisedDate>
+      <ContactInformation />
+      <CommitteeType>Full Committee</CommitteeType>
+      <Notes>Possible executive session on bills heard in committee. Possible other business.
+
+See https://app.leg.wa.gov/CSI/Senate for testimony options. To view committee meetings or access the committee meeting documents, visit the Legislature's committee schedules, agendas, and documents website:  https://app.leg.wa.gov/committeeschedules</Notes>
+    </CommitteeMeeting>
+    <HearingType>Public</HearingType>
+    <HearingTypeDescription>Concerning lodging tax revenues. (Remote Testimony Available).</HearingTypeDescription>
+  </Hearing>
+</ArrayOfHearing>

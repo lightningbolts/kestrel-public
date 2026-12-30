@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfMember xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://WSLWebServices.leg.wa.gov/">
+  <Member>
+    <Id>17117</Id>
+    <Name>Jessica Bateman</Name>
+    <LongName>Senator Bateman</LongName>
+    <Agency>Senate</Agency>
+    <Acronym>BATE</Acronym>
+    <Party>Democrat</Party>
+    <District>22</District>
+    <Phone>(360) 786-7642</Phone>
+    <Email>jessica.bateman@leg.wa.gov</Email>
+    <FirstName>Jessica</FirstName>
+    <LastName>Bateman</LastName>
+  </Member>
+  <Member>
+    <Id>34024</Id>
+    <Name>Emily Alvarado</Name>
+    <LongName>Senator Alvarado</LongName>
+    <Agency>Senate</Agency>
+    <Acronym>ALVA</Acronym>
+    <Party>Democrat</Party>
+    <District>34</District>
+    <Phone>(360) 786-7667</Phone>
+    <Email>Emily.Alvarado@leg.wa.gov</Email>
+    <FirstName>Emily</FirstName>
+    <LastName>Alvarado</LastName>
+  </Member>
+  <Member>
+    <Id>29096</Id>
+    <Name>Keith Goehner</Name>
+    <LongName>Senator Goehner</LongName>
+    <Agency>Senate</Agency>
+    <Acronym>GOEH</Acronym>
+    <Party>Republican</Party>
+    <District>12</District>
+    <Phone>(360) 786-7622</Phone>
+    <Email>keith.goehner@leg.wa.gov</Email>
+    <FirstName>Keith</FirstName>
+    <LastName>Goehner</LastName>
+  </Member>
+  <Member>
+    <Id>29101</Id>
+    <Name>Chris Gildon</Name>
+    <LongName>Senator Gildon</LongName>
+    <Agency>Senate</Agency>
+    <Acronym>GILD</Acronym>
+    <Party>Republican</Party>
+    <District>25</District>
+    <Phone>(360) 786-7648</Phone>
+    <Email>chris.gildon@leg.wa.gov</Email>
+    <FirstName>Chris</FirstName>
+    <LastName>Gildon</LastName>
+  </Member>
+  <Member>
+    <Id>14205</Id>
+    <Name>Tina Orwall</Name>
+    <LongName>Senator Orwall</LongName>
+    <Agency>Senate</Agency>
+    <Acronym>ORWA</Acronym>
+    <Party>Democrat</Party>
+    <District>33</District>
+    <Phone>(360) 786-7664</Phone>
+    <Email>tina.orwall@leg.wa.gov</Email>
+    <FirstName>Tina</FirstName>
+    <LastName>Orwall</LastName>
+  </Member>
+  <Member>
+    <Id>29089</Id>
+    <Name>Jesse Salomon</Name>
+    <LongName>Senator Salomon</LongName>
+    <Agency>Senate</Agency>
+    <Acronym>SALO</Acronym>
+    <Party>Democrat</Party>
+    <District>32</District>
+    <Phone>(360) 786-7662</Phone>
+    <Email>jesse.salomon@leg.wa.gov</Email>
+    <FirstName>Jesse</FirstName>
+    <LastName>Salomon</LastName>
+  </Member>
+  <Member>
+    <Id>20732</Id>
+    <Name>Yasmin Trudeau</Name>
+    <LongName>Senator Trudeau</LongName>
+    <Agency>Senate</Agency>
+    <Acronym>TRUD</Acronym>
+    <Party>Democrat</Party>
+    <District>27</District>
+    <Phone>(360) 786-7652</Phone>
+    <Email>yasmin.trudeau@leg.wa.gov</Email>
+    <FirstName>Yasmin</FirstName>
+    <LastName>Trudeau</LastName>
+  </Member>
+</ArrayOfMember>

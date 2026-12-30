@@ -1,0 +1,5 @@
+{
+  "000.gz": "https://data.ct.gov/api/views/4ixq-tnwe.json",
+  "001.gz": "https://data.ct.gov/resource/4ixq-tnwe.json?%24select=count%28%2A%29+as+source_rows&%24where=1%3D1",
+  "002.gz": "https://data.ct.gov/resource/4ixq-tnwe.json?%24select=last_name%2Cfirst_name%2Corganization_name%2Cmember_type_type%2Cregister_date%2Cstatus%2Ccount%28%2A%29+as+source_rows&%24where=1%3D1&%24group=last_name%2Cfirst_name%2Corganization_name%2Cmember_type_type%2Cregister_date%2Cstatus&%24order=last_name%2Cfirst_name%2Corganization_name%2Cmember_type_type%2Cregister_date%2Cstatus&%24limit=50000&%24offset=0"
+}

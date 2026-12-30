@@ -1,0 +1,138 @@
+{
+ "actions": [
+  {
+   "acted_on": "2026-03-12",
+   "actor": "chamber",
+   "chamber_id": "wa-lower",
+   "classification": [
+    "introduction",
+    "reading-1"
+   ],
+   "committee_source_key": null,
+   "description": "Read first time, rules suspended, and placed on second reading calendar."
+  },
+  {
+   "acted_on": "2026-03-12",
+   "actor": "chamber",
+   "chamber_id": "wa-lower",
+   "classification": [
+    "passage"
+   ],
+   "committee_source_key": null,
+   "description": "Third reading, adopted."
+  },
+  {
+   "acted_on": "2026-03-12",
+   "actor": "chamber",
+   "chamber_id": "wa-upper",
+   "classification": [
+    "reading-1"
+   ],
+   "committee_source_key": null,
+   "description": "Read first time, rules suspended, and placed on second reading calendar."
+  },
+  {
+   "acted_on": "2026-03-12",
+   "actor": "chamber",
+   "chamber_id": "wa-upper",
+   "classification": [
+    "passage"
+   ],
+   "committee_source_key": null,
+   "description": "Third reading, adopted."
+  },
+  {
+   "acted_on": "2026-03-12",
+   "actor": "chamber",
+   "chamber_id": "wa-lower",
+   "classification": [],
+   "committee_source_key": null,
+   "description": "Speaker signed."
+  },
+  {
+   "acted_on": "2026-03-12",
+   "actor": "chamber",
+   "chamber_id": "wa-upper",
+   "classification": [],
+   "committee_source_key": null,
+   "description": "President signed."
+  },
+  {
+   "acted_on": "2026-03-12",
+   "actor": "other",
+   "chamber_id": null,
+   "classification": [
+    "filing"
+   ],
+   "committee_source_key": null,
+   "description": "Filed with Secretary of State."
+  }
+ ],
+ "base_number": 4409,
+ "bill_type": "HCR",
+ "classification": [
+  "concurrent resolution"
+ ],
+ "committees": [],
+ "description": null,
+ "effective_on": null,
+ "hearings": [],
+ "identifier": "HCR 4409",
+ "introduced_on": "2026-03-12",
+ "jurisdiction_id": "ocd-jurisdiction/country:us/state:wa/government",
+ "origin_chamber_id": "wa-lower",
+ "other_source_keys": [],
+ "session_ended": false,
+ "session_identifier": "2025-2026",
+ "session_law_cite": null,
+ "short_title": "Adjourning SINE DIE",
+ "simple_resolution": false,
+ "source": "wa-wslws",
+ "source_key": "2025-26/HCR 4409",
+ "sponsors": [
+  {
+   "added_on": null,
+   "chamber_id": "wa-lower",
+   "kind": "primary",
+   "name_raw": "Fitzgibbon",
+   "ocd_person_id": null,
+   "ordinal": 0,
+   "person_id": null,
+   "removed_on": null,
+   "source_member_id": "13198"
+  },
+  {
+   "added_on": null,
+   "chamber_id": "wa-lower",
+   "kind": "cosponsor",
+   "name_raw": "Corry",
+   "ocd_person_id": null,
+   "ordinal": 1,
+   "person_id": null,
+   "removed_on": null,
+   "source_member_id": "29097"
+  }
+ ],
+ "subjects": [],
+ "title": "Adjourning SINE DIE.",
+ "unicameral": false,
+ "versions": [
+  {
+   "media_type": "application/pdf",
+   "note": "House Concurrent Resolution 4409",
+   "source_version_key": "4409",
+   "url": "http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/House Concurrent Resolutions/4409.pdf",
+   "version_date": "2026-03-11",
+   "version_label": "Original Bill"
+  },
+  {
+   "media_type": "application/pdf",
+   "note": "House Concurrent Resolution 4409 - as passed by the Legislature",
+   "source_version_key": "4409.PL",
+   "url": "http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/House Passed Legislature/4409.PL.pdf",
+   "version_date": "2026-03-12",
+   "version_label": "Bill as Passed Legislature"
+  }
+ ],
+ "votes": []
+}

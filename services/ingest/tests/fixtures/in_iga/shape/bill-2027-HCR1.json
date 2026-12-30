@@ -1,0 +1,35 @@
+{
+  "billName": "HC0001",
+  "displayName": "HC0001",
+  "originChamber": "house",
+  "year": 2027,
+  "description": "Honoring the Indiana State Police.",
+  "authors": [
+    {
+      "firstName": "Ann",
+      "lastName": "Example",
+      "link": "/2027/legislators/ann_example_1"
+    }
+  ],
+  "coauthors": [],
+  "sponsors": [],
+  "cosponsors": [],
+  "actions": {
+    "link": "/2027/bills/hc0001/actions"
+  },
+  "versions": [
+    {
+      "billName": "HC0001",
+      "printVersionName": "HC0001.01.INTR",
+      "stageVerbose": "Introduced House Concurrent Resolution (H)",
+      "filed": "2027-01-07",
+      "link": "/2027/bills/hc0001/versions/hc0001.01.intr"
+    }
+  ],
+  "latestVersion": {
+    "shortDescription": "Honoring the Indiana State Police",
+    "digest": "",
+    "subjects": []
+  },
+  "all_rollcalls": []
+}

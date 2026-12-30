@@ -1,0 +1,37 @@
+{
+  "1128-S.pdf": {
+    "fetched_at": "2026-11-20T17:27:01+00:00",
+    "media_type": "application/pdf",
+    "sha256": "3dd6454147829531f8f57ea4193a5a164ed54c01a5ccbf1ed4826c039fc3179f",
+    "url": "http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/House Bills/1128-S.pdf",
+    "user_agent": "Kestrel/0.0.0 (+https://github.com/lightningbolts/kestrel)"
+  },
+  "1128-S2.PL.pdf": {
+    "fetched_at": "2026-11-20T17:33:51+00:00",
+    "media_type": "application/pdf",
+    "sha256": "416219da0d1808383571c4a2b65d9288ad69ff6837c22c4d67b92b0b28e15135",
+    "url": "http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/House Passed Legislature/1128-S2.PL.pdf",
+    "user_agent": "Kestrel/0.0.0 (+https://github.com/lightningbolts/kestrel)"
+  },
+  "1128-S2.SL.pdf": {
+    "fetched_at": "2026-11-20T17:33:52+00:00",
+    "media_type": "application/pdf",
+    "sha256": "030e10ceaf266464c51819d3fc648634cc416f7f43c1a358b712b20b86abeadb",
+    "url": "http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/Session Laws/House/1128-S2.SL.pdf",
+    "user_agent": "Kestrel/0.0.0 (+https://github.com/lightningbolts/kestrel)"
+  },
+  "1128-S2.pdf": {
+    "fetched_at": "2026-11-20T17:27:02+00:00",
+    "media_type": "application/pdf",
+    "sha256": "e34b8d08367d70963964650ff19ea3aa42bfbe0e232ad0645d9dd6b7a03177f2",
+    "url": "http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/House Bills/1128-S2.pdf",
+    "user_agent": "Kestrel/0.0.0 (+https://github.com/lightningbolts/kestrel)"
+  },
+  "1128.pdf": {
+    "fetched_at": "2026-11-20T17:27:00+00:00",
+    "media_type": "application/pdf",
+    "sha256": "fbfc1d96e84961c6c3813c1a9f50a7417bf2c3efd4fadcbee5397fa9ef42a835",
+    "url": "http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/House Bills/1128.pdf",
+    "user_agent": "Kestrel/0.0.0 (+https://github.com/lightningbolts/kestrel)"
+  }
+}

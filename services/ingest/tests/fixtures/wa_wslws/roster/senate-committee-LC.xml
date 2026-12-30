@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfMember xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://WSLWebServices.leg.wa.gov/">
+  <Member>
+    <Id>27290</Id>
+    <Name>Rebecca Saldaña</Name>
+    <LongName>Senator Saldaña</LongName>
+    <Agency>Senate</Agency>
+    <Acronym>SALD</Acronym>
+    <Party>Democrat</Party>
+    <District>37</District>
+    <Phone>(360) 786-7688</Phone>
+    <Email>rebecca.saldana@leg.wa.gov</Email>
+    <FirstName>Rebecca</FirstName>
+    <LastName>Saldaña</LastName>
+  </Member>
+  <Member>
+    <Id>34024</Id>
+    <Name>Emily Alvarado</Name>
+    <LongName>Senator Alvarado</LongName>
+    <Agency>Senate</Agency>
+    <Acronym>ALVA</Acronym>
+    <Party>Democrat</Party>
+    <District>34</District>
+    <Phone>(360) 786-7667</Phone>
+    <Email>Emily.Alvarado@leg.wa.gov</Email>
+    <FirstName>Emily</FirstName>
+    <LastName>Alvarado</LastName>
+  </Member>
+  <Member>
+    <Id>972</Id>
+    <Name>Steve Conway</Name>
+    <LongName>Senator Conway</LongName>
+    <Agency>Senate</Agency>
+    <Acronym>CONW</Acronym>
+    <Party>Democrat</Party>
+    <District>29</District>
+    <Phone>(360) 786-7656</Phone>
+    <Email>steve.conway@leg.wa.gov</Email>
+    <FirstName>Steve</FirstName>
+    <LastName>Conway</LastName>
+  </Member>
+  <Member>
+    <Id>13199</Id>
+    <Name>Curtis King</Name>
+    <LongName>Senator King</LongName>
+    <Agency>Senate</Agency>
+    <Acronym>KING</Acronym>
+    <Party>Republican</Party>
+    <District>14</District>
+    <Phone>(360) 786-7626</Phone>
+    <Email>curtis.king@leg.wa.gov</Email>
+    <FirstName>Curtis</FirstName>
+    <LastName>King</LastName>
+  </Member>
+  <Member>
+    <Id>17289</Id>
+    <Name>John Braun</Name>
+    <LongName>Senator Braun</LongName>
+    <Agency>Senate</Agency>
+    <Acronym>BRAU</Acronym>
+    <Party>Republican</Party>
+    <District>20</District>
+    <Phone>(360) 786-7638</Phone>
+    <Email>John.Braun@leg.wa.gov</Email>
+    <FirstName>John</FirstName>
+    <LastName>Braun</LastName>
+  </Member>
+  <Member>
+    <Id>35410</Id>
+    <Name>Victoria Hunt</Name>
+    <LongName>Senator Hunt</LongName>
+    <Agency>Senate</Agency>
+    <Acronym>HUNV</Acronym>
+    <Party>Democrat</Party>
+    <District>5</District>
+    <Phone>(360) 786-7608</Phone>
+    <Email>Victoria.Hunt@leg.wa.gov</Email>
+    <FirstName>Victoria</FirstName>
+    <LastName>Hunt</LastName>
+  </Member>
+  <Member>
+    <Id>17221</Id>
+    <Name>Drew MacEwen</Name>
+    <LongName>Senator MacEwen</LongName>
+    <Agency>Senate</Agency>
+    <Acronym>MACE</Acronym>
+    <Party>Republican</Party>
+    <District>35</District>
+    <Phone>(360) 786-7668</Phone>
+    <Email>drew.macewen@leg.wa.gov</Email>
+    <FirstName>Drew</FirstName>
+    <LastName>MacEwen</LastName>
+  </Member>
+  <Member>
+    <Id>652</Id>
+    <Name>Mark Schoesler</Name>
+    <LongName>Senator Schoesler</LongName>
+    <Agency>Senate</Agency>
+    <Acronym>SCHO</Acronym>
+    <Party>Republican</Party>
+    <District>9</District>
+    <Phone>(360) 786-7620</Phone>
+    <Email>mark.schoesler@leg.wa.gov</Email>
+    <FirstName>Mark</FirstName>
+    <LastName>Schoesler</LastName>
+  </Member>
+  <Member>
+    <Id>15809</Id>
+    <Name>Derek Stanford</Name>
+    <LongName>Senator Stanford</LongName>
+    <Agency>Senate</Agency>
+    <Acronym>STAN</Acronym>
+    <Party>Democrat</Party>
+    <District>1</District>
+    <Phone>(360) 786-7600</Phone>
+    <Email>derek.stanford@leg.wa.gov</Email>
+    <FirstName>Derek</FirstName>
+    <LastName>Stanford</LastName>
+  </Member>
+</ArrayOfMember>

@@ -1,0 +1,31 @@
+# Dependencies
+node_modules/
+.venv/
+__pycache__/
+*.pyc
+
+# Build output
+.next/
+.open-next/
+.wrangler/
+dist/
+build/
+
+# Local data and secrets
+.env
+.env.*
+!.env.example
+*.dump
+*.sql.gz
+/data/
+fixtures/**/*.large
+.DS_Store
+
+# Tooling
+*.tsbuildinfo
+.ruff_cache/
+.mypy_cache/
+.pytest_cache/
+
+# A local pull request draft; the body goes in the pull request, not the repo
+/PR.md

@@ -1,0 +1,17 @@
+{
+  "assemblies": {
+    "url": "https://ndlegis.gov/api/data/assemblies.json",
+    "last_modified": "Thu, 13 Aug 2026 20:43:47 GMT",
+    "etag": null
+  },
+  "bills": {
+    "url": "https://ndlegis.gov/api/assembly/69-2025/data/bills.json",
+    "last_modified": "Tue, 24 Nov 2026 17:48:23 GMT",
+    "etag": null
+  },
+  "roll_call": {
+    "url": "https://ndlegis.gov/api/assembly/69-2025/data/roll_call.json",
+    "last_modified": "Mon, 14 Sep 2026 17:28:02 GMT",
+    "etag": null
+  }
+}

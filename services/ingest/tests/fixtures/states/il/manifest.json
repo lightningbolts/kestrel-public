@@ -1,0 +1,6 @@
+{
+  "000.gz": "https://data.illinois.gov/resource/9xbi-x7x8.json?%24select=count%28%2A%29+as+source_rows&%24where=ent_reg_year+%3D+%272025%27+and+%28ent_id+in%28%272%27%2C%2710%27%2C%279225%27%2C%279725%27%29%29",
+  "001.gz": "https://data.illinois.gov/resource/9xbi-x7x8.json?%24select=ent_reg_year%2Cent_id%2Cent_name%2Cclient_id%2Cclient_name%2Ccount%28%2A%29+as+source_rows&%24where=ent_reg_year+%3D+%272025%27+and+%28ent_id+in%28%272%27%2C%2710%27%2C%279225%27%2C%279725%27%29%29&%24group=ent_reg_year%2Cent_id%2Cent_name%2Cclient_id%2Cclient_name&%24order=ent_reg_year%2Cent_id%2Cent_name%2Cclient_id%2Cclient_name&%24limit=100&%24offset=0",
+  "002.gz": "https://data.illinois.gov/resource/9xbi-x7x8.json?%24select=count%28%2A%29+as+source_rows&%24where=ent_reg_year+%3D+%272026%27+and+%28ent_id+in%28%272%27%2C%2710%27%2C%279225%27%2C%279725%27%29%29",
+  "003.gz": "https://data.illinois.gov/resource/9xbi-x7x8.json?%24select=ent_reg_year%2Cent_id%2Cent_name%2Cclient_id%2Cclient_name%2Ccount%28%2A%29+as+source_rows&%24where=ent_reg_year+%3D+%272026%27+and+%28ent_id+in%28%272%27%2C%2710%27%2C%279225%27%2C%279725%27%29%29&%24group=ent_reg_year%2Cent_id%2Cent_name%2Cclient_id%2Cclient_name&%24order=ent_reg_year%2Cent_id%2Cent_name%2Cclient_id%2Cclient_name&%24limit=100&%24offset=0"
+}

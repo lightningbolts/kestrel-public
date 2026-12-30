@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfLegislativeDocument xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://WSLWebServices.leg.wa.gov/">
+  <LegislativeDocument>
+    <Name>6355</Name>
+    <ShortFriendlyName>Original Bill</ShortFriendlyName>
+    <Biennium>2025-26</Biennium>
+    <LongFriendlyName>Senate Bill 6355</LongFriendlyName>
+    <Description />
+    <Type>Senate Bills</Type>
+    <Class>Bills</Class>
+    <HtmUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bills/Senate Bills/6355.htm</HtmUrl>
+    <HtmCreateDate>2026-02-23T13:16:32.263</HtmCreateDate>
+    <HtmLastModifiedDate>2026-02-23T13:16:32.263</HtmLastModifiedDate>
+    <PdfUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/Senate Bills/6355.pdf</PdfUrl>
+    <PdfCreateDate>2026-02-23T13:16:32.467</PdfCreateDate>
+    <PdfLastModifiedDate>2026-02-23T13:16:32.467</PdfLastModifiedDate>
+    <BillId>SB 6355</BillId>
+  </LegislativeDocument>
+  <LegislativeDocument>
+    <Name>6355-S</Name>
+    <ShortFriendlyName>Substitute Bill</ShortFriendlyName>
+    <Biennium>2025-26</Biennium>
+    <LongFriendlyName>Substitute Senate Bill 6355 as Recommended by Ways &amp; Means</LongFriendlyName>
+    <Description />
+    <Type>Senate Bills</Type>
+    <Class>Bills</Class>
+    <HtmUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bills/Senate Bills/6355-S.htm</HtmUrl>
+    <HtmCreateDate>2026-03-03T09:04:03.873</HtmCreateDate>
+    <HtmLastModifiedDate>2026-03-03T09:04:03.873</HtmLastModifiedDate>
+    <PdfUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/Senate Bills/6355-S.pdf</PdfUrl>
+    <PdfCreateDate>2026-03-03T09:04:04.043</PdfCreateDate>
+    <PdfLastModifiedDate>2026-03-03T09:04:04.043</PdfLastModifiedDate>
+    <BillId>SSB 6355</BillId>
+  </LegislativeDocument>
+  <LegislativeDocument>
+    <Name>6355-S.PL</Name>
+    <ShortFriendlyName>Bill as Passed Legislature</ShortFriendlyName>
+    <Biennium>2025-26</Biennium>
+    <LongFriendlyName>Substitute Senate Bill 6355 as Recommended by Ways &amp; Means - as passed by the Legislature</LongFriendlyName>
+    <Description />
+    <Type>Senate Passed Legislature</Type>
+    <Class>Bills</Class>
+    <HtmUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bills/Senate Passed Legislature/6355-S.PL.htm</HtmUrl>
+    <HtmCreateDate>2026-03-12T13:52:57.407</HtmCreateDate>
+    <HtmLastModifiedDate>2026-03-12T13:52:57.407</HtmLastModifiedDate>
+    <PdfUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/Senate Passed Legislature/6355-S.PL.pdf</PdfUrl>
+    <PdfCreateDate>2026-03-12T13:52:57.647</PdfCreateDate>
+    <PdfLastModifiedDate>2026-03-12T13:52:57.647</PdfLastModifiedDate>
+    <BillId>SSB 6355</BillId>
+  </LegislativeDocument>
+  <LegislativeDocument>
+    <Name>6355-S.SL</Name>
+    <ShortFriendlyName>Session Law</ShortFriendlyName>
+    <Biennium>2025-26</Biennium>
+    <LongFriendlyName>Substitute Senate Bill 6355 - Session Law Chapter 249 Year 2026 as Recommended by Ways &amp; Means</LongFriendlyName>
+    <Description>C 249 L 26</Description>
+    <Type>Session Laws</Type>
+    <Class>Bills</Class>
+    <HtmUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bills/Session Laws/Senate/6355-S.SL.htm</HtmUrl>
+    <HtmCreateDate>2026-04-01T12:28:30.853</HtmCreateDate>
+    <HtmLastModifiedDate>2026-04-01T12:28:30.853</HtmLastModifiedDate>
+    <PdfUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/Session Laws/Senate/6355-S.SL.pdf</PdfUrl>
+    <PdfCreateDate>2026-04-01T12:28:31.197</PdfCreateDate>
+    <PdfLastModifiedDate>2026-04-01T12:28:31.197</PdfLastModifiedDate>
+    <BillId>SSB 6355</BillId>
+  </LegislativeDocument>
+</ArrayOfLegislativeDocument>

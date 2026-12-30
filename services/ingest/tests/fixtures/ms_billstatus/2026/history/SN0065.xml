@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<?xml-stylesheet type="text/xsl" href="../../dtds_xslts/history.xslt"?>
+ 
+<!DOCTYPE HISTORY SYSTEM "../../dtds_xslts/history.dtd">
+ 
+<HISTORY>
+	<YEAR>2026</YEAR>
+	<SESSION>Regular Session</SESSION>
+	<SHORTTITLE>Jessica A. Culpepper, LSW, Union, Mississippi, Board of Examiners for Social Workers and Marriage and Family Therapists as a Licensed Social Worker, four year term effective upon confirmation and ending June 30, 2028.</SHORTTITLE>
+	<DATETIMELASTCHG>04/16/26 at 09:48</DATETIMELASTCHG>
+ 
+	<MEASURE>
+		<MSR_HS>S</MSR_HS>
+		<MSR_TYPE>N</MSR_TYPE>
+		<MSR_NUM>  65</MSR_NUM>
+		<FORMAT_MSRID>Senate Nomination   65</FORMAT_MSRID>
+		<SHORT_MSRID>SN 65</SHORT_MSRID>
+		<OWNER>S</OWNER>
+	</MEASURE>
+ 
+	<BACKGROUND>
+		<DISPOSITION>Dead</DISPOSITION>
+		<DEADLINE>None</DEADLINE>
+		<REVENUE>No</REVENUE>
+		<VOTETYPE>Majority</VOTETYPE>
+	</BACKGROUND>
+	<COMMITTEES>
+		<SENATE>
+			<S_NAME>Public Health and Welfare</S_NAME>
+			<S_INCMTE>T</S_INCMTE>
+			<S_LINK>../../Senate_cmtes/PH.xml</S_LINK>
+		</SENATE>
+	</COMMITTEES>
+	<AUTHORS>
+		<PRINCIPAL>
+			<P_NAME>GOVERNOR</P_NAME>
+		</PRINCIPAL>
+	</AUTHORS>
+	<ACTION>
+		<ACT_NUMBER> 1</ACT_NUMBER>
+		<ACT_DESC>01/07 (S) Referred To Public Health and Welfare</ACT_DESC>
+	</ACTION>
+	<ACTION>
+		<ACT_NUMBER> 2</ACT_NUMBER>
+		<ACT_DESC>04/15 (S) Died In Committee</ACT_DESC>
+	</ACTION>
+	<ACTION>
+		<ACT_NUMBER> 3</ACT_NUMBER>
+		<ACT_DESC>04/16 (S) Notified of Return</ACT_DESC>
+	</ACTION>
+</HISTORY>

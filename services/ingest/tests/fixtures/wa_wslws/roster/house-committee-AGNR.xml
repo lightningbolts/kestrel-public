@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfMember xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://WSLWebServices.leg.wa.gov/">
+  <Member>
+    <Id>27182</Id>
+    <Name>Kristine Reeves</Name>
+    <LongName>Representative Reeves</LongName>
+    <Agency>House</Agency>
+    <Acronym>REEV</Acronym>
+    <Party>Democrat</Party>
+    <District>30</District>
+    <Phone>(360) 786-7830</Phone>
+    <Email>kristine.reeves@leg.wa.gov</Email>
+    <FirstName>Kristine</FirstName>
+    <LastName>Reeves</LastName>
+  </Member>
+  <Member>
+    <Id>29103</Id>
+    <Name>Melanie Morgan</Name>
+    <LongName>Representative Morgan</LongName>
+    <Agency>House</Agency>
+    <Acronym>MORG</Acronym>
+    <Party>Democrat</Party>
+    <District>29</District>
+    <Phone>(360) 786-7906</Phone>
+    <Email>melanie.morgan@leg.wa.gov</Email>
+    <FirstName>Melanie</FirstName>
+    <LastName>Morgan</LastName>
+  </Member>
+  <Member>
+    <Id>20761</Id>
+    <Name>Tom Dent</Name>
+    <LongName>Representative Dent</LongName>
+    <Agency>House</Agency>
+    <Acronym>DENT</Acronym>
+    <Party>Republican</Party>
+    <District>13</District>
+    <Phone>(360) 786-7932</Phone>
+    <Email>tom.dent@leg.wa.gov</Email>
+    <FirstName>Tom</FirstName>
+    <LastName>Dent</LastName>
+  </Member>
+  <Member>
+    <Id>35409</Id>
+    <Name>Andrew Engell</Name>
+    <LongName>Representative Engell</LongName>
+    <Agency>House</Agency>
+    <Acronym>ENGE</Acronym>
+    <Party>Republican</Party>
+    <District>7</District>
+    <Phone>(360) 786-7908</Phone>
+    <Email>Andrew.Engell@leg.wa.gov</Email>
+    <FirstName>Andrew</FirstName>
+    <LastName>Engell</LastName>
+  </Member>
+  <Member>
+    <Id>34240</Id>
+    <Name>Adam Bernbaum</Name>
+    <LongName>Representative Bernbaum</LongName>
+    <Agency>House</Agency>
+    <Acronym>BERN</Acronym>
+    <Party>Democrat</Party>
+    <District>24</District>
+    <Phone>(360) 786-7916</Phone>
+    <Email>BERNBAUM_AD@leg.wa.gov</Email>
+    <FirstName>Adam</FirstName>
+    <LastName>Bernbaum</LastName>
+  </Member>
+  <Member>
+    <Id>34032</Id>
+    <Name>Stephanie McClintock</Name>
+    <LongName>Representative McClintock</LongName>
+    <Agency>House</Agency>
+    <Acronym>MCCL</Acronym>
+    <Party>Republican</Party>
+    <District>18</District>
+    <Phone>(360) 786-7850</Phone>
+    <Email>Stephanie.McClintock@leg.wa.gov</Email>
+    <FirstName>Stephanie</FirstName>
+    <LastName>McClintock</LastName>
+  </Member>
+  <Member>
+    <Id>34760</Id>
+    <Name>Greg Nance</Name>
+    <LongName>Representative Nance</LongName>
+    <Agency>House</Agency>
+    <Acronym>NANC</Acronym>
+    <Party>Democrat</Party>
+    <District>23</District>
+    <Phone>(360) 786-7842</Phone>
+    <Email>Greg.Nance@leg.wa.gov</Email>
+    <FirstName>Greg</FirstName>
+    <LastName>Nance</LastName>
+  </Member>
+  <Member>
+    <Id>7635</Id>
+    <Name>Ed Orcutt</Name>
+    <LongName>Representative Orcutt</LongName>
+    <Agency>House</Agency>
+    <Acronym>ORCU</Acronym>
+    <Party>Republican</Party>
+    <District>20</District>
+    <Phone>(360) 786-7990</Phone>
+    <Email>ed.orcutt@leg.wa.gov</Email>
+    <FirstName>Ed</FirstName>
+    <LastName>Orcutt</LastName>
+  </Member>
+  <Member>
+    <Id>20893</Id>
+    <Name>Adison Richards</Name>
+    <LongName>Representative Richards</LongName>
+    <Agency>House</Agency>
+    <Acronym>RICH</Acronym>
+    <Party>Democrat</Party>
+    <District>26</District>
+    <Phone>(360) 786-7964</Phone>
+    <Email>RICHARDS_AD@leg.wa.gov</Email>
+    <FirstName>Adison</FirstName>
+    <LastName>Richards</LastName>
+  </Member>
+  <Member>
+    <Id>13209</Id>
+    <Name>Joe Schmick</Name>
+    <LongName>Representative Schmick</LongName>
+    <Agency>House</Agency>
+    <Acronym>SHMK</Acronym>
+    <Party>Republican</Party>
+    <District>9</District>
+    <Phone>(360) 786-7844</Phone>
+    <Email>joe.schmick@leg.wa.gov</Email>
+    <FirstName>Joe</FirstName>
+    <LastName>Schmick</LastName>
+  </Member>
+  <Member>
+    <Id>10039</Id>
+    <Name>Larry Springer</Name>
+    <LongName>Representative Springer</LongName>
+    <Agency>House</Agency>
+    <Acronym>SPRI</Acronym>
+    <Party>Democrat</Party>
+    <District>45</District>
+    <Phone>(360) 786-7822</Phone>
+    <Email>larry.springer@leg.wa.gov</Email>
+    <FirstName>Larry</FirstName>
+    <LastName>Springer</LastName>
+  </Member>
+</ArrayOfMember>

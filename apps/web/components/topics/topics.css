@@ -1,0 +1,308 @@
+/* The topic comparison page and its boxes (K-951). Tokens only, both themes, no sideways overflow
+   at 320 px. The tile grid and legend use the home page's rules. */
+.topic-box .topic-lede { margin: 0 0 16px; max-width: 760px; color: var(--ink-2); font-size: var(--text-body); }
+.topic-form-wrap { max-width: 760px; min-width: 0; }
+.topic-form .bill-search { margin: 0; }
+.topic-tries { margin: 12px 0 0; font-size: var(--text-small); color: var(--muted); overflow-wrap: anywhere; }
+.topic-tries a { color: var(--navy); }
+.topic-tries a:hover { color: var(--navy-hover); }
+
+.topic-loading { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); }
+.topic-loading li { display: flex; justify-content: space-between; gap: 24px; padding: 14px 12px; border-bottom: 1px solid var(--line); }
+.topic-map-loading { display: block; height: clamp(220px, 34vw, 420px); margin-top: 28px; border-radius: 14px; }
+
+.topic-toggle-bar { --w: 8em; }
+
+.topic-page .dash,
+.topic-page .panel,
+.topic-page section,
+.topic-map,
+.topic-filters { max-width: 100%; min-width: 0; box-sizing: border-box; }
+.topic-searched { display: flex; flex-wrap: wrap; gap: 8px 24px; align-items: baseline; margin-top: 16px; overflow-wrap: anywhere; }
+.topic-searched p { margin: 0; }
+.topic-searched > p:first-child { flex: 1 1 100%; }
+.topic-filter-row { display: flex; flex-wrap: wrap; gap: 16px 24px; align-items: flex-start; }
+.topic-filter-field { display: flex; flex-direction: column; gap: 6px; min-width: 0; max-width: 100%; }
+.topic-filter-field .label { margin: 0; }
+.topic-filter-field .seg { grid-auto-columns: auto; }
+.topic-map { margin: 0; min-width: 0; }
+.topic-map .tilegrid { max-width: 760px; }
+.topic-map .topic-tile-none { background: var(--sunk); box-shadow: inset 0 0 0 1px var(--line); }
+.topic-state:focus { outline: none; }
+.topic-map .tile-legend { max-width: 760px; margin: 0 0 16px; }
+.topic-table-wrap { max-width: 100%; min-width: 0; }
+.topic-table-wrap .t { min-width: 0; }
+.topic-others { margin-top: 24px; max-width: 100%; }
+.topic-others > summary { cursor: pointer; color: var(--navy); font-size: var(--text-row); }
+.topic-others .topic-table-wrap { margin-top: 12px; }
+.topic-notes { margin-top: 20px; max-width: 760px; }
+.topic-notes p { margin: 0 0 8px; }
+.topic-wider-list { margin: 16px 0 0; padding-left: 20px; }
+.topic-wider-list li { margin: 4px 0; overflow-wrap: anywhere; }
+.topic-wider-list .note { margin-left: 4px; }
+.topic-state { scroll-margin-top: calc(var(--sticky-top) + 16px); }
+.topic-state-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px 16px; }
+.topic-state-filters { margin: 0 0 16px; color: var(--ink-2); font-size: var(--text-small); overflow-wrap: anywhere; }
+.topic-page .topic-state .pager + h3 { margin-top: 40px; }
+.topic-sections { list-style: none; margin: 0; padding: 0; }
+.topic-sections li { padding: 10px 0; border-top: 1px solid var(--line); overflow-wrap: anywhere; }
+.topic-sections li:last-child { border-bottom: 1px solid var(--line); }
+.topic-sections .topic-cite { font-family: var(--mono); font-size: var(--text-small); font-weight: 600; margin-right: 8px; }
+.topic-sections .topic-heading { color: var(--ink-2); }
+.topic-fulltext-list { list-style: none; margin: 0; padding: 0; }
+.topic-fulltext-list li { padding: 10px 0; border-top: 1px solid var(--line); overflow-wrap: anywhere; }
+.topic-fulltext-list li:last-child { border-bottom: 1px solid var(--line); }
+.topic-fulltext-list .topic-fulltext-title { color: var(--ink-2); margin-left: 8px; }
+.topic-state .pager { margin-top: 16px; }
+.topic-table-wrap .clamp-3 { max-width: 32em; }
+/* K-1044: a session ("2025-2026") never wraps at its hyphen. */
+.topic-table-wrap .col-session { white-space: nowrap; }
+.topic-saved { margin-top: 16px; max-width: 760px; }
+.topic-saved .saved-views { margin: 0; }
+/* In line with the text beside it; its arrow is every fold's (styles/reveal.css). */
+.topic-saved .saved-views > summary { display: list-item; color: var(--navy); padding: 4px 0; }
+.topic-add-form { align-items: flex-end; gap: 12px; margin-top: 16px; flex-wrap: wrap; }
+.topic-add-form .field { margin: 0; min-width: 0; max-width: 100%; }
+.topic-side-form { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 12px; margin-top: 16px; }
+.topic-side-form .field { margin: 0; min-width: 0; max-width: 100%; }
+.topic-side-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 24px; margin-top: 24px; min-width: 0; }
+.topic-side-col { min-width: 0; max-width: 100%; border-top: 1px solid var(--line); padding-top: 16px; }
+.topic-side-col h3 { margin: 0 0 12px; }
+.topic-side-col h4 { margin: 20px 0 8px; font-size: var(--text-row); }
+.topic-side-counts { margin: 0; display: grid; gap: 6px; }
+.topic-side-counts > div { display: flex; justify-content: space-between; gap: 12px; align-items: baseline; }
+.topic-side-counts dt { color: var(--ink-2); font-size: var(--text-small); }
+.topic-side-counts dd { margin: 0; font-variant-numeric: tabular-nums; }
+.topic-side-list { list-style: none; margin: 0; padding: 0; }
+.topic-side-list li { padding: 8px 0; border-top: 1px solid var(--line); overflow-wrap: anywhere; }
+.topic-side-list li:last-child { border-bottom: 1px solid var(--line); }
+.topic-side-list .topic-side-title { color: var(--ink-2); margin-left: 8px; }
+.topic-side-list .topic-heading { color: var(--ink-2); margin-left: 8px; }
+@media (max-width: 640px) {
+  .topic-filter-row { gap: 12px; }
+  .topic-filter-field { width: 100%; }
+  .topic-filter-field .seg { width: 100%; }
+  .topic-map .tilegrid { gap: 3px; }
+  .topic-state-head { align-items: flex-start; }
+  .topic-page .t.stack tr:last-child td { border: 0; }
+  .topic-side-grid { grid-template-columns: 1fr; }
+  .topic-side-form { align-items: stretch; }
+  .topic-side-form .field { width: 100%; }
+}
+
+/* K-1044: the bills table's boxes are the site's own (themed.css) in the shared pick column
+   (workspace.css), so a box keeps its place and size ticked, focused, and hovered. */
+/* The house tooltip takes room even while unseen, which widened the page past the edge tiles. */
+.topic-map [data-tip]::after { display: none; }
+@media (hover: hover) {
+  .topic-map [data-tip]:is(:hover, :focus-visible)::after { display: block; }
+}
+.topic-map [data-edge="start"] [data-tip]:is(:hover, :focus-visible)::after { left: 0; transform: none; }
+.topic-map [data-edge="end"] [data-tip]:is(:hover, :focus-visible)::after { left: auto; right: 0; transform: none; }
+
+/* In a workspace the sections take that frame's spacing; the filters stay close to the search. */
+.ws-insights .topic-page > .panel:first-of-type { margin-top: 0; }
+.ws-insights .topic-page > .panel:nth-of-type(2) { margin-top: 32px; }
+
+/* K-1064 (decision 0928): the answer first. A headline, the outcomes as the status filter, who has
+   the most, then the map with its numbers on it. */
+.topic-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+.topic-answer .section-head { flex-wrap: wrap; gap: 12px 24px; }
+.topic-answer .topic-filters { flex: none; }
+/* The answer holds the filters, so only what is under them dims while a choice loads (K-1067). */
+.topic-answer > :not(.section-head) { transition: opacity 120ms; }
+main[data-pending] .topic-answer > :not(.section-head) { opacity: 0.55; }
+.topic-filter-card { position: relative; }
+.topic-filter-card > summary { list-style: none; cursor: pointer; }
+.topic-filter-card > summary::-webkit-details-marker { display: none; }
+.topic-filter-card > .topic-filter-row { position: absolute; z-index: 10; top: calc(100% + 6px); right: 0; width: max-content; max-width: min(640px, calc(100vw - 2 * var(--gutter))); box-sizing: border-box; padding: 16px; border: 1px solid var(--line); border-radius: 14px; background: var(--raised); box-shadow: var(--shadow-menu); animation: drop 120ms var(--ease); }
+.topic-split { display: block; width: 100%; max-width: 760px; height: 10px; margin: 0 0 16px; border-radius: 5px; background: var(--track); }
+.topic-split-enacted { fill: var(--s4); background: var(--s4); }
+.topic-split-open { fill: var(--s2); background: var(--s2); }
+.topic-split-ended { fill: var(--line); background: var(--line); }
+.topic-outcomes { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; margin: 0; padding: 0; }
+.topic-outcomes a { display: grid; gap: 2px; min-width: 112px; padding: 10px 14px; border: 1px solid var(--line); border-radius: 14px; color: var(--ink); text-decoration: none; transition: background-color 120ms var(--ease), border-color 120ms var(--ease); }
+.topic-outcome-loading { display: grid; gap: 2px; min-width: 112px; padding: 10px 14px; border: 1px solid var(--line); border-radius: 14px; }
+.topic-outcomes a:hover { background: var(--sunk); }
+.topic-outcomes a[aria-current] { border-color: var(--ink); background: var(--sunk); }
+.topic-outcomes strong { font-family: var(--serif); font-size: var(--text-sub); font-weight: 600; font-variant-numeric: tabular-nums; }
+.topic-outcomes span { color: var(--ink-2); font-size: var(--text-small); }
+.topic-outcomes .swatch { display: inline-block; width: 10px; height: 10px; margin-inline-end: 6px; border-radius: 2px; }
+.topic-most { margin: 16px 0 28px; }
+.topic-map .tilegrid a { flex-direction: column; gap: 1px; line-height: 1.15; transition: background-color 220ms var(--ease), color 120ms var(--ease); }
+.topic-map .tilegrid small { font-size: 11px; font-weight: 500; font-variant-numeric: tabular-nums; }
+.topic-table-wrap .t[data-topic-table] { table-layout: fixed; }
+.topic-table-wrap .t[data-topic-table] :is(th, td):first-child { width: 24%; }
+.topic-rest, .topic-notes { margin-top: 16px; }
+/* K-1222: keep the fold's hit target and hover on its own label, matching bill and workspace pages. */
+.topic-page details.more.topic-rest > summary { width: fit-content; padding: 12px 0; }
+.topic-page details.more.topic-rest > summary:hover { background: transparent; text-decoration: underline; }
+.topic-table-wrap tbody tr { transition: background-color 120ms var(--ease); }
+@media (max-width: 640px) {
+  .topic-filter-card > .topic-filter-row { right: auto; left: 0; width: calc(100vw - 2 * var(--gutter)); }
+  .topic-map .tilegrid small { display: none; }
+  .topic-outcomes { display: grid; grid-template-columns: 1fr 1fr; }
+  .topic-outcomes a { min-width: 0; }
+  .topic-actions .btn { flex: 1 1 auto; }
+}
+
+/* K-1070 (decision 0934): the law by policy, on the dashboards' map. */
+.topic-policies .section-head { flex-wrap: wrap; gap: 12px 24px; }
+.topic-verdict { max-width: 72ch; margin: 0 0 8px; font-size: var(--text-body); line-height: 1.5; }
+/* K-1185: a blank has no swatch, so its link starts where its words do. */
+.topic-policies .topic-basis.topic-see { margin-inline-start: 0; padding-inline-start: 0; }
+.topic-caution { max-width: 72ch; margin: var(--space-4) 0; padding: 12px 16px; border: 1px solid var(--line-strong); border-radius: var(--radius-2, 8px); background: var(--surface); font-size: var(--text-small, 14px); line-height: 1.5; }
+.topic-caution p { margin: 4px 0 0; color: var(--ink-2); }
+.topic-states-map { margin-top: 20px; }
+.topic-map-places { display: flex; justify-content: flex-end; gap: 8px; }
+.topic-policies .swatch, .topic-law .swatch, .topic-map-keys .swatch { display: inline-block; flex: none; width: 12px; height: 12px; margin-inline-end: 8px; border-radius: 3px; }
+.topic-shade-none { background: var(--surface); box-shadow: inset 0 0 0 1px var(--map-line); }
+.topic-shade-s1 { background: var(--map-s1); }
+.topic-shade-s2 { background: var(--map-s2); }
+.topic-shade-s3 { background: var(--map-s3); }
+.topic-shade-s4 { background: var(--map-s4); }
+.topic-shade-k1 { background: var(--map-k1); }
+.topic-shade-k2 { background: var(--map-k2); }
+.topic-shade-k3 { background: var(--map-k3); }
+.topic-shade-k4 { background: var(--map-k4); }
+.topic-shade-k5 { background: var(--map-k5); }
+.topic-shade-unread, .kmap-legend .swatch.topic-unread { background: transparent; border: 1px dashed var(--ink-2); box-sizing: border-box; }
+.topic-groups { display: grid; gap: 0; margin-top: 24px; border-top: 1px solid var(--line); }
+.topic-groups > div { display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: 8px 24px; padding: 14px 0; border-bottom: 1px solid var(--line); }
+/* Named with .dash .panel, whose own h3 margins would win (K-1082): uneven rows, and no room over .topic-every. */
+.dash .panel .topic-groups :is(h3, h4) { margin: 0; font-size: var(--text-row); line-height: 1.5; }
+.topic-groups :is(h3, h4) .muted { font-weight: 400; font-variant-numeric: tabular-nums; }
+.topic-groups ul { list-style: none; display: flex; flex-wrap: wrap; gap: 4px 20px; margin: 0; padding: 0; line-height: 1.5; }
+.topic-groups li span { margin-inline-start: 6px; color: var(--ink-2); font-size: var(--text-small); }
+.dash .panel.topic-policies .topic-every { margin: 48px 0 12px; }
+.topic-bill-title { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden; max-width: 32em; margin-top: 2px; color: var(--ink-2); font-size: var(--text-small); line-height: 1.45; overflow-wrap: anywhere; }
+/* What the law is and what is proposed share the panel's layout, like Every policy, state by state (K-1205, K-1222). */
+.dash .panel .topic-part { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; margin: 24px 0 8px; }
+.topic-tag { display: inline-block; padding: 2px 10px; border: 1px solid var(--line-strong); border-radius: 999px; color: var(--ink); font: 600 var(--text-small)/1.45 var(--sans); }
+.topic-policies .seg a:has(.seg-note) { flex-direction: column; }
+.seg-note { font-size: 11px; font-weight: 400; color: var(--ink-2); }
+.topic-standing { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; margin: 0 0 16px; color: var(--ink-2); }
+.topic-proposals { margin-top: 48px; }
+.dash .panel .topic-proposals .topic-part { margin: 0 0 12px; }
+.topic-proposals .phone-rows, .topic-proposals .topic-table-wrap { margin-top: 16px; }
+.topic-table-wrap .t[data-topic-policies] { table-layout: fixed; min-width: 760px; }
+.topic-table-wrap .t[data-topic-policies] :is(th, td):first-child { width: 17%; }
+.topic-table-wrap .t[data-topic-policies] td, .topic-table-wrap .t[data-topic-proposals] td { vertical-align: top; }
+/* K-1230: keep top and expanded "Show N more" proposals tables aligned to identical column widths on wide screens. */
+@media (min-width: 641px) {
+  .topic-table-wrap .t[data-topic-proposals] { table-layout: fixed; min-width: 760px; }
+  .topic-table-wrap .t[data-topic-proposals] :is(th, td):nth-child(1) { width: 14%; }
+  .topic-table-wrap .t[data-topic-proposals] :is(th, td):nth-child(2) { width: 32%; }
+  .topic-table-wrap .t[data-topic-proposals] :is(th, td):nth-child(3) { width: 7%; }
+  .topic-table-wrap .t[data-topic-proposals] :is(th, td):nth-child(4) { width: 11%; }
+  .topic-table-wrap .t[data-topic-proposals] :is(th, td):nth-child(5) { width: 7%; }
+  .topic-table-wrap .t[data-topic-proposals] :is(th, td):nth-child(6) { width: 29%; }
+}
+.topic-value { display: flex; align-items: baseline; }
+.topic-value .swatch { position: relative; top: 1px; }
+.topic-basis { display: block; margin-top: 4px; padding-inline-start: 20px; color: var(--ink-2); font-size: var(--text-small); line-height: 1.45; overflow-wrap: anywhere; }
+.topic-law { margin: 24px 0 8px; padding: 20px 24px; border: 1px solid var(--line); border-radius: 14px; scroll-margin-top: calc(var(--sticky-top) + 16px); }
+.topic-law:focus { outline: none; }
+.topic-law h3 { margin: 0 0 12px; }
+.topic-law dl { margin: 0 0 12px; border-top: 1px solid var(--line); }
+.topic-law dl > div { display: grid; grid-template-columns: 180px minmax(0, 1fr); gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid var(--line); }
+.topic-law dt { font-weight: 600; }
+.topic-law dd { margin: 0; }
+.topic-quote { display: block; max-width: 68ch; margin-top: 8px; padding-inline-start: 20px; font-family: var(--serif); line-height: 1.5; }
+.topic-quote.topic-see { padding-inline-start: 0; }
+/* K-1221: in a state's own panel, each rule after the first separates cleanly from the quote above it. */
+.topic-law .topic-other { margin-top: 12px; }
+@media (max-width: 640px) {
+  .topic-groups > div, .topic-law dl > div { grid-template-columns: minmax(0, 1fr); }
+  .topic-table-wrap .t[data-topic-policies] { min-width: 0; }
+  .topic-table-wrap .t[data-topic-policies] :is(th, td):first-child { width: auto; }
+  .topic-map-places { justify-content: flex-start; }
+  .topic-law { padding: 16px; }
+}
+
+/* Who is behind these bills (K-1072). The party colors mark parties only. */
+.topic-people h3 { margin: 32px 0 8px; }
+.topic-people > .note + h3 { margin-top: 24px; }
+.topic-party-bar { display: flex; gap: 2px; height: 12px; margin: 12px 0 16px; border-radius: 4px; overflow: hidden; }
+.topic-party-bar i { flex: 1 1 0; min-width: 2px; }
+.topic-party-bar .party-dem { background: var(--dem); }
+.topic-party-bar .party-rep { background: var(--rep); }
+.topic-party-bar .party-other { background: var(--ind); }
+.topic-people .swatch { display: inline-block; flex: none; width: 12px; height: 12px; margin-inline-end: 8px; border-radius: 3px; }
+.topic-groups .swatch.party-dem { background: var(--dem); }
+.topic-groups .swatch.party-dem-pale { background: var(--dem-pale); }
+.topic-groups .swatch.party-even { background: var(--ind-pale); }
+.topic-groups .swatch.party-rep-pale { background: var(--rep-pale); }
+.topic-groups .swatch.party-rep { background: var(--rep); }
+.topic-groups .swatch.topic-unread { background: transparent; border: 1px dashed var(--ink-2); box-sizing: border-box; }
+.topic-people .topic-groups + .topic-table-wrap, .topic-people .topic-every + .topic-table-wrap { margin-top: 24px; }
+.topic-people-lists { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px 48px; margin-top: 32px; }
+.topic-people .topic-people-lists h3 { margin-top: 0; }
+.topic-people .note + .topic-table-wrap { margin-top: 16px; }
+.topic-people-lists ol { margin: 0; padding: 0; list-style: none; border-top: 1px solid var(--line); }
+.topic-people-lists li { display: flex; justify-content: space-between; gap: 16px; align-items: baseline; margin: 0; padding: 10px 0; border-bottom: 1px solid var(--line); font-size: var(--text-row); }
+.topic-people-lists li > :last-child { flex: none; font-variant-numeric: tabular-nums; }
+.topic-people-lists small { display: block; font-size: var(--text-small); color: var(--muted); }
+@media (max-width: 760px) { .topic-people-lists { grid-template-columns: minmax(0, 1fr); } }
+
+/* Comparing the law on a topic with the reader's model (K-1082). The button and the line beside it keep
+   their places whatever they say, and the bar keeps its room while nothing runs. */
+.topic-compare { display: flex; align-items: center; gap: var(--space-4); margin: var(--space-4) 0; }
+/* The choice of how to read (K-1186), over the button; its note holds two lines so a change of words moves nothing. */
+.topic-compare-how { display: flex; align-items: center; gap: 8px var(--space-4); margin: var(--space-4) 0 0; }
+.topic-compare-how > .seg { flex: none; }
+.topic-compare-how > .note { flex: 1; min-width: 0; margin: 0; min-height: 2lh; display: flex; align-items: center; }
+/* Room for its longest words, so nothing moves when the reader's own count arrives (K-1193). */
+.topic-compare-left { margin: 0 0 var(--space-4); min-height: 2lh; }
+.topic-compare > .btn { flex: none; min-width: 200px; justify-content: center; }
+.topic-compare-line { position: relative; flex: 1; min-width: 0; min-height: 72px; display: flex; align-items: center; }
+.topic-compare-line > .note { margin: 0; }
+/* While it runs the words sit over the bar, in the room the line holds anyway. */
+.topic-compare[data-busy] .topic-compare-line { align-items: flex-start; }
+.topic-compare-line > .note strong, .topic-compare-line > .note span { display: block; }
+.topic-compare-line > .note strong { color: var(--ink); font-weight: 600; }
+.topic-compare-line > .note span { font-variant-numeric: tabular-nums; }
+/* A cell for each state (K-1130): it breathes while the state is read and fills when it is done. */
+.topic-compare-bar { position: absolute; left: 0; bottom: 4px; display: flex; gap: 2px; width: 100%; max-width: 520px; height: 8px; }
+.topic-compare-bar:not([data-on]) { visibility: hidden; }
+.topic-compare-bar > i { flex: 1 1 0; min-width: 0; border-radius: 2px; background: var(--track); transition: background-color 220ms var(--ease); }
+.topic-compare-bar > i[data-state="read"] { background: var(--navy); animation: think-fill 320ms var(--ease); }
+.topic-compare-bar > i[data-state="failed"] { background: transparent; box-shadow: inset 0 0 0 1px var(--line-strong); }
+.topic-compare-bar > i[data-state="reading"] { background: var(--navy); opacity: 0.45; animation: think-breathe 1.4s ease-in-out infinite; }
+.topic-compare-bar > i[data-state="plan"] { animation: think-sweep 1.8s ease-in-out calc(var(--i) * 30ms) infinite; }
+@keyframes think-breathe { 50% { opacity: 0.9; } }
+@keyframes think-sweep { 30% { background: var(--line-strong); } 60% { background: var(--track); } }
+@keyframes think-fill { from { transform: scaleY(1.75); } }
+@media (max-width: 640px) {
+  .topic-compare { flex-direction: column; align-items: stretch; }
+  .topic-compare-how { flex-direction: column; align-items: stretch; }
+  .topic-compare-how > .note { flex: none; }
+  .topic-compare-line { min-height: 112px; }
+  .topic-compare-left { min-height: 4lh; }
+}
+/* Four or five policies do not fit one row of a phone: two columns, each name whole. */
+@media (max-width: 760px) {
+  .topic-policies .seg:has(> a:nth-of-type(4)) { grid-auto-flow: row; grid-template-columns: repeat(2, minmax(0, 1fr)); grid-auto-columns: auto; width: 100%; }
+}
+
+/* A long read says what it is doing (K-1130, decision 0950). The words take the place of the bars they
+   stand on, on CSS time alone, so a part still streaming needs no script; with motion reduced they are
+   there from the start. */
+.think-title { position: relative; display: block; min-width: 0; }
+.think-bar { opacity: 0; animation: think-out 220ms var(--ease) 600ms backwards; }
+.think-words { position: absolute; inset: 0; display: flex; align-items: center; gap: 12px; color: var(--ink-2); animation: think-in 220ms var(--ease) 600ms backwards; }
+.think-words > span:last-child { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.topic-answer .section-head > h2:has(> .think-title), .panel .section-head > h2:has(> .think-title) { flex: 1 1 11em; min-width: 0; }
+@media (max-width: 640px) { .think-words { font-size: 0.82em; } }
+.think-later { animation: think-in 320ms var(--ease) 4s backwards; }
+.think-map { position: relative; }
+.think-map > .think-later { position: absolute; inset: 28px 0 0; display: grid; place-content: center; margin: 0; padding: 0 24px; color: var(--ink-2); font-size: var(--text-row); text-align: center; text-wrap: balance; }
+/* Over a page that keeps its old results while the new ones load: nothing under it moves. */
+.think-pill { position: fixed; left: 0; right: 0; bottom: var(--toast-bottom, 24px); z-index: 30; display: flex; align-items: flex-start; gap: 12px; width: fit-content; max-width: min(460px, calc(100vw - 32px)); margin-inline: auto; padding: 12px 18px; box-sizing: border-box; border: 1px solid var(--line); border-radius: 14px; background: var(--raised); color: var(--ink); box-shadow: var(--shadow-menu); font-size: var(--text-row); pointer-events: none; animation: think-rise 200ms var(--ease); }
+.think-pill > .search-spinner { margin-top: calc((1lh - 14px) / 2); }
+.think-pill p { min-width: 0; margin: 0; }
+.think-pill strong { display: block; font-weight: 600; overflow-wrap: anywhere; }
+.think-pill span:not(.search-spinner) { display: block; color: var(--ink-2); font-size: var(--text-small); }
+@keyframes think-in { from { opacity: 0; } }
+@keyframes think-out { from { opacity: 1; } }
+@keyframes think-rise { from { opacity: 0; translate: 0 8px; } }

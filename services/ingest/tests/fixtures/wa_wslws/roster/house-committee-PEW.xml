@@ -1,0 +1,211 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfMember xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://WSLWebServices.leg.wa.gov/">
+  <Member>
+    <Id>29095</Id>
+    <Name>Dave Paul</Name>
+    <LongName>Representative Paul</LongName>
+    <Agency>House</Agency>
+    <Acronym>PAUL</Acronym>
+    <Party>Democrat</Party>
+    <District>10</District>
+    <Phone>(360) 786-7914</Phone>
+    <Email>dave.paul@leg.wa.gov</Email>
+    <FirstName>Dave</FirstName>
+    <LastName>Paul</LastName>
+  </Member>
+  <Member>
+    <Id>34760</Id>
+    <Name>Greg Nance</Name>
+    <LongName>Representative Nance</LongName>
+    <Agency>House</Agency>
+    <Acronym>NANC</Acronym>
+    <Party>Democrat</Party>
+    <District>23</District>
+    <Phone>(360) 786-7842</Phone>
+    <Email>Greg.Nance@leg.wa.gov</Email>
+    <FirstName>Greg</FirstName>
+    <LastName>Nance</LastName>
+  </Member>
+  <Member>
+    <Id>29318</Id>
+    <Name>Alex Ybarra</Name>
+    <LongName>Representative Ybarra</LongName>
+    <Agency>House</Agency>
+    <Acronym>YBAR</Acronym>
+    <Party>Republican</Party>
+    <District>13</District>
+    <Phone>(360) 786-7808</Phone>
+    <Email>alex.ybarra@leg.wa.gov</Email>
+    <FirstName>Alex</FirstName>
+    <LastName>Ybarra</LastName>
+  </Member>
+  <Member>
+    <Id>31525</Id>
+    <Name>Joel McEntire</Name>
+    <LongName>Representative McEntire</LongName>
+    <Agency>House</Agency>
+    <Acronym>MCEN</Acronym>
+    <Party>Republican</Party>
+    <District>19</District>
+    <Phone>(360) 786-7870</Phone>
+    <Email>Joel.McEntire@leg.wa.gov</Email>
+    <FirstName>Joel</FirstName>
+    <LastName>McEntire</LastName>
+  </Member>
+  <Member>
+    <Id>11403</Id>
+    <Name>Debra Entenman</Name>
+    <LongName>Representative Entenman</LongName>
+    <Agency>House</Agency>
+    <Acronym>ENTE</Acronym>
+    <Party>Democrat</Party>
+    <District>47</District>
+    <Phone>(360) 786-7918</Phone>
+    <Email>Debra.Entenman@leg.wa.gov</Email>
+    <FirstName>Debra</FirstName>
+    <LastName>Entenman</LastName>
+  </Member>
+  <Member>
+    <Id>29093</Id>
+    <Name>Jenny Graham</Name>
+    <LongName>Representative Graham</LongName>
+    <Agency>House</Agency>
+    <Acronym>GRAH</Acronym>
+    <Party>Republican</Party>
+    <District>6</District>
+    <Phone>(360) 786-7962</Phone>
+    <Email>jenny.graham@leg.wa.gov</Email>
+    <FirstName>Jenny</FirstName>
+    <LastName>Graham</LastName>
+  </Member>
+  <Member>
+    <Id>35411</Id>
+    <Name>Michael Keaton</Name>
+    <LongName>Representative Keaton</LongName>
+    <Agency>House</Agency>
+    <Acronym>KEAT</Acronym>
+    <Party>Republican</Party>
+    <District>25</District>
+    <Phone>(360) 786-7948</Phone>
+    <Email>Michael.Keaton@leg.wa.gov</Email>
+    <FirstName>Michael</FirstName>
+    <LastName>Keaton</LastName>
+  </Member>
+  <Member>
+    <Id>29102</Id>
+    <Name>Mari Leavitt</Name>
+    <LongName>Representative Leavitt</LongName>
+    <Agency>House</Agency>
+    <Acronym>LEAV</Acronym>
+    <Party>Democrat</Party>
+    <District>28</District>
+    <Phone>(360) 786-7890</Phone>
+    <Email>mari.leavitt@leg.wa.gov</Email>
+    <FirstName>Mari</FirstName>
+    <LastName>Leavitt</LastName>
+  </Member>
+  <Member>
+    <Id>35422</Id>
+    <Name>John Ley</Name>
+    <LongName>Representative Ley</LongName>
+    <Agency>House</Agency>
+    <Acronym>LEYJ</Acronym>
+    <Party>Republican</Party>
+    <District>18</District>
+    <Phone>(360) 786-7812</Phone>
+    <Email>John.Ley@leg.wa.gov</Email>
+    <FirstName>John</FirstName>
+    <LastName>Ley</LastName>
+  </Member>
+  <Member>
+    <Id>35414</Id>
+    <Name>Gloria Mendoza</Name>
+    <LongName>Representative Mendoza</LongName>
+    <Agency>House</Agency>
+    <Acronym>MEND</Acronym>
+    <Party>Republican</Party>
+    <District>14</District>
+    <Phone>(360) 786-7960</Phone>
+    <Email>Gloria.Mendoza@leg.wa.gov</Email>
+    <FirstName>Gloria</FirstName>
+    <LastName>Mendoza</LastName>
+  </Member>
+  <Member>
+    <Id>16596</Id>
+    <Name>Gerry Pollet</Name>
+    <LongName>Representative Pollet</LongName>
+    <Agency>House</Agency>
+    <Acronym>POLL</Acronym>
+    <Party>Democrat</Party>
+    <District>46</District>
+    <Phone>(360) 786-7886</Phone>
+    <Email>gerry.pollet@leg.wa.gov</Email>
+    <FirstName>Gerry</FirstName>
+    <LastName>Pollet</LastName>
+  </Member>
+  <Member>
+    <Id>34033</Id>
+    <Name>Julia Reed</Name>
+    <LongName>Representative Reed</LongName>
+    <Agency>House</Agency>
+    <Acronym>REED</Acronym>
+    <Party>Democrat</Party>
+    <District>36</District>
+    <Phone>(360) 786-7814</Phone>
+    <Email>Julia.Reed@leg.wa.gov</Email>
+    <FirstName>Julia</FirstName>
+    <LastName>Reed</LastName>
+  </Member>
+  <Member>
+    <Id>35655</Id>
+    <Name>Osman Salahuddin</Name>
+    <LongName>Representative Salahuddin</LongName>
+    <Agency>House</Agency>
+    <Acronym>SALA</Acronym>
+    <Party>Democrat</Party>
+    <District>48</District>
+    <Phone>(360) 786-7936</Phone>
+    <Email>Osman.Salahuddin@leg.wa.gov</Email>
+    <FirstName>Osman</FirstName>
+    <LastName>Salahuddin</LastName>
+  </Member>
+  <Member>
+    <Id>34035</Id>
+    <Name>Suzanne Schmidt</Name>
+    <LongName>Representative Schmidt</LongName>
+    <Agency>House</Agency>
+    <Acronym>SCHM</Acronym>
+    <Party>Republican</Party>
+    <District>4</District>
+    <Phone>(360) 786-7820</Phone>
+    <Email>Suzanne.Schmidt@leg.wa.gov</Email>
+    <FirstName>Suzanne</FirstName>
+    <LastName>Schmidt</LastName>
+  </Member>
+  <Member>
+    <Id>15410</Id>
+    <Name>Brianna Thomas</Name>
+    <LongName>Representative Thomas</LongName>
+    <Agency>House</Agency>
+    <Acronym>THOM</Acronym>
+    <Party>Democrat</Party>
+    <District>34</District>
+    <Phone>(360) 786-7978</Phone>
+    <Email>THOMAS_BR@leg.wa.gov</Email>
+    <FirstName>Brianna</FirstName>
+    <LastName>Thomas</LastName>
+  </Member>
+  <Member>
+    <Id>34037</Id>
+    <Name>Joe Timmons</Name>
+    <LongName>Representative Timmons</LongName>
+    <Agency>House</Agency>
+    <Acronym>TIMM</Acronym>
+    <Party>Democrat</Party>
+    <District>42</District>
+    <Phone>(360) 786-7854</Phone>
+    <Email>Joe.Timmons@leg.wa.gov</Email>
+    <FirstName>Joe</FirstName>
+    <LastName>Timmons</LastName>
+  </Member>
+</ArrayOfMember>

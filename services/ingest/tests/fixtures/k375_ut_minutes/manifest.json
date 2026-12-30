@@ -1,0 +1,32 @@
+{
+  "recorded_at": "2026-12-02T08:06:39+00:00",
+  "user_agent": "Kestrel/0.0.0 (+https://github.com/lightningbolts/kestrel)",
+  "session": "2026GS",
+  "files": {
+    "HB0059.json": {
+      "url": "https://le.utah.gov/data/2026GS/HB0059.json",
+      "etag": "W/\"e6fa98cd0dbdc1:0\"",
+      "last_modified": "Mon, 04 May 2026 14:16:07 GMT",
+      "media_type": "application/json",
+      "bytes": 39662,
+      "sha256": "cecb47cc92691236fd554cdb188cf3e2e01bfef249dbe4ea6fcb85571c867142"
+    },
+    "minutes-00001845.htm": {
+      "url": "https://le.utah.gov/interim/2026/html/00001845.htm",
+      "etag": "W/\"24c811bcf6a5dc1:0\"",
+      "last_modified": "Wed, 25 Feb 2026 01:33:25 GMT",
+      "media_type": "text/html",
+      "bytes": 12599,
+      "sha256": "4a3f10819b52b3425b59b577e0cc7995778c6a235a0b3fd8d1cfcecb266d9e20",
+      "recorded_at": "2026-12-02T08:06:58+00:00"
+    },
+    "minutes-root.htm": {
+      "url": "https://le.utah.gov/",
+      "media_type": "text/html",
+      "bytes": 58645,
+      "sha256": "e5823c70a343b73c0a55e42ae4248fe5e025216c9622cacedc4c3859ce49402f",
+      "recorded_at": "2026-12-02",
+      "note": "what the runner fetched for minutesURL \"/\": the site home page"
+    }
+  }
+}

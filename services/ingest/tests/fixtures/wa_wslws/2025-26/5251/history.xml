@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfLegislativeStatus xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://WSLWebServices.leg.wa.gov/">
+  <LegislativeStatus>
+    <BillId>SB 5251</BillId>
+    <HistoryLine>First reading, referred to Business, Financial Services &amp; Trade.</HistoryLine>
+    <ActionDate>2025-01-14T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>SBusiness, Trad</Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>SB 5251</BillId>
+    <HistoryLine>By resolution, reintroduced and retained in present status.</HistoryLine>
+    <ActionDate>2026-01-12T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>SBusiness, Trad</Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>SB 5251</BillId>
+    <HistoryLine>Due to Senate committee reorganization, referred to Business, Trade &amp; Economic Development.</HistoryLine>
+    <ActionDate>2026-01-12T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>SBusiness, Trad</Status>
+  </LegislativeStatus>
+</ArrayOfLegislativeStatus>

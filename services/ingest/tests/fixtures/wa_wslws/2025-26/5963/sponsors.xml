@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfSponsor xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://WSLWebServices.leg.wa.gov/">
+  <Sponsor>
+    <Id>31536</Id>
+    <Name>Nobles</Name>
+    <LongName>Senator Nobles</LongName>
+    <Agency>Senate</Agency>
+    <Acronym>NOBL</Acronym>
+    <Type>Primary</Type>
+    <Order>0</Order>
+    <Phone>(360) 786-7654</Phone>
+    <Email>T'wina.Nobles@leg.wa.gov</Email>
+    <FirstName>T'wina</FirstName>
+    <LastName>Nobles</LastName>
+  </Sponsor>
+  <Sponsor>
+    <Id>27290</Id>
+    <Name>Saldaña</Name>
+    <LongName>Senator Saldaña</LongName>
+    <Agency>Senate</Agency>
+    <Acronym>SALD</Acronym>
+    <Type>Secondary</Type>
+    <Order>1</Order>
+    <Phone>(360) 786-7688</Phone>
+    <Email>rebecca.saldana@leg.wa.gov</Email>
+    <FirstName>Rebecca</FirstName>
+    <LastName>Saldaña</LastName>
+  </Sponsor>
+  <Sponsor>
+    <Id>26176</Id>
+    <Name>Chapman</Name>
+    <LongName>Senator Chapman</LongName>
+    <Agency>Senate</Agency>
+    <Acronym>CHAP</Acronym>
+    <Type>Secondary</Type>
+    <Order>2</Order>
+    <Phone>(360) 786-7646</Phone>
+    <Email>mike.chapman@leg.wa.gov</Email>
+    <FirstName>Mike</FirstName>
+    <LastName>Chapman</LastName>
+  </Sponsor>
+  <Sponsor>
+    <Id>10030</Id>
+    <Name>Hasegawa</Name>
+    <LongName>Senator Hasegawa</LongName>
+    <Agency>Senate</Agency>
+    <Acronym>HASE</Acronym>
+    <Type>Secondary</Type>
+    <Order>3</Order>
+    <Phone>(360) 786-7616</Phone>
+    <Email>bob.hasegawa@leg.wa.gov</Email>
+    <FirstName>Bob</FirstName>
+    <LastName>Hasegawa</LastName>
+  </Sponsor>
+  <Sponsor>
+    <Id>29108</Id>
+    <Name>Shewmake</Name>
+    <LongName>Senator Shewmake</LongName>
+    <Agency>Senate</Agency>
+    <Acronym>SHEW</Acronym>
+    <Type>Secondary</Type>
+    <Order>4</Order>
+    <Phone>(360) 786-7682</Phone>
+    <Email>sharon.shewmake@leg.wa.gov</Email>
+    <FirstName>Sharon</FirstName>
+    <LastName>Shewmake</LastName>
+  </Sponsor>
+  <Sponsor>
+    <Id>27975</Id>
+    <Name>Valdez</Name>
+    <LongName>Senator Valdez</LongName>
+    <Agency>Senate</Agency>
+    <Acronym>VALD</Acronym>
+    <Type>Secondary</Type>
+    <Order>5</Order>
+    <Phone>(360) 786-7690</Phone>
+    <Email>javier.valdez@leg.wa.gov</Email>
+    <FirstName>Javier</FirstName>
+    <LastName>Valdez</LastName>
+  </Sponsor>
+  <Sponsor>
+    <Id>29090</Id>
+    <Name>C. Wilson</Name>
+    <LongName>Senator C. Wilson</LongName>
+    <Agency>Senate</Agency>
+    <Acronym>WICL</Acronym>
+    <Type>Secondary</Type>
+    <Order>6</Order>
+    <Phone>(360) 786-7658</Phone>
+    <Email>claire.wilson@leg.wa.gov</Email>
+    <FirstName>Claire</FirstName>
+    <LastName>Wilson</LastName>
+  </Sponsor>
+</ArrayOfSponsor>

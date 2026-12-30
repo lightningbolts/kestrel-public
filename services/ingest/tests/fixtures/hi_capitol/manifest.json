@@ -1,0 +1,86 @@
+{
+  "measure-HB328": {
+    "bytes": 92481,
+    "recorded_at": "2026-11-27T07:59:50+00:00",
+    "sha256": "d65ad30c05c07552654b500e2ecd0a2e08b4b182767ecc6c1b1a46038ca2d783",
+    "url": "https://data.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=HB&billnumber=328&year=2026"
+  },
+  "measure-HB472": {
+    "bytes": 145326,
+    "recorded_at": "2026-11-27T08:00:12+00:00",
+    "sha256": "21be1f24712af0f2b0b2d43e6c10ab33d4f2c9ac9adba7d3213b658cd53dae5f",
+    "url": "https://data.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=HB&billnumber=472&year=2026"
+  },
+  "measure-HCR4": {
+    "bytes": 85095,
+    "recorded_at": "2026-11-27T08:00:16+00:00",
+    "sha256": "793da49981f538b1d0b947c9e4a20601e51f50fcaa14a8d8e7f196b08d459e52",
+    "url": "https://data.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=HCR&billnumber=4&year=2026"
+  },
+  "measure-HR3": {
+    "bytes": 86702,
+    "recorded_at": "2026-11-27T08:00:14+00:00",
+    "sha256": "02eab6a16ec4dfc2cb072c359d1a7027ac4b518bcfe0ea9eb17d9ca4910cc443",
+    "url": "https://data.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=HR&billnumber=3&year=2026"
+  },
+  "measure-SB278": {
+    "bytes": 81542,
+    "recorded_at": "2026-11-27T08:00:13+00:00",
+    "sha256": "7811e4150f1a0011c48c95a3e45d85c4c0b10ab9949c3c4cca6b5ad6704a6201",
+    "url": "https://data.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SB&billnumber=278&year=2026"
+  },
+  "measure-SB3262": {
+    "bytes": 125303,
+    "recorded_at": "2026-11-27T08:00:49+00:00",
+    "sha256": "f8fc42f136d62c83361f10b788450477ae5c4bce70f87a3c9724ed37ac81d954",
+    "url": "https://data.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SB&billnumber=3262&year=2026"
+  },
+  "measure-SB99": {
+    "bytes": 136674,
+    "recorded_at": "2026-11-27T08:00:11+00:00",
+    "sha256": "c17b116decd838f17754e651c67e46c4042341bce7cee71f333cc6b09cf26573",
+    "url": "https://data.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SB&billnumber=99&year=2026"
+  },
+  "measure-SCR20": {
+    "bytes": 98449,
+    "recorded_at": "2026-11-27T08:00:15+00:00",
+    "sha256": "21d2912aea6b273745de2eeb0b1a3de78c31f94339e6abda516810d675dfad31",
+    "url": "https://data.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SCR&billnumber=20&year=2026"
+  },
+  "report-hb": {
+    "bytes": 3218470,
+    "recorded_at": "2026-11-27T07:59:44+00:00",
+    "sha256": "bebeb8120adb39d2568d6d27c9e735c08c9cdd5fc79ac432126211c00de2e19a",
+    "url": "https://data.capitol.hawaii.gov/advreports/advreport.aspx?year=2026&report=deadline&active=true&rpt_type=&measuretype=hb"
+  },
+  "report-hcr": {
+    "bytes": 506209,
+    "recorded_at": "2026-11-27T07:59:47+00:00",
+    "sha256": "26df042dc3694931a9b136ed0a944631de993acc7c57ea6a34d3338fa012f6a5",
+    "url": "https://data.capitol.hawaii.gov/advreports/advreport.aspx?year=2026&report=deadline&active=true&rpt_type=&measuretype=hcr"
+  },
+  "report-hr": {
+    "bytes": 517673,
+    "recorded_at": "2026-11-27T07:59:46+00:00",
+    "sha256": "00b8abbc81b15fe6f888208496f6a76232d1888d1d2a572e22c54268af049898",
+    "url": "https://data.capitol.hawaii.gov/advreports/advreport.aspx?year=2026&report=deadline&active=true&rpt_type=&measuretype=hr"
+  },
+  "report-sb": {
+    "bytes": 4174387,
+    "recorded_at": "2026-11-27T07:59:45+00:00",
+    "sha256": "d1eb9a036cd611581c2896fb2d151602f77a272c4490acddbc413bac5ddb47cf",
+    "url": "https://data.capitol.hawaii.gov/advreports/advreport.aspx?year=2026&report=deadline&active=true&rpt_type=&measuretype=sb"
+  },
+  "report-scr": {
+    "bytes": 487177,
+    "recorded_at": "2026-11-27T07:59:49+00:00",
+    "sha256": "805e5598accd7cf214a4acc7fe3abd9a6628814a3d88b6ccba558bc5994d2392",
+    "url": "https://data.capitol.hawaii.gov/advreports/advreport.aspx?year=2026&report=deadline&active=true&rpt_type=&measuretype=scr"
+  },
+  "report-sr": {
+    "bytes": 464223,
+    "recorded_at": "2026-11-27T07:59:48+00:00",
+    "sha256": "03ffefd967dd2d96ccd6b155723e1beee928b1e2c0f4e9cd3746b5d3adbd10e8",
+    "url": "https://data.capitol.hawaii.gov/advreports/advreport.aspx?year=2026&report=deadline&active=true&rpt_type=&measuretype=sr"
+  }
+}

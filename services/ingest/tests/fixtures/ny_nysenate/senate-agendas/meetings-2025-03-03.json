@@ -1,0 +1,304 @@
+{
+  "success" : true,
+  "message" : "",
+  "responseType" : "agenda-meeting-detail list",
+  "total" : 17,
+  "offsetStart" : 1,
+  "offsetEnd" : 17,
+  "limit" : 25,
+  "result" : {
+    "items" : [ {
+      "agendaId" : {
+        "number" : 7,
+        "year" : 2025
+      },
+      "committeeId" : {
+        "chamber" : "SENATE",
+        "name" : "Housing, Construction And Community Development"
+      },
+      "addendum" : "",
+      "weekOf" : "2025-03-03",
+      "meeting" : {
+        "chair" : "Brian P. Kavanagh",
+        "location" : "Room 511 LOB",
+        "meetingDateTime" : "2025-03-03T11:30:00",
+        "notes" : "\n"
+      }
+    }, {
+      "agendaId" : {
+        "number" : 7,
+        "year" : 2025
+      },
+      "committeeId" : {
+        "chamber" : "SENATE",
+        "name" : "Insurance"
+      },
+      "addendum" : "",
+      "weekOf" : "2025-03-03",
+      "meeting" : {
+        "chair" : "Jamaal T. Bailey",
+        "location" : "Room 124 CAP",
+        "meetingDateTime" : "2025-03-03T11:30:00",
+        "notes" : "\n"
+      }
+    }, {
+      "agendaId" : {
+        "number" : 7,
+        "year" : 2025
+      },
+      "committeeId" : {
+        "chamber" : "SENATE",
+        "name" : "Labor"
+      },
+      "addendum" : "",
+      "weekOf" : "2025-03-03",
+      "meeting" : {
+        "chair" : "Jessica Ramos",
+        "location" : "Room 308 LOB",
+        "meetingDateTime" : "2025-03-03T11:45:00",
+        "notes" : "\n"
+      }
+    }, {
+      "agendaId" : {
+        "number" : 7,
+        "year" : 2025
+      },
+      "committeeId" : {
+        "chamber" : "SENATE",
+        "name" : "Corporations, Authorities And Commissions"
+      },
+      "addendum" : "B",
+      "weekOf" : "2025-03-03",
+      "meeting" : {
+        "chair" : "Leroy Comrie",
+        "location" : "",
+        "meetingDateTime" : "2025-03-04T00:00:00",
+        "notes" : "\nThe meeting of the Committee on Corporations, Authorities & Commissions previously scheduled for March 4, 2025 has been postponed.\n"
+      }
+    }, {
+      "agendaId" : {
+        "number" : 7,
+        "year" : 2025
+      },
+      "committeeId" : {
+        "chamber" : "SENATE",
+        "name" : "Rules"
+      },
+      "addendum" : "D",
+      "weekOf" : "2025-03-03",
+      "meeting" : {
+        "chair" : "Andrea Stewart-Cousins",
+        "location" : "332 CAP",
+        "meetingDateTime" : "2025-03-04T00:00:00",
+        "notes" : "\nThis meeting will be called OFF THE FLOOR.\n"
+      }
+    }, {
+      "agendaId" : {
+        "number" : 7,
+        "year" : 2025
+      },
+      "committeeId" : {
+        "chamber" : "SENATE",
+        "name" : "Aging"
+      },
+      "addendum" : "",
+      "weekOf" : "2025-03-03",
+      "meeting" : {
+        "chair" : "Cordell Cleare",
+        "location" : "Room 904 LOB",
+        "meetingDateTime" : "2025-03-04T09:00:00",
+        "notes" : "\nNew York State Office for the Aging Acting Director Greg Olsen will appear and address the Committee.\n"
+      }
+    }, {
+      "agendaId" : {
+        "number" : 7,
+        "year" : 2025
+      },
+      "committeeId" : {
+        "chamber" : "SENATE",
+        "name" : "Education"
+      },
+      "addendum" : "",
+      "weekOf" : "2025-03-03",
+      "meeting" : {
+        "chair" : "Shelley Mayer",
+        "location" : "Room 510 LOB",
+        "meetingDateTime" : "2025-03-04T10:00:00",
+        "notes" : "\n"
+      }
+    }, {
+      "agendaId" : {
+        "number" : 7,
+        "year" : 2025
+      },
+      "committeeId" : {
+        "chamber" : "SENATE",
+        "name" : "Corporations, Authorities And Commissions"
+      },
+      "addendum" : "",
+      "weekOf" : "2025-03-03",
+      "meeting" : {
+        "chair" : "Leroy Comrie",
+        "location" : "Room 912 LOB",
+        "meetingDateTime" : "2025-03-04T10:30:00",
+        "notes" : "\n"
+      }
+    }, {
+      "agendaId" : {
+        "number" : 7,
+        "year" : 2025
+      },
+      "committeeId" : {
+        "chamber" : "SENATE",
+        "name" : "Higher Education"
+      },
+      "addendum" : "",
+      "weekOf" : "2025-03-03",
+      "meeting" : {
+        "chair" : "Toby Ann Stavisky",
+        "location" : "Room 124 CAP",
+        "meetingDateTime" : "2025-03-04T10:30:00",
+        "notes" : "\n"
+      }
+    }, {
+      "agendaId" : {
+        "number" : 7,
+        "year" : 2025
+      },
+      "committeeId" : {
+        "chamber" : "SENATE",
+        "name" : "Disabilities"
+      },
+      "addendum" : "",
+      "weekOf" : "2025-03-03",
+      "meeting" : {
+        "chair" : "Patricia A. Fahy",
+        "location" : "Room 708 LOB",
+        "meetingDateTime" : "2025-03-04T11:00:00",
+        "notes" : "\n"
+      }
+    }, {
+      "agendaId" : {
+        "number" : 7,
+        "year" : 2025
+      },
+      "committeeId" : {
+        "chamber" : "SENATE",
+        "name" : "Finance"
+      },
+      "addendum" : "",
+      "weekOf" : "2025-03-03",
+      "meeting" : {
+        "chair" : "Liz Krueger",
+        "location" : "Room 124 CAP",
+        "meetingDateTime" : "2025-03-04T11:00:00",
+        "notes" : "\n"
+      }
+    }, {
+      "agendaId" : {
+        "number" : 7,
+        "year" : 2025
+      },
+      "committeeId" : {
+        "chamber" : "SENATE",
+        "name" : "Veterans, Homeland Security And Military Affairs"
+      },
+      "addendum" : "",
+      "weekOf" : "2025-03-03",
+      "meeting" : {
+        "chair" : "Jessica Scarcella-Spanton",
+        "location" : "Room 123 CAP",
+        "meetingDateTime" : "2025-03-04T11:45:00",
+        "notes" : "\n"
+      }
+    }, {
+      "agendaId" : {
+        "number" : 7,
+        "year" : 2025
+      },
+      "committeeId" : {
+        "chamber" : "SENATE",
+        "name" : "Health"
+      },
+      "addendum" : "A",
+      "weekOf" : "2025-03-03",
+      "meeting" : {
+        "chair" : "Gustavo Rivera",
+        "location" : "Room 124 CAP",
+        "meetingDateTime" : "2025-03-04T11:45:00",
+        "notes" : "\nThe meeting of the Committee on Health previously scheduled for 12:00 noon on Tuesday, March 4, will now occur at 11:45 am on Tuesday, March 4.\n"
+      }
+    }, {
+      "agendaId" : {
+        "number" : 7,
+        "year" : 2025
+      },
+      "committeeId" : {
+        "chamber" : "SENATE",
+        "name" : "Agriculture"
+      },
+      "addendum" : "C",
+      "weekOf" : "2025-03-03",
+      "meeting" : {
+        "chair" : "Michelle Hinchey",
+        "location" : "Room 901 LOB",
+        "meetingDateTime" : "2025-03-04T11:45:00",
+        "notes" : "\nThe meeting of the Committee on Agriculture previously scheduled for 12:00 noon on Tuesday, March 4 will now occur at 11:45 am on Tuesday, March 4.\n"
+      }
+    }, {
+      "agendaId" : {
+        "number" : 7,
+        "year" : 2025
+      },
+      "committeeId" : {
+        "chamber" : "SENATE",
+        "name" : "Agriculture"
+      },
+      "addendum" : "",
+      "weekOf" : "2025-03-03",
+      "meeting" : {
+        "chair" : "Michelle Hinchey",
+        "location" : "Room 901 LOB",
+        "meetingDateTime" : "2025-03-04T12:00:00",
+        "notes" : "\nNew York State Department of Agriculture & Markets Commissioner Richard Ball will appear and address the Committee.\n"
+      }
+    }, {
+      "agendaId" : {
+        "number" : 7,
+        "year" : 2025
+      },
+      "committeeId" : {
+        "chamber" : "SENATE",
+        "name" : "Health"
+      },
+      "addendum" : "",
+      "weekOf" : "2025-03-03",
+      "meeting" : {
+        "chair" : "Gustavo Rivera",
+        "location" : "Room 124 CAP",
+        "meetingDateTime" : "2025-03-04T12:00:00",
+        "notes" : "\n"
+      }
+    }, {
+      "agendaId" : {
+        "number" : 7,
+        "year" : 2025
+      },
+      "committeeId" : {
+        "chamber" : "SENATE",
+        "name" : "Mental Health"
+      },
+      "addendum" : "",
+      "weekOf" : "2025-03-03",
+      "meeting" : {
+        "chair" : "Samra G. Brouk",
+        "location" : "Room 813 LOB",
+        "meetingDateTime" : "2025-03-05T09:30:00",
+        "notes" : "\n"
+      }
+    } ],
+    "size" : 17
+  },
+  "fromDateTime" : "2025-03-03T00:00:00",
+  "toDateTime" : "2025-03-05T23:59:58.999999"
+}

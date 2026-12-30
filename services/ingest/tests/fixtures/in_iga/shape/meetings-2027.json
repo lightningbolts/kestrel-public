@@ -1,0 +1,20 @@
+{
+  "items": [
+    {
+      "link": "/2027/meetings/5101",
+      "meetingdate": "2027-01-14T13:30:00",
+      "committee": {
+        "name": "Judiciary",
+        "chamber": "Senate"
+      }
+    },
+    {
+      "link": "/2027/meetings/5090",
+      "meetingdate": "2027-01-13T09:00:00",
+      "committee": {
+        "name": "Ways and Means",
+        "chamber": "House"
+      }
+    }
+  ]
+}

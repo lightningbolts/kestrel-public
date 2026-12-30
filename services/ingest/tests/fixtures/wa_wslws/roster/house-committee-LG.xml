@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfMember xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://WSLWebServices.leg.wa.gov/">
+  <Member>
+    <Id>29877</Id>
+    <Name>Davina Duerr</Name>
+    <LongName>Representative Duerr</LongName>
+    <Agency>House</Agency>
+    <Acronym>DUER</Acronym>
+    <Party>Democrat</Party>
+    <District>1</District>
+    <Phone>(360) 786-7928</Phone>
+    <Email>davina.duerr@leg.wa.gov</Email>
+    <FirstName>Davina</FirstName>
+    <LastName>Duerr</LastName>
+  </Member>
+  <Member>
+    <Id>35736</Id>
+    <Name>Janice Zahn</Name>
+    <LongName>Representative Zahn</LongName>
+    <Agency>House</Agency>
+    <Acronym>ZAHN</Acronym>
+    <Party>Democrat</Party>
+    <District>41</District>
+    <Phone>(360) 786-7894</Phone>
+    <Email>Janice.Zahn@leg.wa.gov</Email>
+    <FirstName>Janice</FirstName>
+    <LastName>Zahn</LastName>
+  </Member>
+  <Member>
+    <Id>31524</Id>
+    <Name>Mark Klicker</Name>
+    <LongName>Representative Klicker</LongName>
+    <Agency>House</Agency>
+    <Acronym>KLIC</Acronym>
+    <Party>Republican</Party>
+    <District>16</District>
+    <Phone>(360) 786-7836</Phone>
+    <Email>Mark.Klicker@leg.wa.gov</Email>
+    <FirstName>Mark</FirstName>
+    <LastName>Klicker</LastName>
+  </Member>
+  <Member>
+    <Id>35431</Id>
+    <Name>David Stuebe</Name>
+    <LongName>Representative Stuebe</LongName>
+    <Agency>House</Agency>
+    <Acronym>STUE</Acronym>
+    <Party>Republican</Party>
+    <District>17</District>
+    <Phone>(360) 786-7976</Phone>
+    <Email>David.Stuebe@leg.wa.gov</Email>
+    <FirstName>David</FirstName>
+    <LastName>Stuebe</LastName>
+  </Member>
+  <Member>
+    <Id>20752</Id>
+    <Name>Dan Griffey</Name>
+    <LongName>Representative Griffey</LongName>
+    <Agency>House</Agency>
+    <Acronym>GRIF</Acronym>
+    <Party>Republican</Party>
+    <District>35</District>
+    <Phone>(360) 786-7966</Phone>
+    <Email>dan.griffey@leg.wa.gov</Email>
+    <FirstName>Dan</FirstName>
+    <LastName>Griffey</LastName>
+  </Member>
+  <Member>
+    <Id>27391</Id>
+    <Name>Zach Hall</Name>
+    <LongName>Representative Hall</LongName>
+    <Agency>House</Agency>
+    <Acronym>HALL</Acronym>
+    <Party>Democrat</Party>
+    <District>5</District>
+    <Phone>(360) 786-7852</Phone>
+    <Email>HALL_ZA@leg.wa.gov</Email>
+    <FirstName>Zach</FirstName>
+    <LastName>Hall</LastName>
+  </Member>
+  <Member>
+    <Id>35415</Id>
+    <Name>Lisa Parshley</Name>
+    <LongName>Representative Parshley</LongName>
+    <Agency>House</Agency>
+    <Acronym>PARS</Acronym>
+    <Party>Democrat</Party>
+    <District>22</District>
+    <Phone>(360) 786-7992</Phone>
+    <Email>Lisa.Parshley@leg.wa.gov</Email>
+    <FirstName>Lisa</FirstName>
+    <LastName>Parshley</LastName>
+  </Member>
+</ArrayOfMember>

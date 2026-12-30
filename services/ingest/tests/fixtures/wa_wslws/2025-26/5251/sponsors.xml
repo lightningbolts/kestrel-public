@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfSponsor xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://WSLWebServices.leg.wa.gov/">
+  <Sponsor>
+    <Id>18458</Id>
+    <Name>Christian</Name>
+    <LongName>Senator Christian</LongName>
+    <Agency>Senate</Agency>
+    <Acronym>CHRI</Acronym>
+    <Type>Primary</Type>
+    <Order>0</Order>
+    <Phone>(360) 786-7606</Phone>
+    <Email>leonard.christian@leg.wa.gov</Email>
+    <FirstName>Leonard</FirstName>
+    <LastName>Christian</LastName>
+  </Sponsor>
+  <Sponsor>
+    <Id>26176</Id>
+    <Name>Chapman</Name>
+    <LongName>Senator Chapman</LongName>
+    <Agency>Senate</Agency>
+    <Acronym>CHAP</Acronym>
+    <Type>Secondary</Type>
+    <Order>1</Order>
+    <Phone>(360) 786-7646</Phone>
+    <Email>mike.chapman@leg.wa.gov</Email>
+    <FirstName>Mike</FirstName>
+    <LastName>Chapman</LastName>
+  </Sponsor>
+  <Sponsor>
+    <Id>23902</Id>
+    <Name>Frame</Name>
+    <LongName>Senator Frame</LongName>
+    <Agency>Senate</Agency>
+    <Acronym>FRAM</Acronym>
+    <Type>Secondary</Type>
+    <Order>2</Order>
+    <Phone>(360) 786-7670</Phone>
+    <Email>noel.frame@leg.wa.gov</Email>
+    <FirstName>Noel</FirstName>
+    <LastName>Frame</LastName>
+  </Sponsor>
+</ArrayOfSponsor>

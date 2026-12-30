@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfLegislativeDocument xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://WSLWebServices.leg.wa.gov/">
+  <LegislativeDocument>
+    <Name>6132</Name>
+    <ShortFriendlyName>Original Bill</ShortFriendlyName>
+    <Biennium>2025-26</Biennium>
+    <LongFriendlyName>Senate Bill 6132</LongFriendlyName>
+    <Description />
+    <Type>Senate Bills</Type>
+    <Class>Bills</Class>
+    <HtmUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bills/Senate Bills/6132.htm</HtmUrl>
+    <HtmCreateDate>2026-01-13T14:32:08.68</HtmCreateDate>
+    <HtmLastModifiedDate>2026-01-13T14:32:08.68</HtmLastModifiedDate>
+    <PdfUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/Senate Bills/6132.pdf</PdfUrl>
+    <PdfCreateDate>2026-01-13T14:32:08.85</PdfCreateDate>
+    <PdfLastModifiedDate>2026-01-13T14:32:08.85</PdfLastModifiedDate>
+    <BillId>SB 6132</BillId>
+  </LegislativeDocument>
+  <LegislativeDocument>
+    <Name>6132.PL</Name>
+    <ShortFriendlyName>Bill as Passed Legislature</ShortFriendlyName>
+    <Biennium>2025-26</Biennium>
+    <LongFriendlyName>Senate Bill 6132 - as passed by the Legislature</LongFriendlyName>
+    <Description />
+    <Type>Senate Passed Legislature</Type>
+    <Class>Bills</Class>
+    <HtmUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bills/Senate Passed Legislature/6132.PL.htm</HtmUrl>
+    <HtmCreateDate>2026-03-13T12:31:03.78</HtmCreateDate>
+    <HtmLastModifiedDate>2026-03-13T12:31:03.78</HtmLastModifiedDate>
+    <PdfUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/Senate Passed Legislature/6132.PL.pdf</PdfUrl>
+    <PdfCreateDate>2026-03-13T12:31:04.063</PdfCreateDate>
+    <PdfLastModifiedDate>2026-03-13T12:31:04.063</PdfLastModifiedDate>
+    <BillId>SB 6132</BillId>
+  </LegislativeDocument>
+  <LegislativeDocument>
+    <Name>6132.SL</Name>
+    <ShortFriendlyName>Session Law</ShortFriendlyName>
+    <Biennium>2025-26</Biennium>
+    <LongFriendlyName>Senate Bill 6132 - Session Law Chapter 121 Year 2026</LongFriendlyName>
+    <Description>C 121 L 26</Description>
+    <Type>Session Laws</Type>
+    <Class>Bills</Class>
+    <HtmUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bills/Session Laws/Senate/6132.SL.htm</HtmUrl>
+    <HtmCreateDate>2026-03-23T11:43:50.86</HtmCreateDate>
+    <HtmLastModifiedDate>2026-03-23T11:43:50.86</HtmLastModifiedDate>
+    <PdfUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/Session Laws/Senate/6132.SL.pdf</PdfUrl>
+    <PdfCreateDate>2026-03-23T11:43:51.013</PdfCreateDate>
+    <PdfLastModifiedDate>2026-03-23T11:43:51.013</PdfLastModifiedDate>
+    <BillId>SB 6132</BillId>
+  </LegislativeDocument>
+</ArrayOfLegislativeDocument>

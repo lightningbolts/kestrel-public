@@ -1,0 +1,2938 @@
+{
+ "diff_version": "k12-v2",
+ "versions": [
+  {
+   "key": "1128",
+   "label": "Original Bill",
+   "page_count": 12
+  },
+  {
+   "key": "1128-S",
+   "label": "Substitute Bill",
+   "page_count": 13
+  },
+  {
+   "key": "1128-S2",
+   "label": "Second Substitute",
+   "page_count": 6
+  }
+ ],
+ "diffs": [
+  {
+   "from": "1128",
+   "to": "1128-S",
+   "words_added": 189,
+   "words_removed": 77,
+   "hunks": [
+    {
+     "old_offset": 2688,
+     "new_offset": 2688,
+     "change_old_offset": 2780,
+     "change_new_offset": 2780,
+     "segments": [
+      [
+       "=",
+       " care worker\" means any worker providing child care services, excluding administrative staff"
+      ],
+      [
+       "+",
+       ", at a child care provider licensed or certified by the department of children, youth, and families"
+      ],
+      [
+       "=",
+       ". \"Child care worker\" includes family child care providers as defined in "
+      ]
+     ],
+     "old_at": [
+      2,
+      30
+     ],
+     "new_at": [
+      2,
+      30
+     ]
+    },
+    {
+     "old_offset": 4003,
+     "new_offset": 4102,
+     "change_old_offset": 4085,
+     "change_new_offset": 4184,
+     "segments": [
+      [
+       "=",
+       " provided in this subsection:\n(a) Three members who represent child care workers, "
+      ],
+      [
+       "-",
+       "at least one of whom "
+      ],
+      [
+       "+",
+       "subject to the following:\n(i) One member "
+      ],
+      [
+       "=",
+       "must be appointed from a list of at least three names submitted by the largest organization representing family child care providers"
+      ],
+      [
+       "-",
+       " and at least one of whom"
+      ],
+      [
+       "+",
+       ";\n(ii) One member"
+      ],
+      [
+       "=",
+       " must be appointed from a list of at least three names submitted by the largest organization representing child care center workers; "
+      ],
+      [
+       "+",
+       "and\n"
+      ],
+      [
+       "=",
+       "("
+      ],
+      [
+       "+",
+       "iii) One member must represent workers in school-age programs.\n("
+      ],
+      [
+       "=",
+       "b) Three members who represent child care employers or employer organizations, with at least one representing child care family home providers"
+      ],
+      [
+       "+",
+       " and one representing a small business of 15 or fewer employees"
+      ],
+      [
+       "=",
+       ";\n(c) One representative of a professional development or training program for "
+      ]
+     ],
+     "old_at": [
+      3,
+      15
+     ],
+     "new_at": [
+      3,
+      18
+     ]
+    },
+    {
+     "old_offset": 6224,
+     "new_offset": 6466,
+     "change_old_offset": 6297,
+     "change_new_offset": 6539,
+     "segments": [
+      [
+       "=",
+       " as provided in RCW 43.03.050 and 43.03.060.\n(6) The affirmative vote of "
+      ],
+      [
+       "-",
+       "five"
+      ],
+      [
+       "+",
+       "six"
+      ],
+      [
+       "=",
+       " board members is required for the board to take any action, including "
+      ]
+     ],
+     "old_at": [
+      4,
+      17
+     ],
+     "new_at": [
+      4,
+      24
+     ]
+    },
+    {
+     "old_offset": 7783,
+     "new_offset": 8024,
+     "change_old_offset": 7863,
+     "change_new_offset": 8104,
+     "segments": [
+      [
+       "=",
+       " standards and may adopt standards that apply to specific child care occupations"
+      ],
+      [
+       "+",
+       " or geographic regions"
+      ],
+      [
+       "=",
+       ".\n(b) The board may not adopt standards regarding licensing of child "
+      ]
+     ],
+     "old_at": [
+      5,
+      6
+     ],
+     "new_at": [
+      5,
+      11
+     ]
+    },
+    {
+     "old_offset": 8132,
+     "new_offset": 8395,
+     "change_old_offset": 8208,
+     "change_new_offset": 8471,
+     "segments": [
+      [
+       "=",
+       " board unless there is a determination by the board under subsection (2)(c) "
+      ],
+      [
+       "-",
+       "or (d) "
+      ],
+      [
+       "=",
+       "of this section.\n(c) The board must adopt rules establishing initial standards "
+      ]
+     ],
+     "old_at": [
+      5,
+      12
+     ],
+     "new_at": [
+      5,
+      17
+     ]
+    },
+    {
+     "old_offset": 9686,
+     "new_offset": 9942,
+     "change_old_offset": 9765,
+     "change_new_offset": 10021,
+     "segments": [
+      [
+       "=",
+       " relevant geographic area and child care occupation. Except as provided in (c) "
+      ],
+      [
+       "-",
+       "and (d) "
+      ],
+      [
+       "=",
+       "of this subsection, initial employment standards established by the board are effective "
+      ]
+     ],
+     "old_at": [
+      5,
+      37
+     ],
+     "new_at": [
+      6,
+      2
+     ]
+    },
+    {
+     "old_offset": 9901,
+     "new_offset": 10149,
+     "change_old_offset": 9976,
+     "change_new_offset": 10224,
+     "segments": [
+      [
+       "=",
+       " effect until any subsequent standards are adopted by rules.\n(b) The board "
+      ],
+      [
+       "-",
+       "must"
+      ],
+      [
+       "+",
+       "may"
+      ],
+      [
+       "=",
+       " consider the following types of information in making determinations that employment standards "
+      ]
+     ],
+     "old_at": [
+      6,
+      1
+     ],
+     "new_at": [
+      6,
+      5
+     ]
+    },
+    {
+     "old_offset": 11181,
+     "new_offset": 11428,
+     "change_old_offset": 11261,
+     "change_new_offset": 11508,
+     "segments": [
+      [
+       "=",
+       " the established child care employment standards result in an increase in costs "
+      ],
+      [
+       "-",
+       "that exceed any applicable federal payments"
+      ],
+      [
+       "+",
+       "for services covered under RCW 41.56.028"
+      ],
+      [
+       "=",
+       ", the standards are not effective until "
+      ],
+      [
+       "-",
+       "an appropriation sufficient to cover "
+      ],
+      [
+       "=",
+       "the "
+      ],
+      [
+       "-",
+       "rate increase is obtained.\n(d) If"
+      ],
+      [
+       "+",
+       "legislature appropriates funding sufficient to cover"
+      ],
+      [
+       "=",
+       " the "
+      ],
+      [
+       "-",
+       "established child care employment standards result in an "
+      ],
+      [
+       "=",
+       "increase in costs"
+      ],
+      [
+       "-",
+       " for services covered under RCW 41"
+      ],
+      [
+       "=",
+       "."
+      ],
+      [
+       "-",
+       "56.028, the standards are"
+      ],
+      [
+       "+",
+       " This subsection does"
+      ],
+      [
+       "=",
+       " not "
+      ],
+      [
+       "-",
+       "effective until"
+      ],
+      [
+       "+",
+       "prohibit"
+      ],
+      [
+       "=",
+       " the "
+      ],
+      [
+       "-",
+       "legislature appropriates funding sufficient"
+      ],
+      [
+       "+",
+       "state from providing funding"
+      ],
+      [
+       "=",
+       " to "
+      ],
+      [
+       "-",
+       "cover the increase in costs"
+      ],
+      [
+       "+",
+       "meet standards set by the board"
+      ],
+      [
+       "=",
+       ".\n(3) At least once every four years, the board shall:\n(a) "
+      ]
+     ],
+     "old_at": [
+      6,
+      25
+     ],
+     "new_at": [
+      6,
+      29
+     ]
+    },
+    {
+     "old_offset": 14529,
+     "new_offset": 14642,
+     "change_old_offset": 14606,
+     "change_new_offset": 14719,
+     "segments": [
+      [
+       "=",
+       " written materials and responses to inquiries from child care workers in the "
+      ],
+      [
+       "-",
+       "four"
+      ],
+      [
+       "+",
+       "three"
+      ],
+      [
+       "=",
+       " languages most commonly spoken by child care workers in the state.\n(2)(a) "
+      ]
+     ],
+     "old_at": [
+      8,
+      2
+     ],
+     "new_at": [
+      8,
+      4
+     ]
+    },
+    {
+     "old_offset": 15496,
+     "new_offset": 15610,
+     "change_old_offset": 15579,
+     "change_new_offset": 15693,
+     "segments": [
+      [
+       "=",
+       " opportunities for child care workers to become involved in board proceedings;\n(v) "
+      ],
+      [
+       "+",
+       "Workers' rights to paid family and medical leave under chapter 50A.05 RCW;\n(vi) "
+      ],
+      [
+       "=",
+       "Other rights, duties, and obligations under this chapter;\n("
+      ],
+      [
+       "-",
+       "vi"
+      ],
+      [
+       "+",
+       "vii"
+      ],
+      [
+       "=",
+       ") Any updates or changes to the information provided according to subsection (2) of this section since the most recent training session;\n("
+      ],
+      [
+       "-",
+       "vii"
+      ],
+      [
+       "+",
+       "viii"
+      ],
+      [
+       "=",
+       ") Any other information the board deems appropriate to facilitate compliance with this act; and\n("
+      ],
+      [
+       "-",
+       "viii"
+      ],
+      [
+       "+",
+       "ix"
+      ],
+      [
+       "=",
+       ") Information on labor standards in other applicable local, state, and federal "
+      ]
+     ],
+     "old_at": [
+      8,
+      21
+     ],
+     "new_at": [
+      8,
+      23
+     ]
+    },
+    {
+     "old_offset": 16993,
+     "new_offset": 17187,
+     "change_old_offset": 17070,
+     "change_new_offset": 17264,
+     "segments": [
+      [
+       "=",
+       " board;\n(b) Must provide trainings that are interactive and conducted in the "
+      ],
+      [
+       "+",
+       "three "
+      ],
+      [
+       "=",
+       "languages "
+      ],
+      [
+       "-",
+       "in which the attending"
+      ],
+      [
+       "+",
+       "most commonly spoken by"
+      ],
+      [
+       "=",
+       " child care workers "
+      ],
+      [
+       "-",
+       "are proficient"
+      ],
+      [
+       "+",
+       "in the state"
+      ],
+      [
+       "=",
+       ";\n(c) Must, at the end of each training session, provide attending "
+      ]
+     ],
+     "old_at": [
+      9,
+      8
+     ],
+     "new_at": [
+      9,
+      12
+     ]
+    },
+    {
+     "old_offset": 17333,
+     "new_offset": 17532,
+     "change_old_offset": 17412,
+     "change_new_offset": 17611,
+     "segments": [
+      [
+       "=",
+       " inform child care workers of their rights and opportunities under this chapter"
+      ],
+      [
+       "+",
+       ". A child care worker may request, and the certified worker organization must provide, the follow-up materials be provided to the child care worker in one of the three languages most commonly spoken by child care workers in the state"
+      ],
+      [
+       "=",
+       ";\n(d) Must make itself reasonably available to respond to inquiries from "
+      ]
+     ],
+     "old_at": [
+      9,
+      14
+     ],
+     "new_at": [
+      9,
+      18
+     ]
+    },
+    {
+     "old_offset": 20318,
+     "new_offset": 20750,
+     "change_old_offset": 20391,
+     "change_new_offset": 20823,
+     "segments": [
+      [
+       "=",
+       " board must assist child care employers in translating the notice in the "
+      ],
+      [
+       "-",
+       "four"
+      ],
+      [
+       "+",
+       "three"
+      ],
+      [
+       "=",
+       " languages most commonly spoken by child care workers in the state.\n(2) "
+      ]
+     ],
+     "old_at": [
+      10,
+      26
+     ],
+     "new_at": [
+      10,
+      33
+     ]
+    },
+    {
+     "old_offset": 25033,
+     "new_offset": 25466,
+     "change_old_offset": 25107,
+     "change_new_offset": 25540,
+     "segments": [
+      [
+       "=",
+       " defense to an action brought under this subsection.\nNEW SECTION. Sec. 9. "
+      ],
+      [
+       "+",
+       "By October 1, 2025, the department and the department of children, youth, and families must jointly enter into a formal agreement that includes data sharing of information necessary to implement the provisions of this act.\nNEW SECTION. Sec. 10. "
+      ],
+      [
+       "=",
+       "This act may be known and cited as the child care workforce standards board act.\nNEW SECTION. Sec. "
+      ],
+      [
+       "-",
+       "10"
+      ],
+      [
+       "+",
+       "11"
+      ],
+      [
+       "=",
+       ". Sections 1 through "
+      ],
+      [
+       "-",
+       "9"
+      ],
+      [
+       "+",
+       "10"
+      ],
+      [
+       "=",
+       " of this act constitute a new chapter in Title 49 RCW."
+      ]
+     ],
+     "old_at": [
+      12,
+      33
+     ],
+     "new_at": [
+      12,
+      37
+     ]
+    }
+   ]
+  },
+  {
+   "from": "1128",
+   "to": "1128-S2",
+   "words_added": 399,
+   "words_removed": 2826,
+   "hunks": [
+    {
+     "old_offset": 0,
+     "new_offset": 0,
+     "change_old_offset": 72,
+     "change_new_offset": 72,
+     "segments": [
+      [
+       "=",
+       "AN ACT Relating to establishing a child care workforce standards board; "
+      ],
+      [
+       "-",
+       "and "
+      ],
+      [
+       "=",
+       "adding a new chapter to Title 49 RCW"
+      ],
+      [
+       "+",
+       "; and creating a new section"
+      ],
+      [
+       "=",
+       ".\nBE IT ENACTED BY THE LEGISLATURE OF THE STATE OF WASHINGTON:\n"
+      ]
+     ],
+     "old_at": [
+      1,
+      2
+     ],
+     "new_at": [
+      1,
+      2
+     ]
+    },
+    {
+     "old_offset": 1718,
+     "new_offset": 1742,
+     "change_old_offset": 1810,
+     "change_new_offset": 1834,
+     "segments": [
+      [
+       "=",
+       " board comprised of employer and worker representatives and state agency representatives to "
+      ],
+      [
+       "-",
+       "set"
+      ],
+      [
+       "+",
+       "recommend"
+      ],
+      [
+       "=",
+       " minimum compensation and other employment standards.\n"
+      ],
+      [
+       "-",
+       "(3) To ensure the state's policy goals are achieved, it is essential that child care workers are informed of their rights at work and under this act; are encouraged and able to freely participate in standard setting through the workforce standards board process; and are protected against any retaliation for such participation.\n"
+      ],
+      [
+       "=",
+       "NEW SECTION. Sec. 2. The definitions in this section apply throughout this "
+      ]
+     ],
+     "old_at": [
+      2,
+      11
+     ],
+     "new_at": [
+      2,
+      11
+     ]
+    },
+    {
+     "old_offset": 2358,
+     "new_offset": 2059,
+     "change_old_offset": 2443,
+     "change_new_offset": 2144,
+     "segments": [
+      [
+       "=",
+       " state child care workforce standards board established pursuant to this chapter.\n(2)"
+      ],
+      [
+       "+",
+       "(a)"
+      ],
+      [
+       "=",
+       " \""
+      ],
+      [
+       "-",
+       "Certified worker organization"
+      ],
+      [
+       "+",
+       "Child care employer"
+      ],
+      [
+       "=",
+       "\" means "
+      ],
+      [
+       "-",
+       "a worker organization that is certified by the board as qualified to conduct worker trainings for the purposes of this"
+      ],
+      [
+       "+",
+       "any employer of child care workers.\n(b) \"Child care employer\" does not include any private school approved under"
+      ],
+      [
+       "=",
+       " chapter"
+      ],
+      [
+       "+",
+       " 28A"
+      ],
+      [
+       "=",
+       "."
+      ],
+      [
+       "-",
+       "\n(3) \"Child "
+      ],
+      [
+       "+",
+       "195 RCW operating a preschool or otherwise providing child "
+      ],
+      [
+       "=",
+       "care "
+      ],
+      [
+       "-",
+       "employer\" means any employer of "
+      ],
+      [
+       "+",
+       "or early learning services requiring a "
+      ],
+      [
+       "=",
+       "child care "
+      ],
+      [
+       "-",
+       "workers"
+      ],
+      [
+       "+",
+       "provider license or certification from the department of children, youth, and families"
+      ],
+      [
+       "=",
+       ".\n("
+      ],
+      [
+       "-",
+       "4"
+      ],
+      [
+       "+",
+       "3"
+      ],
+      [
+       "=",
+       ")"
+      ],
+      [
+       "+",
+       "(a)"
+      ],
+      [
+       "=",
+       " \"Child care worker\" means any worker providing child care services, excluding administrative staff"
+      ],
+      [
+       "+",
+       ", at a child care provider licensed or certified by the department of children, youth, and families"
+      ],
+      [
+       "=",
+       ". \"Child care worker\" includes family child care providers as defined in RCW 41.56.030.\n("
+      ],
+      [
+       "-",
+       "5"
+      ],
+      [
+       "+",
+       "b"
+      ],
+      [
+       "=",
+       ") \""
+      ],
+      [
+       "+",
+       "Child care worker\" does not include any employee of a provider described under subsection (2)(b) of this section.\n(4) \""
+      ],
+      [
+       "=",
+       "Department\" means the department of labor and industries.\n("
+      ],
+      [
+       "-",
+       "6"
+      ],
+      [
+       "+",
+       "5"
+      ],
+      [
+       "=",
+       ") \"Director\" means the director of the department of labor and industries or the director's designee.\n("
+      ],
+      [
+       "-",
+       "7"
+      ],
+      [
+       "+",
+       "6"
+      ],
+      [
+       "=",
+       ") \"Employer organization\" means:\n(a) An organization that is exempt from federal "
+      ]
+     ],
+     "old_at": [
+      2,
+      24
+     ],
+     "new_at": [
+      2,
+      18
+     ]
+    },
+    {
+     "old_offset": 3289,
+     "new_offset": 3335,
+     "change_old_offset": 3369,
+     "change_new_offset": 3415,
+     "segments": [
+      [
+       "=",
+       " number of child care workers in Washington, have selected as a representative.\n"
+      ],
+      [
+       "-",
+       "(8) \"Worker organization\" means a worker organization exempt from federal income taxation under section 501(c)(3), (4), or (5) of the internal revenue code, that is not dominated or interfered with by any child care employer within the meaning of United States Code, Title 29, section 158a(2), and that has a minimum of five years demonstrated experience engaging with and advocating for employment standards for child care workers.\n"
+      ],
+      [
+       "=",
+       "NEW SECTION. Sec. 3. (1) The Washington state "
+      ],
+      [
+       "-",
+       "childcare "
+      ],
+      [
+       "+",
+       "child care "
+      ],
+      [
+       "=",
+       "workforce standards board is created with the powers and duties established by "
+      ]
+     ],
+     "old_at": [
+      3,
+      4
+     ],
+     "new_at": [
+      3,
+      4
+     ]
+    },
+    {
+     "old_offset": 4003,
+     "new_offset": 3617,
+     "change_old_offset": 4085,
+     "change_new_offset": 3699,
+     "segments": [
+      [
+       "=",
+       " provided in this subsection:\n(a) Three members who represent child care workers, "
+      ],
+      [
+       "-",
+       "at least one of whom "
+      ],
+      [
+       "+",
+       "subject to the following:\n(i) One member "
+      ],
+      [
+       "=",
+       "must be appointed from a list of at least three names submitted by the largest organization representing family child care providers"
+      ],
+      [
+       "-",
+       " and at least one of whom"
+      ],
+      [
+       "+",
+       ";\n(ii) One member"
+      ],
+      [
+       "=",
+       " must be appointed from a list of at least three names submitted by the largest organization representing child care center workers; "
+      ],
+      [
+       "+",
+       "and\n"
+      ],
+      [
+       "=",
+       "("
+      ],
+      [
+       "+",
+       "iii) One member must represent workers in school-age programs.\n("
+      ],
+      [
+       "=",
+       "b) Three members who represent child care employers or employer organizations, with at least one representing child care family home providers"
+      ],
+      [
+       "+",
+       " and one representing a small business of 15 or fewer employees"
+      ],
+      [
+       "=",
+       ";\n(c) One representative of a professional development or training program for "
+      ]
+     ],
+     "old_at": [
+      3,
+      15
+     ],
+     "new_at": [
+      3,
+      8
+     ]
+    },
+    {
+     "old_offset": 5311,
+     "new_offset": 5069,
+     "change_old_offset": 5383,
+     "change_new_offset": 5141,
+     "segments": [
+      [
+       "=",
+       " must make initial appointments to the board no later than September 1, "
+      ],
+      [
+       "-",
+       "2025"
+      ],
+      [
+       "+",
+       "2026"
+      ],
+      [
+       "=",
+       ". The initial terms for board members appointed under subsection (1)(a) and "
+      ]
+     ],
+     "old_at": [
+      3,
+      39
+     ],
+     "new_at": [
+      3,
+      36
+     ]
+    },
+    {
+     "old_offset": 5844,
+     "new_offset": 5602,
+     "change_old_offset": 5912,
+     "change_new_offset": 5670,
+     "segments": [
+      [
+       "=",
+       " director must convene the first meeting of the board by October 1, "
+      ],
+      [
+       "-",
+       "2025"
+      ],
+      [
+       "+",
+       "2026"
+      ],
+      [
+       "=",
+       ". The board must elect a chair at its first meeting.\n(4) "
+      ]
+     ],
+     "old_at": [
+      4,
+      10
+     ],
+     "new_at": [
+      4,
+      8
+     ]
+    },
+    {
+     "old_offset": 6224,
+     "new_offset": 5982,
+     "change_old_offset": 6297,
+     "change_new_offset": 6055,
+     "segments": [
+      [
+       "=",
+       " as provided in RCW 43.03.050 and 43.03.060.\n(6) The affirmative vote of "
+      ],
+      [
+       "-",
+       "five"
+      ],
+      [
+       "+",
+       "six"
+      ],
+      [
+       "=",
+       " board members is required for the board to "
+      ],
+      [
+       "-",
+       "take any action, including actions necessary to establish minimum child care employment standards under section 4 of this act"
+      ],
+      [
+       "+",
+       "approve recommendations"
+      ],
+      [
+       "=",
+       ".\n(7) To carry out its duties, the board shall hold public hearings "
+      ],
+      [
+       "+",
+       "that include public comment "
+      ],
+      [
+       "=",
+       "on, "
+      ],
+      [
+       "+",
+       "gather data on, "
+      ],
+      [
+       "=",
+       "and conduct investigations into, working conditions in the child care industry in "
+      ]
+     ],
+     "old_at": [
+      4,
+      17
+     ],
+     "new_at": [
+      4,
+      15
+     ]
+    },
+    {
+     "old_offset": 6753,
+     "new_offset": 6452,
+     "change_old_offset": 6831,
+     "change_new_offset": 6530,
+     "segments": [
+      [
+       "=",
+       "\n(9) The director shall provide administrative staff support to the board.\n(10"
+      ],
+      [
+       "-",
+       ") The department may adopt new rules to implement or enforce this chapter.\n(11"
+      ],
+      [
+       "=",
+       ") The board shall establish operating procedures that meet all state and "
+      ]
+     ],
+     "old_at": [
+      4,
+      28
+     ],
+     "new_at": [
+      4,
+      25
+     ]
+    },
+    {
+     "old_offset": 7035,
+     "new_offset": 6656,
+     "change_old_offset": 7104,
+     "change_new_offset": 6725,
+     "segments": [
+      [
+       "=",
+       " member access to data to meet the requirements of this subsection.\n("
+      ],
+      [
+       "-",
+       "12"
+      ],
+      [
+       "+",
+       "11"
+      ],
+      [
+       "=",
+       ") The board is subject to the requirements of chapters 34.05 and 42.56 RCW.\nNEW SECTION. Sec. 4. (1)(a) The board must "
+      ],
+      [
+       "-",
+       "adopt rules establishing minimum child care"
+      ],
+      [
+       "+",
+       "meet quarterly and make recommendations to the director that will enhance and improve the"
+      ],
+      [
+       "=",
+       " employment standards"
+      ],
+      [
+       "-",
+       " that are reasonably necessary and appropriate to protect the health and safety"
+      ],
+      [
+       "=",
+       " of child care workers"
+      ],
+      [
+       "-",
+       ", to ensure that child care workers are properly trained about and fully informed of their rights under this chapter, and to otherwise satisfy the purposes of this act"
+      ],
+      [
+       "=",
+       ". "
+      ],
+      [
+       "-",
+       "Standards established by the"
+      ],
+      [
+       "+",
+       "The"
+      ],
+      [
+       "=",
+       " board must "
+      ],
+      [
+       "-",
+       "include, as appropriate, standards on compensation and other working conditions for child care workers. In establishing standards under this section, the board must establish"
+      ],
+      [
+       "+",
+       "recommend"
+      ],
+      [
+       "=",
+       " statewide standards and may "
+      ],
+      [
+       "-",
+       "adopt"
+      ],
+      [
+       "+",
+       "also recommend"
+      ],
+      [
+       "=",
+       " standards that apply to specific child care occupations"
+      ],
+      [
+       "+",
+       " or geographic regions"
+      ],
+      [
+       "=",
+       ".\n(b) The board may not "
+      ],
+      [
+       "-",
+       "adopt"
+      ],
+      [
+       "+",
+       "recommend"
+      ],
+      [
+       "=",
+       " standards regarding licensing of child care facilities. The board may not "
+      ],
+      [
+       "-",
+       "adopt"
+      ],
+      [
+       "+",
+       "recommend"
+      ],
+      [
+       "=",
+       " standards that are less protective of or beneficial to child care workers "
+      ]
+     ],
+     "old_at": [
+      4,
+      33
+     ],
+     "new_at": [
+      4,
+      28
+     ]
+    },
+    {
+     "old_offset": 8059,
+     "new_offset": 7329,
+     "change_old_offset": 8138,
+     "change_new_offset": 7408,
+     "segments": [
+      [
+       "=",
+       " applicable statute or rule or any standard previously established by the board"
+      ],
+      [
+       "-",
+       " unless there is a determination by the board under subsection (2)(c) or (d) of this section.\n(c) The board must adopt rules establishing initial standards for wages for child care workers no later than August 1, 2026. The board shall consult with the department in the development of these standards prior to beginning the rule adoption process.\n(d) To the extent that any minimum standards that the board finds are reasonably necessary and appropriate to protect the health and safety of child care workers fall within the jurisdiction of chapter 49.17 RCW, the board shall not adopt rules establishing the standards but shall instead recommend the occupational health and safety standards to the director. The director shall initiate rule making under chapter 49.17 RCW on child care health and safety standards as recommended by the board, unless the director determines that the recommended standard is outside the statutory authority of the department, is already covered under existing standards, presents enforceability challenges, is infeasible to implement, or is otherwise unlawful and issues a written explanation of this determination"
+      ],
+      [
+       "=",
+       ".\n(2)(a) The board"
+      ],
+      [
+       "-",
+       " must investigate market conditions and the existing wages"
+      ],
+      [
+       "+",
+       "'s initial investigations"
+      ],
+      [
+       "=",
+       ", "
+      ],
+      [
+       "-",
+       "benefits"
+      ],
+      [
+       "+",
+       "public hearings, data gathering"
+      ],
+      [
+       "=",
+       ", and "
+      ],
+      [
+       "-",
+       "working conditions"
+      ],
+      [
+       "+",
+       "recommendations must prioritize child care worker staffing, recruitment, retention, and staffing ratios.\n(b) Additionally, the board may investigate:\n(i) The adequacy of wage rates and other compensation policies"
+      ],
+      [
+       "=",
+       " of child care "
+      ],
+      [
+       "-",
+       "workers"
+      ],
+      [
+       "+",
+       "employers to ensure the provision of quality services and sufficient levels of recruitment and retention of child care employees;\n(ii) The sufficiency of levels of recruitment and retention of child care employees;\n(iii) The adequacy of the role of child care employees in making decisions affecting their wages and working conditions;\n(iv) The adequacy and enforcement of training requirements"
+      ],
+      [
+       "=",
+       " for "
+      ],
+      [
+       "-",
+       "specific geographic areas"
+      ],
+      [
+       "+",
+       "child care employees;\n(v) The impact of systemic racism and economic injustice on child care employees and the adequacy of efforts to alleviate such impact through the development of career paths through partnerships between labor and management and other methods; and\n(vi) The adequacy of payment practices and policies"
+      ],
+      [
+       "=",
+       " of the state "
+      ],
+      [
+       "+",
+       "as such practices "
+      ],
+      [
+       "=",
+       "and "
+      ],
+      [
+       "-",
+       "specific child care occupations. Based on this information,"
+      ],
+      [
+       "+",
+       "policies relate to"
+      ],
+      [
+       "=",
+       " the "
+      ],
+      [
+       "-",
+       "board must seek to adopt minimum child care employment standards that meet or exceed existing industry conditions for a majority"
+      ],
+      [
+       "+",
+       "reimbursement"
+      ],
+      [
+       "=",
+       " of child care "
+      ],
+      [
+       "-",
+       "workers in"
+      ],
+      [
+       "+",
+       "employers for"
+      ],
+      [
+       "=",
+       " the "
+      ],
+      [
+       "-",
+       "relevant geographic area and"
+      ],
+      [
+       "+",
+       "provision of services under a"
+      ],
+      [
+       "=",
+       " child care "
+      ],
+      [
+       "-",
+       "occupation. Except as provided in (c) and (d) of this subsection, initial employment standards established by the board are effective beginning January 1, 2027, and remain in effect until any subsequent standards are adopted by rules"
+      ],
+      [
+       "+",
+       "program"
+      ],
+      [
+       "=",
+       ".\n("
+      ],
+      [
+       "-",
+       "b"
+      ],
+      [
+       "+",
+       "3"
+      ],
+      [
+       "=",
+       ") The board "
+      ],
+      [
+       "-",
+       "must"
+      ],
+      [
+       "+",
+       "may"
+      ],
+      [
+       "=",
+       " consider the following types of information "
+      ],
+      [
+       "-",
+       "in making determinations that employment standards are reasonably necessary to protect the health and welfare of child care workers"
+      ],
+      [
+       "+",
+       "when developing recommendations"
+      ],
+      [
+       "=",
+       ":\n("
+      ],
+      [
+       "-",
+       "i"
+      ],
+      [
+       "+",
+       "a"
+      ],
+      [
+       "=",
+       ") Wage rate and benefit data collected by or submitted to the "
+      ]
+     ],
+     "old_at": [
+      5,
+      11
+     ],
+     "new_at": [
+      4,
+      39
+     ]
+    },
+    {
+     "old_offset": 10237,
+     "new_offset": 8765,
+     "change_old_offset": 10312,
+     "change_new_offset": 8840,
+     "segments": [
+      [
+       "=",
+       " care workers in the relevant geographic area and child care occupations;\n("
+      ],
+      [
+       "-",
+       "ii"
+      ],
+      [
+       "+",
+       "b"
+      ],
+      [
+       "=",
+       ") Statements showing wage rates and benefits paid to child care workers in the relevant geographic area and child care occupations;\n("
+      ],
+      [
+       "-",
+       "iii"
+      ],
+      [
+       "+",
+       "c"
+      ],
+      [
+       "=",
+       ") Signed collective bargaining agreements applicable to child care workers in the relevant geographic area and child care occupations;\n("
+      ],
+      [
+       "-",
+       "iv"
+      ],
+      [
+       "+",
+       "d"
+      ],
+      [
+       "=",
+       ") Testimony and information from current and former child care workers, "
+      ],
+      [
+       "-",
+       "worker organizations"
+      ],
+      [
+       "+",
+       "organizations representing child care workers"
+      ],
+      [
+       "=",
+       ", child care employers, parents of children currently in child care, and child care organizations;\n("
+      ],
+      [
+       "-",
+       "v"
+      ],
+      [
+       "+",
+       "e"
+      ],
+      [
+       "=",
+       ") Local minimum employment standards;\n("
+      ],
+      [
+       "-",
+       "vi"
+      ],
+      [
+       "+",
+       "f"
+      ],
+      [
+       "=",
+       ") Information submitted by or obtained from state and local government entities, including registries or data regarding employee training, recruitment, and retention;\n("
+      ],
+      [
+       "-",
+       "vii"
+      ],
+      [
+       "+",
+       "g"
+      ],
+      [
+       "=",
+       ") Information from a federally approved rate-setting tool for child care funding; and\n("
+      ],
+      [
+       "-",
+       "viii"
+      ],
+      [
+       "+",
+       "h"
+      ],
+      [
+       "=",
+       ") Any other information pertinent to establishing minimum child care employment standards.\n("
+      ],
+      [
+       "-",
+       "c"
+      ],
+      [
+       "+",
+       "4"
+      ],
+      [
+       "=",
+       ") "
+      ],
+      [
+       "-",
+       "If"
+      ],
+      [
+       "+",
+       "Based on"
+      ],
+      [
+       "=",
+       " the "
+      ],
+      [
+       "-",
+       "established child care employment standards result in an increase in costs that exceed any applicable federal payments, the standards are not effective until an appropriation sufficient"
+      ],
+      [
+       "+",
+       "investigations and information gathered pursuant"
+      ],
+      [
+       "=",
+       " to "
+      ],
+      [
+       "-",
+       "cover the rate increase is obtained.\n(d) If the established child care employment standards result in an increase in costs for services covered under RCW 41.56.028, the standards are not effective until the legislature appropriates funding sufficient to cover the increase in costs.\n(3) At least once every four years"
+      ],
+      [
+       "+",
+       "this section"
+      ],
+      [
+       "=",
+       ", the board shall"
+      ],
+      [
+       "-",
+       ":\n(a) Conduct"
+      ],
+      [
+       "+",
+       " prepare"
+      ],
+      [
+       "=",
+       " a "
+      ],
+      [
+       "-",
+       "full review"
+      ],
+      [
+       "+",
+       "series"
+      ],
+      [
+       "=",
+       " of "
+      ],
+      [
+       "-",
+       "the adequacy of"
+      ],
+      [
+       "+",
+       "reports with findings and recommendations, and shall make those reports publicly available on"
+      ],
+      [
+       "=",
+       " the "
+      ],
+      [
+       "-",
+       "minimum child care employment standards previously established by the board; and\n(b) Following that review"
+      ],
+      [
+       "+",
+       "department's website.\nNEW SECTION. Sec. 5. By October 1"
+      ],
+      [
+       "=",
+       ", "
+      ],
+      [
+       "-",
+       "adopt new rules, amend or repeal existing rules, or make recommendations to adopt new rules or amend or repeal existing rules for minimum child care employment standards, as appropriate to meet the purposes of this act.\n(4)(a) In the event of a conflict between a standard established by the board in rule and a rule adopted by another state agency"
+      ],
+      [
+       "+",
+       "2026"
+      ],
+      [
+       "=",
+       ", the "
+      ],
+      [
+       "-",
+       "rule adopted by the board applies to child care workers"
+      ],
+      [
+       "+",
+       "department"
+      ],
+      [
+       "=",
+       " and"
+      ],
+      [
+       "-",
+       " child care employers.\n(b) Notwithstanding (a) of this subsection, in the event of a conflict between a standard established by the board in rule and a rule adopted by another state agency, the rule adopted by the other state agency applies to child care workers and child care employers if the rule adopted by the other state agency is adopted after the board's standard and the rule adopted by the other state agency is more protective or beneficial than the board's standard.\n(c) Notwithstanding (a) of this subsection, if the secretary of"
+      ],
+      [
+       "=",
+       " the department of children, youth, and families "
+      ],
+      [
+       "-",
+       "determines"
+      ],
+      [
+       "+",
+       "must jointly enter into a formal agreement"
+      ],
+      [
+       "=",
+       " that "
+      ],
+      [
+       "-",
+       "a standard established by"
+      ],
+      [
+       "+",
+       "includes data sharing of information necessary to implement"
+      ],
+      [
+       "=",
+       " the "
+      ],
+      [
+       "-",
+       "board in rule or recommended by the board conflicts with requirements in federal regulations for child care certification or with state statutes or rules governing licensure"
+      ],
+      [
+       "+",
+       "provisions"
+      ],
+      [
+       "=",
+       " of"
+      ],
+      [
+       "-",
+       " child care employers, the federal regulations or state child care licensure statutes or rules take precedence, and the conflicting board standard or rule does not apply to child care workers or child care employers. The secretary is required to provide a written explanation of the rule or recommendation and how it conflicts with the federal regulations.\n(5) Nothing in this act may be construed to:\n(a) Limit the rights of parties to a collective bargaining agreement to bargain and agree with respect to child care employment standards; or\n(b) Diminish the obligation of a child care employer to comply with any contract, collective bargaining agreement, or employment benefit program or plan that meets or exceeds, and does not conflict with, the minimum standards and requirements established by the board under"
+      ],
+      [
+       "=",
+       " this chapter.\nNEW SECTION. Sec. "
+      ],
+      [
+       "-",
+       "5. (1) The board must certify worker organizations that it finds are qualified to provide training to childcare workers according to this section. The board shall by rule establish certification criteria that a worker organization must meet in order to be certified and provide a process for renewal of certification upon the board's review of the worker organization's compliance with this section. The criteria must ensure that a worker organization, if certified, is able to provide:\n(a) Effective, interactive training on the information required by this section; and\n(b) Follow-up written materials and responses to inquiries from child care workers in the four languages most commonly spoken by child care workers in the state.\n(2)(a) The board shall establish requirements for the curriculum for the child care worker training required by this section. A curriculum must at least provide the following information to child care workers:\n(i) The applicable compensation and working conditions in the minimum standards or local minimum standards established by the board;\n(ii) The antiretaliation protections established in sections 7 and 8 of this act;\n(iii) Information on how to enforce this act and on how to report violations of this act or of standards established by the board, including contact information for the department, the board, and any local enforcement agencies, and information on the remedies available for violations;\n(iv) The purposes and functions of the board and information on upcoming hearings, investigations, or other opportunities for child care workers to become involved in board proceedings;\n(v) Other rights, duties, and obligations under this chapter;\n(vi) Any updates or changes to the information provided according to subsection (2) of this section since the most recent training session;\n(vii) Any other information the board deems appropriate to facilitate compliance with this act; and\n(viii) Information on labor standards in other applicable local, state, and federal laws, rules, and ordinances regarding child care working conditions or child care worker health and safety.\n(b) Before establishing initial curriculum requirements, the board must hold at least one public hearing to solicit input on the requirements.\n(3) A certified worker organization is not required to cover all of the topics listed in subsection (2) of this section in a single training session. A curriculum used by a certified worker organization may provide instruction on each topic listed in subsection (2) of this section over the course of up to three training sessions.\n(4) The board must review the adequacy of its curriculum requirements at least annually and must revise the requirements as appropriate to meet the purposes of this act. As part of each annual review of the curriculum requirements, the board must hold at least one public hearing to solicit input on the requirements.\n(5) A certified worker organization:\n(a) Must use a curriculum for its training sessions that meets requirements established by the board;\n(b) Must provide trainings that are interactive and conducted in the languages in which the attending child care workers are proficient;\n(c) Must, at the end of each training session, provide attending child care workers with follow-up written or electronic materials on the topics covered in the training session, in order to fully inform child care workers of their rights and opportunities under this chapter;\n(d) Must make itself reasonably available to respond to inquiries from child care workers during and after training sessions; and\n(e) May conduct surveys of child care workers who attend a training session to assess the effectiveness of the training session and industry compliance with this act and other applicable laws, rules, and ordinances governing child care working conditions or worker health and safety.\n("
+      ],
+      [
+       "=",
+       "6"
+      ],
+      [
+       "-",
+       ")(a) A child care employer must ensure that every two years each of its child care workers completes one hour of training that meets the requirements of this section and is provided by a certified worker organization. The child care employer must certify its compliance with this subsection to the board. A child care employer may, but is not required to, host training sessions on their premises.\n(b) If requested by a certified worker organization, a child care employer must, after a training session provided by the certified worker organization, provide the certified worker organization with the names and contact information of the child care workers who attended the training session, unless a child care worker opts out according to (c) of this subsection.\n(c) A child care worker may opt out of having the worker's child care employer provide the worker's name and contact information to a certified worker organization that provided a training session attended by the worker by submitting a written statement to that effect to the child care employer.\n(7) A child care employer must compensate its child care workers at their regular hourly rate of wages and benefits for each hour of training completed as required by this section and reimburse any travel expenses if the training sessions are not held on their premises.\nNEW SECTION. Sec. 6. (1)(a) Child care employers must provide notices informing child care workers of the rights and obligations provided under this chapter of applicable minimum child care employment standards and local minimum standards and that for assistance and information, child care workers should contact the department. A child care employer must provide notice using the same means that the child care employer uses to provide other work-related notices to child care workers. Provision of notice must be at least as conspicuous as:\n(i) Posting a copy of the notice at each work site where child care workers work and where the notice may be readily seen and reviewed by all child care workers working at the site; or\n(ii) Providing a paper or electronic copy of the notice to all child care workers and applicants for employment as a child care worker.\n(b) The notice required by this section must include text provided by the board that informs child care workers that they may request the notice to be provided in a particular language. The child care employer must provide the notice in the language requested by the child care worker. The board must assist child care employers in translating the notice in the four languages most commonly spoken by child care workers in the state.\n(2) The board must adopt rules specifying the minimum content and posting requirements for the notices required in this section. The board must make available to child care employers a template or sample notice that satisfies the requirements of this section and rules adopted under this section.\nNEW SECTION. Sec. 7. (1) A child care employer may not discharge, discipline, penalize, interfere with, threaten, restrain, coerce, or otherwise retaliate or discriminate against a child care worker because the person has exercised or attempted to exercise rights protected under this act, including but not limited to:\n(a) Exercising any right afforded to the child care worker under this act;\n(b) Participating in any process or proceeding under this act including, but not limited to, board hearings, board or department investigations, or other related proceedings;\n(c) Communicating with other child care workers or participating in activities with a worker organization regarding matters covered under this act; or\n(d) Attending or participating in the training required by section 5 of this act.\n(2) It is unlawful for an employer to:\n(a) Inform another employer that a child care worker or former child care worker has engaged in activities protected under this chapter; or\n(b) Report or threaten to report the actual or suspected citizenship or immigration status of a child care worker, former child care worker, or family member of a child care worker to a federal, state, or local agency for exercising or attempting to exercise any right protected under this act.\n(3)(a) If a child care employer takes adverse action against an employee or a former employee within 90 days of the employee engaging or attempting to engage in activities protected by this chapter, there is a rebuttable presumption that the adverse action is a retaliatory action in violation of this section.\n(b) The presumption may be rebutted by a preponderance of evidence that:\n(i) The action was taken for other permissible reasons; and\n(ii) The engaging or attempting to engage in activities protected by this chapter was not one of the substantial motivating factors in the adverse action.\n(4) A person found to have experienced retaliation in violation of this section is entitled to back pay and reinstatement to the person's previous position, wages, benefits, hours, and other conditions of employment.\n(5) The department must carry out and enforce the provisions of this section pursuant to procedures established under chapter 49.46 RCW and any applicable rules. The department may adopt new rules to implement or enforce this section.\nNEW SECTION. Sec. 8. (1) Except as provided in section 4(4) (b) and (c) of this act, the minimum wages and other working conditions established by the board in rule as minimum child care employment standards are the minimum wages and standard conditions of labor for child care workers or a subgroup of child care workers as a matter of state law. Except as provided in section 4(4) (b) and (c) of this act, it is unlawful for a child care employer to employ a child care worker for lower wages than those established as the minimum child care employment standards or under any other working conditions that violate the minimum child care employment standards.\n(2) The director may investigate possible violations of this chapter or of the minimum child care employment standards established by the board whenever it has cause to believe that a violation has occurred, either on the basis of a report of a suspected violation or on the basis of any other credible information, including violations found during the course of an investigation.\n(3)(a) One or more child care workers deeming themselves to be injured by any act in violation of this chapter has a civil action in a court of competent jurisdiction to enjoin further violations, to obtain reinstatement, to recover the actual damages sustained by the person, together with the cost of suit including reasonable attorney fees.\n(b) A child care worker found to have experienced retaliation in violation of section 7 of this act is entitled to back pay and reinstatement to the worker's previous position, wages, benefits, hours, and other conditions of employment. Filing a civil action under this subsection terminates the director's processing of the complaint under section 7 of this act.\n(c) An agreement between a child care employer and child care worker or labor union that fails to meet the minimum standards and requirements in this chapter or established by the board is not a defense to an action brought under this subsection.\nNEW SECTION. Sec. 9"
+      ],
+      [
+       "=",
+       ". This act may be known and cited as the child care workforce standards board act.\nNEW SECTION. Sec. "
+      ],
+      [
+       "-",
+       "10"
+      ],
+      [
+       "+",
+       "7"
+      ],
+      [
+       "=",
+       ". Sections "
+      ],
+      [
+       "-",
+       "1"
+      ],
+      [
+       "+",
+       "2"
+      ],
+      [
+       "=",
+       " through "
+      ],
+      [
+       "-",
+       "9"
+      ],
+      [
+       "+",
+       "6"
+      ],
+      [
+       "=",
+       " of this act constitute a new chapter in Title 49 RCW."
+      ]
+     ],
+     "old_at": [
+      6,
+      7
+     ],
+     "new_at": [
+      5,
+      28
+     ]
+    }
+   ]
+  },
+  {
+   "from": "1128-S",
+   "to": "1128-S2",
+   "words_added": 321,
+   "words_removed": 2860,
+   "hunks": [
+    {
+     "old_offset": 0,
+     "new_offset": 0,
+     "change_old_offset": 72,
+     "change_new_offset": 72,
+     "segments": [
+      [
+       "=",
+       "AN ACT Relating to establishing a child care workforce standards board; "
+      ],
+      [
+       "-",
+       "and "
+      ],
+      [
+       "=",
+       "adding a new chapter to Title 49 RCW"
+      ],
+      [
+       "+",
+       "; and creating a new section"
+      ],
+      [
+       "=",
+       ".\nBE IT ENACTED BY THE LEGISLATURE OF THE STATE OF WASHINGTON:\n"
+      ]
+     ],
+     "old_at": [
+      1,
+      2
+     ],
+     "new_at": [
+      1,
+      2
+     ]
+    },
+    {
+     "old_offset": 1718,
+     "new_offset": 1742,
+     "change_old_offset": 1810,
+     "change_new_offset": 1834,
+     "segments": [
+      [
+       "=",
+       " board comprised of employer and worker representatives and state agency representatives to "
+      ],
+      [
+       "-",
+       "set"
+      ],
+      [
+       "+",
+       "recommend"
+      ],
+      [
+       "=",
+       " minimum compensation and other employment standards.\n"
+      ],
+      [
+       "-",
+       "(3) To ensure the state's policy goals are achieved, it is essential that child care workers are informed of their rights at work and under this act; are encouraged and able to freely participate in standard setting through the workforce standards board process; and are protected against any retaliation for such participation.\n"
+      ],
+      [
+       "=",
+       "NEW SECTION. Sec. 2. The definitions in this section apply throughout this "
+      ]
+     ],
+     "old_at": [
+      2,
+      11
+     ],
+     "new_at": [
+      2,
+      11
+     ]
+    },
+    {
+     "old_offset": 2358,
+     "new_offset": 2059,
+     "change_old_offset": 2443,
+     "change_new_offset": 2144,
+     "segments": [
+      [
+       "=",
+       " state child care workforce standards board established pursuant to this chapter.\n(2)"
+      ],
+      [
+       "+",
+       "(a)"
+      ],
+      [
+       "=",
+       " \""
+      ],
+      [
+       "-",
+       "Certified worker organization"
+      ],
+      [
+       "+",
+       "Child care employer"
+      ],
+      [
+       "=",
+       "\" means "
+      ],
+      [
+       "-",
+       "a worker organization that is certified by the board as qualified to conduct worker trainings for the purposes of this"
+      ],
+      [
+       "+",
+       "any employer of child care workers.\n(b) \"Child care employer\" does not include any private school approved under"
+      ],
+      [
+       "=",
+       " chapter"
+      ],
+      [
+       "+",
+       " 28A"
+      ],
+      [
+       "=",
+       "."
+      ],
+      [
+       "-",
+       "\n(3) \"Child "
+      ],
+      [
+       "+",
+       "195 RCW operating a preschool or otherwise providing child "
+      ],
+      [
+       "=",
+       "care "
+      ],
+      [
+       "-",
+       "employer\" means any employer of "
+      ],
+      [
+       "+",
+       "or early learning services requiring a "
+      ],
+      [
+       "=",
+       "child care "
+      ],
+      [
+       "-",
+       "workers"
+      ],
+      [
+       "+",
+       "provider license or certification from the department of children, youth, and families"
+      ],
+      [
+       "=",
+       ".\n("
+      ],
+      [
+       "-",
+       "4"
+      ],
+      [
+       "+",
+       "3"
+      ],
+      [
+       "=",
+       ")"
+      ],
+      [
+       "+",
+       "(a)"
+      ],
+      [
+       "=",
+       " \"Child care worker\" means any worker providing child care services, excluding administrative "
+      ]
+     ],
+     "old_at": [
+      2,
+      24
+     ],
+     "new_at": [
+      2,
+      18
+     ]
+    },
+    {
+     "old_offset": 2892,
+     "new_offset": 2720,
+     "change_old_offset": 2968,
+     "change_new_offset": 2796,
+     "segments": [
+      [
+       "=",
+       " worker\" includes family child care providers as defined in RCW 41.56.030.\n("
+      ],
+      [
+       "-",
+       "5"
+      ],
+      [
+       "+",
+       "b"
+      ],
+      [
+       "=",
+       ") \""
+      ],
+      [
+       "+",
+       "Child care worker\" does not include any employee of a provider described under subsection (2)(b) of this section.\n(4) \""
+      ],
+      [
+       "=",
+       "Department\" means the department of labor and industries.\n("
+      ],
+      [
+       "-",
+       "6"
+      ],
+      [
+       "+",
+       "5"
+      ],
+      [
+       "=",
+       ") \"Director\" means the director of the department of labor and industries or the director's designee.\n("
+      ],
+      [
+       "-",
+       "7"
+      ],
+      [
+       "+",
+       "6"
+      ],
+      [
+       "=",
+       ") \"Employer organization\" means:\n(a) An organization that is exempt from federal "
+      ]
+     ],
+     "old_at": [
+      2,
+      34
+     ],
+     "new_at": [
+      2,
+      30
+     ]
+    },
+    {
+     "old_offset": 3388,
+     "new_offset": 3335,
+     "change_old_offset": 3468,
+     "change_new_offset": 3415,
+     "segments": [
+      [
+       "=",
+       " number of child care workers in Washington, have selected as a representative.\n"
+      ],
+      [
+       "-",
+       "(8) \"Worker organization\" means a worker organization exempt from federal income taxation under section 501(c)(3), (4), or (5) of the internal revenue code, that is not dominated or interfered with by any child care employer within the meaning of United States Code, Title 29, section 158a(2), and that has a minimum of five years demonstrated experience engaging with and advocating for employment standards for child care workers.\n"
+      ],
+      [
+       "=",
+       "NEW SECTION. Sec. 3. (1) The Washington state "
+      ],
+      [
+       "-",
+       "childcare "
+      ],
+      [
+       "+",
+       "child care "
+      ],
+      [
+       "=",
+       "workforce standards board is created with the powers and duties established by "
+      ]
+     ],
+     "old_at": [
+      3,
+      7
+     ],
+     "new_at": [
+      3,
+      4
+     ]
+    },
+    {
+     "old_offset": 5553,
+     "new_offset": 5069,
+     "change_old_offset": 5625,
+     "change_new_offset": 5141,
+     "segments": [
+      [
+       "=",
+       " must make initial appointments to the board no later than September 1, "
+      ],
+      [
+       "-",
+       "2025"
+      ],
+      [
+       "+",
+       "2026"
+      ],
+      [
+       "=",
+       ". The initial terms for board members appointed under subsection (1)(a) and "
+      ]
+     ],
+     "old_at": [
+      4,
+      7
+     ],
+     "new_at": [
+      3,
+      36
+     ]
+    },
+    {
+     "old_offset": 6086,
+     "new_offset": 5602,
+     "change_old_offset": 6154,
+     "change_new_offset": 5670,
+     "segments": [
+      [
+       "=",
+       " director must convene the first meeting of the board by October 1, "
+      ],
+      [
+       "-",
+       "2025"
+      ],
+      [
+       "+",
+       "2026"
+      ],
+      [
+       "=",
+       ". The board must elect a chair at its first meeting.\n(4) "
+      ]
+     ],
+     "old_at": [
+      4,
+      17
+     ],
+     "new_at": [
+      4,
+      8
+     ]
+    },
+    {
+     "old_offset": 6518,
+     "new_offset": 6034,
+     "change_old_offset": 6586,
+     "change_new_offset": 6102,
+     "segments": [
+      [
+       "=",
+       " affirmative vote of six board members is required for the board to "
+      ],
+      [
+       "-",
+       "take any action, including actions necessary to establish minimum child care employment standards under section 4 of this act"
+      ],
+      [
+       "+",
+       "approve recommendations"
+      ],
+      [
+       "=",
+       ".\n(7) To carry out its duties, the board shall hold public hearings "
+      ],
+      [
+       "+",
+       "that include public comment "
+      ],
+      [
+       "=",
+       "on, "
+      ],
+      [
+       "+",
+       "gather data on, "
+      ],
+      [
+       "=",
+       "and conduct investigations into, working conditions in the child care industry in "
+      ]
+     ],
+     "old_at": [
+      4,
+      25
+     ],
+     "new_at": [
+      4,
+      16
+     ]
+    },
+    {
+     "old_offset": 6994,
+     "new_offset": 6452,
+     "change_old_offset": 7072,
+     "change_new_offset": 6530,
+     "segments": [
+      [
+       "=",
+       "\n(9) The director shall provide administrative staff support to the board.\n(10"
+      ],
+      [
+       "-",
+       ") The department may adopt new rules to implement or enforce this chapter.\n(11"
+      ],
+      [
+       "=",
+       ") The board shall establish operating procedures that meet all state and "
+      ]
+     ],
+     "old_at": [
+      4,
+      34
+     ],
+     "new_at": [
+      4,
+      25
+     ]
+    },
+    {
+     "old_offset": 7276,
+     "new_offset": 6656,
+     "change_old_offset": 7345,
+     "change_new_offset": 6725,
+     "segments": [
+      [
+       "=",
+       " member access to data to meet the requirements of this subsection.\n("
+      ],
+      [
+       "-",
+       "12"
+      ],
+      [
+       "+",
+       "11"
+      ],
+      [
+       "=",
+       ") The board is subject to the requirements of chapters 34.05 and 42.56 RCW.\nNEW SECTION. Sec. 4. (1)(a) The board must "
+      ],
+      [
+       "-",
+       "adopt rules establishing minimum child care"
+      ],
+      [
+       "+",
+       "meet quarterly and make recommendations to the director that will enhance and improve the"
+      ],
+      [
+       "=",
+       " employment standards"
+      ],
+      [
+       "-",
+       " that are reasonably necessary and appropriate to protect the health and safety"
+      ],
+      [
+       "=",
+       " of child care workers"
+      ],
+      [
+       "-",
+       ", to ensure that child care workers are properly trained about and fully informed of their rights under this chapter, and to otherwise satisfy the purposes of this act"
+      ],
+      [
+       "=",
+       ". "
+      ],
+      [
+       "-",
+       "Standards established by the"
+      ],
+      [
+       "+",
+       "The"
+      ],
+      [
+       "=",
+       " board must "
+      ],
+      [
+       "-",
+       "include, as appropriate, standards on compensation and other working conditions for child care workers. In establishing standards under this section, the board must establish"
+      ],
+      [
+       "+",
+       "recommend"
+      ],
+      [
+       "=",
+       " statewide standards and may "
+      ],
+      [
+       "-",
+       "adopt"
+      ],
+      [
+       "+",
+       "also recommend"
+      ],
+      [
+       "=",
+       " standards that apply to specific child care occupations or geographic regions.\n(b) The board may not "
+      ],
+      [
+       "-",
+       "adopt"
+      ],
+      [
+       "+",
+       "recommend"
+      ],
+      [
+       "=",
+       " standards regarding licensing of child care facilities. The board may not "
+      ],
+      [
+       "-",
+       "adopt"
+      ],
+      [
+       "+",
+       "recommend"
+      ],
+      [
+       "=",
+       " standards that are less protective of or beneficial to child care workers "
+      ]
+     ],
+     "old_at": [
+      4,
+      39
+     ],
+     "new_at": [
+      4,
+      28
+     ]
+    },
+    {
+     "old_offset": 8322,
+     "new_offset": 7329,
+     "change_old_offset": 8401,
+     "change_new_offset": 7408,
+     "segments": [
+      [
+       "=",
+       " applicable statute or rule or any standard previously established by the board"
+      ],
+      [
+       "-",
+       " unless there is a determination by the board under subsection (2)(c) of this section.\n(c) The board must adopt rules establishing initial standards for wages for child care workers no later than August 1, 2026. The board shall consult with the department in the development of these standards prior to beginning the rule adoption process.\n(d) To the extent that any minimum standards that the board finds are reasonably necessary and appropriate to protect the health and safety of child care workers fall within the jurisdiction of chapter 49.17 RCW, the board shall not adopt rules establishing the standards but shall instead recommend the occupational health and safety standards to the director. The director shall initiate rule making under chapter 49.17 RCW on child care health and safety standards as recommended by the board, unless the director determines that the recommended standard is outside the statutory authority of the department, is already covered under existing standards, presents enforceability challenges, is infeasible to implement, or is otherwise unlawful and issues a written explanation of this determination"
+      ],
+      [
+       "=",
+       ".\n(2)(a) The board"
+      ],
+      [
+       "-",
+       " must investigate market conditions and the existing wages"
+      ],
+      [
+       "+",
+       "'s initial investigations"
+      ],
+      [
+       "=",
+       ", "
+      ],
+      [
+       "-",
+       "benefits"
+      ],
+      [
+       "+",
+       "public hearings, data gathering"
+      ],
+      [
+       "=",
+       ", and "
+      ],
+      [
+       "-",
+       "working conditions"
+      ],
+      [
+       "+",
+       "recommendations must prioritize child care worker staffing, recruitment, retention, and staffing ratios.\n(b) Additionally, the board may investigate:\n(i) The adequacy of wage rates and other compensation policies"
+      ],
+      [
+       "=",
+       " of child care "
+      ],
+      [
+       "-",
+       "workers"
+      ],
+      [
+       "+",
+       "employers to ensure the provision of quality services and sufficient levels of recruitment and retention of child care employees;\n(ii) The sufficiency of levels of recruitment and retention of child care employees;\n(iii) The adequacy of the role of child care employees in making decisions affecting their wages and working conditions;\n(iv) The adequacy and enforcement of training requirements"
+      ],
+      [
+       "=",
+       " for "
+      ],
+      [
+       "-",
+       "specific geographic areas"
+      ],
+      [
+       "+",
+       "child care employees;\n(v) The impact of systemic racism and economic injustice on child care employees and the adequacy of efforts to alleviate such impact through the development of career paths through partnerships between labor and management and other methods; and\n(vi) The adequacy of payment practices and policies"
+      ],
+      [
+       "=",
+       " of the state "
+      ],
+      [
+       "+",
+       "as such practices "
+      ],
+      [
+       "=",
+       "and "
+      ],
+      [
+       "-",
+       "specific child care occupations. Based on this information,"
+      ],
+      [
+       "+",
+       "policies relate to"
+      ],
+      [
+       "=",
+       " the "
+      ],
+      [
+       "-",
+       "board must seek to adopt minimum child care employment standards that meet or exceed existing industry conditions for a majority"
+      ],
+      [
+       "+",
+       "reimbursement"
+      ],
+      [
+       "=",
+       " of child care "
+      ],
+      [
+       "-",
+       "workers in"
+      ],
+      [
+       "+",
+       "employers for"
+      ],
+      [
+       "=",
+       " the "
+      ],
+      [
+       "-",
+       "relevant geographic area and"
+      ],
+      [
+       "+",
+       "provision of services under a"
+      ],
+      [
+       "=",
+       " child care "
+      ],
+      [
+       "-",
+       "occupation. Except as provided in (c) of this subsection, initial employment standards established by the board are effective beginning January 1, 2027, and remain in effect until any subsequent standards are adopted by rules"
+      ],
+      [
+       "+",
+       "program"
+      ],
+      [
+       "=",
+       ".\n("
+      ],
+      [
+       "-",
+       "b"
+      ],
+      [
+       "+",
+       "3"
+      ],
+      [
+       "=",
+       ") The board may consider the following types of information "
+      ],
+      [
+       "-",
+       "in making determinations that employment standards are reasonably necessary to protect the health and welfare of child care workers"
+      ],
+      [
+       "+",
+       "when developing recommendations"
+      ],
+      [
+       "=",
+       ":\n("
+      ],
+      [
+       "-",
+       "i"
+      ],
+      [
+       "+",
+       "a"
+      ],
+      [
+       "=",
+       ") Wage rate and benefit data collected by or submitted to the "
+      ]
+     ],
+     "old_at": [
+      5,
+      16
+     ],
+     "new_at": [
+      4,
+      39
+     ]
+    },
+    {
+     "old_offset": 10484,
+     "new_offset": 8765,
+     "change_old_offset": 10559,
+     "change_new_offset": 8840,
+     "segments": [
+      [
+       "=",
+       " care workers in the relevant geographic area and child care occupations;\n("
+      ],
+      [
+       "-",
+       "ii"
+      ],
+      [
+       "+",
+       "b"
+      ],
+      [
+       "=",
+       ") Statements showing wage rates and benefits paid to child care workers in the relevant geographic area and child care occupations;\n("
+      ],
+      [
+       "-",
+       "iii"
+      ],
+      [
+       "+",
+       "c"
+      ],
+      [
+       "=",
+       ") Signed collective bargaining agreements applicable to child care workers in the relevant geographic area and child care occupations;\n("
+      ],
+      [
+       "-",
+       "iv"
+      ],
+      [
+       "+",
+       "d"
+      ],
+      [
+       "=",
+       ") Testimony and information from current and former child care workers, "
+      ],
+      [
+       "-",
+       "worker organizations"
+      ],
+      [
+       "+",
+       "organizations representing child care workers"
+      ],
+      [
+       "=",
+       ", child care employers, parents of children currently in child care, and child care organizations;\n("
+      ],
+      [
+       "-",
+       "v"
+      ],
+      [
+       "+",
+       "e"
+      ],
+      [
+       "=",
+       ") Local minimum employment standards;\n("
+      ],
+      [
+       "-",
+       "vi"
+      ],
+      [
+       "+",
+       "f"
+      ],
+      [
+       "=",
+       ") Information submitted by or obtained from state and local government entities, including registries or data regarding employee training, recruitment, and retention;\n("
+      ],
+      [
+       "-",
+       "vii"
+      ],
+      [
+       "+",
+       "g"
+      ],
+      [
+       "=",
+       ") Information from a federally approved rate-setting tool for child care funding; and\n("
+      ],
+      [
+       "-",
+       "viii"
+      ],
+      [
+       "+",
+       "h"
+      ],
+      [
+       "=",
+       ") Any other information pertinent to establishing minimum child care employment standards.\n("
+      ],
+      [
+       "-",
+       "c"
+      ],
+      [
+       "+",
+       "4"
+      ],
+      [
+       "=",
+       ") "
+      ],
+      [
+       "-",
+       "If"
+      ],
+      [
+       "+",
+       "Based on"
+      ],
+      [
+       "=",
+       " the "
+      ],
+      [
+       "-",
+       "established child care employment standards result in an increase in costs for services covered under RCW 41.56.028, the standards are not effective until the legislature appropriates funding sufficient"
+      ],
+      [
+       "+",
+       "investigations and information gathered pursuant"
+      ],
+      [
+       "=",
+       " to "
+      ],
+      [
+       "-",
+       "cover the increase in costs. This subsection does not prohibit the state from providing funding to meet standards set by the board.\n(3) At least once every four years"
+      ],
+      [
+       "+",
+       "this section"
+      ],
+      [
+       "=",
+       ", the board shall"
+      ],
+      [
+       "-",
+       ":\n(a) Conduct"
+      ],
+      [
+       "+",
+       " prepare"
+      ],
+      [
+       "=",
+       " a "
+      ],
+      [
+       "-",
+       "full review"
+      ],
+      [
+       "+",
+       "series"
+      ],
+      [
+       "=",
+       " of "
+      ],
+      [
+       "-",
+       "the adequacy of the minimum child care employment standards previously established by the board;"
+      ],
+      [
+       "+",
+       "reports with findings"
+      ],
+      [
+       "=",
+       " and "
+      ],
+      [
+       "-",
+       "(b) Following that review"
+      ],
+      [
+       "+",
+       "recommendations"
+      ],
+      [
+       "=",
+       ", "
+      ],
+      [
+       "-",
+       "adopt new rules, amend or repeal existing rules, or"
+      ],
+      [
+       "+",
+       "and shall"
+      ],
+      [
+       "=",
+       " make "
+      ],
+      [
+       "-",
+       "recommendations to adopt new rules or amend or repeal existing rules for minimum child care employment standards, as appropriate to meet the purposes of this act.\n(4)(a) In the event of a conflict between a standard established by the board in rule and a rule adopted by another state agency, the rule adopted by the board applies to child care workers and child care employers.\n(b) Notwithstanding (a) of this subsection, in the event of a conflict between a standard established by the board in rule and a rule adopted by another state agency, the rule adopted by the other state agency applies to child care workers and child care employers if the rule adopted by the other state agency is adopted after the board's standard and the rule adopted by the other state agency is more protective or beneficial than the board's standard.\n(c) Notwithstanding (a) of this subsection, if the secretary of"
+      ],
+      [
+       "+",
+       "those reports publicly available on"
+      ],
+      [
+       "=",
+       " the department"
+      ],
+      [
+       "-",
+       " of children, youth, and families determines that a standard established by the board in rule or recommended by the board conflicts with requirements in federal regulations for child care certification or with state statutes or rules governing licensure of child care employers, the federal regulations or state child care licensure statutes or rules take precedence, and the conflicting board standard or rule does not apply to child care workers or child care employers. The secretary is required to provide a written explanation of the rule or recommendation and how it conflicts with the federal regulations.\n(5) Nothing in this act may be construed to:\n(a) Limit the rights of parties to a collective bargaining agreement to bargain and agree with respect to child care employment standards; or\n(b) Diminish the obligation of a child care employer to comply with any contract, collective bargaining agreement, or employment benefit program or plan that meets or exceeds, and does not conflict with, the minimum standards and requirements established by the board under this chapter"
+      ],
+      [
+       "+",
+       "'s website"
+      ],
+      [
+       "=",
+       ".\nNEW SECTION. Sec. 5. "
+      ],
+      [
+       "-",
+       "(1) The board must certify worker organizations that it finds are qualified to provide training to childcare workers according to this section. The board shall by rule establish certification criteria that a worker organization must meet in order to be certified and provide a process for renewal of certification upon the board's review of the worker organization's compliance with this section. The criteria must ensure that a worker organization, if certified, is able to provide:\n(a) Effective, interactive training on the information required by this section; and\n(b) Follow-up written materials and responses to inquiries from child care workers in the three languages most commonly spoken by child care workers in the state.\n(2)(a) The board shall establish requirements for the curriculum for the child care worker training required by this section. A curriculum must at least provide the following information to child care workers:\n(i) The applicable compensation and working conditions in the minimum standards or local minimum standards established by the board;\n(ii) The antiretaliation protections established in sections 7 and 8 of this act;\n(iii) Information on how to enforce this act and on how to report violations of this act or of standards established by the board, including contact information for the department, the board, and any local enforcement agencies, and information on the remedies available for violations;\n(iv) The purposes and functions of the board and information on upcoming hearings, investigations, or other opportunities for child care workers to become involved in board proceedings;\n(v) Workers' rights to paid family and medical leave under chapter 50A.05 RCW;\n(vi) Other rights, duties, and obligations under this chapter;\n(vii) Any updates or changes to the information provided according to subsection (2) of this section since the most recent training session;\n(viii) Any other information the board deems appropriate to facilitate compliance with this act; and\n(ix) Information on labor standards in other applicable local, state, and federal laws, rules, and ordinances regarding child care working conditions or child care worker health and safety.\n(b) Before establishing initial curriculum requirements, the board must hold at least one public hearing to solicit input on the requirements.\n(3) A certified worker organization is not required to cover all of the topics listed in subsection (2) of this section in a single training session. A curriculum used by a certified worker organization may provide instruction on each topic listed in subsection (2) of this section over the course of up to three training sessions.\n(4) The board must review the adequacy of its curriculum requirements at least annually and must revise the requirements as appropriate to meet the purposes of this act. As part of each annual review of the curriculum requirements, the board must hold at least one public hearing to solicit input on the requirements.\n(5) A certified worker organization:\n(a) Must use a curriculum for its training sessions that meets requirements established by the board;\n(b) Must provide trainings that are interactive and conducted in the three languages most commonly spoken by child care workers in the state;\n(c) Must, at the end of each training session, provide attending child care workers with follow-up written or electronic materials on the topics covered in the training session, in order to fully inform child care workers of their rights and opportunities under this chapter. A child care worker may request, and the certified worker organization must provide, the follow-up materials be provided to the child care worker in one of the three languages most commonly spoken by child care workers in the state;\n(d) Must make itself reasonably available to respond to inquiries from child care workers during and after training sessions; and\n(e) May conduct surveys of child care workers who attend a training session to assess the effectiveness of the training session and industry compliance with this act and other applicable laws, rules, and ordinances governing child care working conditions or worker health and safety.\n(6)(a) A child care employer must ensure that every two years each of its child care workers completes one hour of training that meets the requirements of this section and is provided by a certified worker organization. The child care employer must certify its compliance with this subsection to the board. A child care employer may, but is not required to, host training sessions on their premises.\n(b) If requested by a certified worker organization, a child care employer must, after a training session provided by the certified worker organization, provide the certified worker organization with the names and contact information of the child care workers who attended the training session, unless a child care worker opts out according to (c) of this subsection.\n(c) A child care worker may opt out of having the worker's child care employer provide the worker's name and contact information to a certified worker organization that provided a training session attended by the worker by submitting a written statement to that effect to the child care employer.\n(7) A child care employer must compensate its child care workers at their regular hourly rate of wages and benefits for each hour of training completed as required by this section and reimburse any travel expenses if the training sessions are not held on their premises.\nNEW SECTION. Sec. 6. (1)(a) Child care employers must provide notices informing child care workers of the rights and obligations provided under this chapter of applicable minimum child care employment standards and local minimum standards and that for assistance and information, child care workers should contact the department. A child care employer must provide notice using the same means that the child care employer uses to provide other work-related notices to child care workers. Provision of notice must be at least as conspicuous as:\n(i) Posting a copy of the notice at each work site where child care workers work and where the notice may be readily seen and reviewed by all child care workers working at the site; or\n(ii) Providing a paper or electronic copy of the notice to all child care workers and applicants for employment as a child care worker.\n(b) The notice required by this section must include text provided by the board that informs child care workers that they may request the notice to be provided in a particular language. The child care employer must provide the notice in the language requested by the child care worker. The board must assist child care employers in translating the notice in the three languages most commonly spoken by child care workers in the state.\n(2) The board must adopt rules specifying the minimum content and posting requirements for the notices required in this section. The board must make available to child care employers a template or sample notice that satisfies the requirements of this section and rules adopted under this section.\nNEW SECTION. Sec. 7. (1) A child care employer may not discharge, discipline, penalize, interfere with, threaten, restrain, coerce, or otherwise retaliate or discriminate against a child care worker because the person has exercised or attempted to exercise rights protected under this act, including but not limited to:\n(a) Exercising any right afforded to the child care worker under this act;\n(b) Participating in any process or proceeding under this act including, but not limited to, board hearings, board or department investigations, or other related proceedings;\n(c) Communicating with other child care workers or participating in activities with a worker organization regarding matters covered under this act; or\n(d) Attending or participating in the training required by section 5 of this act.\n(2) It is unlawful for an employer to:\n(a) Inform another employer that a child care worker or former child care worker has engaged in activities protected under this chapter; or\n(b) Report or threaten to report the actual or suspected citizenship or immigration status of a child care worker, former child care worker, or family member of a child care worker to a federal, state, or local agency for exercising or attempting to exercise any right protected under this act.\n(3)(a) If a child care employer takes adverse action against an employee or a former employee within 90 days of the employee engaging or attempting to engage in activities protected by this chapter, there is a rebuttable presumption that the adverse action is a retaliatory action in violation of this section.\n(b) The presumption may be rebutted by a preponderance of evidence that:\n(i) The action was taken for other permissible reasons; and\n(ii) The engaging or attempting to engage in activities protected by this chapter was not one of the substantial motivating factors in the adverse action.\n(4) A person found to have experienced retaliation in violation of this section is entitled to back pay and reinstatement to the person's previous position, wages, benefits, hours, and other conditions of employment.\n(5) The department must carry out and enforce the provisions of this section pursuant to procedures established under chapter 49.46 RCW and any applicable rules. The department may adopt new rules to implement or enforce this section.\nNEW SECTION. Sec. 8. (1) Except as provided in section 4(4) (b) and (c) of this act, the minimum wages and other working conditions established by the board in rule as minimum child care employment standards are the minimum wages and standard conditions of labor for child care workers or a subgroup of child care workers as a matter of state law. Except as provided in section 4(4) (b) and (c) of this act, it is unlawful for a child care employer to employ a child care worker for lower wages than those established as the minimum child care employment standards or under any other working conditions that violate the minimum child care employment standards.\n(2) The director may investigate possible violations of this chapter or of the minimum child care employment standards established by the board whenever it has cause to believe that a violation has occurred, either on the basis of a report of a suspected violation or on the basis of any other credible information, including violations found during the course of an investigation.\n(3)(a) One or more child care workers deeming themselves to be injured by any act in violation of this chapter has a civil action in a court of competent jurisdiction to enjoin further violations, to obtain reinstatement, to recover the actual damages sustained by the person, together with the cost of suit including reasonable attorney fees.\n(b) A child care worker found to have experienced retaliation in violation of section 7 of this act is entitled to back pay and reinstatement to the worker's previous position, wages, benefits, hours, and other conditions of employment. Filing a civil action under this subsection terminates the director's processing of the complaint under section 7 of this act.\n(c) An agreement between a child care employer and child care worker or labor union that fails to meet the minimum standards and requirements in this chapter or established by the board is not a defense to an action brought under this subsection.\nNEW SECTION. Sec. 9. "
+      ],
+      [
+       "=",
+       "By October 1, "
+      ],
+      [
+       "-",
+       "2025"
+      ],
+      [
+       "+",
+       "2026"
+      ],
+      [
+       "=",
+       ", the department and the department of children, youth, and families must "
+      ]
+     ],
+     "old_at": [
+      6,
+      11
+     ],
+     "new_at": [
+      5,
+      28
+     ]
+    },
+    {
+     "old_offset": 25674,
+     "new_offset": 10112,
+     "change_old_offset": 25758,
+     "change_new_offset": 10196,
+     "segments": [
+      [
+       "=",
+       " includes data sharing of information necessary to implement the provisions of this "
+      ],
+      [
+       "-",
+       "act"
+      ],
+      [
+       "+",
+       "chapter"
+      ],
+      [
+       "=",
+       ".\nNEW SECTION. Sec. "
+      ],
+      [
+       "-",
+       "10"
+      ],
+      [
+       "+",
+       "6"
+      ],
+      [
+       "=",
+       ". This act may be known and cited as the child care workforce standards board act.\nNEW SECTION. Sec. "
+      ],
+      [
+       "-",
+       "11"
+      ],
+      [
+       "+",
+       "7"
+      ],
+      [
+       "=",
+       ". Sections "
+      ],
+      [
+       "-",
+       "1"
+      ],
+      [
+       "+",
+       "2"
+      ],
+      [
+       "=",
+       " through "
+      ],
+      [
+       "-",
+       "10"
+      ],
+      [
+       "+",
+       "6"
+      ],
+      [
+       "=",
+       " of this act constitute a new chapter in Title 49 RCW."
+      ]
+     ],
+     "old_at": [
+      13,
+      2
+     ],
+     "new_at": [
+      6,
+      12
+     ]
+    }
+   ]
+  }
+ ]
+}

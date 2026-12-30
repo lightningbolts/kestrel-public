@@ -1,0 +1,284 @@
+{
+  "bills": [
+    "HB1",
+    "HB2",
+    "HB3",
+    "HB4",
+    "HB5",
+    "HCR1",
+    "SB1",
+    "SB2",
+    "SR1",
+    "HB9999"
+  ],
+  "days": [
+    "2026-05-11",
+    "2026-05-12"
+  ],
+  "files": {
+    "daily-26RS-h0511.pdf": {
+      "bytes": 64774,
+      "etag": "\"8d421fa29ee1dc1:0\"",
+      "last_modified": "Mon, 11 May 2026 23:33:55 GMT",
+      "media_type": "application/pdf",
+      "sha256": "83d3333116f07db7b29c7c8a4b89e0a167d5e22b51b8647cebd6d19cd2010766",
+      "status": 200,
+      "url": "https://legis.la.gov/LegisDocs/26RS/lastlegs/h0511.pdf"
+    },
+    "daily-26RS-h0512.pdf": {
+      "bytes": 83243,
+      "etag": "\"8a31f7561e2dc1:0\"",
+      "last_modified": "Tue, 12 May 2026 22:48:31 GMT",
+      "media_type": "application/pdf",
+      "sha256": "957a227b519024b787512580a1b450acc0a9be392aad0bf0a90f47fb0c79a7b3",
+      "status": 200,
+      "url": "https://legis.la.gov/LegisDocs/26RS/lastlegs/h0512.pdf"
+    },
+    "daily-26RS-s0511.pdf": {
+      "bytes": 72705,
+      "etag": "\"ddafed29ee1dc1:0\"",
+      "last_modified": "Mon, 11 May 2026 23:35:17 GMT",
+      "media_type": "application/pdf",
+      "sha256": "216b4fa5c57ba5f3ce4e4a17e7a7708a920108d1e8df96dcd7243ec5af312df3",
+      "status": 200,
+      "url": "https://legis.la.gov/LegisDocs/26RS/lastlegs/s0511.pdf"
+    },
+    "daily-26RS-s0512.pdf": {
+      "bytes": 72182,
+      "etag": "\"4cb53bbe7de2dc1:0\"",
+      "last_modified": "Wed, 13 May 2026 02:11:00 GMT",
+      "media_type": "application/pdf",
+      "sha256": "6a824ce5abdf75fcb849970f28e2ce13b33ca0dc1719f72a5969e437ce1c5ca2",
+      "status": 200,
+      "url": "https://legis.la.gov/LegisDocs/26RS/lastlegs/s0512.pdf"
+    },
+    "docs-249908-votes.html.gz": {
+      "bytes": 3514,
+      "etag": null,
+      "last_modified": null,
+      "media_type": "text/html",
+      "sha256": "eb35a0b3db9fdfe05c76e022734e11978e87707d91e7d9e17cb4a5f3568f1000",
+      "status": 200,
+      "url": "https://www.legis.la.gov/legis/BillDocs.aspx?i=249908&t=votes"
+    },
+    "page-26RS-HB1.html.gz": {
+      "bytes": 85857,
+      "etag": null,
+      "last_modified": null,
+      "media_type": "text/html",
+      "sha256": "dc72c735a402f03c52b47d796db71e0471d58a95cccf4429499239bb769596b0",
+      "status": 200,
+      "url": "https://www.legis.la.gov/legis/BillInfo.aspx?s=26RS&b=HB1"
+    },
+    "page-26RS-HB2.html.gz": {
+      "bytes": 96568,
+      "etag": null,
+      "last_modified": null,
+      "media_type": "text/html",
+      "sha256": "8f03ed080be4d24a1bcba36befa6016e39d12ef130fc039a0c3e14c0c7586c44",
+      "status": 200,
+      "url": "https://www.legis.la.gov/legis/BillInfo.aspx?s=26RS&b=HB2"
+    },
+    "page-26RS-HB3.html.gz": {
+      "bytes": 69558,
+      "etag": null,
+      "last_modified": null,
+      "media_type": "text/html",
+      "sha256": "3c04885e2984536a50a395c6134ff95d3196ad82711827cb39733766fb3be9e3",
+      "status": 200,
+      "url": "https://www.legis.la.gov/legis/BillInfo.aspx?s=26RS&b=HB3"
+    },
+    "page-26RS-HB4.html.gz": {
+      "bytes": 68635,
+      "etag": null,
+      "last_modified": null,
+      "media_type": "text/html",
+      "sha256": "844ecea897fc81e58334adc16ad0809a03a2b59b6becad0f53c2f485ee87a1cf",
+      "status": 200,
+      "url": "https://www.legis.la.gov/legis/BillInfo.aspx?s=26RS&b=HB4"
+    },
+    "page-26RS-HB5.html.gz": {
+      "bytes": 53251,
+      "etag": null,
+      "last_modified": null,
+      "media_type": "text/html",
+      "sha256": "75a661cc6460e04d711c60ca54987afd2c363eb385fc0270465bb92f24c67e6d",
+      "status": 200,
+      "url": "https://www.legis.la.gov/legis/BillInfo.aspx?s=26RS&b=HB5"
+    },
+    "page-26RS-HB9999.html.gz": {
+      "bytes": 25021,
+      "etag": null,
+      "last_modified": null,
+      "media_type": "text/html",
+      "sha256": "587818b147d2352f8caed0eea90a311cf1b35c7959912cf1618565cd31d73a23",
+      "status": 200,
+      "url": "https://www.legis.la.gov/legis/BillInfo.aspx?s=26RS&b=HB9999"
+    },
+    "page-26RS-HCR1.html.gz": {
+      "bytes": 43078,
+      "etag": null,
+      "last_modified": null,
+      "media_type": "text/html",
+      "sha256": "76b26dd189d9a2413c7ff38cfd10eb32330100443a9964864df462ff4f49287c",
+      "status": 200,
+      "url": "https://www.legis.la.gov/legis/BillInfo.aspx?s=26RS&b=HCR1"
+    },
+    "page-26RS-SB1.html.gz": {
+      "bytes": 74729,
+      "etag": null,
+      "last_modified": null,
+      "media_type": "text/html",
+      "sha256": "8cce0cdf2da951d4d83e48ebe8e6d2811296175f3f346efd3485a5b88de3b522",
+      "status": 200,
+      "url": "https://www.legis.la.gov/legis/BillInfo.aspx?s=26RS&b=SB1"
+    },
+    "page-26RS-SB2.html.gz": {
+      "bytes": 66560,
+      "etag": null,
+      "last_modified": null,
+      "media_type": "text/html",
+      "sha256": "8181146131d16d0808756c8408e101bdebdec9c927220ab586221cd802d49ea4",
+      "status": 200,
+      "url": "https://www.legis.la.gov/legis/BillInfo.aspx?s=26RS&b=SB2"
+    },
+    "page-26RS-SR1.html.gz": {
+      "bytes": 39320,
+      "etag": null,
+      "last_modified": null,
+      "media_type": "text/html",
+      "sha256": "3aab0fe67553d812be33ddebd9a226c5d13e7f5af22eedd094d49bedcce040a2",
+      "status": 200,
+      "url": "https://www.legis.la.gov/legis/BillInfo.aspx?s=26RS&b=SR1"
+    },
+    "search-26RS.html.gz": {
+      "bytes": 38866,
+      "etag": null,
+      "last_modified": null,
+      "media_type": "text/html",
+      "sha256": "50f491d059b0cc112e2d1893a813863536485bd085e8cadd608636eadfb8d330",
+      "status": 200,
+      "url": "https://www.legis.la.gov/legis/BillSearch.aspx?sid=26RS"
+    },
+    "vote-1453508.pdf": {
+      "bytes": 29700,
+      "etag": null,
+      "last_modified": null,
+      "media_type": "application/pdf",
+      "sha256": "c383303def1a40124c1446236731e7278b9ce6b1291af5af272a62ac465b31e5",
+      "status": 200,
+      "url": "https://www.legis.la.gov/legis/ViewDocument.aspx?d=1453508"
+    },
+    "vote-1457723.pdf": {
+      "bytes": 29700,
+      "etag": null,
+      "last_modified": null,
+      "media_type": "application/pdf",
+      "sha256": "2202c3bdafee85c586f7c7fe28b32a2ffc51f52d46969e8140270747ed2306c8",
+      "status": 200,
+      "url": "https://www.legis.la.gov/legis/ViewDocument.aspx?d=1457723"
+    },
+    "vote-1463311.pdf": {
+      "bytes": 30081,
+      "etag": null,
+      "last_modified": null,
+      "media_type": "application/pdf",
+      "sha256": "53d52834b848a90469e88eb97fea2fd23e4af5e1f0db8dc6552e2d3ac8263cc7",
+      "status": 200,
+      "url": "https://www.legis.la.gov/legis/ViewDocument.aspx?d=1463311"
+    },
+    "vote-1463316.pdf": {
+      "bytes": 30253,
+      "etag": null,
+      "last_modified": null,
+      "media_type": "application/pdf",
+      "sha256": "1c91f92e9dea4bc7c92d603f584ab43b6c81748c3ac8bc4db009674234f602a5",
+      "status": 200,
+      "url": "https://www.legis.la.gov/legis/ViewDocument.aspx?d=1463316"
+    },
+    "vote-1463335.pdf": {
+      "bytes": 30422,
+      "etag": null,
+      "last_modified": null,
+      "media_type": "application/pdf",
+      "sha256": "dad0015f40a646e8c8f220038d7444a54eb56833461984e7476fd3cc0863d562",
+      "status": 200,
+      "url": "https://www.legis.la.gov/legis/ViewDocument.aspx?d=1463335"
+    },
+    "vote-1469689.pdf": {
+      "bytes": 30591,
+      "etag": null,
+      "last_modified": null,
+      "media_type": "application/pdf",
+      "sha256": "0fa765358653c04cf9bdc1b088d52fbfaa5e49342310a0e28eabc2b0681ace8e",
+      "status": 200,
+      "url": "https://www.legis.la.gov/legis/ViewDocument.aspx?d=1469689"
+    },
+    "vote-1470234.pdf": {
+      "bytes": 30837,
+      "etag": null,
+      "last_modified": null,
+      "media_type": "application/pdf",
+      "sha256": "9d8f652c9803ee158a2da6e892e9c727c82a2a45162b3c423bfacf7a310cb33b",
+      "status": 200,
+      "url": "https://www.legis.la.gov/legis/ViewDocument.aspx?d=1470234"
+    },
+    "vote-1472453.pdf": {
+      "bytes": 30822,
+      "etag": null,
+      "last_modified": null,
+      "media_type": "application/pdf",
+      "sha256": "659a70c8373ceb7dc5508c3e01bb0f3e6d0b539032ad257092094fd1670e0033",
+      "status": 200,
+      "url": "https://www.legis.la.gov/legis/ViewDocument.aspx?d=1472453"
+    },
+    "vote-1476913.pdf": {
+      "bytes": 29487,
+      "etag": null,
+      "last_modified": null,
+      "media_type": "application/pdf",
+      "sha256": "ce96bd17092e7169dd9323e0454a51833426d4447a74d294cfe9196965bf77fe",
+      "status": 200,
+      "url": "https://www.legis.la.gov/legis/ViewDocument.aspx?d=1476913"
+    },
+    "vote-1476919.pdf": {
+      "bytes": 29968,
+      "etag": null,
+      "last_modified": null,
+      "media_type": "application/pdf",
+      "sha256": "efe12a94904e5410b86c6ba5c71f14c34dc9fc17cc190c4bf2413b4d096b4a98",
+      "status": 200,
+      "url": "https://www.legis.la.gov/legis/ViewDocument.aspx?d=1476919"
+    },
+    "vote-1477014.pdf": {
+      "bytes": 29602,
+      "etag": null,
+      "last_modified": null,
+      "media_type": "application/pdf",
+      "sha256": "1bb7cfa34d521a5a6ebf6cc202fd9c17a882e1598fc3289a13474f412f13f4ce",
+      "status": 200,
+      "url": "https://www.legis.la.gov/legis/ViewDocument.aspx?d=1477014"
+    },
+    "vote-1478997.pdf": {
+      "bytes": 30367,
+      "etag": null,
+      "last_modified": null,
+      "media_type": "application/pdf",
+      "sha256": "33ce747bc22079a4f5075fd692f6f86dda4e697cc9740c74777272e307c7397e",
+      "status": 200,
+      "url": "https://www.legis.la.gov/legis/ViewDocument.aspx?d=1478997"
+    },
+    "vote-1479002.pdf": {
+      "bytes": 30469,
+      "etag": null,
+      "last_modified": null,
+      "media_type": "application/pdf",
+      "sha256": "0994b7199d8b50b514d5b56b92f55717278a2168d39840817d34dbc995b62ec9",
+      "status": 200,
+      "url": "https://www.legis.la.gov/legis/ViewDocument.aspx?d=1479002"
+    }
+  },
+  "recorded_at": "2026-11-27T07:55:05+00:00",
+  "session": "26RS",
+  "user_agent": "Kestrel/0.0.0 (+https://github.com/lightningbolts/kestrel)"
+}

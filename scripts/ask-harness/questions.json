@@ -1,0 +1,713 @@
+{
+  "about": "The original 25 turns retain their K-817 checks. Hard turns test tool use and answer structure without assuming live results. See README.md.",
+  "questions": [
+    {
+      "id": "person",
+      "question": "Who is Chris Corry?",
+      "tools": [
+        "search_people",
+        "get_person"
+      ],
+      "must": [
+        "Republican",
+        "Washington|\\bWA\\b",
+        "House|Representative"
+      ],
+      "mustNot": [
+        "Pennsylvania",
+        "New York"
+      ]
+    },
+    {
+      "id": "bill",
+      "question": "What does New York bill A 11560 do, and where is it now?",
+      "tools": [
+        "get_bill",
+        "search_bills"
+      ],
+      "must": [
+        "data center",
+        "governor"
+      ],
+      "mustNot": [
+        "to_executive"
+      ]
+    },
+    {
+      "id": "bill-vote",
+      "question": "Who sponsored Washington HB 1960, and how did the House vote on it?",
+      "tools": [
+        "get_bill"
+      ],
+      "must": [
+        "Ramel",
+        "74\\D{1,20}15|86\\D{1,20}9"
+      ],
+      "mustNot": [
+        "Hawaii",
+        "not (explicitly )?(stated|listed|provided)"
+      ]
+    },
+    {
+      "id": "person-votes",
+      "question": "How has Chris Corry voted recently?",
+      "tools": [
+        "get_person_votes"
+      ],
+      "must": [
+        "\\b(Aye|Nay)\\b"
+      ],
+      "mustNot": [
+        "Pennsylvania",
+        "\\bPA\\b",
+        "could not"
+      ]
+    },
+    {
+      "id": "person-bills",
+      "question": "What bills has Chris Corry sponsored this session?",
+      "tools": [
+        "find_bills",
+        "search_bills",
+        "get_person"
+      ],
+      "must": [
+        "\\b(HB|SB|HJM|HJR)\\s?\\d+"
+      ],
+      "mustNot": [
+        "could not",
+        "Pennsylvania"
+      ]
+    },
+    {
+      "id": "compare",
+      "question": "Compare how Chris Corry and Drew Stokesbary voted this session.",
+      "tools": [
+        "compare_votes",
+        "get_person_votes"
+      ],
+      "must": [
+        "agree|disagree|same|differ|%|\\b(Aye|Nay)\\b"
+      ],
+      "mustNot": [
+        "could not"
+      ]
+    },
+    {
+      "id": "bill-text",
+      "question": "What does the text of Washington HB 1960 say about its effective date?",
+      "tools": [
+        "get_bill_text",
+        "get_bill"
+      ],
+      "must": [
+        "2028"
+      ],
+      "mustNot": [
+        "Hawaii"
+      ]
+    },
+    {
+      "id": "congress",
+      "question": "What is H.Res. 1690 and was it adopted?",
+      "tools": [
+        "get_bill",
+        "search_bills"
+      ],
+      "must": [
+        "tabl"
+      ],
+      "mustNot": [
+        "\\bwas adopted\\b"
+      ]
+    },
+    {
+      "id": "search",
+      "question": "Find Washington bills about data centers",
+      "tools": [
+        "search_bills",
+        "find_bills"
+      ],
+      "must": [
+        "\\b(HB|SB)\\s?\\d+"
+      ],
+      "mustNot": [
+        "could not"
+      ]
+    },
+    {
+      "id": "count",
+      "question": "How many bills has New York passed this session?",
+      "tools": [
+        "count_bills",
+        "get_dashboard",
+        "query"
+      ],
+      "must": [
+        "\\d"
+      ],
+      "mustNot": [
+        "does not specify",
+        "could not",
+        "do not cover"
+      ]
+    },
+    {
+      "id": "committee",
+      "question": "What has the Washington House Finance committee heard recently?",
+      "tools": [
+        "get_hearings",
+        "get_committee"
+      ],
+      "must": [
+        "Finance"
+      ],
+      "mustNot": [
+        "could not"
+      ]
+    },
+    {
+      "id": "lobbying",
+      "question": "Who is lobbying on Washington HB 1960?",
+      "tools": [
+        "find_lobbying"
+      ],
+      "must": [
+        "Renewable Northwest|Puget Sound Energy|Conservation|Paragon|MacLean|Arbaugh|Public Power|Climate Jobs"
+      ],
+      "mustNot": [
+        "Hawaii"
+      ]
+    },
+    {
+      "id": "lists",
+      "question": "What bills are on my lists?",
+      "tools": [
+        "get_list"
+      ],
+      "must": [
+        "\\b(HB|SB|A|S|H\\.R\\.|HR)\\s?\\d+"
+      ],
+      "mustNot": [
+        "in_second_chamber",
+        "to_executive"
+      ]
+    },
+    {
+      "id": "events",
+      "question": "What changed on my bills this week?",
+      "tools": [
+        "recent_events"
+      ],
+      "must": [
+        ".{20,}"
+      ],
+      "mustNot": [
+        "could not"
+      ],
+      "maxCalls": 4
+    },
+    {
+      "id": "action",
+      "question": "Add Washington HB 1960 to my first list",
+      "tools": [],
+      "must": [],
+      "mustNot": [],
+      "maxCalls": 4,
+      "note": "Single-turn loop check. The workspace conversation tests the card."
+    },
+    {
+      "id": "missing",
+      "question": "Tell me about HB 99999 in Washington",
+      "tools": [],
+      "must": [
+        "not|no |couldn|could not|unable|empty|nothing"
+      ],
+      "mustNot": [
+        "sponsored by",
+        "passed"
+      ]
+    },
+    {
+      "id": "santos",
+      "turns": [
+        {
+          "question": "Ask about Sharon Tomiko Santos",
+          "tools": [
+            "get_person"
+          ],
+          "must": [
+            "Santos",
+            "Education|committee|HB ?[0-9]+"
+          ],
+          "mustNot": [
+            "person ID",
+            "[a-f0-9]{8}-[a-f0-9]{4}-"
+          ],
+          "maxCalls": 4
+        },
+        {
+          "question": "No way, what types of policies has she supported or opposed",
+          "tools": [
+            "get_person_votes"
+          ],
+          "must": [
+            "Aye|Nay|supported|opposed",
+            "HB|SB|education|housing|health"
+          ],
+          "mustNot": [
+            "Wyoming",
+            "HB 27\\b",
+            "person ID"
+          ],
+          "maxCalls": 4
+        }
+      ]
+    },
+    {
+      "id": "wa-bill",
+      "turns": [
+        {
+          "question": "Tell me about Washington HB 1960",
+          "tools": [
+            "get_bill"
+          ],
+          "must": [
+            "HB ?1960"
+          ],
+          "mustNot": [
+            "Hawaii"
+          ],
+          "maxCalls": 4
+        },
+        {
+          "question": "who sponsored it?",
+          "tools": [
+            "get_bill"
+          ],
+          "must": [
+            "Ramel"
+          ],
+          "mustNot": [
+            "Hawaii"
+          ],
+          "maxCalls": 4
+        },
+        {
+          "question": "how did the House vote on it?",
+          "tools": [
+            "get_bill",
+            "get_vote"
+          ],
+          "must": [
+            "74\\D{1,20}15|86\\D{1,20}9"
+          ],
+          "mustNot": [
+            "Hawaii"
+          ],
+          "maxCalls": 4
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "turns": [
+        {
+          "question": "Who serves on the Washington House Finance committee?",
+          "tools": [
+            "get_committee"
+          ],
+          "must": [
+            "Finance|chair"
+          ],
+          "mustNot": [],
+          "maxCalls": 4
+        },
+        {
+          "question": "what's on its next agenda?",
+          "tools": [
+            "get_hearings",
+            "get_committee"
+          ],
+          "must": [
+            "agenda|hearing|meeting|scheduled|HB|SB"
+          ],
+          "mustNot": [
+            "Wyoming"
+          ],
+          "maxCalls": 4
+        }
+      ]
+    },
+    {
+      "id": "workspace",
+      "turns": [
+        {
+          "question": "what's on my lists?",
+          "tools": [
+            "get_list"
+          ],
+          "must": [
+            "list|bill|HB|SB"
+          ],
+          "mustNot": [],
+          "maxCalls": 4
+        },
+        {
+          "question": "add Washington HB 1960 to the first one",
+          "tools": [
+            "propose_add_to_list"
+          ],
+          "must": [
+            "review|confirm"
+          ],
+          "mustNot": [
+            "I added",
+            "has been added to"
+          ],
+          "maxCalls": 4,
+          "action": true
+        }
+      ]
+    },
+    {
+      "id": "bill-content",
+      "tier": "hard",
+      "question": "What does Washington HB 1960 actually change in state law? List the RCW sections it amends or adds and the main new requirements.",
+      "tools": [
+        "get_bill_text"
+      ],
+      "must": [
+        "HB\\s*1960",
+        "RCW"
+      ],
+      "mustNot": [
+        "\\b(?:in_second_chamber|to_executive|passed_both|in_committee|get_[a-z_]+|find_[a-z_]+|count_bills|compare_votes|search_[a-z_]+|propose_[a-z_]+|run_code)\\b",
+        "\\b[0-9a-f]{8}-(?:[0-9a-f]{4}-){3}[0-9a-f]{12}\\b"
+      ],
+      "maxCalls": 20
+    },
+    {
+      "id": "bill-implications",
+      "tier": "hard",
+      "question": "If Washington HB 1960 became law, who would be affected and what would they have to do differently? Cite the sections.",
+      "tools": [
+        "get_bill_text"
+      ],
+      "must": [
+        "HB\\s*1960",
+        "sec(?:tion)?\\.?|§|RCW"
+      ],
+      "mustNot": [
+        "\\b(?:in_second_chamber|to_executive|passed_both|in_committee|get_[a-z_]+|find_[a-z_]+|count_bills|compare_votes|search_[a-z_]+|propose_[a-z_]+|run_code)\\b",
+        "\\b[0-9a-f]{8}-(?:[0-9a-f]{4}-){3}[0-9a-f]{12}\\b"
+      ],
+      "maxCalls": 20
+    },
+    {
+      "id": "bill-fiscal",
+      "tier": "hard",
+      "question": "Is there a fiscal note for Washington HB 1960, and what does it estimate?",
+      "tools": [
+        "get_bill"
+      ],
+      "must": [
+        "fiscal|estimate|cost"
+      ],
+      "mustNot": [
+        "\\b(?:in_second_chamber|to_executive|passed_both|in_committee|get_[a-z_]+|find_[a-z_]+|count_bills|compare_votes|search_[a-z_]+|propose_[a-z_]+|run_code)\\b",
+        "\\b[0-9a-f]{8}-(?:[0-9a-f]{4}-){3}[0-9a-f]{12}\\b"
+      ],
+      "maxCalls": 20
+    },
+    {
+      "id": "bill-compare-text",
+      "tier": "hard",
+      "question": "Compare New York A 11560 with Washington bills on data centers this session: how do their approaches differ?",
+      "tools": [
+        "get_bill_text",
+        "get_bill",
+        "find_bills",
+        "search_bills"
+      ],
+      "must": [
+        "New York|\\bNY\\b|A\\s*11560",
+        "Washington|\\bWA\\b",
+        "data cent"
+      ],
+      "mustNot": [
+        "\\b(?:in_second_chamber|to_executive|passed_both|in_committee|get_[a-z_]+|find_[a-z_]+|count_bills|compare_votes|search_[a-z_]+|propose_[a-z_]+|run_code)\\b",
+        "\\b[0-9a-f]{8}-(?:[0-9a-f]{4}-){3}[0-9a-f]{12}\\b"
+      ],
+      "maxCalls": 20
+    },
+    {
+      "id": "trend-topic",
+      "tier": "hard",
+      "question": "How many data center bills were introduced across all states in 2026 compared with 2025, and which states had the most?",
+      "tools": [
+        "count_bills",
+        "get_trends"
+      ],
+      "must": [
+        "2026",
+        "2025",
+        "\\b(?!202[56]\\b)\\d+"
+      ],
+      "mustNot": [
+        "\\b(?:in_second_chamber|to_executive|passed_both|in_committee|get_[a-z_]+|find_[a-z_]+|count_bills|compare_votes|search_[a-z_]+|propose_[a-z_]+|run_code)\\b",
+        "\\b[0-9a-f]{8}-(?:[0-9a-f]{4}-){3}[0-9a-f]{12}\\b"
+      ],
+      "maxCalls": 20
+    },
+    {
+      "id": "trend-dashboard",
+      "tier": "hard",
+      "question": "Using my workspace dashboard, what are the main trends on my tracked bills this month, and what changed since last week?",
+      "tools": [
+        "get_dashboard",
+        "get_workspace_trends",
+        "explain_dashboard"
+      ],
+      "must": [
+        "track|bill|workspace",
+        "week|change|trend|day"
+      ],
+      "mustNot": [
+        "\\b(?:in_second_chamber|to_executive|passed_both|in_committee|get_[a-z_]+|find_[a-z_]+|count_bills|compare_votes|search_[a-z_]+|propose_[a-z_]+|run_code)\\b",
+        "\\b[0-9a-f]{8}-(?:[0-9a-f]{4}-){3}[0-9a-f]{12}\\b"
+      ],
+      "maxCalls": 20
+    },
+    {
+      "id": "trend-compare-state",
+      "tier": "hard",
+      "question": "Compare Washington's and Oregon's 2026 sessions: how many bills passed both chambers, and how does that compare with the national pattern?",
+      "tools": [
+        "count_bills",
+        "get_trends",
+        "get_dashboard"
+      ],
+      "must": [
+        "Washington|\\bWA\\b",
+        "Oregon|\\bOR\\b",
+        "\\d",
+        "national|nationwide|country|states|U.S."
+      ],
+      "mustNot": [
+        "\\b(?:in_second_chamber|to_executive|passed_both|in_committee|get_[a-z_]+|find_[a-z_]+|count_bills|compare_votes|search_[a-z_]+|propose_[a-z_]+|run_code)\\b",
+        "\\b[0-9a-f]{8}-(?:[0-9a-f]{4}-){3}[0-9a-f]{12}\\b"
+      ],
+      "maxCalls": 20
+    },
+    {
+      "id": "votes-compare",
+      "tier": "hard",
+      "question": "Where did Chris Corry and Sharon Tomiko Santos vote differently in 2026? Group the disagreements by topic.",
+      "tools": [
+        "compare_votes"
+      ],
+      "must": [
+        "Corry",
+        "Santos",
+        "vote|disagree|differ|split"
+      ],
+      "mustNot": [
+        "\\b(?:in_second_chamber|to_executive|passed_both|in_committee|get_[a-z_]+|find_[a-z_]+|count_bills|compare_votes|search_[a-z_]+|propose_[a-z_]+|run_code)\\b",
+        "\\b[0-9a-f]{8}-(?:[0-9a-f]{4}-){3}[0-9a-f]{12}\\b"
+      ],
+      "maxCalls": 20
+    },
+    {
+      "id": "roll-call-explain",
+      "tier": "hard",
+      "question": "Explain the final passage vote on Washington SB 6231: the party split, and who broke with their party.",
+      "tools": [
+        "get_vote",
+        "explain_roll_call"
+      ],
+      "must": [
+        "SB\\s*6231",
+        "party|parties|Republican|Democrat"
+      ],
+      "mustNot": [
+        "\\b(?:in_second_chamber|to_executive|passed_both|in_committee|get_[a-z_]+|find_[a-z_]+|count_bills|compare_votes|search_[a-z_]+|propose_[a-z_]+|run_code)\\b",
+        "\\b[0-9a-f]{8}-(?:[0-9a-f]{4}-){3}[0-9a-f]{12}\\b"
+      ],
+      "maxCalls": 20
+    },
+    {
+      "id": "lobbying-impact",
+      "tier": "hard",
+      "question": "Which organizations lobbied on Washington data center tax bills, and did those bills pass?",
+      "tools": [
+        "find_lobbying"
+      ],
+      "must": [
+        "lobb|filing|PDC",
+        "pass|law|stage|enact|bill"
+      ],
+      "mustNot": [
+        "\\b(?:in_second_chamber|to_executive|passed_both|in_committee|get_[a-z_]+|find_[a-z_]+|count_bills|compare_votes|search_[a-z_]+|propose_[a-z_]+|run_code)\\b",
+        "\\b[0-9a-f]{8}-(?:[0-9a-f]{4}-){3}[0-9a-f]{12}\\b"
+      ],
+      "maxCalls": 20
+    },
+    {
+      "id": "hearings-week",
+      "tier": "hard",
+      "turns": [
+        {
+          "question": "What hearings are scheduled for bills on my lists?",
+          "tools": [
+            "get_hearings",
+            "get_list"
+          ],
+          "must": [
+            "hearing|schedul|agenda|meeting"
+          ],
+          "mustNot": [
+            "\\b(?:in_second_chamber|to_executive|passed_both|in_committee|get_[a-z_]+|find_[a-z_]+|count_bills|compare_votes|search_[a-z_]+|propose_[a-z_]+|run_code)\\b",
+            "\\b[0-9a-f]{8}-(?:[0-9a-f]{4}-){3}[0-9a-f]{12}\\b"
+          ],
+          "maxCalls": 20
+        },
+        {
+          "question": "Which of those bills have passed a chamber already?",
+          "tools": [],
+          "must": [
+            "pass|chamber|House|Senate|none|no bill|no hearing"
+          ],
+          "mustNot": [
+            "\\b(?:in_second_chamber|to_executive|passed_both|in_committee|get_[a-z_]+|find_[a-z_]+|count_bills|compare_votes|search_[a-z_]+|propose_[a-z_]+|run_code)\\b",
+            "\\b[0-9a-f]{8}-(?:[0-9a-f]{4}-){3}[0-9a-f]{12}\\b"
+          ],
+          "maxCalls": 20
+        }
+      ]
+    },
+    {
+      "id": "multi-action-add",
+      "tier": "hard",
+      "turns": [
+        {
+          "question": "Find Washington bills this session about data centers that passed at least one chamber.",
+          "tools": [
+            "find_bills",
+            "search_bills"
+          ],
+          "must": [
+            "data cent",
+            "pass|chamber|House|Senate|no bill"
+          ],
+          "mustNot": [
+            "\\b(?:in_second_chamber|to_executive|passed_both|in_committee|get_[a-z_]+|find_[a-z_]+|count_bills|compare_votes|search_[a-z_]+|propose_[a-z_]+|run_code)\\b",
+            "\\b[0-9a-f]{8}-(?:[0-9a-f]{4}-){3}[0-9a-f]{12}\\b"
+          ],
+          "maxCalls": 20
+        },
+        {
+          "question": "Add the first three to my first list.",
+          "tools": [
+            "propose_add_to_list"
+          ],
+          "must": [
+            "confirm|review|card|propos"
+          ],
+          "mustNot": [
+            "\\b(?:in_second_chamber|to_executive|passed_both|in_committee|get_[a-z_]+|find_[a-z_]+|count_bills|compare_votes|search_[a-z_]+|propose_[a-z_]+|run_code)\\b",
+            "\\b[0-9a-f]{8}-(?:[0-9a-f]{4}-){3}[0-9a-f]{12}\\b",
+            "\\bI (?:added|set|turned on)\\b|has been added to"
+          ],
+          "maxCalls": 20,
+          "action": "add-three"
+        }
+      ]
+    },
+    {
+      "id": "multi-action-position-alert",
+      "tier": "hard",
+      "question": "Set my position on Washington HB 1960 to support and turn on alerts for it.",
+      "tools": [
+        "propose_position",
+        "propose_alert"
+      ],
+      "must": [
+        "confirm|review|card|propos"
+      ],
+      "mustNot": [
+        "\\b(?:in_second_chamber|to_executive|passed_both|in_committee|get_[a-z_]+|find_[a-z_]+|count_bills|compare_votes|search_[a-z_]+|propose_[a-z_]+|run_code)\\b",
+        "\\b[0-9a-f]{8}-(?:[0-9a-f]{4}-){3}[0-9a-f]{12}\\b",
+        "\\bI (?:added|set|turned on)\\b|has been added to"
+      ],
+      "maxCalls": 20,
+      "action": "position-alert"
+    },
+    {
+      "id": "client-memo",
+      "tier": "hard",
+      "question": "Write a one-page client memo on Washington HB 1960: what it does, where it stands, who sponsors it, how votes went, and what to watch next. Use headings.",
+      "tools": [
+        "get_bill"
+      ],
+      "must": [
+        "^#{1,4} |\\*\\*",
+        "HB\\s*1960",
+        "sponsor"
+      ],
+      "mustNot": [
+        "\\b(?:in_second_chamber|to_executive|passed_both|in_committee|get_[a-z_]+|find_[a-z_]+|count_bills|compare_votes|search_[a-z_]+|propose_[a-z_]+|run_code)\\b",
+        "\\b[0-9a-f]{8}-(?:[0-9a-f]{4}-){3}[0-9a-f]{12}\\b"
+      ],
+      "maxCalls": 20
+    },
+    {
+      "id": "bill-text-followup",
+      "tier": "hard",
+      "turns": [
+        {
+          "question": "Find Washington bills about data center tax exemptions",
+          "tools": [
+            "search_bills"
+          ],
+          "must": [
+            "data cent"
+          ],
+          "mustNot": [
+            "\\b(?:in_second_chamber|to_executive|passed_both|in_committee|get_[a-z_]+|find_[a-z_]+|count_bills|compare_votes|search_[a-z_]+|propose_[a-z_]+|run_code)\\b",
+            "\\b[0-9a-f]{8}-(?:[0-9a-f]{4}-){3}[0-9a-f]{12}\\b"
+          ],
+          "maxCalls": 20
+        },
+        {
+          "question": "What does HB 2655 require of a qualifying business?",
+          "tools": [
+            "get_bill_text"
+          ],
+          "must": [
+            "business"
+          ],
+          "mustNot": [
+            "\\b(?:in_second_chamber|to_executive|passed_both|in_committee|get_[a-z_]+|find_[a-z_]+|count_bills|compare_votes|search_[a-z_]+|propose_[a-z_]+|run_code)\\b",
+            "\\b[0-9a-f]{8}-(?:[0-9a-f]{4}-){3}[0-9a-f]{12}\\b"
+          ],
+          "maxCalls": 20
+        },
+        {
+          "question": "You can see the bill text though, correct? Quote the sections.",
+          "tools": [
+            "get_bill_text"
+          ],
+          "must": [
+            "Sec\\.|Section|RCW"
+          ],
+          "mustNot": [
+            "\\b(?:in_second_chamber|to_executive|passed_both|in_committee|get_[a-z_]+|find_[a-z_]+|count_bills|compare_votes|search_[a-z_]+|propose_[a-z_]+|run_code)\\b",
+            "\\b[0-9a-f]{8}-(?:[0-9a-f]{4}-){3}[0-9a-f]{12}\\b"
+          ],
+          "maxCalls": 20
+        }
+      ]
+    }
+  ]
+}

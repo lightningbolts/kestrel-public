@@ -1,0 +1,79 @@
+{
+  "ak-HB0002A.html": {
+    "edited": "the Cloudflare analytics beacon token in the page footer is zeroed, so secret scanners pass",
+    "fetched_at": "2026-11-29T06:34:33+00:00",
+    "media_type": "text/html",
+    "recorded_sha256": "129bca0df227cd641c59d60cf18cf6d2dfdc2cd79f2560e7b62924d1738ea0e9",
+    "sha256": "648f761dc07e8a29f2eb563bc50a412a1d5453f4f13d228680c5b40b8986c89e",
+    "url": "https://www.akleg.gov/basis/Bill/Text/34?Hsid=HB0002A",
+    "user_agent": "Kestrel/0.0.0 (+https://github.com/lightningbolts/kestrel)"
+  },
+  "ak-HJR0001A.html": {
+    "edited": "the Cloudflare analytics beacon token in the page footer is zeroed, so secret scanners pass",
+    "fetched_at": "2026-11-29T06:38:19+00:00",
+    "media_type": "text/html",
+    "recorded_sha256": "2172c8522f557fa10058734ea478148ce0170ccc7568b94f6e2a16282930e367",
+    "sha256": "1188dbe33b47a88e9108057a50682735879474c286bb7fba2fd30178fefeccec",
+    "url": "https://www.akleg.gov/basis/Bill/Text/34?Hsid=HJR0001A",
+    "user_agent": "Kestrel/0.0.0 (+https://github.com/lightningbolts/kestrel)"
+  },
+  "ak-SB0009Z.html": {
+    "edited": "the Cloudflare analytics beacon token in the page footer is zeroed, so secret scanners pass",
+    "fetched_at": "2026-11-29T06:38:18+00:00",
+    "media_type": "text/html",
+    "recorded_sha256": "3a5ae8c5b469a254d90c395084989bab51e3e7ffc78b8b1544fbcfd4158496ef",
+    "sha256": "b42ef2e18a105a04856dfbcbbae5477cdb90b2c4aaf9f554dcf8c1c0cc8e2d70",
+    "url": "https://www.akleg.gov/basis/Bill/Text/34?Hsid=SB0009Z",
+    "user_agent": "Kestrel/0.0.0 (+https://github.com/lightningbolts/kestrel)"
+  },
+  "in-HB1012.01.INTR.html": {
+    "fetched_at": "2026-11-29T06:34:34+00:00",
+    "media_type": "text/html",
+    "sha256": "b535227e02035dc51e871da11a3dff28e2945441828844ca9bee5344390d4584",
+    "url": "https://iga.in.gov/pdf-documents/124/2026/house/bills/HB1012/HB1012.01.INTR.pdf",
+    "user_agent": "Kestrel/0.0.0 (+https://github.com/lightningbolts/kestrel)"
+  },
+  "in-SB0001.02.COMS.html": {
+    "fetched_at": "2026-11-29T06:38:20+00:00",
+    "media_type": "text/html",
+    "sha256": "b535227e02035dc51e871da11a3dff28e2945441828844ca9bee5344390d4584",
+    "url": "https://iga.in.gov/pdf-documents/124/2026/senate/bills/SB0001/SB0001.02.COMS.pdf",
+    "user_agent": "Kestrel/0.0.0 (+https://github.com/lightningbolts/kestrel)"
+  },
+  "sc-1005.htm": {
+    "edited": "the Cloudflare analytics beacon token in the page footer is zeroed, so secret scanners pass",
+    "fetched_at": "2026-11-29T06:34:36+00:00",
+    "media_type": "text/html",
+    "recorded_sha256": "117d402dd560a8e06c7649375ce307d28a56f5f7bd8f08586d6aded20f393d57",
+    "sha256": "24303a38bf5fe0cbc1bf02636fe6c2192a8321c3767ae1c50b6de01b51d4624e",
+    "url": "https://www.scstatehouse.gov/sess126_2025-2026/bills/1005.htm",
+    "user_agent": "Kestrel/0.0.0 (+https://github.com/lightningbolts/kestrel)"
+  },
+  "sc-5111.htm": {
+    "edited": "the Cloudflare analytics beacon token in the page footer is zeroed, so secret scanners pass",
+    "fetched_at": "2026-11-29T06:38:35+00:00",
+    "media_type": "text/html",
+    "recorded_sha256": "551ffbaa3dd55be01ec9ca5a594c9f496b33c6f77e3a17c5716e95f178371669",
+    "sha256": "9ffd8ee26c845ff8c741f6803c010149c253a9ceca6ea078c82905cdd5adc9df",
+    "url": "https://www.scstatehouse.gov/sess126_2025-2026/bills/5111.htm",
+    "user_agent": "Kestrel/0.0.0 (+https://github.com/lightningbolts/kestrel)"
+  },
+  "sc-996.htm": {
+    "edited": "the Cloudflare analytics beacon token in the page footer is zeroed, so secret scanners pass",
+    "fetched_at": "2026-11-29T06:38:22+00:00",
+    "media_type": "text/html",
+    "recorded_sha256": "774e2a7f969ba112b45c424c3f664f09eb97e6bb9af20ca7afb1b502300a5704",
+    "sha256": "8c392cde35a8e921938c800ee143111afbe14e5c36824273d50ed6b737c4e5ef",
+    "url": "https://www.scstatehouse.gov/sess126_2025-2026/bills/996.htm",
+    "user_agent": "Kestrel/0.0.0 (+https://github.com/lightningbolts/kestrel)"
+  },
+  "sc-prever-70_20260211.htm": {
+    "edited": "the Cloudflare analytics beacon token in the page footer is zeroed, so secret scanners pass",
+    "fetched_at": "2026-11-29T06:38:36+00:00",
+    "media_type": "text/html",
+    "recorded_sha256": "9f7ac13d15f884d48ff61fbde195b4644ce80a84d3dcbd6a52c9b7b91ddf7f6d",
+    "sha256": "d6c55e69583557e92e7dc3c20fb9b27a43fa85f6a569b6b37cd316f76036e0de",
+    "url": "https://www.scstatehouse.gov/sess126_2025-2026/prever/70_20260211.htm",
+    "user_agent": "Kestrel/0.0.0 (+https://github.com/lightningbolts/kestrel)"
+  }
+}

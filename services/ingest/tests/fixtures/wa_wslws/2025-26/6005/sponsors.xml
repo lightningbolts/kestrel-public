@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfSponsor xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://WSLWebServices.leg.wa.gov/">
+  <Sponsor>
+    <Id>13546</Id>
+    <Name>Liias</Name>
+    <LongName>Senator Liias</LongName>
+    <Agency>Senate</Agency>
+    <Acronym>LIIA</Acronym>
+    <Type>Primary</Type>
+    <Order>0</Order>
+    <Phone>(360) 786-7640</Phone>
+    <Email>marko.liias@leg.wa.gov</Email>
+    <FirstName>Marko</FirstName>
+    <LastName>Liias</LastName>
+  </Sponsor>
+  <Sponsor>
+    <Id>13199</Id>
+    <Name>King</Name>
+    <LongName>Senator King</LongName>
+    <Agency>Senate</Agency>
+    <Acronym>KING</Acronym>
+    <Type>Secondary</Type>
+    <Order>1</Order>
+    <Phone>(360) 786-7626</Phone>
+    <Email>curtis.king@leg.wa.gov</Email>
+    <FirstName>Curtis</FirstName>
+    <LastName>King</LastName>
+  </Sponsor>
+  <Sponsor>
+    <Id>31536</Id>
+    <Name>Nobles</Name>
+    <LongName>Senator Nobles</LongName>
+    <Agency>Senate</Agency>
+    <Acronym>NOBL</Acronym>
+    <Type>Secondary</Type>
+    <Order>2</Order>
+    <Phone>(360) 786-7654</Phone>
+    <Email>T'wina.Nobles@leg.wa.gov</Email>
+    <FirstName>T'wina</FirstName>
+    <LastName>Nobles</LastName>
+  </Sponsor>
+</ArrayOfSponsor>

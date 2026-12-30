@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfMember xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://WSLWebServices.leg.wa.gov/">
+  <Member>
+    <Id>15736</Id>
+    <Name>Cindy Ryu</Name>
+    <LongName>Representative Ryu</LongName>
+    <Agency>House</Agency>
+    <Acronym>RYUC</Acronym>
+    <Party>Democrat</Party>
+    <District>32</District>
+    <Phone>(360) 786-7880</Phone>
+    <Email>cindy.ryu@leg.wa.gov</Email>
+    <FirstName>Cindy</FirstName>
+    <LastName>Ryu</LastName>
+  </Member>
+  <Member>
+    <Id>26168</Id>
+    <Name>Shelley Kloba</Name>
+    <LongName>Representative Kloba</LongName>
+    <Agency>House</Agency>
+    <Acronym>KLOB</Acronym>
+    <Party>Democrat</Party>
+    <District>1</District>
+    <Phone>(360) 786-7900</Phone>
+    <Email>shelley.kloba@leg.wa.gov</Email>
+    <FirstName>Shelley</FirstName>
+    <LastName>Kloba</LastName>
+  </Member>
+  <Member>
+    <Id>34025</Id>
+    <Name>Stephanie Barnard</Name>
+    <LongName>Representative Barnard</LongName>
+    <Agency>House</Agency>
+    <Acronym>BARN</Acronym>
+    <Party>Republican</Party>
+    <District>8</District>
+    <Phone>(360) 786-7986</Phone>
+    <Email>Stephanie.Barnard@leg.wa.gov</Email>
+    <FirstName>Stephanie</FirstName>
+    <LastName>Barnard</LastName>
+  </Member>
+  <Member>
+    <Id>34028</Id>
+    <Name>Julio Cortes</Name>
+    <LongName>Representative Cortes</LongName>
+    <Agency>House</Agency>
+    <Acronym>CORT</Acronym>
+    <Party>Democrat</Party>
+    <District>38</District>
+    <Phone>(360) 786-7840</Phone>
+    <Email>Julio.Cortes@leg.wa.gov</Email>
+    <FirstName>Julio</FirstName>
+    <LastName>Cortes</LastName>
+  </Member>
+  <Member>
+    <Id>33818</Id>
+    <Name>Brandy Donaghy</Name>
+    <LongName>Representative Donaghy</LongName>
+    <Agency>House</Agency>
+    <Acronym>DONA</Acronym>
+    <Party>Democrat</Party>
+    <District>44</District>
+    <Phone>(360) 786-7804</Phone>
+    <Email>Brandy.Donaghy@leg.wa.gov</Email>
+    <FirstName>Brandy</FirstName>
+    <LastName>Donaghy</LastName>
+  </Member>
+  <Member>
+    <Id>35411</Id>
+    <Name>Michael Keaton</Name>
+    <LongName>Representative Keaton</LongName>
+    <Agency>House</Agency>
+    <Acronym>KEAT</Acronym>
+    <Party>Republican</Party>
+    <District>25</District>
+    <Phone>(360) 786-7948</Phone>
+    <Email>Michael.Keaton@leg.wa.gov</Email>
+    <FirstName>Michael</FirstName>
+    <LastName>Keaton</LastName>
+  </Member>
+  <Member>
+    <Id>29095</Id>
+    <Name>Dave Paul</Name>
+    <LongName>Representative Paul</LongName>
+    <Agency>House</Agency>
+    <Acronym>PAUL</Acronym>
+    <Party>Democrat</Party>
+    <District>10</District>
+    <Phone>(360) 786-7914</Phone>
+    <Email>dave.paul@leg.wa.gov</Email>
+    <FirstName>Dave</FirstName>
+    <LastName>Paul</LastName>
+  </Member>
+  <Member>
+    <Id>35416</Id>
+    <Name>Joshua Penner</Name>
+    <LongName>Representative Penner</LongName>
+    <Agency>House</Agency>
+    <Acronym>PENN</Acronym>
+    <Party>Republican</Party>
+    <District>31</District>
+    <Phone>(360) 786-7866</Phone>
+    <Email>Joshua.Penner@leg.wa.gov</Email>
+    <FirstName>Joshua</FirstName>
+    <LastName>Penner</LastName>
+  </Member>
+  <Member>
+    <Id>34050</Id>
+    <Name>Clyde Shavers</Name>
+    <LongName>Representative Shavers</LongName>
+    <Agency>House</Agency>
+    <Acronym>SHAV</Acronym>
+    <Party>Democrat</Party>
+    <District>10</District>
+    <Phone>(360) 786-7884</Phone>
+    <Email>Clyde.Shavers@leg.wa.gov</Email>
+    <FirstName>Clyde</FirstName>
+    <LastName>Shavers</LastName>
+  </Member>
+  <Member>
+    <Id>31527</Id>
+    <Name>Tarra Simmons</Name>
+    <LongName>Representative Simmons</LongName>
+    <Agency>House</Agency>
+    <Acronym>SIMM</Acronym>
+    <Party>Democrat</Party>
+    <District>23</District>
+    <Phone>(360) 786-7934</Phone>
+    <Email>Tarra.Simmons@leg.wa.gov</Email>
+    <FirstName>Tarra</FirstName>
+    <LastName>Simmons</LastName>
+  </Member>
+  <Member>
+    <Id>15410</Id>
+    <Name>Brianna Thomas</Name>
+    <LongName>Representative Thomas</LongName>
+    <Agency>House</Agency>
+    <Acronym>THOM</Acronym>
+    <Party>Democrat</Party>
+    <District>34</District>
+    <Phone>(360) 786-7978</Phone>
+    <Email>THOMAS_BR@leg.wa.gov</Email>
+    <FirstName>Brianna</FirstName>
+    <LastName>Thomas</LastName>
+  </Member>
+  <Member>
+    <Id>26170</Id>
+    <Name>Mike Volz</Name>
+    <LongName>Representative Volz</LongName>
+    <Agency>House</Agency>
+    <Acronym>VOLZ</Acronym>
+    <Party>Republican</Party>
+    <District>6</District>
+    <Phone>(360) 786-7922</Phone>
+    <Email>mike.volz@leg.wa.gov</Email>
+    <FirstName>Mike</FirstName>
+    <LastName>Volz</LastName>
+  </Member>
+  <Member>
+    <Id>34038</Id>
+    <Name>Kevin Waters</Name>
+    <LongName>Representative Waters</LongName>
+    <Agency>House</Agency>
+    <Acronym>WATE</Acronym>
+    <Party>Republican</Party>
+    <District>17</District>
+    <Phone>(360) 786-7994</Phone>
+    <Email>Kevin.Waters@leg.wa.gov</Email>
+    <FirstName>Kevin</FirstName>
+    <LastName>Waters</LastName>
+  </Member>
+</ArrayOfMember>

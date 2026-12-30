@@ -1,0 +1,24 @@
+{
+  "link": "/2027/meetings/5101",
+  "meetingdate": "2027-01-14T13:30:00",
+  "committee": {
+    "name": "Judiciary",
+    "chamber": "Senate"
+  },
+  "agenda": [
+    {
+      "bill": {
+        "billName": "SB0002",
+        "link": "/2027/bills/sb0002"
+      },
+      "description": "Courts"
+    },
+    {
+      "bill": {
+        "billName": "HB1001",
+        "link": "/2027/bills/hb1001"
+      },
+      "description": "Property tax relief"
+    }
+  ]
+}

@@ -1,0 +1,796 @@
+{
+ "opencivicdata_bill": [
+  {
+   "citations": [],
+   "classification": [
+    "bill"
+   ],
+   "created_at": "2026-11-01T00:00:00+00:00",
+   "extras": {},
+   "first_action_date": "",
+   "from_organization_id": "ocd-organization/ec08757b-8259-5b9a-9f94-7b1a4c0a67b5",
+   "id": "ocd-bill/04e6cd37-d514-522f-96bf-cad400d7fb7c",
+   "identifier": "HB 1000",
+   "latest_action_date": "",
+   "latest_action_description": "",
+   "latest_passage_date": "",
+   "legislative_session_id": "79b2e999-1226-5e94-bcd3-31e85bba93bf",
+   "subject": [
+    "Transportation",
+    "Highways"
+   ],
+   "title": "Concerning  highway safety.",
+   "updated_at": "2026-11-01T00:00:00+00:00"
+  },
+  {
+   "citations": [],
+   "classification": [
+    "bill"
+   ],
+   "created_at": "2026-11-01T00:00:00+00:00",
+   "extras": {},
+   "first_action_date": "",
+   "from_organization_id": "ocd-organization/ec08757b-8259-5b9a-9f94-7b1a4c0a67b5",
+   "id": "ocd-bill/49633ec5-d6fd-50b1-96a0-134bfd61b809",
+   "identifier": "HB 1000",
+   "latest_action_date": "",
+   "latest_action_description": "",
+   "latest_passage_date": "",
+   "legislative_session_id": "32b0a5fa-b5e0-56d3-8495-f6009e2fa257",
+   "subject": [
+    "Transportation"
+   ],
+   "title": "Concerning highway safety.",
+   "updated_at": "2026-11-01T00:00:00+00:00"
+  },
+  {
+   "citations": [],
+   "classification": [
+    "bill"
+   ],
+   "created_at": "2026-11-01T00:00:00+00:00",
+   "extras": {},
+   "first_action_date": "",
+   "from_organization_id": "ocd-organization/448a5178-7fde-589a-afd5-f7c2d936ff05",
+   "id": "ocd-bill/4058d615-f00a-5014-a5ca-b1b8a502a1c9",
+   "identifier": "SB 5001",
+   "latest_action_date": "",
+   "latest_action_description": "",
+   "latest_passage_date": "",
+   "legislative_session_id": "79b2e999-1226-5e94-bcd3-31e85bba93bf",
+   "subject": [],
+   "title": "Concerning public records.",
+   "updated_at": "2026-11-01T00:00:00+00:00"
+  },
+  {
+   "citations": [],
+   "classification": [
+    "bill"
+   ],
+   "created_at": "2026-11-01T00:00:00+00:00",
+   "extras": {},
+   "first_action_date": "",
+   "from_organization_id": "ocd-organization/ec08757b-8259-5b9a-9f94-7b1a4c0a67b5",
+   "id": "ocd-bill/27935a51-25e6-5059-9b45-2107337fcff3",
+   "identifier": "HB 12A",
+   "latest_action_date": "",
+   "latest_action_description": "",
+   "latest_passage_date": "",
+   "legislative_session_id": "79b2e999-1226-5e94-bcd3-31e85bba93bf",
+   "subject": [],
+   "title": "A malformed identifier.",
+   "updated_at": "2026-11-01T00:00:00+00:00"
+  },
+  {
+   "citations": [],
+   "classification": [
+    "bill"
+   ],
+   "created_at": "2026-11-01T00:00:00+00:00",
+   "extras": {},
+   "first_action_date": "",
+   "from_organization_id": "ocd-organization/ec08757b-8259-5b9a-9f94-7b1a4c0a67b5",
+   "id": "ocd-bill/42d7bbc1-d049-5130-b414-2aeea3c9910c",
+   "identifier": "HB 1000",
+   "latest_action_date": "",
+   "latest_action_description": "",
+   "latest_passage_date": "",
+   "legislative_session_id": "93dd23c8-97df-50f3-949e-046cee6b3a5e",
+   "subject": [],
+   "title": "Concerning ferries.",
+   "updated_at": "2026-11-01T00:00:00+00:00"
+  },
+  {
+   "citations": [],
+   "classification": [
+    "bill"
+   ],
+   "created_at": "2026-11-01T00:00:00+00:00",
+   "extras": {},
+   "first_action_date": "",
+   "from_organization_id": "ocd-organization/285df0a2-4647-5a3b-92a8-abaf817a46ce",
+   "id": "ocd-bill/d5fe32b7-5e87-56ea-8e08-14a56722a41a",
+   "identifier": "LB 1",
+   "latest_action_date": "",
+   "latest_action_description": "",
+   "latest_passage_date": "",
+   "legislative_session_id": "41861fda-e71f-5c32-94b0-f30d6ff51aff",
+   "subject": [],
+   "title": "Change provisions relating to elections",
+   "updated_at": "2026-11-01T00:00:00+00:00"
+  }
+ ],
+ "opencivicdata_billaction": [
+  {
+   "bill_id": "ocd-bill/04e6cd37-d514-522f-96bf-cad400d7fb7c",
+   "classification": [
+    "introduction",
+    "reading-1",
+    "referral-committee"
+   ],
+   "date": "2025-01-13",
+   "description": "First reading, referred to Transportation.",
+   "id": "54162a6b-1e9b-575f-9a1c-77e92ec56662",
+   "order": 0,
+   "organization_id": "ocd-organization/ec08757b-8259-5b9a-9f94-7b1a4c0a67b5"
+  },
+  {
+   "bill_id": "ocd-bill/04e6cd37-d514-522f-96bf-cad400d7fb7c",
+   "classification": [
+    "committee-passage-favorable"
+   ],
+   "date": "2025-02-20",
+   "description": "TR - Majority; do pass.",
+   "id": "c31f463a-e252-542d-9603-da3397d47a43",
+   "order": 1,
+   "organization_id": "ocd-organization/aedaa777-89bb-52a8-a28e-0c050b12ce5b"
+  },
+  {
+   "bill_id": "ocd-bill/04e6cd37-d514-522f-96bf-cad400d7fb7c",
+   "classification": [
+    "reading-3",
+    "passage"
+   ],
+   "date": "2025-03-05",
+   "description": "Third reading, passed; yeas, 96; nays, 0; absent, 0; excused, 2.",
+   "id": "c326534f-25e1-5153-9ec5-3a32426172eb",
+   "order": 2,
+   "organization_id": "ocd-organization/ec08757b-8259-5b9a-9f94-7b1a4c0a67b5"
+  },
+  {
+   "bill_id": "ocd-bill/04e6cd37-d514-522f-96bf-cad400d7fb7c",
+   "classification": [
+    "introduction",
+    "reading-1",
+    "referral-committee"
+   ],
+   "date": "2025-03-07",
+   "description": "First reading, referred to Transportation.",
+   "id": "b2ea1a96-d02a-5258-8d8c-36493f0f5c27",
+   "order": 3,
+   "organization_id": "ocd-organization/448a5178-7fde-589a-afd5-f7c2d936ff05"
+  },
+  {
+   "bill_id": "ocd-bill/04e6cd37-d514-522f-96bf-cad400d7fb7c",
+   "classification": [
+    "reading-3",
+    "passage"
+   ],
+   "date": "2025-04-10",
+   "description": "Third reading, passed; yeas, 49; nays, 0.",
+   "id": "1e00cf6e-3d81-5e42-9ec9-4a154347ad61",
+   "order": 4,
+   "organization_id": "ocd-organization/448a5178-7fde-589a-afd5-f7c2d936ff05"
+  },
+  {
+   "bill_id": "ocd-bill/04e6cd37-d514-522f-96bf-cad400d7fb7c",
+   "classification": [
+    "executive-signature"
+   ],
+   "date": "2025-04-16T06:30:00+00:00",
+   "description": "Governor signed.",
+   "id": "b53bcd77-da42-5b12-9f44-dd8e84419029",
+   "order": 5,
+   "organization_id": "ocd-organization/d305e390-5d5f-526e-b3e4-8029d1c7e6ef"
+  },
+  {
+   "bill_id": "ocd-bill/49633ec5-d6fd-50b1-96a0-134bfd61b809",
+   "classification": [
+    "introduction",
+    "reading-1",
+    "referral-committee"
+   ],
+   "date": "2025-01-13",
+   "description": "First reading, referred to Transportation.",
+   "id": "098d37fe-95a9-59c5-a675-8ec6ac794f08",
+   "order": 0,
+   "organization_id": "ocd-organization/ec08757b-8259-5b9a-9f94-7b1a4c0a67b5"
+  },
+  {
+   "bill_id": "ocd-bill/49633ec5-d6fd-50b1-96a0-134bfd61b809",
+   "classification": [],
+   "date": "2025-05-01",
+   "description": "By resolution, reintroduced and retained in present status.",
+   "id": "eaab57f2-3827-55cd-b728-ec744c58a190",
+   "order": 1,
+   "organization_id": "ocd-organization/ec08757b-8259-5b9a-9f94-7b1a4c0a67b5"
+  },
+  {
+   "bill_id": "ocd-bill/4058d615-f00a-5014-a5ca-b1b8a502a1c9",
+   "classification": [
+    "introduction",
+    "reading-1",
+    "referral-committee"
+   ],
+   "date": "2025-01-13",
+   "description": "First reading, referred to State Government.",
+   "id": "ee33f958-245e-567c-ac8b-3ea70e8430fd",
+   "order": 0,
+   "organization_id": "ocd-organization/448a5178-7fde-589a-afd5-f7c2d936ff05"
+  },
+  {
+   "bill_id": "ocd-bill/4058d615-f00a-5014-a5ca-b1b8a502a1c9",
+   "classification": [],
+   "date": "2026-01-12",
+   "description": "By resolution, reintroduced and retained in present status.",
+   "id": "f9c6e03f-8694-52c7-bdae-210ac8701835",
+   "order": 1,
+   "organization_id": "ocd-organization/448a5178-7fde-589a-afd5-f7c2d936ff05"
+  },
+  {
+   "bill_id": "ocd-bill/27935a51-25e6-5059-9b45-2107337fcff3",
+   "classification": [
+    "introduction"
+   ],
+   "date": "2025-01-13",
+   "description": "First reading.",
+   "id": "42b9e90c-137f-519f-a088-5799fa4c0ae1",
+   "order": 0,
+   "organization_id": "ocd-organization/ec08757b-8259-5b9a-9f94-7b1a4c0a67b5"
+  },
+  {
+   "bill_id": "ocd-bill/42d7bbc1-d049-5130-b414-2aeea3c9910c",
+   "classification": [
+    "introduction",
+    "reading-1",
+    "referral-committee"
+   ],
+   "date": "2023-01-09",
+   "description": "First reading, referred to Transportation.",
+   "id": "3741e36b-c5ef-52a9-8048-53b3595cf6a2",
+   "order": 0,
+   "organization_id": "ocd-organization/ec08757b-8259-5b9a-9f94-7b1a4c0a67b5"
+  },
+  {
+   "bill_id": "ocd-bill/d5fe32b7-5e87-56ea-8e08-14a56722a41a",
+   "classification": [
+    "introduction"
+   ],
+   "date": "2025-01-09",
+   "description": "Date of introduction",
+   "id": "6585bce7-ae99-5026-9cce-e83986d980b8",
+   "order": 0,
+   "organization_id": "ocd-organization/285df0a2-4647-5a3b-92a8-abaf817a46ce"
+  },
+  {
+   "bill_id": "ocd-bill/d5fe32b7-5e87-56ea-8e08-14a56722a41a",
+   "classification": [
+    "referral-committee"
+   ],
+   "date": "2025-01-10",
+   "description": "Referred to Government, Military and Veterans Affairs Committee",
+   "id": "869fc516-9561-52c9-95ff-74fcc6d938f3",
+   "order": 1,
+   "organization_id": "ocd-organization/285df0a2-4647-5a3b-92a8-abaf817a46ce"
+  },
+  {
+   "bill_id": "ocd-bill/d5fe32b7-5e87-56ea-8e08-14a56722a41a",
+   "classification": [],
+   "date": "2025-01-10",
+   "description": "Notice of hearing for January 20, 2025",
+   "id": "de50850e-f20c-5441-ba56-52163f0cecf9",
+   "order": 2,
+   "organization_id": "ocd-organization/285df0a2-4647-5a3b-92a8-abaf817a46ce"
+  },
+  {
+   "bill_id": "ocd-bill/d5fe32b7-5e87-56ea-8e08-14a56722a41a",
+   "classification": [],
+   "date": "2025-01-10",
+   "description": "Notice of hearing for January 20, 2025",
+   "id": "7786f1f4-6712-5bb0-9cf0-f1e41b367793",
+   "order": 3,
+   "organization_id": "ocd-organization/285df0a2-4647-5a3b-92a8-abaf817a46ce"
+  },
+  {
+   "bill_id": "ocd-bill/d5fe32b7-5e87-56ea-8e08-14a56722a41a",
+   "classification": [
+    "passage"
+   ],
+   "date": "2025-03-01",
+   "description": "Passed on Final Reading 30-15-4",
+   "id": "b760a2cd-1028-5b3b-aeaa-b68e9893b4bd",
+   "order": 4,
+   "organization_id": "ocd-organization/285df0a2-4647-5a3b-92a8-abaf817a46ce"
+  },
+  {
+   "bill_id": "ocd-bill/d5fe32b7-5e87-56ea-8e08-14a56722a41a",
+   "classification": [
+    "executive-veto"
+   ],
+   "date": "2025-03-06",
+   "description": "Returned by Governor without approval",
+   "id": "5a86821c-e184-5dc8-bb28-73622e6a418f",
+   "order": 5,
+   "organization_id": "ocd-organization/477e07d1-fd4c-5a78-81bd-4197a88ee520"
+  },
+  {
+   "bill_id": "ocd-bill/d5fe32b7-5e87-56ea-8e08-14a56722a41a",
+   "classification": [
+    "veto-override-passage"
+   ],
+   "date": "2025-03-10",
+   "description": "Motion to override veto prevailed 31-17-1",
+   "id": "310b287c-97c2-5836-87ca-c4320cdc2ba1",
+   "order": 6,
+   "organization_id": "ocd-organization/285df0a2-4647-5a3b-92a8-abaf817a46ce"
+  }
+ ],
+ "opencivicdata_billversion": [
+  {
+   "bill_id": "ocd-bill/04e6cd37-d514-522f-96bf-cad400d7fb7c",
+   "classification": "introduction",
+   "date": "2025-01-13",
+   "extras": {},
+   "id": "0f6c2f1e-6a1b-4c3d-9e8f-000000000001",
+   "note": "Original Bill"
+  },
+  {
+   "bill_id": "ocd-bill/d5fe32b7-5e87-56ea-8e08-14a56722a41a",
+   "classification": "introduction",
+   "date": "2025-01-08",
+   "extras": {},
+   "id": "0f6c2f1e-6a1b-4c3d-9e8f-000000000002",
+   "note": "Introduced"
+  },
+  {
+   "bill_id": "ocd-bill/d5fe32b7-5e87-56ea-8e08-14a56722a41a",
+   "classification": "",
+   "date": "2025-04-01",
+   "extras": {},
+   "id": "0f6c2f1e-6a1b-4c3d-9e8f-000000000003",
+   "note": "Final Reading"
+  },
+  {
+   "bill_id": "ocd-bill/d5fe32b7-5e87-56ea-8e08-14a56722a41a",
+   "classification": "became-law",
+   "date": "2025-04-10",
+   "extras": {},
+   "id": "0f6c2f1e-6a1b-4c3d-9e8f-000000000004",
+   "note": "Slip Law"
+  }
+ ],
+ "opencivicdata_billversionlink": [
+  {
+   "id": "1f6c2f1e-6a1b-4c3d-9e8f-000000000001",
+   "media_type": "text/html",
+   "url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bills/House%20Bills/1000.htm",
+   "version_id": "0f6c2f1e-6a1b-4c3d-9e8f-000000000001"
+  },
+  {
+   "id": "1f6c2f1e-6a1b-4c3d-9e8f-000000000002",
+   "media_type": "application/pdf",
+   "url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/House%20Bills/1000.pdf",
+   "version_id": "0f6c2f1e-6a1b-4c3d-9e8f-000000000001"
+  },
+  {
+   "id": "1f6c2f1e-6a1b-4c3d-9e8f-000000000003",
+   "media_type": "application/pdf",
+   "url": "https://nebraskalegislature.gov/FloorDocs/109/PDF/Intro/LB1.pdf",
+   "version_id": "0f6c2f1e-6a1b-4c3d-9e8f-000000000002"
+  },
+  {
+   "id": "1f6c2f1e-6a1b-4c3d-9e8f-000000000004",
+   "media_type": "application/pdf",
+   "url": "https://nebraskalegislature.gov/FloorDocs/109/PDF/Final/LB1.pdf",
+   "version_id": "0f6c2f1e-6a1b-4c3d-9e8f-000000000003"
+  }
+ ],
+ "opencivicdata_jurisdiction": [
+  {
+   "classification": "government",
+   "created_at": "2026-11-01T00:00:00+00:00",
+   "division_id": "ocd-division/country:us/state:wa",
+   "extras": {},
+   "id": "ocd-jurisdiction/country:us/state:wa/government",
+   "latest_bill_update": "2026-11-01T00:00:00+00:00",
+   "latest_people_update": "2026-11-01T00:00:00+00:00",
+   "name": "Washington",
+   "updated_at": "2026-11-01T00:00:00+00:00",
+   "url": "https://leg.wa.gov"
+  },
+  {
+   "classification": "government",
+   "created_at": "2026-11-01T00:00:00+00:00",
+   "division_id": "ocd-division/country:us/state:ne",
+   "extras": {},
+   "id": "ocd-jurisdiction/country:us/state:ne/government",
+   "latest_bill_update": "2026-11-01T00:00:00+00:00",
+   "latest_people_update": "2026-11-01T00:00:00+00:00",
+   "name": "Nebraska",
+   "updated_at": "2026-11-01T00:00:00+00:00",
+   "url": "https://nebraskalegislature.gov"
+  }
+ ],
+ "opencivicdata_legislativesession": [
+  {
+   "active": false,
+   "classification": "primary",
+   "end_date": "2026-03-12",
+   "id": "79b2e999-1226-5e94-bcd3-31e85bba93bf",
+   "identifier": "2025-2026",
+   "jurisdiction_id": "ocd-jurisdiction/country:us/state:wa/government",
+   "name": "2025-2026 Regular Session",
+   "start_date": "2025-01-13"
+  },
+  {
+   "active": false,
+   "classification": "special",
+   "end_date": "2025-06-15",
+   "id": "32b0a5fa-b5e0-56d3-8495-f6009e2fa257",
+   "identifier": "2025S1",
+   "jurisdiction_id": "ocd-jurisdiction/country:us/state:wa/government",
+   "name": "2025 First Special Session",
+   "start_date": "2025-05-01"
+  },
+  {
+   "active": false,
+   "classification": "primary",
+   "end_date": "2024-03-07",
+   "id": "93dd23c8-97df-50f3-949e-046cee6b3a5e",
+   "identifier": "2023-2024",
+   "jurisdiction_id": "ocd-jurisdiction/country:us/state:wa/government",
+   "name": "2023-2024 Regular Session",
+   "start_date": "2023-01-09"
+  },
+  {
+   "active": false,
+   "classification": "primary",
+   "end_date": "2026-04-17",
+   "id": "41861fda-e71f-5c32-94b0-f30d6ff51aff",
+   "identifier": "109",
+   "jurisdiction_id": "ocd-jurisdiction/country:us/state:ne/government",
+   "name": "109th Legislature",
+   "start_date": "2025-01-08"
+  }
+ ],
+ "opencivicdata_organization": [
+  {
+   "classification": "lower",
+   "created_at": "2026-11-01T00:00:00+00:00",
+   "extras": {},
+   "id": "ocd-organization/ec08757b-8259-5b9a-9f94-7b1a4c0a67b5",
+   "jurisdiction_id": "ocd-jurisdiction/country:us/state:wa/government",
+   "links": [],
+   "name": "House",
+   "other_names": [],
+   "parent_id": null,
+   "sources": [],
+   "updated_at": "2026-11-01T00:00:00+00:00"
+  },
+  {
+   "classification": "upper",
+   "created_at": "2026-11-01T00:00:00+00:00",
+   "extras": {},
+   "id": "ocd-organization/448a5178-7fde-589a-afd5-f7c2d936ff05",
+   "jurisdiction_id": "ocd-jurisdiction/country:us/state:wa/government",
+   "links": [],
+   "name": "Senate",
+   "other_names": [],
+   "parent_id": null,
+   "sources": [],
+   "updated_at": "2026-11-01T00:00:00+00:00"
+  },
+  {
+   "classification": "executive",
+   "created_at": "2026-11-01T00:00:00+00:00",
+   "extras": {},
+   "id": "ocd-organization/d305e390-5d5f-526e-b3e4-8029d1c7e6ef",
+   "jurisdiction_id": "ocd-jurisdiction/country:us/state:wa/government",
+   "links": [],
+   "name": "Office of the Governor",
+   "other_names": [],
+   "parent_id": null,
+   "sources": [],
+   "updated_at": "2026-11-01T00:00:00+00:00"
+  },
+  {
+   "classification": "committee",
+   "created_at": "2026-11-01T00:00:00+00:00",
+   "extras": {},
+   "id": "ocd-organization/aedaa777-89bb-52a8-a28e-0c050b12ce5b",
+   "jurisdiction_id": "ocd-jurisdiction/country:us/state:wa/government",
+   "links": [],
+   "name": "Transportation",
+   "other_names": [],
+   "parent_id": "ocd-organization/ec08757b-8259-5b9a-9f94-7b1a4c0a67b5",
+   "sources": [],
+   "updated_at": "2026-11-01T00:00:00+00:00"
+  },
+  {
+   "classification": "legislature",
+   "created_at": "2026-11-01T00:00:00+00:00",
+   "extras": {},
+   "id": "ocd-organization/b0d2a165-6877-5b17-b2bb-8d1ad30c8737",
+   "jurisdiction_id": "ocd-jurisdiction/country:us/state:wa/government",
+   "links": [],
+   "name": "Washington State Legislature",
+   "other_names": [],
+   "parent_id": null,
+   "sources": [],
+   "updated_at": "2026-11-01T00:00:00+00:00"
+  },
+  {
+   "classification": "legislature",
+   "created_at": "2026-11-01T00:00:00+00:00",
+   "extras": {},
+   "id": "ocd-organization/285df0a2-4647-5a3b-92a8-abaf817a46ce",
+   "jurisdiction_id": "ocd-jurisdiction/country:us/state:ne/government",
+   "links": [],
+   "name": "Nebraska Legislature",
+   "other_names": [],
+   "parent_id": null,
+   "sources": [],
+   "updated_at": "2026-11-01T00:00:00+00:00"
+  },
+  {
+   "classification": "executive",
+   "created_at": "2026-11-01T00:00:00+00:00",
+   "extras": {},
+   "id": "ocd-organization/477e07d1-fd4c-5a78-81bd-4197a88ee520",
+   "jurisdiction_id": "ocd-jurisdiction/country:us/state:ne/government",
+   "links": [],
+   "name": "Office of the Governor",
+   "other_names": [],
+   "parent_id": null,
+   "sources": [],
+   "updated_at": "2026-11-01T00:00:00+00:00"
+  }
+ ],
+ "opencivicdata_personvote": [
+  {
+   "id": "f802cb31-5646-57cf-81e2-5fe55f18923c",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/e15c88de-bef3-57f0-a54c-315971e6ba24",
+   "voter_id": "ocd-person/3493a2f6-6dc4-502e-8a27-d1c2d84007be",
+   "voter_name": "Fey"
+  },
+  {
+   "id": "f851fa8f-8da2-507f-a8a8-29992b1f519f",
+   "note": "",
+   "option": "no",
+   "vote_event_id": "ocd-vote/e15c88de-bef3-57f0-a54c-315971e6ba24",
+   "voter_id": "ocd-person/5994cee5-da2e-5ded-8596-b43bd21af938",
+   "voter_name": "Barkis"
+  },
+  {
+   "id": "b3c82b62-bcd2-59f0-81cc-a262268f99b0",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/e15c88de-bef3-57f0-a54c-315971e6ba24",
+   "voter_id": "ocd-person/6ccdc3b0-9034-5823-8d11-c1b56e4a749c",
+   "voter_name": "Donaghy"
+  },
+  {
+   "id": "9a960507-7e41-5358-a7dd-1f2f2756f4ab",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/e15c88de-bef3-57f0-a54c-315971e6ba24",
+   "voter_id": "ocd-person/85baba68-750c-5e65-b448-4bc626e75e0e",
+   "voter_name": "Paul"
+  },
+  {
+   "id": "f7fb7540-b994-58ec-903d-5d3c65cf6c2a",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/64301ec1-db57-5594-89fa-b10de5461f39",
+   "voter_id": "ocd-person/eac995e7-104d-502c-a01f-6e149194be88",
+   "voter_name": "King"
+  },
+  {
+   "id": "1f9d10ab-1cd9-5daa-8599-baae7de6096b",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/bd54dc94-736b-5038-ac4e-a4f423d9281c",
+   "voter_id": "ocd-person/a52b53d7-27e7-5c62-892f-7d5fea9aefe9",
+   "voter_name": "Conrad"
+  },
+  {
+   "id": "8248f072-6f85-51ba-944f-8677df747a62",
+   "note": "",
+   "option": "yes",
+   "vote_event_id": "ocd-vote/bd54dc94-736b-5038-ac4e-a4f423d9281c",
+   "voter_id": "ocd-person/5917f867-862d-5dba-947f-c23b0bfb1b03",
+   "voter_name": "Hansen"
+  },
+  {
+   "id": "a1ea1584-eeac-5d90-9fc9-40f858b54777",
+   "note": "",
+   "option": "no",
+   "vote_event_id": "ocd-vote/bd54dc94-736b-5038-ac4e-a4f423d9281c",
+   "voter_id": "ocd-person/f1078832-cdf8-5bdf-b0c3-36e19aa23513",
+   "voter_name": "Lippincott"
+  }
+ ],
+ "opencivicdata_votecount": [
+  {
+   "id": "725545a2-8b9e-5327-b221-4489aab75e85",
+   "option": "yes",
+   "value": 3,
+   "vote_event_id": "ocd-vote/e15c88de-bef3-57f0-a54c-315971e6ba24"
+  },
+  {
+   "id": "56f4f5f9-27a7-547b-ba06-b2eaad10017e",
+   "option": "no",
+   "value": 1,
+   "vote_event_id": "ocd-vote/e15c88de-bef3-57f0-a54c-315971e6ba24"
+  },
+  {
+   "id": "258aa560-1e79-5f0a-8bdd-4a6ae2ab1032",
+   "option": "yes",
+   "value": 96,
+   "vote_event_id": "ocd-vote/fb70f8e1-c68b-5b6f-8960-1d805ac5808c"
+  },
+  {
+   "id": "b396f063-e6b8-54f2-b558-63fa2dd768b2",
+   "option": "no",
+   "value": 0,
+   "vote_event_id": "ocd-vote/fb70f8e1-c68b-5b6f-8960-1d805ac5808c"
+  },
+  {
+   "id": "d995408e-6214-5b28-ae8f-60e6c501acd2",
+   "option": "excused",
+   "value": 2,
+   "vote_event_id": "ocd-vote/fb70f8e1-c68b-5b6f-8960-1d805ac5808c"
+  },
+  {
+   "id": "96109f1d-b65c-5df8-86fd-410c0761f832",
+   "option": "yes",
+   "value": 2,
+   "vote_event_id": "ocd-vote/64301ec1-db57-5594-89fa-b10de5461f39"
+  },
+  {
+   "id": "511b1b92-4182-5b02-855d-587e349a18f7",
+   "option": "no",
+   "value": 0,
+   "vote_event_id": "ocd-vote/64301ec1-db57-5594-89fa-b10de5461f39"
+  },
+  {
+   "id": "2c83b11a-af42-59b0-a06a-244ea0a6c49c",
+   "option": "yes",
+   "value": 2,
+   "vote_event_id": "ocd-vote/bd54dc94-736b-5038-ac4e-a4f423d9281c"
+  },
+  {
+   "id": "80e10a79-ed1e-507f-a5cb-f57e051ecdff",
+   "option": "no",
+   "value": 1,
+   "vote_event_id": "ocd-vote/bd54dc94-736b-5038-ac4e-a4f423d9281c"
+  },
+  {
+   "id": "f4a348d5-79c0-5bbc-83ad-7a7d0a2479dc",
+   "option": "yes",
+   "value": 40,
+   "vote_event_id": "ocd-vote/c51e0467-6b9d-54f1-9f35-a3cc2da2c941"
+  },
+  {
+   "id": "ddac557b-fefd-5115-a2ff-36edc3ac23d9",
+   "option": "no",
+   "value": 0,
+   "vote_event_id": "ocd-vote/c51e0467-6b9d-54f1-9f35-a3cc2da2c941"
+  },
+  {
+   "id": "fb11130c-2fdb-5721-9c4c-2e1966fc001c",
+   "option": "not voting",
+   "value": 9,
+   "vote_event_id": "ocd-vote/c51e0467-6b9d-54f1-9f35-a3cc2da2c941"
+  }
+ ],
+ "opencivicdata_voteevent": [
+  {
+   "bill_action_id": null,
+   "bill_id": "ocd-bill/04e6cd37-d514-522f-96bf-cad400d7fb7c",
+   "created_at": "2026-11-01T00:00:00+00:00",
+   "dedupe_key": null,
+   "extras": {},
+   "id": "ocd-vote/e15c88de-bef3-57f0-a54c-315971e6ba24",
+   "identifier": "",
+   "legislative_session_id": "79b2e999-1226-5e94-bcd3-31e85bba93bf",
+   "motion_classification": [
+    "committee-passage"
+   ],
+   "motion_text": "Do pass",
+   "order": 0,
+   "organization_id": "ocd-organization/aedaa777-89bb-52a8-a28e-0c050b12ce5b",
+   "result": "pass",
+   "start_date": "2025-02-20",
+   "updated_at": "2026-11-01T00:00:00+00:00"
+  },
+  {
+   "bill_action_id": null,
+   "bill_id": "ocd-bill/04e6cd37-d514-522f-96bf-cad400d7fb7c",
+   "created_at": "2026-11-01T00:00:00+00:00",
+   "dedupe_key": null,
+   "extras": {},
+   "id": "ocd-vote/fb70f8e1-c68b-5b6f-8960-1d805ac5808c",
+   "identifier": "",
+   "legislative_session_id": "79b2e999-1226-5e94-bcd3-31e85bba93bf",
+   "motion_classification": [
+    "passage"
+   ],
+   "motion_text": "Final Passage",
+   "order": 1,
+   "organization_id": "ocd-organization/ec08757b-8259-5b9a-9f94-7b1a4c0a67b5",
+   "result": "pass",
+   "start_date": "2025-03-05T10:15:00",
+   "updated_at": "2026-11-01T00:00:00+00:00"
+  },
+  {
+   "bill_action_id": null,
+   "bill_id": "ocd-bill/04e6cd37-d514-522f-96bf-cad400d7fb7c",
+   "created_at": "2026-11-01T00:00:00+00:00",
+   "dedupe_key": null,
+   "extras": {},
+   "id": "ocd-vote/64301ec1-db57-5594-89fa-b10de5461f39",
+   "identifier": "",
+   "legislative_session_id": "79b2e999-1226-5e94-bcd3-31e85bba93bf",
+   "motion_classification": [
+    "passage"
+   ],
+   "motion_text": "Final Passage",
+   "order": 2,
+   "organization_id": "ocd-organization/448a5178-7fde-589a-afd5-f7c2d936ff05",
+   "result": "pass",
+   "start_date": "2025-04-10",
+   "updated_at": "2026-11-01T00:00:00+00:00"
+  },
+  {
+   "bill_action_id": null,
+   "bill_id": "ocd-bill/d5fe32b7-5e87-56ea-8e08-14a56722a41a",
+   "created_at": "2026-11-01T00:00:00+00:00",
+   "dedupe_key": null,
+   "extras": {},
+   "id": "ocd-vote/bd54dc94-736b-5038-ac4e-a4f423d9281c",
+   "identifier": "",
+   "legislative_session_id": "41861fda-e71f-5c32-94b0-f30d6ff51aff",
+   "motion_classification": [
+    "passage"
+   ],
+   "motion_text": "Final Reading",
+   "order": 3,
+   "organization_id": "ocd-organization/285df0a2-4647-5a3b-92a8-abaf817a46ce",
+   "result": "pass",
+   "start_date": "2025-03-01",
+   "updated_at": "2026-11-01T00:00:00+00:00"
+  },
+  {
+   "bill_action_id": null,
+   "bill_id": null,
+   "created_at": "2026-11-01T00:00:00+00:00",
+   "dedupe_key": null,
+   "extras": {},
+   "id": "ocd-vote/c51e0467-6b9d-54f1-9f35-a3cc2da2c941",
+   "identifier": "",
+   "legislative_session_id": "41861fda-e71f-5c32-94b0-f30d6ff51aff",
+   "motion_classification": [
+    "other"
+   ],
+   "motion_text": "Confirmation report adopted",
+   "order": 4,
+   "organization_id": "ocd-organization/285df0a2-4647-5a3b-92a8-abaf817a46ce",
+   "result": "pass",
+   "start_date": "2025-02-11",
+   "updated_at": "2026-11-01T00:00:00+00:00"
+  }
+ ]
+}

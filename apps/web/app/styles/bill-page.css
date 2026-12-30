@@ -1,0 +1,328 @@
+/* K-597: the bill and vote pages trimmed. Fiscal notes lose their box and fold by agency and
+   package; a closed bill's weigh-in says one sentence; "What it does" folds a section list; the
+   seat chart's majority line is HTML; and the timeline's axis puts each year on its own line. */
+
+/* Fiscal notes: no box (design spec section 4 keeps a box only around bill text). */
+.fn-body {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 0;
+  background: transparent;
+  border: 0;
+}
+
+.fn-pkg {
+  margin-top: 24px;
+}
+
+.fn-pkg:first-child {
+  margin-top: 0;
+}
+
+.fn-pkg-summary {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 12px;
+  min-height: 44px;
+  padding: 12px 0;
+  cursor: pointer;
+  border-top: 1px solid var(--line);
+}
+
+.fn-pkg[open] > .fn-pkg-summary {
+  border-bottom: 1px solid var(--line);
+}
+
+.fn-pkg-summary .fn-meta {
+  font-variant-numeric: tabular-nums;
+}
+
+.fn-totals {
+  margin-bottom: 8px;
+}
+
+/* Year headers never wrap: "2025-27" stays on one line. */
+.fn-body th.num,
+.fn-totals th.num {
+  white-space: nowrap;
+}
+
+.fn-agency {
+  padding: 10px 0;
+  border-top: 1px solid var(--line);
+}
+
+.fn-agency:first-child {
+  border-top: 0;
+}
+
+.fn-agency > summary {
+  display: flex;
+  align-items: center;
+  min-height: 36px;
+  cursor: pointer;
+  font: 600 var(--text-body)/1.35 var(--sans);
+  color: var(--ink);
+}
+
+.fn-note {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 8px 0 4px 16px;
+}
+
+/* A long section list in "What it does" folds under the code it amends. */
+.what-amends {
+  margin-top: 12px;
+}
+
+.what-amends > summary {
+  display: flex;
+  align-items: center;
+  min-height: 36px;
+  cursor: pointer;
+  font-size: var(--text-small);
+  color: var(--ink-2);
+}
+
+.what-amends p {
+  margin: 8px 0 0;
+  line-height: 1.5;
+}
+
+/* The seat chart's majority line is HTML at the site's small text size, not scaled SVG text. */
+.seat-center-html {
+  margin: 4px 0 0;
+  text-align: center;
+  font-size: var(--text-small);
+  color: var(--ink-2);
+}
+
+/* The vote page's title leads with the bill number in the monospace bill style. */
+h1 .bill-no {
+  font-size: 0.78em;
+  letter-spacing: -0.03em;
+}
+
+/* The timeline's axis: month over year, with room for two lines. */
+.btl-axis {
+  height: 40px;
+}
+
+.btl-month {
+  top: 4px;
+  line-height: 1.2;
+}
+
+.btl-month-name,
+.btl-month-year {
+  display: block;
+}
+
+.btl-month-year {
+  color: var(--muted);
+}
+
+/* A fourth row of stage names so right-edge labels stack with room. */
+.btl.rows-4 .btl-stages {
+  height: 84px;
+}
+
+.btl-stage.row-3 {
+  top: 60px;
+}
+
+/* The count bubble's key: "22 actions". */
+.btl-key {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 8px 0 0;
+  font-size: var(--text-small);
+  color: var(--muted);
+}
+
+.btl-key .btl-dot {
+  position: static;
+  flex: none;
+  margin: 0;
+}
+
+/* K-946: a bill's title is never cut with an ellipsis. It wraps whole, with room for descenders;
+   the long official title is also shown under "What it does" when no description is stored (K-603). */
+.bill-title-clamp {
+  display: block;
+  line-height: 1.16;
+  padding-bottom: 0.08em;
+  overflow-wrap: break-word;
+}
+
+/* K-603: the connections graph is on the page, not in a box (finding F11). */
+.bill-area #connections > .box {
+  padding: 0;
+  background: transparent;
+  border: 0;
+}
+
+.bill-area #connections .bill-graph-svg {
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+}
+
+/* Between phone and desktop widths the SVG scales down; raise its label size in user units so
+   it still reads (finding F11). */
+@media (max-width: 900px) {
+  .bill-area #connections .bill-graph-label,
+  .bill-area #connections .bill-graph-label-id,
+  .bill-area #connections .bill-graph-label-sub {
+    font-size: var(--text-sub);
+  }
+}
+
+/* Edge labels add nothing when the graph is scaled down; the List view carries the reading
+   below 640 px, and the graph's edge legend still names every kind. */
+@media (max-width: 760px) {
+  .bill-area #connections .bill-graph-edge-label {
+    display: none;
+  }
+}
+
+/* K-603: at phone width a hearing row stacks like a bill row, so no cell needs a sideways scroll
+   (finding F12). The shared .t.stack rules do the work; this keeps the box's inset off the row. */
+@media (max-width: 640px) {
+  .bill-area .t.bill-hearings.stack td {
+    padding: 4px 0;
+  }
+}
+/* Phones read Connections as the List only (K-603): the graph's labels would be too small, so the
+   Graph/List switch, which would claim Graph, is hidden there. */
+@media (max-width: 639px) { .bill-conn-controls .seg { display: none; } }
+
+/* K-701, decision 0682: the Ask AI panel. The placeholder (AskAiReserve) and the closed panel share
+   these fixed heights, so the panel replaces its placeholder without moving anything (design spec
+   section 10, Stable layout): each picker field, the two help lines, and the status row. Only an
+   answer adds height, below them. The vote outlook badge is neutral: no party, position, or
+   result color. */
+.ask-ai-intro { margin: 0 0 16px; }
+.ask-ai-root { display: block; }
+.ask-ai-body { display: flex; flex-direction: column; gap: 12px; }
+.ask-ai-pickers { display: grid; grid-template-columns: repeat(auto-fill, minmax(13rem, 1fr)); gap: 10px 14px; }
+.ask-ai-field { display: flex; flex-direction: column; gap: 6px; height: 72px; min-width: 0; }
+.ask-ai-label { font-size: var(--text-small); font-weight: 500; line-height: 22px; height: 22px; color: var(--ink-2); }
+.ask-ai-control { display: flex; align-items: center; height: 44px; min-width: 0; }
+.ask-ai-ghost { display: block; width: 100%; max-width: 18rem; height: 44px; border-radius: 22px; background: var(--sunk); }
+.ask-ai-help { display: flex; flex-direction: column; gap: 2px; }
+.ask-ai-help p { line-height: 20px; min-height: 40px; }
+.ask-ai-status { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; min-height: 44px; }
+.ask-ai-status .btn.primary { transition: opacity 160ms var(--ease), background-color 120ms var(--ease); }
+.ask-ai-status .ask-ai-pending:disabled { opacity: 0.6; }
+.ask-ai-line { flex: 1 1 20rem; line-height: 20px; }
+.ask-ai-error { flex: 1 1 100%; line-height: 20px; color: var(--ink); }
+.ask-ai-switch { font: inherit; font-size: var(--text-small); color: var(--navy); background: none; border: 0; padding: 0; text-decoration: underline; text-decoration-color: var(--line-strong); cursor: pointer; }
+.ask-ai-switch:hover { text-decoration-color: var(--navy); }
+/* K-772: the stream's box and the saved answer share one wrapper, so the hand-off never unmounts
+   the answer area or drops its height; the finished answer replaces the stream inside it and fades
+   in over 160 ms. Under reduced motion it appears at once. */
+.ask-ai-answer { display: flex; flex-direction: column; gap: 12px; }
+.ask-ai-answer-finish { opacity: 1; transition: opacity 160ms var(--ease); }
+@starting-style { .ask-ai-answer-finish { opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .ask-ai-answer-finish { transition: none; } }
+.ask-ai-stream { min-height: 8rem; padding: 16px; background: var(--surface); border: 1px solid var(--line); border-radius: 14px; }
+.ask-ai-stage { line-height: 20px; }
+.ask-ai-elapsed { font-variant-numeric: tabular-nums; white-space: nowrap; }
+.ask-ai-answer-body { display: flex; flex-direction: column; gap: 12px; }
+.ask-ai-answer-body .source { margin-top: 0; }
+.ask-ai-md table { font-size: var(--text-row); }
+.ask-ai-outlook { display: flex; flex-direction: column; gap: 8px; align-items: flex-start; }
+.ask-ai-subject-facts { display: flex; flex-direction: column; gap: 8px; align-items: flex-start; }
+.ask-ai-subject-facts h4 { font-size: var(--text-small); color: var(--ink-2); }
+.ask-ai-stale { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; }
+.ask-ai-badge { display: inline-block; font-size: var(--text-small); font-weight: 600; line-height: 20px; padding: 0 10px; border-radius: 10px; color: var(--ink); background: var(--sunk); border: 1px solid var(--line-strong); }
+.ask-ai-facts { margin: 0; padding-left: 20px; font-size: var(--text-small); }
+.ask-ai-details > summary, .ask-ai-prompt > summary { cursor: pointer; font-size: var(--text-small); color: var(--navy); }
+.ask-ai-dl { display: grid; grid-template-columns: max-content 1fr; gap: 4px 16px; margin: 8px 0; font-size: var(--text-small); }
+.ask-ai-dl > div { display: contents; }
+.ask-ai-dl dt { color: var(--muted); }
+.ask-ai-dl dd { margin: 0; font-variant-numeric: tabular-nums; }
+.ask-ai-prompt { margin-top: 8px; }
+.ask-ai-prompt .ask-ai-prompt-close { display: none; }
+.ask-ai-prompt[open] .ask-ai-prompt-open { display: none; }
+.ask-ai-prompt[open] .ask-ai-prompt-close { display: inline; }
+.ask-ai-prompt-text { max-height: 20rem; overflow: auto; margin: 8px 0 0; padding: 12px; font-family: var(--mono); font-size: var(--text-small); line-height: 1.5; white-space: pre-wrap; overflow-wrap: anywhere; background: var(--surface); border: 1px solid var(--line); border-radius: 9px; }
+@media (max-width: 640px) {
+  .ask-ai-pickers { grid-template-columns: minmax(0, 1fr); }
+  .ask-ai-help p { min-height: 60px; }
+  .ask-ai-status { min-height: 64px; }
+}
+
+/* The rules a public page can reach (K-940, decision 0841): the alert bell and its new-activity dot,
+   which the assistant panel's header draws wherever a member is signed in, and the "new since you
+   looked" bar the bill text page draws. They were in workspace.css and workspace-pages.css; those
+   two now load only on the workspace and account pages, so these stay in the root layout. They sit
+   at the end of this file, which loads where workspace.css used to, before controls.css restyles
+   the bell panel, so the cascade between them is as it was. */
+
+.dot { display: inline-block; width: 7px; height: 7px; border-radius: 50%; background: var(--hl); border: 1px solid var(--hl-edge); margin-right: 8px; flex: none; }
+/* A pending invitation: navy, because yellow means only "new since you last looked" (decision 0047). */
+.dot.invite { background: var(--navy); border-color: var(--navy); }
+.new-line { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; margin: 0 0 16px; }
+.new-line form { margin: 0; }
+/* The new-since-last-visit bar (K-382): a rounded white card, the new phrase in the yellow mark. */
+.seen-bar { justify-content: space-between; margin: 0 0 40px; padding: 14px 18px; border-radius: 14px; background: var(--raised); border: 1px solid var(--line); font-size: var(--text-body); color: var(--ink); }
+/* The alert bell (decision 0132): a navy count, never red or blue, and no highlight yellow. A
+   popover under the bar; at 640 px and below, a full-screen dialog over a scrim. */
+.bell { position: relative; align-self: center; }
+.bell-button { position: relative; display: inline-flex; align-items: center; justify-content: center; min-width: 32px; min-height: 32px; padding: 4px; border: 0; background: none; color: var(--ink); cursor: pointer; border-radius: 999px; }
+.bell-button:hover { background: var(--sunk); }
+.bell-count { position: absolute; top: -4px; right: -6px; min-width: 18px; height: 18px; padding: 0 4px; border-radius: 9px; background: var(--navy); color: var(--bg); font-size: var(--text-small); font-weight: 700; line-height: 18px; text-align: center; }
+.bell-panel { position: absolute; right: 0; top: calc(100% + 6px); z-index: 45; width: min(380px, 92vw); max-height: 70vh; overflow-y: auto; background: var(--raised); border: 1px solid var(--line); border-radius: 4px; box-shadow: var(--shadow-menu); padding: 12px; text-align: left; }
+.bell-panel:focus { outline: none; }
+.bell-head { display: flex; align-items: baseline; gap: 12px; margin-bottom: 8px; }
+.bell-head h2 { font-size: var(--text-row); margin: 0; margin-right: auto; }
+.bell-close, .bell-scrim { display: none; }
+/* Close is for the phone dialog only; .btn.link and the touch-size rule must not show it in the popover (K-434). */
+.bell-head .btn.link.bell-close { display: none; }
+.bell-list { list-style: none; margin: 0; padding: 0; }
+.bell-list li + li { border-top: 1px solid var(--line); }
+.bell-list a { display: flex; flex-direction: column; gap: 2px; padding: 8px 4px; color: var(--ink); text-decoration: none; font-weight: 400; }
+.bell-list a:hover { background: var(--sunk); }
+.bell-list li.unread a > span:nth-child(2) { font-weight: 700; }
+@media (max-width: 640px) {
+  .bell-panel { position: fixed; inset: 0; width: auto; max-height: none; border-radius: 0; border: 0; padding: 16px; }
+    .bell-close, .bell-head .btn.link.bell-close { display: inline-flex; }
+    .bell-scrim { display: block; position: fixed; inset: 0; z-index: 44; background: var(--scrim); }
+}
+
+/* The alert bell (audit W24, decision 0650): a one-line title, the site's yellow new-activity dot
+   before the date of an alert newer than the last open (never a filled row), and the link to the
+   full alerts page. */
+.bell-title {
+  display: block;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  color: var(--muted);
+  font-size: var(--text-small);
+}
+.bell-when { display: inline-flex; align-items: center; }
+.bell-foot { margin: 0; padding: 8px 10px 4px; border-top: 1px solid var(--line); }
+.bell-foot a { color: var(--navy); font-size: var(--text-small); }
+
+/* Short forms with their plain-words meaning (K-940, decision 0841): a quiet dotted underline, and a help cursor. */
+abbr[title] { text-decoration: underline dotted var(--muted); text-underline-offset: 3px; cursor: help; }
+
+/* Hearing details to reference (K-940, decision 0841): a short two-column list under the heading. */
+.hearing-ref { margin: 0 0 16px; }
+.hearing-ref h3 { margin: 0 0 8px; }
+.hearing-ref-list { display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: 4px 12px; margin: 0; }
+.hearing-ref-list dt { color: var(--muted); font-size: var(--text-small); }
+.hearing-ref-list dd { margin: 0; overflow-wrap: anywhere; }
+.hearing-ref-list ul { list-style: none; margin: 0; padding: 0; }
+@media (max-width: 480px) {
+  .hearing-ref-list { grid-template-columns: minmax(0, 1fr); gap: 0; }
+  .hearing-ref-list dd { margin-bottom: 8px; }
+}

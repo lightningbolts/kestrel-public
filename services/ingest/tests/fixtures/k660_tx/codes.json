@@ -1,0 +1,40 @@
+{
+ "StatuteCode": [
+  {
+   "codeID": "5",
+   "code": "CN",
+   "CodeName": "The Texas Constitution",
+   "Html": "/Zips/CN.htm.zip",
+   "Pdf": "/Zips/CN.pdf.zip",
+   "Word": "/Zips/CN.doc.zip",
+   "FullCode": "/SDocs/THETEXASCONSTITUTION.pdf"
+  },
+  {
+   "codeID": "13",
+   "code": "GV",
+   "CodeName": "Government Code",
+   "Html": "/Zips/GV.htm.zip",
+   "Pdf": "/Zips/GV.pdf.zip",
+   "Word": "/Zips/GV.doc.zip",
+   "FullCode": "/SDocs/GOVERNMENTCODE.pdf"
+  },
+  {
+   "codeID": "15",
+   "code": "HS",
+   "CodeName": "Health and Safety Code",
+   "Html": "/Zips/HS.htm.zip",
+   "Pdf": "/Zips/HS.pdf.zip",
+   "Word": "/Zips/HS.doc.zip",
+   "FullCode": "/SDocs/HEALTHANDSAFETYCODE.pdf"
+  },
+  {
+   "codeID": "18",
+   "code": "LA",
+   "CodeName": "Labor Code",
+   "Html": "/Zips/LA.htm.zip",
+   "Pdf": "/Zips/LA.pdf.zip",
+   "Word": "/Zips/LA.doc.zip",
+   "FullCode": "/SDocs/LABORCODE.pdf"
+  }
+ ]
+}

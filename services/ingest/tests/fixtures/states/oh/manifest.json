@@ -1,0 +1,9 @@
+{
+  "000.gz": "https://www2.jlec-olig.state.oh.us/olac/Reports/DecisionSearches/Legislative",
+  "001.gz": "https://www2.jlec-olig.state.oh.us/olac/Reports/DecisionSearches/LegislativeCsvExport?StartingPeriodId=210&EndingPeriodId=210",
+  "002.gz": "https://www2.jlec-olig.state.oh.us/olac/Reports/DecisionSearches/LegislativeCsvExport?StartingPeriodId=208&EndingPeriodId=208",
+  "003.gz": "https://www2.jlec-olig.state.oh.us/olac/Reports/DecisionSearches/LegislativeCsvExport?StartingPeriodId=206&EndingPeriodId=206",
+  "004.gz": "https://www2.jlec-olig.state.oh.us/olac/Reports/DecisionSearches/LegislativeCsvExport?StartingPeriodId=204&EndingPeriodId=204",
+  "005.gz": "https://www2.jlec-olig.state.oh.us/olac/Reports/DecisionSearches/LegislativeCsvExport?StartingPeriodId=202&EndingPeriodId=202",
+  "006.gz": "https://www2.jlec-olig.state.oh.us/olac/Reports/DecisionSearches/LegislativeCsvExport?StartingPeriodId=200&EndingPeriodId=200"
+}

@@ -1,0 +1,160 @@
+{
+  "27rs-house_bills.html": {
+    "etag": null,
+    "last_modified": null,
+    "media_type": "text/html",
+    "status": 404,
+    "url": "https://apps.legislature.ky.gov/record/27rs/house_bills.html"
+  },
+  "27rs-senate_bills.html": {
+    "etag": null,
+    "last_modified": null,
+    "media_type": "text/html",
+    "status": 404,
+    "url": "https://apps.legislature.ky.gov/record/27rs/senate_bills.html"
+  },
+  "conditional_check": {
+    "name": "hb1-vote_history.pdf",
+    "status": 304
+  },
+  "hb1-vote_history.pdf": {
+    "etag": "\"04f567d66b6dc1:0\"",
+    "last_modified": "Tue, 17 Mar 2026 23:33:42 GMT",
+    "media_type": "application/pdf",
+    "status": 200,
+    "url": "https://apps.legislature.ky.gov/record/26rs/hb1/vote_history.pdf"
+  },
+  "hb1.html": {
+    "etag": null,
+    "last_modified": null,
+    "media_type": "text/html",
+    "status": 200,
+    "url": "https://apps.legislature.ky.gov/record/26rs/hb1.html"
+  },
+  "hb311-vote_history.pdf": {
+    "etag": "\"84c45f8f6acddc1:0\"",
+    "last_modified": "Thu, 16 Apr 2026 06:30:46 GMT",
+    "media_type": "application/pdf",
+    "status": 200,
+    "url": "https://apps.legislature.ky.gov/record/26rs/hb311/vote_history.pdf"
+  },
+  "hb311.html": {
+    "etag": null,
+    "last_modified": null,
+    "media_type": "text/html",
+    "status": 200,
+    "url": "https://apps.legislature.ky.gov/record/26rs/hb311.html"
+  },
+  "hb826-vote_history.pdf": {
+    "etag": "\"04e698f6acddc1:0\"",
+    "last_modified": "Thu, 16 Apr 2026 06:30:47 GMT",
+    "media_type": "application/pdf",
+    "status": 200,
+    "url": "https://apps.legislature.ky.gov/record/26rs/hb826/vote_history.pdf"
+  },
+  "hb826.html": {
+    "etag": null,
+    "last_modified": null,
+    "media_type": "text/html",
+    "status": 200,
+    "url": "https://apps.legislature.ky.gov/record/26rs/hb826.html"
+  },
+  "hb869-vote_history.pdf": {
+    "etag": "\"7f633e8f6acddc1:0\"",
+    "last_modified": "Thu, 16 Apr 2026 06:30:46 GMT",
+    "media_type": "application/pdf",
+    "status": 200,
+    "url": "https://apps.legislature.ky.gov/record/26rs/hb869/vote_history.pdf"
+  },
+  "hb869.html": {
+    "etag": null,
+    "last_modified": null,
+    "media_type": "text/html",
+    "status": 200,
+    "url": "https://apps.legislature.ky.gov/record/26rs/hb869.html"
+  },
+  "hcr137.html": {
+    "etag": null,
+    "last_modified": null,
+    "media_type": "text/html",
+    "status": 200,
+    "url": "https://apps.legislature.ky.gov/record/26rs/hcr137.html"
+  },
+  "house_bills.html": {
+    "etag": null,
+    "last_modified": null,
+    "media_type": "text/html",
+    "status": 200,
+    "url": "https://apps.legislature.ky.gov/record/26rs/house_bills.html"
+  },
+  "house_resolutions.html": {
+    "etag": null,
+    "last_modified": null,
+    "media_type": "text/html",
+    "status": 200,
+    "url": "https://apps.legislature.ky.gov/record/26rs/house_resolutions.html"
+  },
+  "hr139.html": {
+    "etag": null,
+    "last_modified": null,
+    "media_type": "text/html",
+    "status": 200,
+    "url": "https://apps.legislature.ky.gov/record/26rs/hr139.html"
+  },
+  "proceedings_House.html": {
+    "etag": null,
+    "last_modified": null,
+    "media_type": "text/html",
+    "status": 200,
+    "url": "https://apps.legislature.ky.gov/record/26rs/proceedings_House.html"
+  },
+  "proceedings_Senate.html": {
+    "etag": null,
+    "last_modified": null,
+    "media_type": "text/html",
+    "status": 200,
+    "url": "https://apps.legislature.ky.gov/record/26rs/proceedings_Senate.html"
+  },
+  "sb197-vote_history.pdf": {
+    "etag": "\"4ada348f6acddc1:0\"",
+    "last_modified": "Thu, 16 Apr 2026 06:30:46 GMT",
+    "media_type": "application/pdf",
+    "status": 200,
+    "url": "https://apps.legislature.ky.gov/record/26rs/sb197/vote_history.pdf"
+  },
+  "sb197.html": {
+    "etag": null,
+    "last_modified": null,
+    "media_type": "text/html",
+    "status": 200,
+    "url": "https://apps.legislature.ky.gov/record/26rs/sb197.html"
+  },
+  "sb261-vote_history.pdf": {
+    "etag": "\"639d588f6acddc1:0\"",
+    "last_modified": "Thu, 16 Apr 2026 06:30:46 GMT",
+    "media_type": "application/pdf",
+    "status": 200,
+    "url": "https://apps.legislature.ky.gov/record/26rs/sb261/vote_history.pdf"
+  },
+  "sb261.html": {
+    "etag": null,
+    "last_modified": null,
+    "media_type": "text/html",
+    "status": 200,
+    "url": "https://apps.legislature.ky.gov/record/26rs/sb261.html"
+  },
+  "senate_bills.html": {
+    "etag": null,
+    "last_modified": null,
+    "media_type": "text/html",
+    "status": 200,
+    "url": "https://apps.legislature.ky.gov/record/26rs/senate_bills.html"
+  },
+  "senate_resolutions.html": {
+    "etag": null,
+    "last_modified": null,
+    "media_type": "text/html",
+    "status": 200,
+    "url": "https://apps.legislature.ky.gov/record/26rs/senate_resolutions.html"
+  }
+}

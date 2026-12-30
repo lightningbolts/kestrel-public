@@ -1,0 +1,34 @@
+{
+ "HB 1003.xml": {
+  "mdtm": "20250308080003",
+  "path": "/bills/89R/billhistory/house_bills/HB01000_HB01099/HB 1003.xml"
+ },
+ "HB 2.xml": {
+  "mdtm": "20250623070005",
+  "path": "/bills/89R/billhistory/house_bills/HB00001_HB00099/HB 2.xml"
+ },
+ "HCR 10.xml": {
+  "mdtm": "20250621070019",
+  "path": "/bills/89R/billhistory/house_concurrent_resolutions/HCR00001_HCR00099/HCR 10.xml"
+ },
+ "HJR 1.xml": {
+  "mdtm": "20250521070017",
+  "path": "/bills/89R/billhistory/house_joint_resolutions/HJR00001_HJR00099/HJR 1.xml"
+ },
+ "SB 3.xml": {
+  "mdtm": "20250623070010",
+  "path": "/bills/89R/billhistory/senate_bills/SB00001_SB00099/SB 3.xml"
+ },
+ "SR 1.xml": {
+  "mdtm": "20250308080242",
+  "path": "/bills/89R/billhistory/senate_resolutions/SR00001_SR00099/SR 1.xml"
+ },
+ "history.xml": {
+  "mdtm": "20250709070006",
+  "path": "/bills/89R/billhistory/history.xml"
+ },
+ "history_periodic.xml": {
+  "mdtm": "20250709200002",
+  "path": "/bills/89R/billhistory/history_periodic.xml"
+ }
+}

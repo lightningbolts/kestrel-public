@@ -1,0 +1,17 @@
+{
+  "name": "@kestrel/e2e",
+  "private": true,
+  "license": "UNLICENSED",
+  "type": "module",
+  "scripts": {
+    "journeys": "playwright test",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "24.19.2",
+    "@types/pg": "8.23.1",
+    "pg": "8.23.1",
+    "playwright": "1.66.1",
+    "typescript": "5.9.3"
+  }
+}

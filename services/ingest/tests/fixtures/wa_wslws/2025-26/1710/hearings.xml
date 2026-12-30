@@ -1,0 +1,307 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfHearing xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://WSLWebServices.leg.wa.gov/">
+  <Hearing>
+    <BillId>HB 1710</BillId>
+    <Biennium>2025-26</Biennium>
+    <CommitteeMeeting>
+      <AgendaId>32669</AgendaId>
+      <Agency>House</Agency>
+      <Committees>
+        <Committee>
+          <Id>31650</Id>
+          <Name>State Government &amp; Tribal Relations</Name>
+          <LongName>House State Government &amp; Tribal Relations</LongName>
+          <Agency>House</Agency>
+          <Acronym>SGOV</Acronym>
+          <Phone />
+        </Committee>
+      </Committees>
+      <Room>House Hearing Rm E and Virtual</Room>
+      <Building>John L. O'Brien Building</Building>
+      <Address>Olympia, WA</Address>
+      <City>Olympia</City>
+      <State>WA</State>
+      <ZipCode>0</ZipCode>
+      <Date>2025-02-05T13:30:00</Date>
+      <Cancelled>false</Cancelled>
+      <RevisedDate>0001-01-01T00:00:00</RevisedDate>
+      <ContactInformation />
+      <CommitteeType>Full Committee</CommitteeType>
+      <Notes>See https://app.leg.wa.gov/csi/house for information about viewing and providing public testimony at committee meetings.
+
+To view committee meetings or access the committee meeting documents, visit the Legislature's committee schedules, agendas, and documents website:  https://app.leg.wa.gov/committeeschedules</Notes>
+    </CommitteeMeeting>
+    <HearingType>Public</HearingType>
+    <HearingTypeDescription>Concerning compliance with the Washington voting rights act of 2018. (Remote Testimony Available).</HearingTypeDescription>
+  </Hearing>
+  <Hearing>
+    <BillId>HB 1710</BillId>
+    <Biennium>2025-26</Biennium>
+    <CommitteeMeeting>
+      <AgendaId>32766</AgendaId>
+      <Agency>House</Agency>
+      <Committees>
+        <Committee>
+          <Id>31650</Id>
+          <Name>State Government &amp; Tribal Relations</Name>
+          <LongName>House State Government &amp; Tribal Relations</LongName>
+          <Agency>House</Agency>
+          <Acronym>SGOV</Acronym>
+          <Phone />
+        </Committee>
+      </Committees>
+      <Room>House Hearing Rm E and Virtual</Room>
+      <Building>John L. O'Brien Building</Building>
+      <Address>Olympia, WA</Address>
+      <City>Olympia</City>
+      <State>WA</State>
+      <ZipCode>0</ZipCode>
+      <Date>2025-02-11T13:30:00</Date>
+      <Cancelled>false</Cancelled>
+      <RevisedDate>2025-02-07T14:39:09.187</RevisedDate>
+      <ContactInformation />
+      <CommitteeType>Full Committee</CommitteeType>
+      <Notes>See https://app.leg.wa.gov/csi/house for information about viewing and providing public testimony at committee meetings.
+
+To view committee meetings or access the committee meeting documents, visit the Legislature's committee schedules, agendas, and documents website:  https://app.leg.wa.gov/committeeschedules</Notes>
+    </CommitteeMeeting>
+    <HearingType>Executive</HearingType>
+    <HearingTypeDescription>Concerning compliance with the Washington voting rights act of 2018.</HearingTypeDescription>
+  </Hearing>
+  <Hearing>
+    <BillId>HB 1710</BillId>
+    <Biennium>2025-26</Biennium>
+    <CommitteeMeeting>
+      <AgendaId>32886</AgendaId>
+      <Agency>House</Agency>
+      <Committees>
+        <Committee>
+          <Id>31634</Id>
+          <Name>Appropriations</Name>
+          <LongName>House Appropriations</LongName>
+          <Agency>House</Agency>
+          <Acronym>APP</Acronym>
+          <Phone />
+        </Committee>
+      </Committees>
+      <Room>House Hearing Rm A and Virtual</Room>
+      <Building>John L. O'Brien Building</Building>
+      <Address>Olympia, WA</Address>
+      <City>Olympia</City>
+      <State>WA</State>
+      <ZipCode>0</ZipCode>
+      <Date>2025-02-22T09:00:00</Date>
+      <Cancelled>false</Cancelled>
+      <RevisedDate>2025-02-21T12:14:18.56</RevisedDate>
+      <ContactInformation />
+      <CommitteeType>Full Committee</CommitteeType>
+      <Notes>See https://app.leg.wa.gov/csi/house for information about viewing and providing public testimony at committee meetings.
+
+To view committee meetings or access the committee meeting documents, visit the Legislature's committee schedules, agendas, and documents website:  https://app.leg.wa.gov/committeeschedules</Notes>
+    </CommitteeMeeting>
+    <HearingType>Public</HearingType>
+    <HearingTypeDescription>Concerning compliance with the Washington voting rights act of 2018. (Remote Testimony Available).</HearingTypeDescription>
+  </Hearing>
+  <Hearing>
+    <BillId>HB 1710</BillId>
+    <Biennium>2025-26</Biennium>
+    <CommitteeMeeting>
+      <AgendaId>32908</AgendaId>
+      <Agency>House</Agency>
+      <Committees>
+        <Committee>
+          <Id>31634</Id>
+          <Name>Appropriations</Name>
+          <LongName>House Appropriations</LongName>
+          <Agency>House</Agency>
+          <Acronym>APP</Acronym>
+          <Phone />
+        </Committee>
+      </Committees>
+      <Room>House Hearing Rm A and Virtual</Room>
+      <Building>John L. O'Brien Building</Building>
+      <Address>Olympia, WA</Address>
+      <City>Olympia</City>
+      <State>WA</State>
+      <ZipCode>0</ZipCode>
+      <Date>2025-02-26T13:30:00</Date>
+      <Cancelled>false</Cancelled>
+      <RevisedDate>2025-02-26T10:40:58.027</RevisedDate>
+      <ContactInformation />
+      <CommitteeType>Full Committee</CommitteeType>
+      <Notes>See https://app.leg.wa.gov/csi/house for information about viewing and providing public testimony at committee meetings.
+
+To view committee meetings or access the committee meeting documents, visit the Legislature's committee schedules, agendas, and documents website:  https://app.leg.wa.gov/committeeschedules</Notes>
+    </CommitteeMeeting>
+    <HearingType>Executive</HearingType>
+    <HearingTypeDescription>Concerning compliance with the Washington voting rights act of 2018.</HearingTypeDescription>
+  </Hearing>
+  <Hearing>
+    <BillId>HB 1710</BillId>
+    <Biennium>2025-26</Biennium>
+    <CommitteeMeeting>
+      <AgendaId>33876</AgendaId>
+      <Agency>House</Agency>
+      <Committees>
+        <Committee>
+          <Id>31634</Id>
+          <Name>Appropriations</Name>
+          <LongName>House Appropriations</LongName>
+          <Agency>House</Agency>
+          <Acronym>APP</Acronym>
+          <Phone />
+        </Committee>
+      </Committees>
+      <Room>House Hearing Rm A and Virtual</Room>
+      <Building>John L. O'Brien Building</Building>
+      <Address>Olympia, WA</Address>
+      <City>Olympia</City>
+      <State>WA</State>
+      <ZipCode>0</ZipCode>
+      <Date>2026-02-02T16:00:00</Date>
+      <Cancelled>false</Cancelled>
+      <RevisedDate>2026-01-31T14:27:29.153</RevisedDate>
+      <ContactInformation />
+      <CommitteeType>Full Committee</CommitteeType>
+      <Notes>See https://app.leg.wa.gov/csi/house for information about viewing and providing public testimony at committee meetings.
+
+To view committee meetings or access the committee meeting documents, visit the Legislature's committee schedules, agendas, and documents website:  https://app.leg.wa.gov/committeeschedules</Notes>
+    </CommitteeMeeting>
+    <HearingType>Executive</HearingType>
+    <HearingTypeDescription>Concerning compliance with the Washington voting rights act of 2018.</HearingTypeDescription>
+  </Hearing>
+  <Hearing>
+    <BillId>E3SHB 1710</BillId>
+    <Biennium>2025-26</Biennium>
+    <CommitteeMeeting>
+      <AgendaId>33955</AgendaId>
+      <Agency>Senate</Agency>
+      <Committees>
+        <Committee>
+          <Id>28245</Id>
+          <Name>State Government, Tribal Affairs &amp; Elections</Name>
+          <LongName>Senate State Government, Tribal Affairs &amp; Elections</LongName>
+          <Agency>Senate</Agency>
+          <Acronym>SGTE</Acronym>
+          <Phone />
+        </Committee>
+      </Committees>
+      <Room>Senate Hearing Rm 2 and Virtual</Room>
+      <Building>J.A. Cherberg</Building>
+      <Address>Olympia, WA</Address>
+      <City>Olympia</City>
+      <State>WA</State>
+      <ZipCode>0</ZipCode>
+      <Date>2026-02-20T10:30:00</Date>
+      <Cancelled>false</Cancelled>
+      <RevisedDate>2026-02-19T10:08:29.257</RevisedDate>
+      <ContactInformation />
+      <CommitteeType>Full Committee</CommitteeType>
+      <Notes>Possible executive session on bills heard in committee. Possible other business.
+
+See https://app.leg.wa.gov/CSI/Senate for testimony options. To view committee meetings or access the committee meeting documents, visit the Legislature's committee schedules, agendas, and documents website:  https://app.leg.wa.gov/committeeschedules</Notes>
+    </CommitteeMeeting>
+    <HearingType>Public</HearingType>
+    <HearingTypeDescription>Concerning compliance with the Washington voting rights act of 2018. (Hearing is on the Proposed Striking Amendment.) (Remote Testimony Available).</HearingTypeDescription>
+  </Hearing>
+  <Hearing>
+    <BillId>E3SHB 1710</BillId>
+    <Biennium>2025-26</Biennium>
+    <CommitteeMeeting>
+      <AgendaId>34048</AgendaId>
+      <Agency>Senate</Agency>
+      <Committees>
+        <Committee>
+          <Id>28245</Id>
+          <Name>State Government, Tribal Affairs &amp; Elections</Name>
+          <LongName>Senate State Government, Tribal Affairs &amp; Elections</LongName>
+          <Agency>Senate</Agency>
+          <Acronym>SGTE</Acronym>
+          <Phone />
+        </Committee>
+      </Committees>
+      <Room>Senate Hearing Rm 2 and Virtual</Room>
+      <Building>J.A. Cherberg</Building>
+      <Address>Olympia, WA</Address>
+      <City>Olympia</City>
+      <State>WA</State>
+      <ZipCode>0</ZipCode>
+      <Date>2026-02-24T13:30:00</Date>
+      <Cancelled>false</Cancelled>
+      <RevisedDate>0001-01-01T00:00:00</RevisedDate>
+      <ContactInformation />
+      <CommitteeType>Full Committee</CommitteeType>
+      <Notes>Possible other business. To view committee meetings or access the committee meeting documents, visit the Legislature's committee schedules, agendas, and documents website:  https://app.leg.wa.gov/committeeschedules</Notes>
+    </CommitteeMeeting>
+    <HearingType>Executive</HearingType>
+    <HearingTypeDescription>Concerning compliance with the Washington voting rights act of 2018.</HearingTypeDescription>
+  </Hearing>
+  <Hearing>
+    <BillId>E3SHB 1710</BillId>
+    <Biennium>2025-26</Biennium>
+    <CommitteeMeeting>
+      <AgendaId>34010</AgendaId>
+      <Agency>Senate</Agency>
+      <Committees>
+        <Committee>
+          <Id>456</Id>
+          <Name>Ways &amp; Means</Name>
+          <LongName>Senate Ways &amp; Means</LongName>
+          <Agency>Senate</Agency>
+          <Acronym>WM</Acronym>
+          <Phone />
+        </Committee>
+      </Committees>
+      <Room>Senate Hearing Rm 4 and Virtual</Room>
+      <Building>J.A. Cherberg Building</Building>
+      <Address>Olympia, WA</Address>
+      <City>Olympia</City>
+      <State>WA</State>
+      <ZipCode>0</ZipCode>
+      <Date>2026-02-27T14:30:00</Date>
+      <Cancelled>false</Cancelled>
+      <RevisedDate>2026-02-25T15:39:17.523</RevisedDate>
+      <ContactInformation />
+      <CommitteeType>Full Committee</CommitteeType>
+      <Notes>Possible executive session on bills heard in committee. Possible other business.
+
+See https://app.leg.wa.gov/CSI/Senate for testimony options. To view committee meetings or access the committee meeting documents, visit the Legislature's committee schedules, agendas, and documents website:  https://app.leg.wa.gov/committeeschedules</Notes>
+    </CommitteeMeeting>
+    <HearingType>Public</HearingType>
+    <HearingTypeDescription>Concerning compliance with the Washington voting rights act of 2018. (Remote Testimony Available).</HearingTypeDescription>
+  </Hearing>
+  <Hearing>
+    <BillId>E3SHB 1710</BillId>
+    <Biennium>2025-26</Biennium>
+    <CommitteeMeeting>
+      <AgendaId>34076</AgendaId>
+      <Agency>Senate</Agency>
+      <Committees>
+        <Committee>
+          <Id>456</Id>
+          <Name>Ways &amp; Means</Name>
+          <LongName>Senate Ways &amp; Means</LongName>
+          <Agency>Senate</Agency>
+          <Acronym>WM</Acronym>
+          <Phone />
+        </Committee>
+      </Committees>
+      <Room>Senate Hearing Rm 4 and Virtual</Room>
+      <Building>J.A. Cherberg Building</Building>
+      <Address>Olympia, WA</Address>
+      <City>Olympia</City>
+      <State>WA</State>
+      <ZipCode>0</ZipCode>
+      <Date>2026-03-02T10:30:00</Date>
+      <Cancelled>false</Cancelled>
+      <RevisedDate>2026-02-28T10:04:47.617</RevisedDate>
+      <ContactInformation />
+      <CommitteeType>Full Committee</CommitteeType>
+      <Notes>Possible other business.
+
+See https://app.leg.wa.gov/CSI/Senate for testimony options. To view committee meetings or access the committee meeting documents, visit the Legislature's committee schedules, agendas, and documents website:  https://app.leg.wa.gov/committeeschedules</Notes>
+    </CommitteeMeeting>
+    <HearingType>Executive</HearingType>
+    <HearingTypeDescription>Concerning compliance with the Washington voting rights act of 2018.</HearingTypeDescription>
+  </Hearing>
+</ArrayOfHearing>

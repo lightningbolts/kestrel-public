@@ -1,0 +1,194 @@
+{
+  "_about": "K-929 (decision 0829). One set of cutoff cases for the two copies of the rules: services/ingest insights/cutoffs.py with compute.py _cutoff_panel (Python), and apps/web lib/data/triage.ts (TypeScript). Both test suites run every case below (services/ingest/tests/test_k929_cutoff_cases.py and apps/web/test/k929-cutoff-cases.test.ts), so the two cannot drift. Expected values come from decision 0315's table and decision 0818, not from either implementation. A chamber is 'house' or 'senate'; a committee step is [chamber, kind]; null is unknown.",
+  "rules": [
+    {"name": "enacted bill is bound by nothing", "kind": "floor_origin", "chamber": "house", "facts": {"stage": "enacted", "origin": "house"}, "applies": false, "bound": false},
+    {"name": "vetoed bill is bound by nothing", "kind": "floor_origin", "chamber": "house", "facts": {"stage": "vetoed", "origin": "house"}, "applies": false, "bound": false},
+    {"name": "dead bill is bound by nothing", "kind": "policy_committee_origin", "chamber": "house", "facts": {"stage": "dead", "origin": "house"}, "applies": false, "bound": false},
+    {"name": "an other cutoff binds nothing", "kind": "other", "chamber": "house", "facts": {"stage": "in_committee", "origin": "house"}, "applies": false, "bound": false},
+    {"name": "an unknown kind binds nothing", "kind": "bogus_kind", "chamber": null, "facts": {"stage": "introduced", "origin": "house"}, "applies": false, "bound": false},
+
+    {"name": "origin cutoff binds a bill from that chamber", "kind": "policy_committee_origin", "chamber": "house", "facts": {"stage": "in_committee", "origin": "house"}, "applies": true, "cleared": false, "bound": true},
+    {"name": "origin cutoff of the other chamber does not bind", "kind": "policy_committee_origin", "chamber": "senate", "facts": {"stage": "in_committee", "origin": "house"}, "applies": false, "bound": false},
+    {"name": "origin cutoff with no chamber binds every bill", "kind": "policy_committee_origin", "chamber": null, "facts": {"stage": "in_committee", "origin": "house"}, "applies": true, "cleared": false, "bound": true},
+    {"name": "origin cutoff binds a bill with no known origin", "kind": "policy_committee_origin", "chamber": "house", "facts": {"stage": "in_committee", "origin": null}, "applies": true, "cleared": false, "bound": true},
+    {"name": "opposite cutoff binds a bill from the other chamber", "kind": "floor_opposite", "chamber": "senate", "facts": {"stage": "in_second_chamber", "origin": "house"}, "applies": true, "cleared": false, "bound": true},
+    {"name": "opposite cutoff of the origin chamber does not bind", "kind": "floor_opposite", "chamber": "house", "facts": {"stage": "in_second_chamber", "origin": "house"}, "applies": false, "bound": false},
+    {"name": "opposite cutoff with no chamber binds every bill", "kind": "floor_opposite", "chamber": null, "facts": {"stage": "in_second_chamber", "origin": "house"}, "applies": true, "cleared": false, "bound": true},
+    {"name": "opposite cutoff binds a bill with no known origin", "kind": "floor_opposite", "chamber": "house", "facts": {"stage": "in_second_chamber", "origin": null}, "applies": true, "cleared": false, "bound": true},
+    {"name": "fiscal opposite cutoff binds a senate bill in the house", "kind": "fiscal_committee_opposite", "chamber": "house", "facts": {"stage": "in_second_chamber", "origin": "senate"}, "applies": true, "cleared": false, "bound": true},
+    {"name": "concurrence applies whatever the chamber", "kind": "concurrence", "chamber": "senate", "facts": {"stage": "in_second_chamber", "origin": "house"}, "applies": true, "cleared": false, "bound": true},
+    {"name": "sine die applies with no chamber", "kind": "sine_die", "chamber": null, "facts": {"stage": "passed_origin", "origin": "house"}, "applies": true, "cleared": false, "bound": true},
+
+    {"name": "policy origin: introduced is bound", "kind": "policy_committee_origin", "chamber": "house", "facts": {"stage": "introduced", "origin": "house"}, "applies": true, "cleared": false, "bound": true},
+    {"name": "policy origin: passed_committee clears", "kind": "policy_committee_origin", "chamber": "house", "facts": {"stage": "passed_committee", "origin": "house"}, "applies": true, "cleared": true, "bound": false},
+    {"name": "policy origin: a later stage clears", "kind": "policy_committee_origin", "chamber": "house", "facts": {"stage": "passed_origin", "origin": "house"}, "applies": true, "cleared": true, "bound": false},
+    {"name": "fiscal origin: passed_committee alone does not clear", "kind": "fiscal_committee_origin", "chamber": "house", "facts": {"stage": "passed_committee", "origin": "house"}, "applies": true, "cleared": false, "bound": true},
+    {"name": "fiscal origin: passed_origin clears", "kind": "fiscal_committee_origin", "chamber": "house", "facts": {"stage": "passed_origin", "origin": "house"}, "applies": true, "cleared": true, "bound": false},
+    {"name": "floor origin: passed_committee is bound", "kind": "floor_origin", "chamber": "house", "facts": {"stage": "passed_committee", "origin": "house"}, "applies": true, "cleared": false, "bound": true},
+    {"name": "floor origin: passed_origin clears", "kind": "floor_origin", "chamber": "house", "facts": {"stage": "passed_origin", "origin": "house"}, "applies": true, "cleared": true, "bound": false},
+    {"name": "floor origin: in_second_chamber clears", "kind": "floor_origin", "chamber": "house", "facts": {"stage": "in_second_chamber", "origin": "house"}, "applies": true, "cleared": true, "bound": false},
+    {"name": "floor origin: an unknown stage is not past it", "kind": "floor_origin", "chamber": "house", "facts": {"stage": "mystery_stage", "origin": "house"}, "applies": true, "cleared": false, "bound": true},
+    {"name": "policy opposite: passed_origin is bound", "kind": "policy_committee_opposite", "chamber": "senate", "facts": {"stage": "passed_origin", "origin": "house"}, "applies": true, "cleared": false, "bound": true},
+    {"name": "policy opposite: passed_both clears", "kind": "policy_committee_opposite", "chamber": "senate", "facts": {"stage": "passed_both", "origin": "house"}, "applies": true, "cleared": true, "bound": false},
+    {"name": "policy opposite: to_executive clears", "kind": "policy_committee_opposite", "chamber": "senate", "facts": {"stage": "to_executive", "origin": "house"}, "applies": true, "cleared": true, "bound": false},
+    {"name": "fiscal opposite: in_second_chamber is bound", "kind": "fiscal_committee_opposite", "chamber": "senate", "facts": {"stage": "in_second_chamber", "origin": "house"}, "applies": true, "cleared": false, "bound": true},
+    {"name": "fiscal opposite: passed_both clears", "kind": "fiscal_committee_opposite", "chamber": "senate", "facts": {"stage": "passed_both", "origin": "house"}, "applies": true, "cleared": true, "bound": false},
+    {"name": "floor opposite: passed_both clears", "kind": "floor_opposite", "chamber": "senate", "facts": {"stage": "passed_both", "origin": "house"}, "applies": true, "cleared": true, "bound": false},
+    {"name": "concurrence: passed_origin is bound", "kind": "concurrence", "chamber": null, "facts": {"stage": "passed_origin", "origin": "house"}, "applies": true, "cleared": false, "bound": true},
+    {"name": "concurrence: passed_both clears", "kind": "concurrence", "chamber": null, "facts": {"stage": "passed_both", "origin": "house"}, "applies": true, "cleared": true, "bound": false},
+    {"name": "sine die: to_executive clears", "kind": "sine_die", "chamber": null, "facts": {"stage": "to_executive", "origin": "house"}, "applies": true, "cleared": true, "bound": false},
+
+    {"name": "policy: a passage by a policy committee in the chamber clears", "kind": "policy_committee_origin", "chamber": "house", "facts": {"stage": "in_committee", "origin": "house", "passed": [["house", "policy"]]}, "applies": true, "cleared": true, "bound": false},
+    {"name": "policy: a passage by any committee kind in the chamber clears", "kind": "policy_committee_origin", "chamber": "house", "facts": {"stage": "in_committee", "origin": "house", "passed": [["house", "other"]]}, "applies": true, "cleared": true, "bound": false},
+    {"name": "policy: a fiscal committee passage in the chamber clears", "kind": "policy_committee_origin", "chamber": "house", "facts": {"stage": "in_committee", "origin": "house", "passed": [["house", "fiscal"]]}, "applies": true, "cleared": true, "bound": false},
+    {"name": "policy: a passage in the other chamber does not clear", "kind": "policy_committee_origin", "chamber": "house", "facts": {"stage": "in_committee", "origin": "house", "passed": [["senate", "policy"]]}, "applies": true, "cleared": false, "bound": true},
+    {"name": "policy: a referral to a fiscal committee there exempts the bill", "kind": "policy_committee_origin", "chamber": "house", "facts": {"stage": "in_committee", "origin": "house", "referred": [["house", "fiscal"]]}, "applies": true, "cleared": true, "bound": false},
+    {"name": "policy: a referral to a policy committee does not exempt", "kind": "policy_committee_origin", "chamber": "house", "facts": {"stage": "in_committee", "origin": "house", "referred": [["house", "policy"]]}, "applies": true, "cleared": false, "bound": true},
+    {"name": "policy: a fiscal referral in the other chamber does not exempt", "kind": "policy_committee_origin", "chamber": "house", "facts": {"stage": "in_committee", "origin": "house", "referred": [["senate", "fiscal"]]}, "applies": true, "cleared": false, "bound": true},
+    {"name": "policy, no chamber: reads the origin chamber's passage", "kind": "policy_committee_origin", "chamber": null, "facts": {"stage": "in_committee", "origin": "house", "passed": [["house", "policy"]]}, "applies": true, "cleared": true, "bound": false},
+    {"name": "policy, no chamber: ignores the other chamber's passage", "kind": "policy_committee_origin", "chamber": null, "facts": {"stage": "in_committee", "origin": "house", "passed": [["senate", "policy"]]}, "applies": true, "cleared": false, "bound": true},
+    {"name": "policy, no chamber, no origin: a passage with no chamber matches", "kind": "policy_committee_origin", "chamber": null, "facts": {"stage": "in_committee", "origin": null, "passed": [[null, "policy"]]}, "applies": true, "cleared": true, "bound": false},
+    {"name": "policy, no chamber, no origin: a passage in a named chamber does not match", "kind": "policy_committee_origin", "chamber": null, "facts": {"stage": "in_committee", "origin": null, "passed": [["house", "policy"]]}, "applies": true, "cleared": false, "bound": true},
+    {"name": "policy opposite: a passage in the opposite chamber clears", "kind": "policy_committee_opposite", "chamber": "senate", "facts": {"stage": "in_second_chamber", "origin": "house", "passed": [["senate", "policy"]]}, "applies": true, "cleared": true, "bound": false},
+    {"name": "policy opposite: a passage in the origin chamber does not clear", "kind": "policy_committee_opposite", "chamber": "senate", "facts": {"stage": "in_second_chamber", "origin": "house", "passed": [["house", "policy"]]}, "applies": true, "cleared": false, "bound": true},
+    {"name": "policy opposite, no chamber: a passage outside the origin clears", "kind": "policy_committee_opposite", "chamber": null, "facts": {"stage": "in_second_chamber", "origin": "house", "passed": [["senate", "policy"]]}, "applies": true, "cleared": true, "bound": false},
+    {"name": "policy opposite, no chamber: only an origin passage leaves it bound", "kind": "policy_committee_opposite", "chamber": null, "facts": {"stage": "in_second_chamber", "origin": "house", "passed": [["house", "policy"]]}, "applies": true, "cleared": false, "bound": true},
+    {"name": "policy opposite, no chamber: a fiscal referral outside the origin exempts", "kind": "policy_committee_opposite", "chamber": null, "facts": {"stage": "in_second_chamber", "origin": "house", "referred": [["senate", "fiscal"]]}, "applies": true, "cleared": true, "bound": false},
+    {"name": "policy opposite, no chamber, no origin: any named chamber counts", "kind": "policy_committee_opposite", "chamber": null, "facts": {"stage": "in_second_chamber", "origin": null, "passed": [["house", "policy"]]}, "applies": true, "cleared": true, "bound": false},
+
+    {"name": "fiscal: a fiscal committee passage in the chamber clears", "kind": "fiscal_committee_origin", "chamber": "house", "facts": {"stage": "passed_committee", "origin": "house", "passed": [["house", "fiscal"]]}, "applies": true, "cleared": true, "bound": false},
+    {"name": "fiscal: passed a policy committee, never sent to a fiscal one, is not bound", "kind": "fiscal_committee_origin", "chamber": "house", "facts": {"stage": "passed_committee", "origin": "house", "passed": [["house", "policy"]]}, "applies": true, "cleared": true, "bound": false},
+    {"name": "fiscal: passed policy and sent to fiscal is bound", "kind": "fiscal_committee_origin", "chamber": "house", "facts": {"stage": "passed_committee", "origin": "house", "passed": [["house", "policy"]], "referred": [["house", "fiscal"]]}, "applies": true, "cleared": false, "bound": true},
+    {"name": "fiscal: passed policy, sent to fiscal, then passed fiscal clears", "kind": "fiscal_committee_origin", "chamber": "house", "facts": {"stage": "passed_committee", "origin": "house", "passed": [["house", "policy"], ["house", "fiscal"]], "referred": [["house", "fiscal"]]}, "applies": true, "cleared": true, "bound": false},
+    {"name": "fiscal: no passage at all is bound", "kind": "fiscal_committee_origin", "chamber": "house", "facts": {"stage": "in_committee", "origin": "house"}, "applies": true, "cleared": false, "bound": true},
+    {"name": "fiscal: only a fiscal referral is bound", "kind": "fiscal_committee_origin", "chamber": "house", "facts": {"stage": "in_committee", "origin": "house", "referred": [["house", "fiscal"]]}, "applies": true, "cleared": false, "bound": true},
+    {"name": "fiscal: a fiscal passage in the other chamber does not clear", "kind": "fiscal_committee_origin", "chamber": "house", "facts": {"stage": "in_committee", "origin": "house", "passed": [["senate", "fiscal"]]}, "applies": true, "cleared": false, "bound": true},
+    {"name": "fiscal opposite, no chamber: a fiscal passage outside the origin clears", "kind": "fiscal_committee_opposite", "chamber": null, "facts": {"stage": "in_second_chamber", "origin": "house", "passed": [["senate", "fiscal"]]}, "applies": true, "cleared": true, "bound": false},
+    {"name": "fiscal opposite, no chamber: a policy passage and no fiscal referral is not bound", "kind": "fiscal_committee_opposite", "chamber": null, "facts": {"stage": "in_second_chamber", "origin": "house", "passed": [["senate", "policy"]]}, "applies": true, "cleared": true, "bound": false},
+    {"name": "fiscal opposite, no chamber: a policy passage and a fiscal referral is bound", "kind": "fiscal_committee_opposite", "chamber": null, "facts": {"stage": "in_second_chamber", "origin": "house", "passed": [["senate", "policy"]], "referred": [["senate", "fiscal"]]}, "applies": true, "cleared": false, "bound": true},
+    {"name": "floor cutoffs ignore committee passages", "kind": "floor_origin", "chamber": "house", "facts": {"stage": "in_committee", "origin": "house", "passed": [["house", "policy"]]}, "applies": true, "cleared": false, "bound": true},
+    {"name": "sine die ignores committee passages", "kind": "sine_die", "chamber": null, "facts": {"stage": "in_committee", "origin": "house", "passed": [["house", "fiscal"], ["senate", "fiscal"]]}, "applies": true, "cleared": false, "bound": true}
+  ],
+
+  "panel": [
+    {
+      "name": "a bill that missed cutoffs is listed once, under the latest, and not as near a later one",
+      "bills": [
+        {"id": "b1", "session": "s1", "in_session": true, "facts": {"stage": "in_committee", "origin": "house"}},
+        {"id": "b2", "session": "s1", "in_session": true, "facts": {"stage": "passed_origin", "origin": "house"}}
+      ],
+      "cutoffs": [
+        {"session": "s1", "kind": "policy_committee_origin", "chamber": "house", "on": "2027-02-04", "days_left": -6, "live": true, "label": "Policy committees, house of origin", "exempt_note": null},
+        {"session": "s1", "kind": "floor_origin", "chamber": "house", "on": "2027-02-08", "days_left": -2, "live": true, "label": "House of origin", "exempt_note": "Budget bills are exempt"},
+        {"session": "s1", "kind": "floor_opposite", "chamber": "senate", "on": "2027-02-12", "days_left": 2, "live": true, "label": "Opposite house floor", "exempt_note": null}
+      ],
+      "missed": [{"bill": "b1", "label": "House of origin", "on": "2027-02-08", "exempt_note": "Budget bills are exempt"}],
+      "near": [{"bill": "b2", "label": "Opposite house floor", "on": "2027-02-12", "exempt_note": null}]
+    },
+    {
+      "name": "a cutoff is near from 0 to 3 days away, never at 4, and missed from -1",
+      "bills": [
+        {"id": "t0", "session": "s1", "in_session": true, "facts": {"stage": "in_committee", "origin": "house"}},
+        {"id": "t3", "session": "s2", "in_session": true, "facts": {"stage": "in_committee", "origin": "house"}},
+        {"id": "t4", "session": "s3", "in_session": true, "facts": {"stage": "in_committee", "origin": "house"}},
+        {"id": "m1", "session": "s4", "in_session": true, "facts": {"stage": "in_committee", "origin": "house"}}
+      ],
+      "cutoffs": [
+        {"session": "s4", "kind": "policy_committee_origin", "chamber": "house", "on": "2027-02-09", "days_left": -1, "live": true, "label": "Yesterday", "exempt_note": null},
+        {"session": "s1", "kind": "policy_committee_origin", "chamber": "house", "on": "2027-02-10", "days_left": 0, "live": true, "label": "Today", "exempt_note": null},
+        {"session": "s2", "kind": "policy_committee_origin", "chamber": "house", "on": "2027-02-13", "days_left": 3, "live": true, "label": "In three days", "exempt_note": null},
+        {"session": "s3", "kind": "policy_committee_origin", "chamber": "house", "on": "2027-02-14", "days_left": 4, "live": true, "label": "In four days", "exempt_note": null}
+      ],
+      "missed": [{"bill": "m1", "label": "Yesterday", "on": "2027-02-09", "exempt_note": null}],
+      "near": [
+        {"bill": "t0", "label": "Today", "on": "2027-02-10", "exempt_note": null},
+        {"bill": "t3", "label": "In three days", "on": "2027-02-13", "exempt_note": null}
+      ]
+    },
+    {
+      "name": "carryover: a cutoff of a session no longer live kills nothing, a bill out of session is never missed",
+      "bills": [
+        {"id": "carried", "session": "s1", "in_session": true, "facts": {"stage": "in_committee", "origin": "house"}},
+        {"id": "adjourned", "session": "s5", "in_session": false, "facts": {"stage": "in_committee", "origin": "house"}}
+      ],
+      "cutoffs": [
+        {"session": "s1", "kind": "policy_committee_origin", "chamber": "house", "on": "2026-02-06", "days_left": -369, "live": false, "label": "Last year's policy cutoff", "exempt_note": null},
+        {"session": "s1", "kind": "floor_origin", "chamber": "house", "on": "2027-02-12", "days_left": 2, "live": true, "label": "This year's floor cutoff", "exempt_note": null},
+        {"session": "s5", "kind": "policy_committee_origin", "chamber": "house", "on": "2027-02-01", "days_left": -9, "live": true, "label": "Passed, but the bill's session is out", "exempt_note": null}
+      ],
+      "missed": [],
+      "near": [{"bill": "carried", "label": "This year's floor cutoff", "on": "2027-02-12", "exempt_note": null}]
+    },
+    {
+      "name": "exempt bills: a fiscal referral exempts a bill from the policy cutoff, and the note is passed along",
+      "bills": [
+        {"id": "plain", "session": "s1", "in_session": true, "facts": {"stage": "in_committee", "origin": "house"}},
+        {"id": "fiscal", "session": "s1", "in_session": true, "facts": {"stage": "in_committee", "origin": "house", "referred": [["house", "fiscal"]]}},
+        {"id": "cleared", "session": "s1", "in_session": true, "facts": {"stage": "in_committee", "origin": "house", "passed": [["house", "policy"]]}}
+      ],
+      "cutoffs": [
+        {"session": "s1", "kind": "policy_committee_origin", "chamber": "house", "on": "2027-02-12", "days_left": 2, "live": true, "label": "Policy committees", "exempt_note": "Fiscal committees are exempt"}
+      ],
+      "missed": [],
+      "near": [{"bill": "plain", "label": "Policy committees", "on": "2027-02-12", "exempt_note": "Fiscal committees are exempt"}]
+    },
+    {
+      "name": "an other cutoff binds nothing, and a bill is bound only by the cutoffs of its own session",
+      "bills": [
+        {"id": "one", "session": "s1", "in_session": true, "facts": {"stage": "in_committee", "origin": "house"}},
+        {"id": "two", "session": "s2", "in_session": true, "facts": {"stage": "in_committee", "origin": "house"}}
+      ],
+      "cutoffs": [
+        {"session": "s1", "kind": "other", "chamber": null, "on": "2027-02-11", "days_left": 1, "live": true, "label": "Fiscal notes due", "exempt_note": null},
+        {"session": "s1", "kind": "policy_committee_origin", "chamber": "house", "on": "2027-02-12", "days_left": 2, "live": true, "label": "Session one policy", "exempt_note": null}
+      ],
+      "missed": [],
+      "near": [{"bill": "one", "label": "Session one policy", "on": "2027-02-12", "exempt_note": null}]
+    },
+    {
+      "name": "a bill is near its soonest cutoff only",
+      "bills": [
+        {"id": "x", "session": "s1", "in_session": true, "facts": {"stage": "introduced", "origin": "house"}}
+      ],
+      "cutoffs": [
+        {"session": "s1", "kind": "policy_committee_origin", "chamber": "house", "on": "2027-02-11", "days_left": 1, "live": true, "label": "Soonest", "exempt_note": null},
+        {"session": "s1", "kind": "floor_origin", "chamber": "house", "on": "2027-02-13", "days_left": 3, "live": true, "label": "Later", "exempt_note": null}
+      ],
+      "missed": [],
+      "near": [{"bill": "x", "label": "Soonest", "on": "2027-02-11", "exempt_note": null}]
+    },
+    {
+      "name": "a cutoff the bill cleared, or whose chamber is not the bill's, does not list it",
+      "bills": [
+        {"id": "past_floor", "session": "s1", "in_session": true, "facts": {"stage": "passed_origin", "origin": "house"}},
+        {"id": "senate_bill", "session": "s1", "in_session": true, "facts": {"stage": "in_committee", "origin": "senate"}}
+      ],
+      "cutoffs": [
+        {"session": "s1", "kind": "floor_origin", "chamber": "house", "on": "2027-02-12", "days_left": 2, "live": true, "label": "House floor of origin", "exempt_note": null}
+      ],
+      "missed": [],
+      "near": []
+    }
+  ],
+
+  "days": [
+    {"name": "Pacific, one second before local midnight in winter", "now": "2027-02-14T07:59:59Z", "zone": "America/Los_Angeles", "cutoff_on": "2027-02-14", "days_left": 1},
+    {"name": "Pacific, local midnight in winter", "now": "2027-02-14T08:00:00Z", "zone": "America/Los_Angeles", "cutoff_on": "2027-02-14", "days_left": 0},
+    {"name": "Pacific, the evening of the cutoff day (UTC is already the next day)", "now": "2027-02-15T03:30:00Z", "zone": "America/Los_Angeles", "cutoff_on": "2027-02-14", "days_left": 0},
+    {"name": "Pacific, the cutoff day ends", "now": "2027-02-15T08:00:00Z", "zone": "America/Los_Angeles", "cutoff_on": "2027-02-14", "days_left": -1},
+    {"name": "Pacific daylight time, one second before local midnight", "now": "2027-06-15T06:59:59Z", "zone": "America/Los_Angeles", "cutoff_on": "2027-06-15", "days_left": 1},
+    {"name": "Pacific daylight time, local midnight", "now": "2027-06-15T07:00:00Z", "zone": "America/Los_Angeles", "cutoff_on": "2027-06-15", "days_left": 0},
+    {"name": "Pacific, the night the clocks go forward", "now": "2027-03-14T09:59:59Z", "zone": "America/Los_Angeles", "cutoff_on": "2027-03-14", "days_left": 0},
+    {"name": "Pacific, the morning after the clocks go forward", "now": "2027-03-14T10:00:00Z", "zone": "America/Los_Angeles", "cutoff_on": "2027-03-14", "days_left": 0},
+    {"name": "Pacific, the night the clocks go back", "now": "2027-11-07T08:59:59Z", "zone": "America/Los_Angeles", "cutoff_on": "2027-11-07", "days_left": 0},
+    {"name": "Eastern, new year's eve in the evening", "now": "2027-01-01T04:59:59Z", "zone": "America/New_York", "cutoff_on": "2027-01-01", "days_left": 1},
+    {"name": "Eastern, new year", "now": "2027-01-01T05:00:00Z", "zone": "America/New_York", "cutoff_on": "2027-01-01", "days_left": 0},
+    {"name": "Hawaii is ten hours behind UTC", "now": "2027-02-14T09:59:59Z", "zone": "Pacific/Honolulu", "cutoff_on": "2027-02-14", "days_left": 1},
+    {"name": "Hawaii, local midnight", "now": "2027-02-14T10:00:00Z", "zone": "Pacific/Honolulu", "cutoff_on": "2027-02-14", "days_left": 0},
+    {"name": "Alaska in winter", "now": "2027-02-14T08:59:59Z", "zone": "America/Anchorage", "cutoff_on": "2027-02-14", "days_left": 1},
+    {"name": "Alaska, local midnight", "now": "2027-02-14T09:00:00Z", "zone": "America/Anchorage", "cutoff_on": "2027-02-14", "days_left": 0},
+    {"name": "three days out, in the warning window", "now": "2027-02-10T20:00:00Z", "zone": "America/Los_Angeles", "cutoff_on": "2027-02-13", "days_left": 3},
+    {"name": "four days out, past the warning window", "now": "2027-02-10T20:00:00Z", "zone": "America/Los_Angeles", "cutoff_on": "2027-02-14", "days_left": 4},
+    {"name": "a cutoff from a leap year", "now": "2028-02-28T20:00:00Z", "zone": "America/Chicago", "cutoff_on": "2028-03-01", "days_left": 2}
+  ]
+}

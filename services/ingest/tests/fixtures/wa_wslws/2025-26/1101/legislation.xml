@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfLegislation xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://WSLWebServices.leg.wa.gov/">
+  <Legislation>
+    <Biennium>2025-26</Biennium>
+    <BillId>HB 1101</BillId>
+    <BillNumber>1101</BillNumber>
+    <SubstituteVersion>0</SubstituteVersion>
+    <EngrossedVersion>0</EngrossedVersion>
+    <ShortLegislationType>
+      <ShortLegislationType>B</ShortLegislationType>
+      <LongLegislationType>Bill</LongLegislationType>
+    </ShortLegislationType>
+    <OriginalAgency>House</OriginalAgency>
+    <Active>true</Active>
+    <StateFiscalNote>true</StateFiscalNote>
+    <LocalFiscalNote>true</LocalFiscalNote>
+    <Appropriations>false</Appropriations>
+    <RequestedByGovernor>false</RequestedByGovernor>
+    <RequestedByBudgetCommittee>false</RequestedByBudgetCommittee>
+    <RequestedByDepartment>false</RequestedByDepartment>
+    <RequestedByOther>false</RequestedByOther>
+    <ShortDescription>Vehicular homicide offenses</ShortDescription>
+    <Request>H-0246.1</Request>
+    <IntroducedDate>2025-01-13T00:00:00</IntroducedDate>
+    <CurrentStatus>
+      <BillId>HB 1101</BillId>
+      <HistoryLine>Referred to Rules 2 Review.</HistoryLine>
+      <ActionDate>2026-01-30T00:00:00</ActionDate>
+      <AmendedByOppositeBody>false</AmendedByOppositeBody>
+      <PartialVeto>false</PartialVeto>
+      <Veto>false</Veto>
+      <AmendmentsExist>false</AmendmentsExist>
+      <Status>H Rules R</Status>
+    </CurrentStatus>
+    <Sponsor>(Jacobsen)</Sponsor>
+    <PrimeSponsorID>31528</PrimeSponsorID>
+    <LongDescription>Concerning vehicular homicide offenses. </LongDescription>
+    <LegalTitle>AN ACT Relating to vehicular homicide offenses;</LegalTitle>
+    <Companions />
+  </Legislation>
+  <Legislation>
+    <Biennium>2025-26</Biennium>
+    <BillId>SHB 1101</BillId>
+    <BillNumber>1101</BillNumber>
+    <SubstituteVersion>1</SubstituteVersion>
+    <EngrossedVersion>0</EngrossedVersion>
+    <ShortLegislationType>
+      <ShortLegislationType>B</ShortLegislationType>
+      <LongLegislationType>Bill</LongLegislationType>
+    </ShortLegislationType>
+    <OriginalAgency>House</OriginalAgency>
+    <Active>true</Active>
+    <StateFiscalNote>false</StateFiscalNote>
+    <LocalFiscalNote>false</LocalFiscalNote>
+    <Appropriations>false</Appropriations>
+    <RequestedByGovernor>false</RequestedByGovernor>
+    <RequestedByBudgetCommittee>false</RequestedByBudgetCommittee>
+    <RequestedByDepartment>false</RequestedByDepartment>
+    <RequestedByOther>false</RequestedByOther>
+    <ShortDescription>Vehicular homicide offenses</ShortDescription>
+    <Request>H-1080.1</Request>
+    <IntroducedDate>2025-01-30T00:00:00</IntroducedDate>
+    <CurrentStatus>
+      <BillId>SHB 1101</BillId>
+      <HistoryLine>Referred to Rules 2 Review.</HistoryLine>
+      <ActionDate>2026-01-30T00:00:00</ActionDate>
+      <AmendedByOppositeBody>false</AmendedByOppositeBody>
+      <PartialVeto>false</PartialVeto>
+      <Veto>false</Veto>
+      <AmendmentsExist>false</AmendmentsExist>
+      <Status>H Rules R</Status>
+    </CurrentStatus>
+    <Sponsor>CS(Jacobsen)</Sponsor>
+    <PrimeSponsorID>31528</PrimeSponsorID>
+    <LongDescription>Concerning vehicular homicide offenses. </LongDescription>
+    <LegalTitle>AN ACT Relating to vehicular homicide offenses;</LegalTitle>
+    <Companions />
+  </Legislation>
+</ArrayOfLegislation>

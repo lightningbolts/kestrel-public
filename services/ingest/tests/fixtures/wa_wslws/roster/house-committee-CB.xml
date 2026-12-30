@@ -1,0 +1,250 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfMember xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://WSLWebServices.leg.wa.gov/">
+  <Member>
+    <Id>15816</Id>
+    <Name>Steve Tharinger</Name>
+    <LongName>Representative Tharinger</LongName>
+    <Agency>House</Agency>
+    <Acronym>THAR</Acronym>
+    <Party>Democrat</Party>
+    <District>24</District>
+    <Phone>(360) 786-7904</Phone>
+    <Email>steve.tharinger@leg.wa.gov</Email>
+    <FirstName>Steve</FirstName>
+    <LastName>Tharinger</LastName>
+  </Member>
+  <Member>
+    <Id>29092</Id>
+    <Name>Lisa Callan</Name>
+    <LongName>Representative Callan</LongName>
+    <Agency>House</Agency>
+    <Acronym>CALL</Acronym>
+    <Party>Democrat</Party>
+    <District>5</District>
+    <Phone>(360) 786-7876</Phone>
+    <Email>Lisa.Callan@leg.wa.gov</Email>
+    <FirstName>Lisa</FirstName>
+    <LastName>Callan</LastName>
+  </Member>
+  <Member>
+    <Id>35415</Id>
+    <Name>Lisa Parshley</Name>
+    <LongName>Representative Parshley</LongName>
+    <Agency>House</Agency>
+    <Acronym>PARS</Acronym>
+    <Party>Democrat</Party>
+    <District>22</District>
+    <Phone>(360) 786-7992</Phone>
+    <Email>Lisa.Parshley@leg.wa.gov</Email>
+    <FirstName>Lisa</FirstName>
+    <LastName>Parshley</LastName>
+  </Member>
+  <Member>
+    <Id>10546</Id>
+    <Name>Mike Steele</Name>
+    <LongName>Representative Steele</LongName>
+    <Agency>House</Agency>
+    <Acronym>STEE</Acronym>
+    <Party>Republican</Party>
+    <District>12</District>
+    <Phone>(360) 786-7832</Phone>
+    <Email>mike.steele@leg.wa.gov</Email>
+    <FirstName>Mike</FirstName>
+    <LastName>Steele</LastName>
+  </Member>
+  <Member>
+    <Id>31526</Id>
+    <Name>Peter Abbarno</Name>
+    <LongName>Representative Abbarno</LongName>
+    <Agency>House</Agency>
+    <Acronym>ABBA</Acronym>
+    <Party>Republican</Party>
+    <District>20</District>
+    <Phone>(360) 786-7896</Phone>
+    <Email>Peter.Abbarno@leg.wa.gov</Email>
+    <FirstName>Peter</FirstName>
+    <LastName>Abbarno</LastName>
+  </Member>
+  <Member>
+    <Id>34032</Id>
+    <Name>Stephanie McClintock</Name>
+    <LongName>Representative McClintock</LongName>
+    <Agency>House</Agency>
+    <Acronym>MCCL</Acronym>
+    <Party>Republican</Party>
+    <District>18</District>
+    <Phone>(360) 786-7850</Phone>
+    <Email>Stephanie.McClintock@leg.wa.gov</Email>
+    <FirstName>Stephanie</FirstName>
+    <LastName>McClintock</LastName>
+  </Member>
+  <Member>
+    <Id>34025</Id>
+    <Name>Stephanie Barnard</Name>
+    <LongName>Representative Barnard</LongName>
+    <Agency>House</Agency>
+    <Acronym>BARN</Acronym>
+    <Party>Republican</Party>
+    <District>8</District>
+    <Phone>(360) 786-7986</Phone>
+    <Email>Stephanie.Barnard@leg.wa.gov</Email>
+    <FirstName>Stephanie</FirstName>
+    <LastName>Barnard</LastName>
+  </Member>
+  <Member>
+    <Id>29104</Id>
+    <Name>Lauren Davis</Name>
+    <LongName>Representative Davis</LongName>
+    <Agency>House</Agency>
+    <Acronym>DAVI</Acronym>
+    <Party>Democrat</Party>
+    <District>32</District>
+    <Phone>(360) 786-7910</Phone>
+    <Email>Lauren.Davis@leg.wa.gov</Email>
+    <FirstName>Lauren</FirstName>
+    <LastName>Davis</LastName>
+  </Member>
+  <Member>
+    <Id>21490</Id>
+    <Name>Mary Dye</Name>
+    <LongName>Representative Dye</LongName>
+    <Agency>House</Agency>
+    <Acronym>DYEM</Acronym>
+    <Party>Republican</Party>
+    <District>9</District>
+    <Phone>(360) 786-7942</Phone>
+    <Email>mary.dye@leg.wa.gov</Email>
+    <FirstName>Mary</FirstName>
+    <LastName>Dye</LastName>
+  </Member>
+  <Member>
+    <Id>27988</Id>
+    <Name>Carolyn Eslick</Name>
+    <LongName>Representative Eslick</LongName>
+    <Agency>House</Agency>
+    <Acronym>ESLI</Acronym>
+    <Party>Republican</Party>
+    <District>39</District>
+    <Phone>(360) 786-7816</Phone>
+    <Email>carolyn.eslick@leg.wa.gov</Email>
+    <FirstName>Carolyn</FirstName>
+    <LastName>Eslick</LastName>
+  </Member>
+  <Member>
+    <Id>31542</Id>
+    <Name>Mary Fosse</Name>
+    <LongName>Representative Fosse</LongName>
+    <Agency>House</Agency>
+    <Acronym>FOSS</Acronym>
+    <Party>Democrat</Party>
+    <District>38</District>
+    <Phone>(360) 786-7864</Phone>
+    <Email>Mary.Fosse@leg.wa.gov</Email>
+    <FirstName>Mary</FirstName>
+    <LastName>Fosse</LastName>
+  </Member>
+  <Member>
+    <Id>35429</Id>
+    <Name>Natasha Hill</Name>
+    <LongName>Representative Hill</LongName>
+    <Agency>House</Agency>
+    <Acronym>HILL</Acronym>
+    <Party>Democrat</Party>
+    <District>3</District>
+    <Phone>(360) 786-7888</Phone>
+    <Email>Natasha.Hill@leg.wa.gov</Email>
+    <FirstName>Natasha</FirstName>
+    <LastName>Hill</LastName>
+  </Member>
+  <Member>
+    <Id>29102</Id>
+    <Name>Mari Leavitt</Name>
+    <LongName>Representative Leavitt</LongName>
+    <Agency>House</Agency>
+    <Acronym>LEAV</Acronym>
+    <Party>Democrat</Party>
+    <District>28</District>
+    <Phone>(360) 786-7890</Phone>
+    <Email>mari.leavitt@leg.wa.gov</Email>
+    <FirstName>Mari</FirstName>
+    <LastName>Leavitt</LastName>
+  </Member>
+  <Member>
+    <Id>29103</Id>
+    <Name>Melanie Morgan</Name>
+    <LongName>Representative Morgan</LongName>
+    <Agency>House</Agency>
+    <Acronym>MORG</Acronym>
+    <Party>Democrat</Party>
+    <District>29</District>
+    <Phone>(360) 786-7906</Phone>
+    <Email>melanie.morgan@leg.wa.gov</Email>
+    <FirstName>Melanie</FirstName>
+    <LastName>Morgan</LastName>
+  </Member>
+  <Member>
+    <Id>31533</Id>
+    <Name>Alicia Rule</Name>
+    <LongName>Representative Rule</LongName>
+    <Agency>House</Agency>
+    <Acronym>RULE</Acronym>
+    <Party>Democrat</Party>
+    <District>42</District>
+    <Phone>(360) 786-7980</Phone>
+    <Email>Alicia.Rule@leg.wa.gov</Email>
+    <FirstName>Alicia</FirstName>
+    <LastName>Rule</LastName>
+  </Member>
+  <Member>
+    <Id>35655</Id>
+    <Name>Osman Salahuddin</Name>
+    <LongName>Representative Salahuddin</LongName>
+    <Agency>House</Agency>
+    <Acronym>SALA</Acronym>
+    <Party>Democrat</Party>
+    <District>48</District>
+    <Phone>(360) 786-7936</Phone>
+    <Email>Osman.Salahuddin@leg.wa.gov</Email>
+    <FirstName>Osman</FirstName>
+    <LastName>Salahuddin</LastName>
+  </Member>
+  <Member>
+    <Id>34023</Id>
+    <Name>Chris Stearns</Name>
+    <LongName>Representative Stearns</LongName>
+    <Agency>House</Agency>
+    <Acronym>STEA</Acronym>
+    <Party>Democrat</Party>
+    <District>47</District>
+    <Phone>(360) 786-7858</Phone>
+    <Email>Chris.Stearns@leg.wa.gov</Email>
+    <FirstName>Chris</FirstName>
+    <LastName>Stearns</LastName>
+  </Member>
+  <Member>
+    <Id>27181</Id>
+    <Name>Jim Walsh</Name>
+    <LongName>Representative Walsh</LongName>
+    <Agency>House</Agency>
+    <Acronym>WALJ</Acronym>
+    <Party>Republican</Party>
+    <District>19</District>
+    <Phone>(360) 786-7806</Phone>
+    <Email>jim.walsh@leg.wa.gov</Email>
+    <FirstName>Jim</FirstName>
+    <LastName>Walsh</LastName>
+  </Member>
+  <Member>
+    <Id>34038</Id>
+    <Name>Kevin Waters</Name>
+    <LongName>Representative Waters</LongName>
+    <Agency>House</Agency>
+    <Acronym>WATE</Acronym>
+    <Party>Republican</Party>
+    <District>17</District>
+    <Phone>(360) 786-7994</Phone>
+    <Email>Kevin.Waters@leg.wa.gov</Email>
+    <FirstName>Kevin</FirstName>
+    <LastName>Waters</LastName>
+  </Member>
+</ArrayOfMember>

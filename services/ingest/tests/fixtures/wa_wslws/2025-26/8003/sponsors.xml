@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfSponsor xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://WSLWebServices.leg.wa.gov/">
+  <Sponsor>
+    <Id>34047</Id>
+    <Name>Torres</Name>
+    <LongName>Senator Torres</LongName>
+    <Agency>Senate</Agency>
+    <Acronym>TORR</Acronym>
+    <Type>Primary</Type>
+    <Order>0</Order>
+    <Phone>(360) 786-7684</Phone>
+    <Email>Nikki.Torres@leg.wa.gov</Email>
+    <FirstName>Nikki</FirstName>
+    <LastName>Torres</LastName>
+  </Sponsor>
+  <Sponsor>
+    <Id>3476</Id>
+    <Name>Lovick</Name>
+    <LongName>Senator Lovick</LongName>
+    <Agency>Senate</Agency>
+    <Acronym>LOVI</Acronym>
+    <Type>Secondary</Type>
+    <Order>1</Order>
+    <Phone>(360) 786-7686</Phone>
+    <Email>john.lovick@leg.wa.gov</Email>
+    <FirstName>John</FirstName>
+    <LastName>Lovick</LastName>
+  </Sponsor>
+  <Sponsor>
+    <Id>31535</Id>
+    <Name>Dozier</Name>
+    <LongName>Senator Dozier</LongName>
+    <Agency>Senate</Agency>
+    <Acronym>DOZI</Acronym>
+    <Type>Secondary</Type>
+    <Order>2</Order>
+    <Phone>(360) 786-7630</Phone>
+    <Email>Perry.Dozier@leg.wa.gov</Email>
+    <FirstName>Perry</FirstName>
+    <LastName>Dozier</LastName>
+  </Sponsor>
+  <Sponsor>
+    <Id>31536</Id>
+    <Name>Nobles</Name>
+    <LongName>Senator Nobles</LongName>
+    <Agency>Senate</Agency>
+    <Acronym>NOBL</Acronym>
+    <Type>Secondary</Type>
+    <Order>3</Order>
+    <Phone>(360) 786-7654</Phone>
+    <Email>T'wina.Nobles@leg.wa.gov</Email>
+    <FirstName>T'wina</FirstName>
+    <LastName>Nobles</LastName>
+  </Sponsor>
+  <Sponsor>
+    <Id>27211</Id>
+    <Name>Wellman</Name>
+    <LongName>Senator Wellman</LongName>
+    <Agency>Senate</Agency>
+    <Acronym>WELL</Acronym>
+    <Type>Secondary</Type>
+    <Order>4</Order>
+    <Phone>(360) 786-7641</Phone>
+    <Email>lisa.wellman@leg.wa.gov</Email>
+    <FirstName>Lisa</FirstName>
+    <LastName>Wellman</LastName>
+  </Sponsor>
+</ArrayOfSponsor>

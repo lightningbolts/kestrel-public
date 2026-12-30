@@ -1,0 +1,1360 @@
+{
+ "source": "co-leg",
+ "source_key": "HB26-1116",
+ "other_source_keys": [],
+ "jurisdiction_id": "ocd-jurisdiction/country:us/state:co/government",
+ "session_identifier": "2026A",
+ "bill_type": "HB",
+ "base_number": 1116,
+ "identifier": "HB 1116",
+ "origin_chamber_id": "co-lower",
+ "title": "Concerning processes related to individuals with behavioral health disorders.",
+ "short_title": "Process for People with Behavioral Health Disorder",
+ "description": "After an individual has been discharged from a facility where an individual was held for an emergency mental health hold, current law requires the facility to attempt to follow up with the individual at least 48 hours after discharge. The act extends the time to attempt to follow up with the individual to 72 hours following discharge, excluding weekends and holidays. The act restricts the behavioral health administration (BHA) from issuing or renewing a license for a behavioral health entity unless the BHA receives a certificate of compliance for the applicant's building or structure from the division of fire prevention and control. The act adds the following exceptions to this requirement: An applicant that provides only telehealth services is not required to receive a certificate of compliance; and An applicant that provides only outpatient services may receive a certificate of compliance from the division of fire prevention and control based on inspections conducted by a fire department that employs a certified inspector rather than from the division of fire prevention and control. (Note: This summary applies to this bill as enacted.)",
+ "classification": [
+  "bill"
+ ],
+ "subjects": [
+  "Civil Law",
+  "Courts & Judicial",
+  "Health Care & Health Insurance",
+  "Human Services"
+ ],
+ "introduced_on": "2026-02-04",
+ "effective_on": "2026-08-12",
+ "session_law_cite": "Chapter 377",
+ "actions": [
+  {
+   "acted_on": "2026-02-04",
+   "chamber_id": "co-lower",
+   "actor": "chamber",
+   "description": "Introduced In House - Assigned to Health & Human Services",
+   "classification": [
+    "introduction",
+    "referral-committee"
+   ],
+   "committee_source_key": null,
+   "committee_ref": "Health & Human Services"
+  },
+  {
+   "acted_on": "2026-03-11",
+   "chamber_id": "co-lower",
+   "actor": "committee",
+   "description": "House Committee on Health & Human Services Refer Amended to House Committee of the Whole",
+   "classification": [
+    "committee-passage",
+    "committee-passage-favorable"
+   ],
+   "committee_source_key": null,
+   "committee_ref": "Health & Human Services"
+  },
+  {
+   "acted_on": "2026-03-13",
+   "chamber_id": "co-lower",
+   "actor": "chamber",
+   "description": "House Second Reading Special Order - Passed with Amendments - Committee",
+   "classification": [
+    "reading-2"
+   ],
+   "committee_source_key": null
+  },
+  {
+   "acted_on": "2026-03-16",
+   "chamber_id": "co-lower",
+   "actor": "chamber",
+   "description": "House Third Reading Passed - No Amendments",
+   "classification": [
+    "reading-3",
+    "passage"
+   ],
+   "committee_source_key": null
+  },
+  {
+   "acted_on": "2026-03-20",
+   "chamber_id": "co-upper",
+   "actor": "chamber",
+   "description": "Introduced In Senate - Assigned to Health & Human Services",
+   "classification": [
+    "introduction",
+    "referral-committee"
+   ],
+   "committee_source_key": null,
+   "committee_ref": "Health & Human Services"
+  },
+  {
+   "acted_on": "2026-04-09",
+   "chamber_id": "co-upper",
+   "actor": "committee",
+   "description": "Senate Committee on Health & Human Services Refer Unamended - Consent Calendar to Senate Committee of the Whole",
+   "classification": [
+    "committee-passage",
+    "committee-passage-favorable"
+   ],
+   "committee_source_key": null,
+   "committee_ref": "Health & Human Services"
+  },
+  {
+   "acted_on": "2026-04-13",
+   "chamber_id": "co-upper",
+   "actor": "chamber",
+   "description": "Senate Second Reading Passed - No Amendments",
+   "classification": [
+    "reading-2"
+   ],
+   "committee_source_key": null
+  },
+  {
+   "acted_on": "2026-04-14",
+   "chamber_id": "co-upper",
+   "actor": "chamber",
+   "description": "Senate Third Reading Passed - No Amendments",
+   "classification": [
+    "reading-3",
+    "passage"
+   ],
+   "committee_source_key": null
+  },
+  {
+   "acted_on": "2026-06-03",
+   "chamber_id": "co-lower",
+   "actor": "chamber",
+   "description": "Signed by the Speaker of the House",
+   "classification": [],
+   "committee_source_key": null
+  },
+  {
+   "acted_on": "2026-06-03",
+   "chamber_id": "co-upper",
+   "actor": "chamber",
+   "description": "Signed by the President of the Senate",
+   "classification": [],
+   "committee_source_key": null
+  },
+  {
+   "acted_on": "2026-06-03",
+   "chamber_id": null,
+   "actor": "executive",
+   "description": "Sent to the Governor",
+   "classification": [
+    "executive-receipt"
+   ],
+   "committee_source_key": null
+  },
+  {
+   "acted_on": "2026-06-04",
+   "chamber_id": null,
+   "actor": "executive",
+   "description": "Governor Signed",
+   "classification": [
+    "executive-signature"
+   ],
+   "committee_source_key": null
+  }
+ ],
+ "versions": [
+  {
+   "source_version_key": "bill_files/111275",
+   "version_label": "Introduced",
+   "note": null,
+   "version_date": "2026-02-04",
+   "url": "https://leg.colorado.gov/bill_files/111275/download",
+   "media_type": "application/pdf"
+  },
+  {
+   "source_version_key": "bill_files/113293",
+   "version_label": "Engrossed",
+   "note": null,
+   "version_date": "2026-03-13",
+   "url": "https://leg.colorado.gov/bill_files/113293/download",
+   "media_type": "application/pdf"
+  },
+  {
+   "source_version_key": "bill_files/113344",
+   "version_label": "Reengrossed",
+   "note": null,
+   "version_date": "2026-03-16",
+   "url": "https://leg.colorado.gov/bill_files/113344/download",
+   "media_type": "application/pdf"
+  },
+  {
+   "source_version_key": "bill_files/114481",
+   "version_label": "Revised",
+   "note": null,
+   "version_date": "2026-04-13",
+   "url": "https://leg.colorado.gov/bill_files/114481/download",
+   "media_type": "application/pdf"
+  },
+  {
+   "source_version_key": "bill_files/114550",
+   "version_label": "Rerevised",
+   "note": null,
+   "version_date": "2026-04-14",
+   "url": "https://leg.colorado.gov/bill_files/114550/download",
+   "media_type": "application/pdf"
+  },
+  {
+   "source_version_key": "bill_files/116913",
+   "version_label": "Final Act",
+   "note": null,
+   "version_date": "2026-06-02",
+   "url": "https://leg.colorado.gov/bill_files/116913/download",
+   "media_type": "application/pdf"
+  },
+  {
+   "source_version_key": "bill_files/117182",
+   "version_label": "Signed Act",
+   "note": null,
+   "version_date": "2026-06-04",
+   "url": "https://leg.colorado.gov/bill_files/117182/download",
+   "media_type": "application/pdf"
+  }
+ ],
+ "sponsors": [
+  {
+   "name_raw": "R. Gonzalez",
+   "kind": "primary",
+   "ordinal": 1,
+   "person_id": null,
+   "source_member_id": "ryan-gonzalez",
+   "ocd_person_id": null,
+   "chamber_id": "co-lower",
+   "added_on": null,
+   "removed_on": null
+  },
+  {
+   "name_raw": "G. Rydin",
+   "kind": "primary",
+   "ordinal": 2,
+   "person_id": null,
+   "source_member_id": "gretchen-rydin",
+   "ocd_person_id": null,
+   "chamber_id": "co-lower",
+   "added_on": null,
+   "removed_on": null
+  },
+  {
+   "name_raw": "M. Ball",
+   "kind": "primary",
+   "ordinal": 3,
+   "person_id": null,
+   "source_member_id": "matt-ball",
+   "ocd_person_id": null,
+   "chamber_id": "co-upper",
+   "added_on": null,
+   "removed_on": null
+  },
+  {
+   "name_raw": "A. Boesenecker",
+   "kind": "cosponsor",
+   "ordinal": 4,
+   "person_id": null,
+   "source_member_id": "andrew-boesenecker",
+   "ocd_person_id": null,
+   "chamber_id": "co-lower",
+   "added_on": null,
+   "removed_on": null
+  },
+  {
+   "name_raw": "K. Brown",
+   "kind": "cosponsor",
+   "ordinal": 5,
+   "person_id": null,
+   "source_member_id": "kyle-brown",
+   "ocd_person_id": null,
+   "chamber_id": "co-lower",
+   "added_on": null,
+   "removed_on": null
+  },
+  {
+   "name_raw": "C. Clifford",
+   "kind": "cosponsor",
+   "ordinal": 6,
+   "person_id": null,
+   "source_member_id": "chad-clifford",
+   "ocd_person_id": null,
+   "chamber_id": "co-lower",
+   "added_on": null,
+   "removed_on": null
+  },
+  {
+   "name_raw": "M. Duran",
+   "kind": "cosponsor",
+   "ordinal": 7,
+   "person_id": null,
+   "source_member_id": "monica-duran",
+   "ocd_person_id": null,
+   "chamber_id": "co-lower",
+   "added_on": null,
+   "removed_on": null
+  },
+  {
+   "name_raw": "R. English",
+   "kind": "cosponsor",
+   "ordinal": 8,
+   "person_id": null,
+   "source_member_id": "regina-english",
+   "ocd_person_id": null,
+   "chamber_id": "co-lower",
+   "added_on": null,
+   "removed_on": null
+  },
+  {
+   "name_raw": "J. Joseph",
+   "kind": "cosponsor",
+   "ordinal": 9,
+   "person_id": null,
+   "source_member_id": "junie-joseph",
+   "ocd_person_id": null,
+   "chamber_id": "co-lower",
+   "added_on": null,
+   "removed_on": null
+  },
+  {
+   "name_raw": "S. Lieder",
+   "kind": "cosponsor",
+   "ordinal": 10,
+   "person_id": null,
+   "source_member_id": "sheila-lieder",
+   "ocd_person_id": null,
+   "chamber_id": "co-lower",
+   "added_on": null,
+   "removed_on": null
+  },
+  {
+   "name_raw": "M. Lindsay",
+   "kind": "cosponsor",
+   "ordinal": 11,
+   "person_id": null,
+   "source_member_id": "mandy-lindsay",
+   "ocd_person_id": null,
+   "chamber_id": "co-lower",
+   "added_on": null,
+   "removed_on": null
+  },
+  {
+   "name_raw": "B. Marshall",
+   "kind": "cosponsor",
+   "ordinal": 12,
+   "person_id": null,
+   "source_member_id": "bob-marshall",
+   "ocd_person_id": null,
+   "chamber_id": "co-lower",
+   "added_on": null,
+   "removed_on": null
+  },
+  {
+   "name_raw": "J. McCluskie",
+   "kind": "cosponsor",
+   "ordinal": 13,
+   "person_id": null,
+   "source_member_id": "julie-mccluskie",
+   "ocd_person_id": null,
+   "chamber_id": "co-lower",
+   "added_on": null,
+   "removed_on": null
+  },
+  {
+   "name_raw": "K. Nguyen",
+   "kind": "cosponsor",
+   "ordinal": 14,
+   "person_id": null,
+   "source_member_id": "kenny-nguyen",
+   "ocd_person_id": null,
+   "chamber_id": "co-lower",
+   "added_on": null,
+   "removed_on": null
+  },
+  {
+   "name_raw": "E. Sirota",
+   "kind": "cosponsor",
+   "ordinal": 15,
+   "person_id": null,
+   "source_member_id": "emily-sirota",
+   "ocd_person_id": null,
+   "chamber_id": "co-lower",
+   "added_on": null,
+   "removed_on": null
+  },
+  {
+   "name_raw": "J. Coleman",
+   "kind": "cosponsor",
+   "ordinal": 16,
+   "person_id": null,
+   "source_member_id": "james-coleman",
+   "ocd_person_id": null,
+   "chamber_id": "co-upper",
+   "added_on": null,
+   "removed_on": null
+  },
+  {
+   "name_raw": "I. Jodeh",
+   "kind": "cosponsor",
+   "ordinal": 17,
+   "person_id": null,
+   "source_member_id": "iman-jodeh",
+   "ocd_person_id": null,
+   "chamber_id": "co-upper",
+   "added_on": null,
+   "removed_on": null
+  },
+  {
+   "name_raw": "C. Kipp",
+   "kind": "cosponsor",
+   "ordinal": 18,
+   "person_id": null,
+   "source_member_id": "cathy-kipp",
+   "ocd_person_id": null,
+   "chamber_id": "co-upper",
+   "added_on": null,
+   "removed_on": null
+  }
+ ],
+ "votes": [
+  {
+   "source_key": "co-leg:bill_votes:28694",
+   "chamber_id": "co-lower",
+   "committee_source_key": null,
+   "voted_on": "2026-03-16",
+   "voted_at": "2026-03-16T10:53:13-06:00",
+   "motion": "Third reading, Bill",
+   "motion_kind": "passage",
+   "direction": 1,
+   "threshold": "majority_elected",
+   "record_kind": "roll_call",
+   "result": "pass",
+   "reported_counts": {
+    "aye": 59,
+    "nay": 3,
+    "absent": 0,
+    "excused": 3
+   },
+   "casts": [
+    {
+     "name_raw": "Bacon",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Barron",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Boesenecker",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Bottoms",
+     "position": "nay",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Bradfield",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Bradley",
+     "position": "excused",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Brooks",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Brown",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Caldwell",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Camacho",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Carter",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Clifford",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "DeGraaf",
+     "position": "excused",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Duran",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "English",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Espenoza",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Feret",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Flanell",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Froelich",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Garcia",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Garcia Sander",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Gilchrist",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Goldstein",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Gonzalez R.",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Hamrick",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Hartsook",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Jackson",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Johnson",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Joseph",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Keltie",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Lieder",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Lindsay",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Luck",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Lukens",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Mabrey",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Marshall",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Martinez",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Mauro",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "McCormick",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Nguyen",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Paschal",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Phillips",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Richardson",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Ricks",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Rutinel",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Rydin",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Sirota",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Slaugh",
+     "position": "nay",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Smith",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Soper",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Stewart K.",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Stewart R.",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Story",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Suckla",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Taggart",
+     "position": "excused",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Titone",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Valdez",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Velasco",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Weinberg",
+     "position": "nay",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Willford",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Winter T.",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Woodrow",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Woog",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Zokaie",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "McCluskie",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    }
+   ]
+  },
+  {
+   "source_key": "co-leg:bill_votes:29130",
+   "chamber_id": "co-upper",
+   "committee_source_key": null,
+   "voted_on": "2026-04-14",
+   "voted_at": "2026-04-14T11:24:28-06:00",
+   "motion": "Third reading, Bill",
+   "motion_kind": "passage",
+   "direction": 1,
+   "threshold": "majority_elected",
+   "record_kind": "roll_call",
+   "result": "pass",
+   "reported_counts": {
+    "aye": 33,
+    "nay": 2,
+    "absent": 0,
+    "excused": 0,
+    "not_voting": 0,
+    "present": 0
+   },
+   "casts": [
+    {
+     "name_raw": "Amabile",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Baisley",
+     "position": "nay",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Ball",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Benavidez",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Bridges",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Bright",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Carson",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Catlin",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Cutter",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Danielson",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Daugherty",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Exum",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Frizell",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Gonzales J.",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Hinrichsen",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Jodeh",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Kipp",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Kirkmeyer",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Kolker",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Lindstedt",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Liston",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Marchman",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Mullica",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Pelton B.",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Pelton R.",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Rich",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Roberts",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Rodriguez",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Simpson",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Snyder",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Sullivan",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Wallace",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Weissman",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Zamora Wilson",
+     "position": "nay",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Coleman",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    }
+   ]
+  },
+  {
+   "source_key": "co-leg:committee_votes:43198",
+   "chamber_id": "co-lower",
+   "committee_source_key": null,
+   "voted_on": "2026-03-11",
+   "voted_at": "2026-03-11T16:43:06-06:00",
+   "motion": "Refer House Bill 26-1116, as amended, to the Committee of the Whole.",
+   "motion_kind": "committee",
+   "direction": 1,
+   "threshold": "majority_committee",
+   "record_kind": "roll_call",
+   "result": "pass",
+   "reported_counts": {
+    "aye": 12,
+    "nay": 0,
+    "absent": 0,
+    "excused": 1
+   },
+   "casts": [
+    {
+     "name_raw": "Katie Stewart",
+     "position": "excused",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Sheila Lieder",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Lindsay Gilchrist",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Carlos Barron",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Mary Bradfield",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Brandi Bradley",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Regina English",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Lisa Feret",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Eliza Hamrick",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Dusty Johnson",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Stephanie Luck",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Karen McCormick",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Gretchen Rydin",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    }
+   ]
+  },
+  {
+   "source_key": "co-leg:committee_votes:44240",
+   "chamber_id": "co-lower",
+   "committee_source_key": null,
+   "voted_on": "2026-03-11",
+   "voted_at": "2026-03-11T16:38:16-06:00",
+   "motion": "Adopt amendment L.004 (Attachment E).",
+   "motion_kind": "amendment",
+   "direction": null,
+   "threshold": "majority_committee",
+   "record_kind": "voice",
+   "result": "pass",
+   "reported_counts": {},
+   "casts": []
+  },
+  {
+   "source_key": "co-leg:committee_votes:44343",
+   "chamber_id": "co-upper",
+   "committee_source_key": null,
+   "voted_on": "2026-04-09",
+   "voted_at": "2026-04-09T14:07:32-06:00",
+   "motion": "Refer House Bill 26-1116 to the Committee of the Whole and with a recommendation that it be placed on the consent calendar.",
+   "motion_kind": "committee",
+   "direction": 1,
+   "threshold": "majority_committee",
+   "record_kind": "roll_call",
+   "result": "pass",
+   "reported_counts": {
+    "aye": 6,
+    "nay": 0,
+    "absent": 0,
+    "excused": 1
+   },
+   "casts": [
+    {
+     "name_raw": "Scott Bright",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Lisa Cutter",
+     "position": "excused",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Lindsey Daugherty",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Lisa Frizell",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Mike Weissman",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Iman Jodeh",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Kyle Mullica",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    }
+   ]
+  }
+ ],
+ "hearings": [],
+ "committees": [],
+ "unicameral": false,
+ "simple_resolution": false,
+ "session_ended": true
+}

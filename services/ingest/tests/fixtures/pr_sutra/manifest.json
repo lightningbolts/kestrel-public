@@ -1,0 +1,1248 @@
+{
+ "lists/2026-11-17_2026-11-17-p1.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas?fecha_evento_desde=2026-11-17&fecha_evento_hasta=2026-11-17&per_page=50",
+  "fetched_at": "2026-11-27T08:16:06+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "2beff9709ae2df4ec89dac64ef0e1f0e612445e81b38470663ed6345b33422fc"
+ },
+ "lists/2026-11-17_2026-11-17-p2.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas?fecha_evento_desde=2026-11-17&fecha_evento_hasta=2026-11-17&per_page=50&page=2",
+  "fetched_at": "2026-11-27T08:16:07+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "9f6d2d76be49b77b0ebdaa76230e18dc8d29e69720c64a832cb5d5010f149012"
+ },
+ "lists/2026-11-17_2026-11-17-p3.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas?fecha_evento_desde=2026-11-17&fecha_evento_hasta=2026-11-17&per_page=50&page=3",
+  "fetched_at": "2026-11-27T08:16:08+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "ee486eae6b7d8d28aa5f4ac6d2b4cf9dc483238059a5b56df7b99ee291ed5a70"
+ },
+ "lists/2026-11-17_2026-11-17-p4.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas?fecha_evento_desde=2026-11-17&fecha_evento_hasta=2026-11-17&per_page=50&page=4",
+  "fetched_at": "2026-11-27T08:16:09+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "76f2f010bb8e16654e2cf8e832a7d1dd93b8dc47d445b1cfb2d396cc35c6582d"
+ },
+ "lists/2026-11-17_2026-11-20-p1.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas?fecha_evento_desde=2026-11-17&fecha_evento_hasta=2026-11-20&per_page=50",
+  "fetched_at": "2026-11-27T08:16:11+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "5503371461301d2bb91c38d82247cf64f02298830fab91a2fe685903808602b9"
+ },
+ "lists/2026-11-17_2026-11-20-p2.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas?fecha_evento_desde=2026-11-17&fecha_evento_hasta=2026-11-20&per_page=50&page=2",
+  "fetched_at": "2026-11-27T08:16:12+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "98d97d5f8de8ab41479cf3cecc588e1b65daf7bc3a13d0444eb2cd773c50d203"
+ },
+ "lists/2026-11-17_2026-11-20-p3.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas?fecha_evento_desde=2026-11-17&fecha_evento_hasta=2026-11-20&per_page=50&page=3",
+  "fetched_at": "2026-11-27T08:16:13+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "c5790edf4643e9ba48d8ed650bd8b191b749ae994d4e362de442c09dbb677149"
+ },
+ "lists/2026-11-17_2026-11-20-p4.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas?fecha_evento_desde=2026-11-17&fecha_evento_hasta=2026-11-20&per_page=50&page=4",
+  "fetched_at": "2026-11-27T08:16:14+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "2f77627253470e52b11a4e7183968df763eb67fc4bef2e8113459910d75bd29f"
+ },
+ "lists/2026-11-26_2026-11-26-p1.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas?fecha_evento_desde=2026-11-26&fecha_evento_hasta=2026-11-26&per_page=50",
+  "fetched_at": "2026-11-27T08:16:15+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "c51f034d61a99316eb1281d5720d28c56445969d71c6fbec57be16760f54cbe6"
+ },
+ "measures/152561.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/152561",
+  "fetched_at": "2026-11-27T08:16:38+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "d780bd888ca53f5dbb7f8496d1e52203b0c17ce112f76d4be85db8660fe9f053"
+ },
+ "measures/152574.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/152574",
+  "fetched_at": "2026-11-27T08:16:39+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "2aec633265b93f93b8af69aef8583b747276da36ef9a152f11117048789186cc"
+ },
+ "measures/152575.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/152575",
+  "fetched_at": "2026-11-27T08:16:40+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "cc79e6f90a311215c07db2350e14dc96a4ed14ec33aefbb8e3fafc46ca4c70c0"
+ },
+ "measures/152577.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/152577",
+  "fetched_at": "2026-11-27T08:16:41+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "d4cc90e8dff5bfdeeac9a353cf59b42f7d0b5c2302db939a4ec9311ed17fe3c0"
+ },
+ "measures/152806.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/152806",
+  "fetched_at": "2026-11-27T08:16:42+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "3dd18e632cee72d2e6ee1a51ae3cecff53f4daa232e09b47d2299f19062d9b1f"
+ },
+ "measures/152837.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/152837",
+  "fetched_at": "2026-11-27T08:16:43+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "73e091f01d321eb09d7f9b0fc5958e56187c4da36eaa7c9a8b05ed47ee124810"
+ },
+ "measures/152849.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/152849",
+  "fetched_at": "2026-11-27T08:16:44+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "a51a65b0fd82cc333230570b39baf633461742e795df789cebb2a31876d6a509"
+ },
+ "measures/153125.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/153125",
+  "fetched_at": "2026-11-27T08:16:45+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "cbd25eb27830c70411e0b19ec4e8ee6ed5aae51cd2d1effc154e286859b796a6"
+ },
+ "measures/153232.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/153232",
+  "fetched_at": "2026-11-27T08:20:09+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "cd449ff81b252f5f01b1d4bceae98b3e6c9e22d04c90451052915b843d65ed22"
+ },
+ "measures/153498.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/153498",
+  "fetched_at": "2026-11-27T08:16:46+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "43dc1ea650d4672b4e15bda430e92f429f81b857d1453aa962650be507034d14"
+ },
+ "measures/153758.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/153758",
+  "fetched_at": "2026-11-27T08:16:47+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "1941af89d866cbbb81b4d4c9db47f845dd7f0d8e486534b8cd88e1346c8f5524"
+ },
+ "measures/153827.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/153827",
+  "fetched_at": "2026-11-27T08:16:48+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "9044a529b3bda6e7a382a5fd96ac30a476ffa2fccd8dbf8ddd131932d8ae0a8a"
+ },
+ "measures/153840.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/153840",
+  "fetched_at": "2026-11-27T08:16:49+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "799a7f9e68bfbbf68596575ff4e1d5b18553a7e95b5593907c5b1d346be96550"
+ },
+ "measures/153843.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/153843",
+  "fetched_at": "2026-11-27T08:16:50+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "c8932cee9d479cc076b949ea034c3d088b54e8a58d7c1af748f5e5cc53698651"
+ },
+ "measures/154797.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/154797",
+  "fetched_at": "2026-11-27T08:16:51+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "437dd8437bca7215129c464e4f9694208cc43c573c9cb7e7c579f9be709007ed"
+ },
+ "measures/155736.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/155736",
+  "fetched_at": "2026-11-27T08:16:52+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "3de0430ac1fadfd9667d2c132dedd3652997f0c2da64eb3864d488fa44493352"
+ },
+ "measures/155955.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/155955",
+  "fetched_at": "2026-11-27T08:16:53+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "85190a86c4b6a9ca87c5b19c6c0ac751d9bcaa906b45bf7cc6cb3dce69d59169"
+ },
+ "measures/157864.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/157864",
+  "fetched_at": "2026-11-27T08:16:54+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "7d1cd582b32596f74203b4ec1226d18f76fd27dd4dae967df1962b2724841e49"
+ },
+ "measures/158089.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/158089",
+  "fetched_at": "2026-11-27T08:16:55+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "f4f4462ed6951b653a6c815839ada082a7b60ba873aa0e9d1e7788176cb98564"
+ },
+ "measures/158124.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/158124",
+  "fetched_at": "2026-11-27T08:16:56+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "1468f1e87f71a77ecb141d6130e5c94ae00bb575985b1e97afeb0e5df3c9dbc5"
+ },
+ "measures/158160.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/158160",
+  "fetched_at": "2026-11-27T08:16:57+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "084c1e28933ce90b77f4f23d2e50d31b1922b2cd74350f28e87e4a567a731a9b"
+ },
+ "measures/158323.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/158323",
+  "fetched_at": "2026-11-27T08:16:58+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "ad611509a89c18e3475939efcbe1df9a503baa0b27a3d85bc5e93ca324cb76a7"
+ },
+ "measures/158325.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/158325",
+  "fetched_at": "2026-11-27T08:16:59+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "b34b1f217a50b8fd913adf00a1139f38a28415c8603f8900df1b0acd43e1b886"
+ },
+ "measures/158406.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/158406",
+  "fetched_at": "2026-11-27T08:17:00+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "b543a0c15c17edc24c8a24319d8c94d7a74f17754c70ea1f195641c9e67e6753"
+ },
+ "measures/158715.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/158715",
+  "fetched_at": "2026-11-27T08:17:01+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "1e52924b35813b3ebe193ac539f38bb232de592342ec7a4a2986e8bc40aaa712"
+ },
+ "measures/158719.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/158719",
+  "fetched_at": "2026-11-27T08:17:02+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "9a9c5bbb82965628573cd0b7dcf0919182333f515e9859722c38654483518aff"
+ },
+ "measures/158794.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/158794",
+  "fetched_at": "2026-11-27T08:17:03+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "0a083edbc03d721f9b7bad46d9e1a1c1b74d46bdab73e63be20cae53a7f08cfb"
+ },
+ "measures/158831.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/158831",
+  "fetched_at": "2026-11-27T08:17:04+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "75760b9c7903c0c4cc1b8979b40c80cc7b454d5af76d68d4cf3b6759f397c349"
+ },
+ "measures/159098.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/159098",
+  "fetched_at": "2026-11-27T08:17:05+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "1e24016bd093a5e067f60ef1901b86ed9081ac909d1e5c0c4891b44ea2ac7e6e"
+ },
+ "measures/159105.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/159105",
+  "fetched_at": "2026-11-27T08:17:06+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "c53ebd753a9c817034d43296ba3eee1208ae1acf0b4c85f2e736a0aab4c8be8f"
+ },
+ "measures/159124.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/159124",
+  "fetched_at": "2026-11-27T08:17:07+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "a4d48abd07c2b0ad155508ca93a1eb741ab76519cd08d681f8892d6cd1e59946"
+ },
+ "measures/159139.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/159139",
+  "fetched_at": "2026-11-27T08:17:08+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "f316d2f05f64b330d9cf252e8a36bc3f9bbf7ad59b9dd58701d360f11fbf39b0"
+ },
+ "measures/159401.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/159401",
+  "fetched_at": "2026-11-27T08:17:09+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "aa657edbecaa228a3c95632abfa91de54a8211269d167fa4837a1b1342a8b2c3"
+ },
+ "measures/159415.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/159415",
+  "fetched_at": "2026-11-27T08:17:10+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "01797c0234173579f957904dd76595c5dda4c06590aaff1ee27db8a2cc5adbd5"
+ },
+ "measures/159657.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/159657",
+  "fetched_at": "2026-11-27T08:17:11+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "dc3f1193bfdccec683ded64558d9ec2ebee55fbf1652404885f94180d3860b2b"
+ },
+ "measures/159772.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/159772",
+  "fetched_at": "2026-11-27T08:17:12+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "307b51a6bda6e19a5d20636f9449c2de6639142c5988aea6cf53f121f3c60da8"
+ },
+ "measures/160014.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/160014",
+  "fetched_at": "2026-11-27T08:17:13+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "02b902146e80d68f72193302ca8e30638e2428da9c83bbbb91cb115f000ed093"
+ },
+ "measures/160077.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/160077",
+  "fetched_at": "2026-11-27T08:17:14+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "0a9010a1e1719103018bee7c81e1b21e7769f8e72e585f516c08bd03d83579fe"
+ },
+ "measures/160084.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/160084",
+  "fetched_at": "2026-11-27T08:17:15+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "cb5ed60f07fc87a4caca2aa91fa8dc69af5fd95961a050f5a7cdff0def966437"
+ },
+ "measures/160124.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/160124",
+  "fetched_at": "2026-11-27T08:17:16+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "a1fd24c76e2846b34076626e1c91014cb6279b99dcba72b0a4061266d809df09"
+ },
+ "measures/160181.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/160181",
+  "fetched_at": "2026-11-27T08:17:17+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "f7db9af49ecc5506013b3251ee61cd69491889f53fd164e4c86251a37c65b0c2"
+ },
+ "measures/160250.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/160250",
+  "fetched_at": "2026-11-27T08:17:18+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "83fddc88a6a1e637d187d5c6438d1eec9b6b8a0d6d98dd1c2de47d5119103f27"
+ },
+ "measures/160432.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/160432",
+  "fetched_at": "2026-11-27T08:17:19+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "a215f24f569ca3c3efc06f791bef90cc1336e8618e9460d8fbdf741f6a4ce18b"
+ },
+ "measures/160451.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/160451",
+  "fetched_at": "2026-11-27T08:17:20+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "b9d98732673ca3dd91754013642668712fdcc9e8a67b959af15732ae113087a2"
+ },
+ "measures/160462.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/160462",
+  "fetched_at": "2026-11-27T08:17:21+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "9111e225c8549cc6840a58aa0ac8be1a48abddd2291e718c5e2c7fe089738649"
+ },
+ "measures/160471.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/160471",
+  "fetched_at": "2026-11-27T08:17:22+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "fa1b6f903e0e60dafa3944e96daf7ec55cadd30f212e590a2de24be8f973120c"
+ },
+ "measures/160490.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/160490",
+  "fetched_at": "2026-11-27T08:17:23+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "4e59a59112485fb61595fadeb05520c1e0131454b6fe8a42e5f8bf4931a565c1"
+ },
+ "measures/160517.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/160517",
+  "fetched_at": "2026-11-27T08:17:24+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "2586a4bd16e227714ddcb6a3e1fd68942a6cc47939b0e81c210f6f64ddc9220c"
+ },
+ "measures/160539.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/160539",
+  "fetched_at": "2026-11-27T08:17:25+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "f78284831b02527e51cb8f0bcdc2d354eadd57e871a1a3a7289133b9ac75d672"
+ },
+ "measures/160564.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/160564",
+  "fetched_at": "2026-11-27T08:17:26+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "60c8215edfbf069e2d32c85536dd055e94367eb5b16caf056c57c3f7166bae60"
+ },
+ "measures/160706.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/160706",
+  "fetched_at": "2026-11-27T08:17:27+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "f8925c27a64c610b6b543964062668de21b5c4d923c8d0edb3db8f7916b78e66"
+ },
+ "measures/160735.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/160735",
+  "fetched_at": "2026-11-27T08:17:28+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "631b82056f0612a5021bc349d243089eaf80bd9b0683a00cb69110d7ddf5ac69"
+ },
+ "measures/160847.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/160847",
+  "fetched_at": "2026-11-27T08:17:29+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "9b37d8718ede9fe46b8191e2076d5306e11c6130a7bcb2d6ffad4c339b9f23fc"
+ },
+ "measures/160899.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/160899",
+  "fetched_at": "2026-11-27T08:17:30+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "70af327025242fed2956831c526d5d84f9051fd12a0f34bf54fdc1e2029c86e6"
+ },
+ "measures/160903.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/160903",
+  "fetched_at": "2026-11-27T08:17:31+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "4887170f7df798cf3353bcbc3536688f02c6cbc821b31ab656b54631cd72582e"
+ },
+ "measures/160973.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/160973",
+  "fetched_at": "2026-11-27T08:17:32+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "50f0e86b4ac83dfa73c25d18a7c128deb2547b3bc7860bcd05cb9722e835219f"
+ },
+ "measures/160974.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/160974",
+  "fetched_at": "2026-11-27T08:17:33+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "77dd5335e7d9959621fdb5a6dadfe001b1bfcba079e2c1a87ca64447056757aa"
+ },
+ "measures/160985.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/160985",
+  "fetched_at": "2026-11-27T08:17:34+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "683ab6f9f09cf1b2b2b510946d0bc02189792926ebc7071d20b56b759fac7d22"
+ },
+ "measures/160987.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/160987",
+  "fetched_at": "2026-11-27T08:17:35+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "8c477b0d472c663aa51b8807151dfcb7f20306e04f29fc3c9187a266f2352210"
+ },
+ "measures/161247.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/161247",
+  "fetched_at": "2026-11-27T08:17:36+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "58036a3a64b60b0f783a1ad747965cd1e2f125206745e245605f21ee280c38d7"
+ },
+ "measures/161336.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/161336",
+  "fetched_at": "2026-11-27T08:17:37+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "af331e667871fe66428b06554a152e815c761dcb7c1b09a6c619712382e2ebb9"
+ },
+ "measures/161340.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/161340",
+  "fetched_at": "2026-11-27T08:17:38+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "81e6082a692b1e2b515d9a98c4dbcf7fbf472509941cc4829050fa33eb067541"
+ },
+ "measures/161438.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/161438",
+  "fetched_at": "2026-11-27T08:17:39+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "c2e02583ddb2f97be842826ce0506ec82b20113ed9558617daca3ef7fee35420"
+ },
+ "measures/161446.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/161446",
+  "fetched_at": "2026-11-27T08:17:40+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "dd5c753f35237a50bc7a89aed84cc9ff94903c713ecf051cedbdfe61e1e9663c"
+ },
+ "measures/161480.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/161480",
+  "fetched_at": "2026-11-27T08:17:41+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "84d53708ab42e53936d52e60500379933bd56060250c6875ddafabe7c1f0b016"
+ },
+ "measures/161520.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/161520",
+  "fetched_at": "2026-11-27T08:17:42+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "53b5e02de3cb897d757eb58e46fd94737acbb184d4a09c6cccecf6e6ae7ce639"
+ },
+ "measures/161573.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/161573",
+  "fetched_at": "2026-11-27T08:17:43+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "b303aad6782ceb9516519ae5e109d5923fef24f86310238b547fd0facdc22c81"
+ },
+ "measures/161575.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/161575",
+  "fetched_at": "2026-11-27T08:17:44+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "df85814f2f4241b83c11a49bb92fcb579310a940dec5c3397f56740197df2e64"
+ },
+ "measures/161593.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/161593",
+  "fetched_at": "2026-11-27T08:17:45+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "661a0bb91a73675c414f4d2df337c603884ed3d78d3961b5021711bb93d71548"
+ },
+ "measures/161605.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/161605",
+  "fetched_at": "2026-11-27T08:17:46+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "4a194632db59e30a8c37ce7a3b56027ff4afec7ad886053f24e7034fe4fbc09c"
+ },
+ "measures/161687.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/161687",
+  "fetched_at": "2026-11-27T08:17:47+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "1b2782955e3e1a7349db048189401c7120fce13768f602f7fa770b585a9b022a"
+ },
+ "measures/161717.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/161717",
+  "fetched_at": "2026-11-27T08:17:48+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "07bd829fb82486a0e7d71d979362185eb23aca2aa27e0343eeabe58df044eea2"
+ },
+ "measures/161752.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/161752",
+  "fetched_at": "2026-11-27T08:17:49+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "29c6580e0f2852e3437af61d1d38983f4d533b367e51db1b23e6d5995a8ca845"
+ },
+ "measures/161865.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/161865",
+  "fetched_at": "2026-11-27T08:17:50+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "8c7f22363f58ca7db5c2f28aa9cb59f3a198c37f345dec468c8357a1a0eb965f"
+ },
+ "measures/161866.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/161866",
+  "fetched_at": "2026-11-27T08:17:51+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "c5113a2182f51a72e48e0c6c6d3bfb8b0e047469edd6ffffbb4eecfe01044184"
+ },
+ "measures/161906.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/161906",
+  "fetched_at": "2026-11-27T08:17:52+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "15368505fb7604230c9dfcacebca0164a56f77aaa0602bd37a07cb1c1e957bce"
+ },
+ "measures/161907.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/161907",
+  "fetched_at": "2026-11-27T08:17:53+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "5c8bd86b19a1e817f991e6fac968880be700aa973b95ab713ea1e8d0df755741"
+ },
+ "measures/161947.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/161947",
+  "fetched_at": "2026-11-27T08:17:54+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "2979202fcb01a5814b8820d3324f103957a6d9e76a346aa0b23f93d34ceed0d9"
+ },
+ "measures/161966.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/161966",
+  "fetched_at": "2026-11-27T08:17:55+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "537caca1237eb1f850769ae6111cfc76482d37316192bd93b026f04a76f03efc"
+ },
+ "measures/161970.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/161970",
+  "fetched_at": "2026-11-27T08:17:56+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "2d2944f2965c91933a2ad732a4e4054731972c2d7f5eb8cfdf20cc41b9f2e4f4"
+ },
+ "measures/161991.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/161991",
+  "fetched_at": "2026-11-27T08:17:57+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "dc57862defad1ea69f161c12ed8aa0e1a65d34cde3257df8da20da76c99de41d"
+ },
+ "measures/162012.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/162012",
+  "fetched_at": "2026-11-27T08:17:58+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "324bca0e9c331c1e385e7fe632970980c830a8454c265cba1e20866358cec10b"
+ },
+ "measures/162047.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/162047",
+  "fetched_at": "2026-11-27T08:17:59+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "456abc42c5e2c1774f3a898c61aa9b446dc982459c528a894465b54b10ab0271"
+ },
+ "measures/162050.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/162050",
+  "fetched_at": "2026-11-27T08:18:00+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "29afe7e6323bfcf93471b900b1e68583296228aba781e94705d34ae627b0ee7c"
+ },
+ "measures/162077.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/162077",
+  "fetched_at": "2026-11-27T08:18:01+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "4492e74f8f3dd853e6d20b133d455e783f9494a9551d9c577f1cb22b05dc1ccc"
+ },
+ "measures/162078.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/162078",
+  "fetched_at": "2026-11-27T08:18:02+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "776c5ec106f24accc0127e8e354eaa5a0ed9b4567bdeebb34ec30bc4ae4c39b2"
+ },
+ "measures/162100.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/162100",
+  "fetched_at": "2026-11-27T08:18:03+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "d6594b267457a03f28aa1cdb16a585a72fd1fec5748e572231aee0209b2d07f3"
+ },
+ "measures/162183.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/162183",
+  "fetched_at": "2026-11-27T08:18:04+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "33d99e6cc46dace505970312221b2ce1b33c2f043f217b92df182ab3f0176bb9"
+ },
+ "measures/162206.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/162206",
+  "fetched_at": "2026-11-27T08:18:05+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "41d538a422c975be34743f0f33e091a88d3c5b6cfbf5357c302965c5c0ecc4ed"
+ },
+ "measures/162246.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/162246",
+  "fetched_at": "2026-11-27T08:18:06+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "0aed82a4a899c1006db66b3d38ab2dc2829a81dd40cd6750c175056697169610"
+ },
+ "measures/162250.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/162250",
+  "fetched_at": "2026-11-27T08:18:07+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "bfd8f4fb67eb16fdc8304360a2a3b92114e2e01488cee82c897e22b89fb3b1f4"
+ },
+ "measures/162331.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/162331",
+  "fetched_at": "2026-11-27T08:18:08+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "f711c088c9a2b038c26eb8a99982eeaae1cb95424aa36dc48416e677a5db09f9"
+ },
+ "measures/162448.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/162448",
+  "fetched_at": "2026-11-27T08:18:09+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "9bc45a333af534b0dd42db48ed6d203eaed8cc13d83eb8927b4874443b391df1"
+ },
+ "measures/162454.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/162454",
+  "fetched_at": "2026-11-27T08:18:10+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "9ad5cdd9ba366c070ccebc3e19c972bf28c8d4ff57a8fce3274feb3d9dfce6c5"
+ },
+ "measures/162579.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/162579",
+  "fetched_at": "2026-11-27T08:18:11+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "e522590b4d6d06d34923932252060ba38a60103f6bb116ce57061f3adfbb02fc"
+ },
+ "measures/162644.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/162644",
+  "fetched_at": "2026-11-27T08:18:12+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "c2cc7e8ad709448f750d2fdf328c963832f21d8403d2ba0318383b2c66ccb7c0"
+ },
+ "measures/162756.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/162756",
+  "fetched_at": "2026-11-27T08:18:13+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "7a122bfdba8bfc00e9ddb417d2190d8a3020fdc393b6c13a919fcf4a5c3b9df6"
+ },
+ "measures/162957.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/162957",
+  "fetched_at": "2026-11-27T08:18:14+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "6d5639f840a1e9001d11edd274da3143220c8a81de04bd183a19001a3cea6b5c"
+ },
+ "measures/162974.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/162974",
+  "fetched_at": "2026-11-27T08:18:15+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "1f6eaad27f149e6e20ac9df390cce8607c1f39db4c81a3c7525a6945302f0b90"
+ },
+ "measures/162975.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/162975",
+  "fetched_at": "2026-11-27T08:18:16+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "b5f7bfccbc2804cd18fdf81d00f9b393e355f4b3a438746f4c41aefd3c9fbd99"
+ },
+ "measures/162979.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/162979",
+  "fetched_at": "2026-11-27T08:18:17+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "36938ce3f72e93ccbe8b8357e0e82284bb210c0018b1bc391ad2a0c6990e18a4"
+ },
+ "measures/162982.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/162982",
+  "fetched_at": "2026-11-27T08:18:18+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "2f09dd64cd55895890e285764275cc131e7217ed1273b66e0f2893219c89ced0"
+ },
+ "measures/162984.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/162984",
+  "fetched_at": "2026-11-27T08:18:19+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "873a53e330eccd746c0ed2801a4cab063ecd01df1b591a5b1b3f7596899da364"
+ },
+ "measures/163002.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/163002",
+  "fetched_at": "2026-11-27T08:18:20+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "67f47617fb8fa7b58fcd1d9909632d92f1019b4bb837ecb8a1820640754ce6fe"
+ },
+ "measures/163003.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/163003",
+  "fetched_at": "2026-11-27T08:18:21+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "76b882636a217c6fc0b8f34fb79e0ba4422db86f2f054ab7da46030c7a93bd82"
+ },
+ "measures/163004.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/163004",
+  "fetched_at": "2026-11-27T08:18:22+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "3bf88d756b839498b3a0b302842f1600e660e47877b55927caf295f9dd217384"
+ },
+ "measures/163005.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/163005",
+  "fetched_at": "2026-11-27T08:18:23+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "28d3b50bceffb6df4fa2387b5f8b44c595d5eb6b5fe8e7233cdbf283d76d8918"
+ },
+ "measures/163006.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/163006",
+  "fetched_at": "2026-11-27T08:18:24+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "abdcc8869b2003f9ba1a018a56746af60f7548d1aefdf65d449bcc047bdb105a"
+ },
+ "measures/163008.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/163008",
+  "fetched_at": "2026-11-27T08:18:25+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "91648eb96be33b79d3b2e6c88bb077e7c0ecbc1ad1bdcb71139bab9c0cd183e3"
+ },
+ "measures/163009.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/163009",
+  "fetched_at": "2026-11-27T08:18:26+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "b0d055074d6c6174d7a0dfff6e2740e943df1cc14254653dc422125b468270c5"
+ },
+ "measures/163010.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/163010",
+  "fetched_at": "2026-11-27T08:18:27+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "c033c6f5435a6c566123efc6694c0bac3d27b2f807048a4b11757c687445ff88"
+ },
+ "measures/163011.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/163011",
+  "fetched_at": "2026-11-27T08:18:28+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "38b39529a04356cd5c68c3397ed2b117870683571350fe13d2a728c0711e8982"
+ },
+ "measures/163012.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/163012",
+  "fetched_at": "2026-11-27T08:18:29+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "4e8f1f926bd9ff8859d2ca60daecf22d815a139edf7e21d72f8c112ded4a2b8a"
+ },
+ "measures/163013.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/163013",
+  "fetched_at": "2026-11-27T08:18:30+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "c990fe2aeb1e0e988f0b12ec849fc7b6780c282aef8468cdd909f63b2d37af44"
+ },
+ "measures/163014.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/163014",
+  "fetched_at": "2026-11-27T08:18:31+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "a5cf59f55703255abf02410f70eab253c47eb4a71f35d3976ea6f05b503b13f9"
+ },
+ "measures/163015.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/163015",
+  "fetched_at": "2026-11-27T08:18:32+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "d7a6cb03dc6bee1c0734215982825812ede51fb12afe62f541edf9c580d8a184"
+ },
+ "measures/163016.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/163016",
+  "fetched_at": "2026-11-27T08:18:33+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "52b313cae3bd25dd6184fc147593e72b1d1d4dc8e1f0e1c95b13e9c5f871fbdd"
+ },
+ "measures/163017.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/163017",
+  "fetched_at": "2026-11-27T08:18:34+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "9dd7d069a3ec815f6f2035d429ed086c823027c03a90f9c5d5e50bfe22c206d4"
+ },
+ "measures/163018.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/163018",
+  "fetched_at": "2026-11-27T08:18:35+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "f81f992efd7047ec9abfaaf61037042a4cd57925915cf30d1298014ec3bd5090"
+ },
+ "measures/163019.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/163019",
+  "fetched_at": "2026-11-27T08:18:36+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "236528f33b2827f3c4e66e442d3b67cd1783b6d1336a682196cdbee40ac6a1e1"
+ },
+ "measures/163020.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/163020",
+  "fetched_at": "2026-11-27T08:18:37+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "2ec77df074bf7eefe977b9d781102567129145aeef5c15a6af434e420d033ee4"
+ },
+ "measures/163021.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/163021",
+  "fetched_at": "2026-11-27T08:18:38+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "f775e4b703e99524f7908bf59b547033cced5edcc9aff2df6b752768936494ec"
+ },
+ "measures/163022.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/163022",
+  "fetched_at": "2026-11-27T08:18:39+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "7a7a7affdbf58439bb78461347c03d0888553f675c1ed43ab0c60405d90871df"
+ },
+ "measures/163023.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/163023",
+  "fetched_at": "2026-11-27T08:18:40+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "cca924f991b7b716ece44ddee389bc9473cd2f5a33c155329ca8ecb1d3ef9adc"
+ },
+ "measures/163024.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/163024",
+  "fetched_at": "2026-11-27T08:18:41+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "049b230870c9822c78dc0eeb4a21052fba604ab3bdd6e59f9cd112ceb1c056df"
+ },
+ "measures/163025.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/163025",
+  "fetched_at": "2026-11-27T08:18:42+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "6d184ab39106787dd587ed81d6ca830dffcacf7b2cb6e0dd7cf674af2f094a71"
+ },
+ "measures/163026.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/163026",
+  "fetched_at": "2026-11-27T08:18:43+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "9294f34d137ae3e43aaac3df9b2b320f42c9105142daa26745788a71465f3f92"
+ },
+ "measures/163027.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/163027",
+  "fetched_at": "2026-11-27T08:18:44+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "26477bce374d5f35be8e289bc0a3fe8bd1b35aa6b51d39f8ab741af57d64f4ba"
+ },
+ "measures/163028.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/163028",
+  "fetched_at": "2026-11-27T08:18:45+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "09dd4ec1cf9043e8c6369866446cfbb455050663fbdf688bebec4a9cb1b6ba61"
+ },
+ "measures/163029.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/163029",
+  "fetched_at": "2026-11-27T08:18:46+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "345009e82b84a8c0db273aa6f0e774486e680405495c86d10c78b13d9a39a79a"
+ },
+ "measures/163030.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/163030",
+  "fetched_at": "2026-11-27T08:18:47+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "1bd8f7f1e5ba656c8cfdba52dbf23eb6b075668815d75d3cc0605161e7876f94"
+ },
+ "measures/163031.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/163031",
+  "fetched_at": "2026-11-27T08:18:48+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "f49870ecfff9a76a19645e1bdb79de93bd3635aabda1ec5521e12e16c5e47269"
+ },
+ "measures/163033.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/163033",
+  "fetched_at": "2026-11-27T08:18:49+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "f81936f6029a15e67975ac6fc3259ddde29b21bf49f3214892fa012241079418"
+ },
+ "measures/163034.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/163034",
+  "fetched_at": "2026-11-27T08:18:50+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "8fd0fd9423a4b007a9eab0ed3c58512711513d11a96d1fde5e7ce5d35b7269d1"
+ },
+ "measures/163035.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/163035",
+  "fetched_at": "2026-11-27T08:18:51+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "372ea71f58859de611bcacb2018e7ef013650eb483e8db4b80d4fd1470a77187"
+ },
+ "measures/163036.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/163036",
+  "fetched_at": "2026-11-27T08:18:52+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "5d8342743cec01a4e30d1f8177493ecb74195d742a77fcbf7d42d04e7bef4e1f"
+ },
+ "measures/163037.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/163037",
+  "fetched_at": "2026-11-27T08:18:53+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "d40ca79e136513cb92955f0005eeac52755ed08e6d925eabf57fb558b7aabe35"
+ },
+ "measures/163038.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/163038",
+  "fetched_at": "2026-11-27T08:18:54+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "374e87a79a1716fc465d05caa70c8e48dea2c89787c901dc5bdd29d660e5ff18"
+ },
+ "measures/163039.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/163039",
+  "fetched_at": "2026-11-27T08:18:55+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "103524c0ab6dc12a7f5e96505751ddf4ebfbd7600ba354fd0a00044901a963d5"
+ },
+ "measures/163040.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/163040",
+  "fetched_at": "2026-11-27T08:18:56+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "10433d88506ef7bd2b2bf09470cfeb9ebfefd9a266627b84966cb3dffe10fb9b"
+ },
+ "measures/163041.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/163041",
+  "fetched_at": "2026-11-27T08:18:57+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "ae2f5f8f6273099bceadeb1a46e4500e2207efc5cd72dee28ff984a23d4788fc"
+ },
+ "measures/163042.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/163042",
+  "fetched_at": "2026-11-27T08:18:58+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "5fc3f3b2d5e1edfc5947b578f15f0bec07767a329efb9768411d90a13c7a639b"
+ },
+ "measures/163043.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/163043",
+  "fetched_at": "2026-11-27T08:18:59+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "0bbbae15af1b03fb1835f35cea8bbc0909c92063f0acd02ee6913a2dc087bb3c"
+ },
+ "measures/163044.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/163044",
+  "fetched_at": "2026-11-27T08:19:00+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "10b90225572f3a9b973a6e1e1155b4259e12049375b8e2b61eb6eefa7aabc8e4"
+ },
+ "measures/163045.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/163045",
+  "fetched_at": "2026-11-27T08:19:01+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "f6f13647859d7f98cf01bc464b5466416bcf11be20fe48161097cb3ddc510a1c"
+ },
+ "measures/163046.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/163046",
+  "fetched_at": "2026-11-27T08:19:02+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "c867308035ceca0797fefa7729c8b7fef16b44a6f89da6b4e9a768ec37d6c288"
+ },
+ "measures/163047.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/163047",
+  "fetched_at": "2026-11-27T08:19:03+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "fe56de8c784f89d638d8bcd41a9c20df5a36b706a9c2b0703a76eb8c87a353b3"
+ },
+ "measures/163048.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/163048",
+  "fetched_at": "2026-11-27T08:19:04+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "d5e30d37fb45af65169f0425070b36d3ffa4403c810314ad9155f2e1d967cf84"
+ },
+ "measures/163049.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/163049",
+  "fetched_at": "2026-11-27T08:19:05+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "feac6ddd0db0d6324d13767dad7c871b531b815a69233d5a64d243608e612c9b"
+ },
+ "measures/163050.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/163050",
+  "fetched_at": "2026-11-27T08:19:06+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "8f06b3cada0065947ff21de25de065c6859634383a05e4d731847cc2f81ec130"
+ },
+ "measures/163051.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/163051",
+  "fetched_at": "2026-11-27T08:19:07+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "af4ca7113f931fc0e9b1e8cde61363ad0b69c064386e541bfef5c08f981754e4"
+ },
+ "measures/163052.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/163052",
+  "fetched_at": "2026-11-27T08:19:08+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "b72b413ec9dbd9064f093b5e9a386ffe25a229fe9380132950c4e6cb4101e900"
+ },
+ "measures/163053.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/163053",
+  "fetched_at": "2026-11-27T08:19:09+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "57e0677083c50d055c260eb9588656777e06865654394d2ac87e23b72babd0aa"
+ },
+ "measures/163054.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/163054",
+  "fetched_at": "2026-11-27T08:19:10+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "50b3c5bea5fc89301c31a84219f9718fcdcc6cc7a0f2494666e84a87066bceb7"
+ },
+ "measures/163055.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/163055",
+  "fetched_at": "2026-11-27T08:19:11+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "1b54b922936198bbfd78a4f4da43c104c508f53b9eee1d3f9792e1e7bd4dacb8"
+ },
+ "measures/163056.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/163056",
+  "fetched_at": "2026-11-27T08:19:12+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "8f11fd11a031eabd1190aa4c7a3b3e4bb37035f88c162d9595a237d4e1acdb86"
+ },
+ "measures/163057.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/163057",
+  "fetched_at": "2026-11-27T08:19:13+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "c38e726162fd68364ebe5e426a0017e73f85647f7ee561e543a3e917e7137848"
+ },
+ "measures/163058.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/163058",
+  "fetched_at": "2026-11-27T08:19:14+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "7bcaf66f867b8e17fdcc190591b20acf9d9264e6c8f69ce0193edf0daab427ec"
+ },
+ "measures/163059.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/163059",
+  "fetched_at": "2026-11-27T08:19:15+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "ca4b9a5b99825709edf2e3b673d9cabf322861776d27b573f0d5c79e8385c7d5"
+ },
+ "measures/163060.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/163060",
+  "fetched_at": "2026-11-27T08:19:16+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "8aaead5347ac79c7dd760978eb8b6ec5f9af4097a1472a3334e35e8347b7f159"
+ },
+ "measures/163061.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/163061",
+  "fetched_at": "2026-11-27T08:19:17+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "18030333f26bd29955cdf2963db52ae4a000c207ea91f5544e60e30899f6705c"
+ },
+ "measures/163062.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/163062",
+  "fetched_at": "2026-11-27T08:19:18+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "4f56f495839cd1880d80baea4f78e6f4b94d5a1ed12bdd819794a354fc5705fd"
+ },
+ "measures/163063.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/163063",
+  "fetched_at": "2026-11-27T08:19:19+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "92c4f495cdb5bd3e5ba635d81d4ce0cfd2a1917b08e30060bfc6a91217d621b4"
+ },
+ "measures/163064.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/163064",
+  "fetched_at": "2026-11-27T08:19:20+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "73bc8d8723d1ae5a5e45d4cadb95f0b7cd91e1b74d1591561329676e0781371f"
+ },
+ "measures/163065.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/163065",
+  "fetched_at": "2026-11-27T08:19:21+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "6f2c67e9d35ccfd543d100627f386148a349fc7b8ccff729ea13cf9ba172db29"
+ },
+ "measures/163066.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/163066",
+  "fetched_at": "2026-11-27T08:19:22+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "e67dedb269438b33b49da00ec1f50b7b8b8304d4c907bf8dcdc4046a6f6e79af"
+ },
+ "measures/163067.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/163067",
+  "fetched_at": "2026-11-27T08:19:23+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "b0764da923da8c5303f5f7f21e9cee60eb78a5dcb31779638d48598e7e19e18e"
+ },
+ "measures/163068.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/163068",
+  "fetched_at": "2026-11-27T08:19:31+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "e19f03afe234403d7591e1b55799e0302dbe7bf93e2013700e7de70298ef5402"
+ },
+ "measures/163069.html.gz": {
+  "url": "https://sutra.oslpr.org/medidas/163069",
+  "fetched_at": "2026-11-27T08:19:32+00:00",
+  "http_status": 200,
+  "media_type": "text/html",
+  "sha256": "88fcef11f9d66bf0637e6151370c635658c2202bec32f9e760a2f9acbb7b0e0e"
+ }
+}

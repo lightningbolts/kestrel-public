@@ -1,0 +1,38 @@
+[
+ {
+  "id": "AAMkADU1YzdlYzhiLTAyNjEtNDY4Yi1iNjZhLTBlNDMxOTkzOWM0MQBGAAAAAAAJS6WYNFucSqxGGA2bYV6BRmzCBwDXLxuxcK2FRrMw3xMQD3d5AAAAAAENAADXLxuxcK2FRrMw3xMQD3d5AADZ2xknAAA=",
+  "start": "2026-12-14T12:00:00-05:00",
+  "subject": "Urban Affairs Committee",
+  "body": "",
+  "location": "Douglasville, GA",
+  "willBroadcast": false,
+  "livestreamUrl": null,
+  "isVimeo": false,
+  "agendaUri": "https://www.legis.ga.gov/api/document/agendas/senate/UAAgenda12.15.26.pdf",
+  "chamber": 2
+ },
+ {
+  "id": "AAMkAGVlOTIyZDgzLTk0ZjAtNGRjOS04ZTI1LTM5OTViYzMzOGQyMwBGAAAAAAAPKGGA2bgeKIigT4ah3ZloC8QlBwArdHPYbvGGA2f1SLAzeA8VF16TAAAAAAENAAAN6tdP5LTERqMIIJu7AWGeAABPHUPKAAA=",
+  "start": "2026-12-17T10:00:00-05:00",
+  "subject": "JOINT APPROPRIATIONS",
+  "body": "",
+  "location": "Appropriations Committee Room, 3rd Floor, LOB",
+  "willBroadcast": true,
+  "livestreamUrl": "https://Vimeo.com/showcase/11229026?autoplay=1",
+  "isVimeo": true,
+  "agendaUri": "https://www.legis.ga.gov/api/document/agendas/house/Appropriations%2FJoint%20House%20and%20Senate%20Appropriations%20Committe%20Meeting%2012-17-26.pdf",
+  "chamber": 1
+ },
+ {
+  "id": "AAMkADU1YzdlYzhiLTAyNjEtNDY4Yi1iNjZhLTBlNDMxOTkzOWM0MQBGAAAAAAAJS6WYNFucSqxGGA2bYV6BRmzCBwDXLxuxcK2FRrMw3xMQD3d5AAAAAAENAACdmmRRyDppRbkOta7oyZztAAAFMbIOAAA=",
+  "start": "2026-12-17T10:00:00-05:00",
+  "subject": "Joint Senate and House Appropriations Committee Meeting",
+  "body": "",
+  "location": "3402 LOB",
+  "willBroadcast": true,
+  "livestreamUrl": null,
+  "isVimeo": false,
+  "agendaUri": "https://www.legis.ga.gov/api/document/agendas/senate/JtAppropsAgenda12.17.26.pdf",
+  "chamber": 2
+ }
+]

@@ -1,0 +1,19 @@
+{
+ "_note": "Built by kestrel_ingest.districts.tiles from the file named in source; checked_by is empty until a person reviews the layout.",
+ "chamber_id": "dc-council",
+ "plan_year": 2026,
+ "source": "tl_2026_11_sldu.zip",
+ "cols": 3,
+ "rows": 4,
+ "checked_by": null,
+ "tiles": {
+  "1": [1, 1],
+  "2": [0, 2],
+  "3": [0, 1],
+  "4": [1, 0],
+  "5": [2, 1],
+  "6": [1, 2],
+  "7": [2, 2],
+  "8": [1, 3]
+ }
+}

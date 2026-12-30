@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfLegislation xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://WSLWebServices.leg.wa.gov/">
+  <Legislation>
+    <Biennium>2025-26</Biennium>
+    <BillId>SB 6132</BillId>
+    <BillNumber>6132</BillNumber>
+    <SubstituteVersion>0</SubstituteVersion>
+    <EngrossedVersion>0</EngrossedVersion>
+    <ShortLegislationType>
+      <ShortLegislationType>B</ShortLegislationType>
+      <LongLegislationType>Bill</LongLegislationType>
+    </ShortLegislationType>
+    <OriginalAgency>Senate</OriginalAgency>
+    <Active>true</Active>
+    <StateFiscalNote>true</StateFiscalNote>
+    <LocalFiscalNote>true</LocalFiscalNote>
+    <Appropriations>false</Appropriations>
+    <RequestedByGovernor>false</RequestedByGovernor>
+    <RequestedByBudgetCommittee>false</RequestedByBudgetCommittee>
+    <RequestedByDepartment>false</RequestedByDepartment>
+    <RequestedByOther>false</RequestedByOther>
+    <ShortDescription>Inland port district debt</ShortDescription>
+    <Request>S-3639.4</Request>
+    <IntroducedDate>2026-01-14T00:00:00</IntroducedDate>
+    <CurrentStatus>
+      <BillId>SB 6132</BillId>
+      <HistoryLine>Effective date 6/11/2026.</HistoryLine>
+      <ActionDate>2026-03-20T00:00:00</ActionDate>
+      <AmendedByOppositeBody>false</AmendedByOppositeBody>
+      <PartialVeto>false</PartialVeto>
+      <Veto>false</Veto>
+      <AmendmentsExist>false</AmendmentsExist>
+      <Status>C 121 L 26</Status>
+    </CurrentStatus>
+    <Sponsor>(Warnick)</Sponsor>
+    <PrimeSponsorID>12084</PrimeSponsorID>
+    <LongDescription>Authorizing a narrow modification to indebtedness limits for select inland port districts to ensure continued eligibility for federal funding for rail, power, and other critical public infrastructure improvements.</LongDescription>
+    <LegalTitle>AN ACT Relating to authorizing a narrow modification to indebtedness limits for select inland port districts to ensure continued eligibility for federal funding for rail, power, and other critical public infrastructure improvements;</LegalTitle>
+    <Companions />
+  </Legislation>
+</ArrayOfLegislation>

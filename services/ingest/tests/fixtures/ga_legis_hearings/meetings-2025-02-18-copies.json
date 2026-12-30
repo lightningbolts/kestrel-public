@@ -1,0 +1,50 @@
+[
+ {
+  "id": "AAMkAGVlOTIyZDgzLTk0ZjAtNGRjOS04ZTI1LTM5OTViYzMzOGQyMwBGAAAAAAAPKGGA2bgeKIigT4ah3ZloC8QlBwArdHPYbvGGA2f1SLAzeA8VF16TAAAAAAENAAArdHPYbvGGA2f1SLAzeA8VF16TAAALlbUGGA2fAAA=",
+  "start": "2025-02-18T17:00:00-05:00",
+  "subject": "RETIREMENT (Upon Adjournment of Public and Community Health)",
+  "body": "",
+  "location": "606 CLOB",
+  "willBroadcast": false,
+  "livestreamUrl": null,
+  "isVimeo": false,
+  "agendaUri": "https://www.legis.ga.gov/api/document/agendas/house/Retirement%2fRetirement 2.18.2025.pdf",
+  "chamber": 1
+ },
+ {
+  "id": "AAMkAGVlOTIyZDgzLTk0ZjAtNGRjOS04ZTI1LTM5OTViYzMzOGQyMwBGAAAAAAAPKGGA2bgeKIigT4ah3ZloC8QlBwArdHPYbvGGA2f1SLAzeA8VF16TAAAAAAENAAArdHPYbvGGA2f1SLAzeA8VF16TAAALlbVAAAA=",
+  "start": "2025-02-18T17:00:00-05:00",
+  "subject": "GAME, FISH AND PARKS (Upon Adjournment of Occupational/Professional Licensing)",
+  "body": "",
+  "location": "506 CLOB",
+  "willBroadcast": false,
+  "livestreamUrl": null,
+  "isVimeo": false,
+  "agendaUri": "https://www.legis.ga.gov/api/document/agendas/house/Game, Fish and Parks%2fMeeting Notice-2-18-25.pdf",
+  "chamber": 1
+ },
+ {
+  "id": "AAMkAGVlOTIyZDgzLTk0ZjAtNGRjOS04ZTI1LTM5OTViYzMzOGQyMwBGAAAAAAAPKGGA2bgeKIigT4ah3ZloC8QlBwArdHPYbvGGA2f1SLAzeA8VF16TAAAAAAENAAArdHPYbvGGA2f1SLAzeA8VF16TAABn68NZAAA=",
+  "start": "2025-02-18T17:00:00-05:00",
+  "subject": "GAME, FISH AND PARKS (Upon Adjournment of Occupational/Professional Licensing)",
+  "body": "",
+  "location": "506 CLOB",
+  "willBroadcast": true,
+  "livestreamUrl": "https://Vimeo.com/showcase/8988912?autoplay=1",
+  "isVimeo": true,
+  "agendaUri": "https://www.legis.ga.gov/api/document/agendas/house/Game, Fish and Parks%2fMeeting Notice-2-18-25.pdf",
+  "chamber": 1
+ },
+ {
+  "id": "AAMkAGVlOTIyZDgzLTk0ZjAtNGRjOS04ZTI1LTM5OTViYzMzOGQyMwBGAAAAAAAPKGGA2bgeKIigT4ah3ZloC8QlBwArdHPYbvGGA2f1SLAzeA8VF16TAAAAAAENAAArdHPYbvGGA2f1SLAzeA8VF16TAABn68NaAAA=",
+  "start": "2025-02-18T17:00:00-05:00",
+  "subject": "RETIREMENT (Upon Adjournment of Public and Community Health)",
+  "body": "",
+  "location": "606 CLOB",
+  "willBroadcast": true,
+  "livestreamUrl": "https://Vimeo.com/showcase/8972626?autoplay=1",
+  "isVimeo": true,
+  "agendaUri": "https://www.legis.ga.gov/api/document/agendas/house/Retirement%2fRetirement 2.18.2025.pdf",
+  "chamber": 1
+ }
+]

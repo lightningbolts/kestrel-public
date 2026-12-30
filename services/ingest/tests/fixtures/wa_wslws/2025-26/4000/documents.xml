@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfLegislativeDocument xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://WSLWebServices.leg.wa.gov/">
+  <LegislativeDocument>
+    <Name>4000</Name>
+    <ShortFriendlyName>Original Bill</ShortFriendlyName>
+    <Biennium>2025-26</Biennium>
+    <LongFriendlyName>House Joint Memorial 4000</LongFriendlyName>
+    <Description />
+    <Type>House Joint Memorials</Type>
+    <Class>Bills</Class>
+    <HtmUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bills/House Joint Memorials/4000-Martin Luther King, Jr. Way.htm</HtmUrl>
+    <HtmCreateDate>2025-01-09T12:06:09.48</HtmCreateDate>
+    <HtmLastModifiedDate>2025-01-09T12:06:09.48</HtmLastModifiedDate>
+    <PdfUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/House Joint Memorials/4000-Martin Luther King, Jr. Way.pdf</PdfUrl>
+    <PdfCreateDate>2025-01-09T12:06:09.677</PdfCreateDate>
+    <PdfLastModifiedDate>2025-01-09T12:06:09.677</PdfLastModifiedDate>
+    <BillId>HJM 4000</BillId>
+  </LegislativeDocument>
+  <LegislativeDocument>
+    <Name>4000-S</Name>
+    <ShortFriendlyName>Substitute Bill</ShortFriendlyName>
+    <Biennium>2025-26</Biennium>
+    <LongFriendlyName>Substitute House Joint Memorial 4000 as Recommended by Transportation</LongFriendlyName>
+    <Description />
+    <Type>House Joint Memorials</Type>
+    <Class>Bills</Class>
+    <HtmUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bills/House Joint Memorials/4000-S-Martin Luther King, Jr. Way.htm</HtmUrl>
+    <HtmCreateDate>2025-02-11T08:29:37.86</HtmCreateDate>
+    <HtmLastModifiedDate>2025-02-11T08:29:37.86</HtmLastModifiedDate>
+    <PdfUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/House Joint Memorials/4000-S-Martin Luther King, Jr. Way.pdf</PdfUrl>
+    <PdfCreateDate>2025-02-11T08:29:38.067</PdfCreateDate>
+    <PdfLastModifiedDate>2025-02-11T08:29:38.067</PdfLastModifiedDate>
+    <BillId>SHJM 4000</BillId>
+  </LegislativeDocument>
+</ArrayOfLegislativeDocument>

@@ -1,0 +1,50 @@
+{
+  "00.listing.gz": {
+    "bytes": 290790,
+    "fetched_at": "2026-11-29T06:12:16+00:00",
+    "sha256": "ebe3d3645572260cdd104405eb3513f1d7850d1fc90d58ccddeb48ee6ea6b3fa",
+    "status": 200,
+    "url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/House%20Bills/",
+    "user_agent": "Kestrel/0.0.0 (+https://github.com/lightningbolts/kestrel)"
+  },
+  "01.listing.gz": {
+    "bytes": 53551,
+    "fetched_at": "2026-11-29T06:12:17+00:00",
+    "sha256": "17a3ab2cea5f67a26c24e1fc61257192e97bfb42a5b0701c0ef6437052017a79",
+    "status": 200,
+    "url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/House%20Passed%20Legislature/",
+    "user_agent": "Kestrel/0.0.0 (+https://github.com/lightningbolts/kestrel)"
+  },
+  "02.listing.gz": {
+    "bytes": 49300,
+    "fetched_at": "2026-11-29T06:12:18+00:00",
+    "sha256": "f66175d239a5597abee76ed442fae0e27a1c126b6aee2d3012bdd5f01cf2b576",
+    "status": 200,
+    "url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/Session%20Laws/House/",
+    "user_agent": "Kestrel/0.0.0 (+https://github.com/lightningbolts/kestrel)"
+  },
+  "03.listing.gz": {
+    "bytes": 2367370,
+    "fetched_at": "2026-11-29T06:12:25+00:00",
+    "sha256": "e7c0f22d34ba97bd88258f1149a76a3133524329d6c0ea9e90c6a3c47d354410",
+    "status": 200,
+    "url": "https://data.capitol.hawaii.gov/sessions/session2026/bills/",
+    "user_agent": "Kestrel/0.0.0 (+https://github.com/lightningbolts/kestrel)"
+  },
+  "04.listing.gz": {
+    "bytes": 328854,
+    "fetched_at": "2026-11-29T06:12:27+00:00",
+    "sha256": "5c24df7b0790f6a59d2598383b9290b0a088031256d0b66e046564ebbb5a9c78",
+    "status": 200,
+    "url": "https://legislature.mi.gov/documents/2025-2026/billIntroduced/House/pdf/",
+    "user_agent": "Kestrel/0.0.0 (+https://github.com/lightningbolts/kestrel)"
+  },
+  "05.listing.gz": {
+    "bytes": 70685,
+    "fetched_at": "2026-11-29T06:12:34+00:00",
+    "sha256": "4efc22f7c37dd60e29f660a02125e458893efb4812453d07678704322b975d26",
+    "status": 200,
+    "url": "ftp://ftp.cga.ct.gov/2026/tob/h/pdf",
+    "user_agent": "Kestrel/0.0.0 (+https://github.com/lightningbolts/kestrel)"
+  }
+}

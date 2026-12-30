@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfHearing xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://WSLWebServices.leg.wa.gov/">
+  <Hearing>
+    <BillId>SB 6005</BillId>
+    <Biennium>2025-26</Biennium>
+    <CommitteeMeeting>
+      <AgendaId>33560</AgendaId>
+      <Agency>Senate</Agency>
+      <Committees>
+        <Committee>
+          <Id>438</Id>
+          <Name>Transportation</Name>
+          <LongName>Senate Transportation</LongName>
+          <Agency>Senate</Agency>
+          <Acronym>TRAN</Acronym>
+          <Phone />
+        </Committee>
+      </Committees>
+      <Room>Senate Hearing Rm 1 and Virtual</Room>
+      <Building>J.A. Cherberg</Building>
+      <Address>Olympia, WA</Address>
+      <City>Olympia</City>
+      <State>WA</State>
+      <ZipCode>0</ZipCode>
+      <Date>2026-01-13T16:00:00</Date>
+      <Cancelled>false</Cancelled>
+      <RevisedDate>0001-01-01T00:00:00</RevisedDate>
+      <ContactInformation />
+      <CommitteeType>Full Committee</CommitteeType>
+      <Notes>Possible executive session on bills heard in committee. Possible other business.
+
+See https://app.leg.wa.gov/CSI/Senate for testimony options. To view committee meetings or access the committee meeting documents, visit the Legislature's committee schedules, agendas, and documents website:  https://app.leg.wa.gov/committeeschedules</Notes>
+    </CommitteeMeeting>
+    <HearingType>Public</HearingType>
+    <HearingTypeDescription>Making supplemental transportation appropriations for the 2025-2027 fiscal biennium. (Remote Testimony Available).</HearingTypeDescription>
+  </Hearing>
+  <Hearing>
+    <BillId>SB 6005</BillId>
+    <Biennium>2025-26</Biennium>
+    <CommitteeMeeting>
+      <AgendaId>34001</AgendaId>
+      <Agency>Senate</Agency>
+      <Committees>
+        <Committee>
+          <Id>438</Id>
+          <Name>Transportation</Name>
+          <LongName>Senate Transportation</LongName>
+          <Agency>Senate</Agency>
+          <Acronym>TRAN</Acronym>
+          <Phone />
+        </Committee>
+      </Committees>
+      <Room>Senate Hearing Rm 1 and Virtual</Room>
+      <Building>J.A. Cherberg</Building>
+      <Address>Olympia, WA</Address>
+      <City>Olympia</City>
+      <State>WA</State>
+      <ZipCode>0</ZipCode>
+      <Date>2026-02-24T16:00:00</Date>
+      <Cancelled>false</Cancelled>
+      <RevisedDate>2026-02-23T08:33:04.2</RevisedDate>
+      <ContactInformation />
+      <CommitteeType>Full Committee</CommitteeType>
+      <Notes>Possible executive session on bills heard in committee. Possible other business. PSSB 6005, and related budget summary documents and project lists, are available at https://fiscal.wa.gov/statebudgets/2026proposals/st2026supp 
+
+See https://app.leg.wa.gov/CSI/Senate for testimony options. To view committee meetings or access the committee meeting documents, visit the Legislature's committee schedules, agendas, and documents website:  https://app.leg.wa.gov/committeeschedules</Notes>
+    </CommitteeMeeting>
+    <HearingType>Public</HearingType>
+    <HearingTypeDescription>Making supplemental transportation appropriations for the 2025-2027 fiscal biennium. (Hearing is on the Proposed Substitute.) (Remote Testimony Available).</HearingTypeDescription>
+  </Hearing>
+  <Hearing>
+    <BillId>SB 6005</BillId>
+    <Biennium>2025-26</Biennium>
+    <CommitteeMeeting>
+      <AgendaId>34002</AgendaId>
+      <Agency>Senate</Agency>
+      <Committees>
+        <Committee>
+          <Id>438</Id>
+          <Name>Transportation</Name>
+          <LongName>Senate Transportation</LongName>
+          <Agency>Senate</Agency>
+          <Acronym>TRAN</Acronym>
+          <Phone />
+        </Committee>
+      </Committees>
+      <Room>Senate Hearing Rm 1 and Virtual</Room>
+      <Building>J.A. Cherberg</Building>
+      <Address>Olympia, WA</Address>
+      <City>Olympia</City>
+      <State>WA</State>
+      <ZipCode>0</ZipCode>
+      <Date>2026-02-26T08:00:00</Date>
+      <Cancelled>false</Cancelled>
+      <RevisedDate>2026-02-24T16:05:31.76</RevisedDate>
+      <ContactInformation />
+      <CommitteeType>Full Committee</CommitteeType>
+      <Notes>Possible other business. The meeting is scheduled to end at 9:00 a.m.
+
+ To view committee meetings or access the committee meeting documents, visit the Legislature's committee schedules, agendas, and documents website:  https://app.leg.wa.gov/committeeschedules</Notes>
+    </CommitteeMeeting>
+    <HearingType>Executive</HearingType>
+    <HearingTypeDescription>Making supplemental transportation appropriations for the 2025-2027 fiscal biennium.</HearingTypeDescription>
+  </Hearing>
+</ArrayOfHearing>

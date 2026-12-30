@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfMember xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://WSLWebServices.leg.wa.gov/">
+  <Member>
+    <Id>29089</Id>
+    <Name>Jesse Salomon</Name>
+    <LongName>Senator Salomon</LongName>
+    <Agency>Senate</Agency>
+    <Acronym>SALO</Acronym>
+    <Party>Democrat</Party>
+    <District>32</District>
+    <Phone>(360) 786-7662</Phone>
+    <Email>jesse.salomon@leg.wa.gov</Email>
+    <FirstName>Jesse</FirstName>
+    <LastName>Salomon</LastName>
+  </Member>
+  <Member>
+    <Id>29548</Id>
+    <Name>Liz Lovelett</Name>
+    <LongName>Senator Lovelett</LongName>
+    <Agency>Senate</Agency>
+    <Acronym>LOVE</Acronym>
+    <Party>Democrat</Party>
+    <District>40</District>
+    <Phone>(360) 786-7678</Phone>
+    <Email>liz.lovelett@leg.wa.gov</Email>
+    <FirstName>Liz</FirstName>
+    <LastName>Lovelett</LastName>
+  </Member>
+  <Member>
+    <Id>34047</Id>
+    <Name>Nikki Torres</Name>
+    <LongName>Senator Torres</LongName>
+    <Agency>Senate</Agency>
+    <Acronym>TORR</Acronym>
+    <Party>Republican</Party>
+    <District>15</District>
+    <Phone>(360) 786-7684</Phone>
+    <Email>Nikki.Torres@leg.wa.gov</Email>
+    <FirstName>Nikki</FirstName>
+    <LastName>Torres</LastName>
+  </Member>
+  <Member>
+    <Id>17117</Id>
+    <Name>Jessica Bateman</Name>
+    <LongName>Senator Bateman</LongName>
+    <Agency>Senate</Agency>
+    <Acronym>BATE</Acronym>
+    <Party>Democrat</Party>
+    <District>22</District>
+    <Phone>(360) 786-7642</Phone>
+    <Email>jessica.bateman@leg.wa.gov</Email>
+    <FirstName>Jessica</FirstName>
+    <LastName>Bateman</LastName>
+  </Member>
+  <Member>
+    <Id>29096</Id>
+    <Name>Keith Goehner</Name>
+    <LongName>Senator Goehner</LongName>
+    <Agency>Senate</Agency>
+    <Acronym>GOEH</Acronym>
+    <Party>Republican</Party>
+    <District>12</District>
+    <Phone>(360) 786-7622</Phone>
+    <Email>keith.goehner@leg.wa.gov</Email>
+    <FirstName>Keith</FirstName>
+    <LastName>Goehner</LastName>
+  </Member>
+</ArrayOfMember>

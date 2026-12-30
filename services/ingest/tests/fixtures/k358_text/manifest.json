@@ -1,0 +1,16 @@
+{
+  "2026HJ-00042-R01-HB.PDF": {
+    "fetched_at": "2026-12-01T23:02:00+00:00",
+    "media_type": "application/pdf",
+    "sha256": "cfa7cf2b401d4d5d3f9e2d9a44dc7210b264c170a4167482b9a99bd41ec0a603",
+    "url": "https://www.cga.ct.gov/2026/tob/h/pdf/2026HJ-00042-R01-HB.PDF",
+    "user_agent": "Kestrel/0.0.0 (+https://github.com/lightningbolts/kestrel)"
+  },
+  "mt-HB0135_1.pdf": {
+    "fetched_at": "2026-12-01T23:01:35+00:00",
+    "media_type": "application/pdf",
+    "sha256": "634854647db848d8667eb766dbc86d6db21245c4dabdbee2ae6d5634752c707b",
+    "url": "https://docs.legmt.gov/download-ticket?ticketId=5bfba226-63b7-4598-9bd0-00d8e614a219",
+    "user_agent": "Kestrel/0.0.0 (+https://github.com/lightningbolts/kestrel)"
+  }
+}

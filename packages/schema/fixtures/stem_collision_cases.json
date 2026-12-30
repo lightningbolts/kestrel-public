@@ -1,0 +1,26 @@
+{
+  "_about": "K-1040 (decision 0910). One set of housing/house stem-collision cases for the two copies of the rule: apps/web/lib/data/stemCollision.ts and services/ingest/src/kestrel_ingest/alerts/match.py. Both test suites run every case against Postgres (apps/web/test/k1040-stem-collision.test.ts and services/ingest/tests/wa_wslws/test_k1040_stem_collision.py), so the two cannot drift. expected says whether the bill matches the query under the rule: when the query contains the word housing and not house, houses or housed, a bill also passes only if rewriting house/houses/housed to xhousex still matches.",
+  "cases": [
+    {"name": "housing finds housing", "query": "housing", "title": "Housing assistance program", "description": null, "subjects": [], "expected": true},
+    {"name": "housing skips a house subject", "query": "housing", "title": "A generic bill", "description": null, "subjects": ["SPEAKER OF THE HOUSE"], "expected": false},
+    {"name": "housing skips House Bill", "query": "housing", "title": "House Bill 1201", "description": null, "subjects": [], "expected": false},
+    {"name": "quoted affordable housing finds housing", "query": "\"affordable housing\"", "title": "Affordable housing program", "description": null, "subjects": [], "expected": true},
+    {"name": "housing or rent finds rent", "query": "housing or rent", "title": "Rent stabilization act", "description": null, "subjects": [], "expected": true},
+    {"name": "housing or rent skips a house-only bill", "query": "housing or rent", "title": "Speaker of the House", "description": null, "subjects": ["SPEAKER OF THE HOUSE"], "expected": false},
+    {"name": "housing -tax skips a tax bill", "query": "housing -tax", "title": "Housing and tax credits", "description": null, "subjects": [], "expected": false},
+    {"name": "housing -tax finds housing without tax", "query": "housing -tax", "title": "Housing assistance program", "description": null, "subjects": [], "expected": true},
+    {"name": "house finds a house bill", "query": "house", "title": "Speaker of the House", "description": null, "subjects": ["SPEAKER OF THE HOUSE"], "expected": true},
+    {"name": "house or housing finds a house bill", "query": "house or housing", "title": "Speaker of the House", "description": null, "subjects": ["SPEAKER OF THE HOUSE"], "expected": true},
+    {"name": "house or housing finds a housing bill", "query": "house or housing", "title": "Housing assistance program", "description": null, "subjects": [], "expected": true},
+    {"name": "housing's finds the possessive", "query": "housing's", "title": "Tenant protections for housing's residents", "description": null, "subjects": [], "expected": true},
+    {"name": "housing's skips a house-only bill", "query": "housing's", "title": "Speaker of the House", "description": null, "subjects": ["SPEAKER OF THE HOUSE"], "expected": false},
+    {"name": "low-income housing finds housing", "query": "low-income housing", "title": "Low-income housing tax credit", "description": null, "subjects": [], "expected": true},
+    {"name": "unhoused finds unhoused", "query": "unhoused", "title": "Services for unhoused residents", "description": null, "subjects": [], "expected": true},
+    {"name": "warehouse finds warehouse", "query": "warehouse", "title": "Warehouse safety standards", "description": null, "subjects": [], "expected": true},
+    {"name": "housing skips a warehouse bill", "query": "housing", "title": "Warehouse safety standards", "description": null, "subjects": [], "expected": false},
+    {"name": "housing finds a bill with both words", "query": "housing", "title": "House and housing policy", "description": "A bill about the House and a housing program.", "subjects": ["SPEAKER OF THE HOUSE", "Housing assistance"], "expected": true},
+    {"name": "housing finds housing in a description with a House title", "query": "housing", "title": "Speaker of the House", "description": "Housing assistance program", "subjects": ["SPEAKER OF THE HOUSE"], "expected": true},
+    {"name": "housing skips a houses bill", "query": "housing", "title": "Affordable houses program", "description": null, "subjects": [], "expected": false},
+    {"name": "housing skips a housed bill", "query": "housing", "title": "Housed residents services", "description": null, "subjects": [], "expected": false}
+  ]
+}

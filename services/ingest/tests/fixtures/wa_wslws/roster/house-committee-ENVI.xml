@@ -1,0 +1,276 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfMember xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://WSLWebServices.leg.wa.gov/">
+  <Member>
+    <Id>26175</Id>
+    <Name>Beth Doglio</Name>
+    <LongName>Representative Doglio</LongName>
+    <Agency>House</Agency>
+    <Acronym>DOGL</Acronym>
+    <Party>Democrat</Party>
+    <District>22</District>
+    <Phone>(360) 786-7940</Phone>
+    <Email>beth.doglio@leg.wa.gov</Email>
+    <FirstName>Beth</FirstName>
+    <LastName>Doglio</LastName>
+  </Member>
+  <Member>
+    <Id>27391</Id>
+    <Name>Zach Hall</Name>
+    <LongName>Representative Hall</LongName>
+    <Agency>House</Agency>
+    <Acronym>HALL</Acronym>
+    <Party>Democrat</Party>
+    <District>5</District>
+    <Phone>(360) 786-7852</Phone>
+    <Email>HALL_ZA@leg.wa.gov</Email>
+    <FirstName>Zach</FirstName>
+    <LastName>Hall</LastName>
+  </Member>
+  <Member>
+    <Id>21490</Id>
+    <Name>Mary Dye</Name>
+    <LongName>Representative Dye</LongName>
+    <Agency>House</Agency>
+    <Acronym>DYEM</Acronym>
+    <Party>Republican</Party>
+    <District>9</District>
+    <Phone>(360) 786-7942</Phone>
+    <Email>mary.dye@leg.wa.gov</Email>
+    <FirstName>Mary</FirstName>
+    <LastName>Dye</LastName>
+  </Member>
+  <Member>
+    <Id>31524</Id>
+    <Name>Mark Klicker</Name>
+    <LongName>Representative Klicker</LongName>
+    <Agency>House</Agency>
+    <Acronym>KLIC</Acronym>
+    <Party>Republican</Party>
+    <District>16</District>
+    <Phone>(360) 786-7836</Phone>
+    <Email>Mark.Klicker@leg.wa.gov</Email>
+    <FirstName>Mark</FirstName>
+    <LastName>Klicker</LastName>
+  </Member>
+  <Member>
+    <Id>31526</Id>
+    <Name>Peter Abbarno</Name>
+    <LongName>Representative Abbarno</LongName>
+    <Agency>House</Agency>
+    <Acronym>ABBA</Acronym>
+    <Party>Republican</Party>
+    <District>20</District>
+    <Phone>(360) 786-7896</Phone>
+    <Email>Peter.Abbarno@leg.wa.gov</Email>
+    <FirstName>Peter</FirstName>
+    <LastName>Abbarno</LastName>
+  </Member>
+  <Member>
+    <Id>35407</Id>
+    <Name>Hunter Abell</Name>
+    <LongName>Representative Abell</LongName>
+    <Agency>House</Agency>
+    <Acronym>ABEL</Acronym>
+    <Party>Republican</Party>
+    <District>7</District>
+    <Phone>(360) 786-7988</Phone>
+    <Email>Hunter.Abell@leg.wa.gov</Email>
+    <FirstName>Hunter</FirstName>
+    <LastName>Abell</LastName>
+  </Member>
+  <Member>
+    <Id>34025</Id>
+    <Name>Stephanie Barnard</Name>
+    <LongName>Representative Barnard</LongName>
+    <Agency>House</Agency>
+    <Acronym>BARN</Acronym>
+    <Party>Republican</Party>
+    <District>8</District>
+    <Phone>(360) 786-7986</Phone>
+    <Email>Stephanie.Barnard@leg.wa.gov</Email>
+    <FirstName>Stephanie</FirstName>
+    <LastName>Barnard</LastName>
+  </Member>
+  <Member>
+    <Id>31531</Id>
+    <Name>Liz Berry</Name>
+    <LongName>Representative Berry</LongName>
+    <Agency>House</Agency>
+    <Acronym>BERR</Acronym>
+    <Party>Democrat</Party>
+    <District>36</District>
+    <Phone>(360) 786-7860</Phone>
+    <Email>Liz.Berry@leg.wa.gov</Email>
+    <FirstName>Liz</FirstName>
+    <LastName>Berry</LastName>
+  </Member>
+  <Member>
+    <Id>29877</Id>
+    <Name>Davina Duerr</Name>
+    <LongName>Representative Duerr</LongName>
+    <Agency>House</Agency>
+    <Acronym>DUER</Acronym>
+    <Party>Democrat</Party>
+    <District>1</District>
+    <Phone>(360) 786-7928</Phone>
+    <Email>davina.duerr@leg.wa.gov</Email>
+    <FirstName>Davina</FirstName>
+    <LastName>Duerr</LastName>
+  </Member>
+  <Member>
+    <Id>17241</Id>
+    <Name>Jake Fey</Name>
+    <LongName>Representative Fey</LongName>
+    <Agency>House</Agency>
+    <Acronym>FEYJ</Acronym>
+    <Party>Democrat</Party>
+    <District>27</District>
+    <Phone>(360) 786-7974</Phone>
+    <Email>jake.fey@leg.wa.gov</Email>
+    <FirstName>Jake</FirstName>
+    <LastName>Fey</LastName>
+  </Member>
+  <Member>
+    <Id>31523</Id>
+    <Name>David Hackney</Name>
+    <LongName>Representative Hackney</LongName>
+    <Agency>House</Agency>
+    <Acronym>HACK</Acronym>
+    <Party>Democrat</Party>
+    <District>11</District>
+    <Phone>(360) 786-7956</Phone>
+    <Email>David.Hackney@leg.wa.gov</Email>
+    <FirstName>David</FirstName>
+    <LastName>Hackney</LastName>
+  </Member>
+  <Member>
+    <Id>26168</Id>
+    <Name>Shelley Kloba</Name>
+    <LongName>Representative Kloba</LongName>
+    <Agency>House</Agency>
+    <Acronym>KLOB</Acronym>
+    <Party>Democrat</Party>
+    <District>1</District>
+    <Phone>(360) 786-7900</Phone>
+    <Email>shelley.kloba@leg.wa.gov</Email>
+    <FirstName>Shelley</FirstName>
+    <LastName>Kloba</LastName>
+  </Member>
+  <Member>
+    <Id>35422</Id>
+    <Name>John Ley</Name>
+    <LongName>Representative Ley</LongName>
+    <Agency>House</Agency>
+    <Acronym>LEYJ</Acronym>
+    <Party>Republican</Party>
+    <District>18</District>
+    <Phone>(360) 786-7812</Phone>
+    <Email>John.Ley@leg.wa.gov</Email>
+    <FirstName>John</FirstName>
+    <LastName>Ley</LastName>
+  </Member>
+  <Member>
+    <Id>27494</Id>
+    <Name>Sharlett Mena</Name>
+    <LongName>Representative Mena</LongName>
+    <Agency>House</Agency>
+    <Acronym>MENA</Acronym>
+    <Party>Democrat</Party>
+    <District>29</District>
+    <Phone>(360) 786-7996</Phone>
+    <Email>sharlett.mena@leg.wa.gov</Email>
+    <FirstName>Sharlett</FirstName>
+    <LastName>Mena</LastName>
+  </Member>
+  <Member>
+    <Id>35414</Id>
+    <Name>Gloria Mendoza</Name>
+    <LongName>Representative Mendoza</LongName>
+    <Agency>House</Agency>
+    <Acronym>MEND</Acronym>
+    <Party>Republican</Party>
+    <District>14</District>
+    <Phone>(360) 786-7960</Phone>
+    <Email>Gloria.Mendoza@leg.wa.gov</Email>
+    <FirstName>Gloria</FirstName>
+    <LastName>Mendoza</LastName>
+  </Member>
+  <Member>
+    <Id>30127</Id>
+    <Name>Alex Ramel</Name>
+    <LongName>Representative Ramel</LongName>
+    <Agency>House</Agency>
+    <Acronym>RAME</Acronym>
+    <Party>Democrat</Party>
+    <District>40</District>
+    <Phone>(360) 786-7970</Phone>
+    <Email>alex.ramel@leg.wa.gov</Email>
+    <FirstName>Alex</FirstName>
+    <LastName>Ramel</LastName>
+  </Member>
+  <Member>
+    <Id>34023</Id>
+    <Name>Chris Stearns</Name>
+    <LongName>Representative Stearns</LongName>
+    <Agency>House</Agency>
+    <Acronym>STEA</Acronym>
+    <Party>Democrat</Party>
+    <District>47</District>
+    <Phone>(360) 786-7858</Phone>
+    <Email>Chris.Stearns@leg.wa.gov</Email>
+    <FirstName>Chris</FirstName>
+    <LastName>Stearns</LastName>
+  </Member>
+  <Member>
+    <Id>34036</Id>
+    <Name>Chipalo Street</Name>
+    <LongName>Representative Street</LongName>
+    <Agency>House</Agency>
+    <Acronym>STRE</Acronym>
+    <Party>Democrat</Party>
+    <District>37</District>
+    <Phone>(360) 786-7838</Phone>
+    <Email>Chipalo.Street@leg.wa.gov</Email>
+    <FirstName>Chipalo</FirstName>
+    <LastName>Street</LastName>
+  </Member>
+  <Member>
+    <Id>35431</Id>
+    <Name>David Stuebe</Name>
+    <LongName>Representative Stuebe</LongName>
+    <Agency>House</Agency>
+    <Acronym>STUE</Acronym>
+    <Party>Republican</Party>
+    <District>17</District>
+    <Phone>(360) 786-7976</Phone>
+    <Email>David.Stuebe@leg.wa.gov</Email>
+    <FirstName>David</FirstName>
+    <LastName>Stuebe</LastName>
+  </Member>
+  <Member>
+    <Id>16462</Id>
+    <Name>Sharon Wylie</Name>
+    <LongName>Representative Wylie</LongName>
+    <Agency>House</Agency>
+    <Acronym>WYLI</Acronym>
+    <Party>Democrat</Party>
+    <District>49</District>
+    <Phone>(360) 786-7924</Phone>
+    <Email>sharon.wylie@leg.wa.gov</Email>
+    <FirstName>Sharon</FirstName>
+    <LastName>Wylie</LastName>
+  </Member>
+  <Member>
+    <Id>29318</Id>
+    <Name>Alex Ybarra</Name>
+    <LongName>Representative Ybarra</LongName>
+    <Agency>House</Agency>
+    <Acronym>YBAR</Acronym>
+    <Party>Republican</Party>
+    <District>13</District>
+    <Phone>(360) 786-7808</Phone>
+    <Email>alex.ybarra@leg.wa.gov</Email>
+    <FirstName>Alex</FirstName>
+    <LastName>Ybarra</LastName>
+  </Member>
+</ArrayOfMember>

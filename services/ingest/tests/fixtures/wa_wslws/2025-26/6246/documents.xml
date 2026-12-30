@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfLegislativeDocument xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://WSLWebServices.leg.wa.gov/">
+  <LegislativeDocument>
+    <Name>6246</Name>
+    <ShortFriendlyName>Original Bill</ShortFriendlyName>
+    <Biennium>2025-26</Biennium>
+    <LongFriendlyName>Senate Bill 6246</LongFriendlyName>
+    <Description />
+    <Type>Senate Bills</Type>
+    <Class>Bills</Class>
+    <HtmUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bills/Senate Bills/6246.htm</HtmUrl>
+    <HtmCreateDate>2026-01-19T13:31:09.087</HtmCreateDate>
+    <HtmLastModifiedDate>2026-01-19T13:31:09.087</HtmLastModifiedDate>
+    <PdfUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/Senate Bills/6246.pdf</PdfUrl>
+    <PdfCreateDate>2026-01-19T13:31:09.353</PdfCreateDate>
+    <PdfLastModifiedDate>2026-01-19T13:31:09.353</PdfLastModifiedDate>
+    <BillId>ESB 6246</BillId>
+  </LegislativeDocument>
+  <LegislativeDocument>
+    <Name>6246.E</Name>
+    <ShortFriendlyName>Engrossed Bill</ShortFriendlyName>
+    <Biennium>2025-26</Biennium>
+    <LongFriendlyName>Engrossed Senate Bill 6246</LongFriendlyName>
+    <Description />
+    <Type>Senate Bills</Type>
+    <Class>Bills</Class>
+    <HtmUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bills/Senate Bills/6246.E.htm</HtmUrl>
+    <HtmCreateDate>2026-02-12T21:33:59.887</HtmCreateDate>
+    <HtmLastModifiedDate>2026-02-12T21:33:59.887</HtmLastModifiedDate>
+    <PdfUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/Senate Bills/6246.E.pdf</PdfUrl>
+    <PdfCreateDate>2026-02-12T21:34:00.103</PdfCreateDate>
+    <PdfLastModifiedDate>2026-02-12T21:34:00.103</PdfLastModifiedDate>
+    <BillId>ESB 6246</BillId>
+  </LegislativeDocument>
+  <LegislativeDocument>
+    <Name>6246.PL</Name>
+    <ShortFriendlyName>Bill as Passed Legislature</ShortFriendlyName>
+    <Biennium>2025-26</Biennium>
+    <LongFriendlyName>Engrossed Senate Bill 6246 - as passed by the Legislature</LongFriendlyName>
+    <Description />
+    <Type>Senate Passed Legislature</Type>
+    <Class>Bills</Class>
+    <HtmUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bills/Senate Passed Legislature/6246.PL.htm</HtmUrl>
+    <HtmCreateDate>2026-03-10T16:48:11.517</HtmCreateDate>
+    <HtmLastModifiedDate>2026-03-10T16:48:11.517</HtmLastModifiedDate>
+    <PdfUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/Senate Passed Legislature/6246.PL.pdf</PdfUrl>
+    <PdfCreateDate>2026-03-10T16:48:11.67</PdfCreateDate>
+    <PdfLastModifiedDate>2026-03-10T16:48:11.67</PdfLastModifiedDate>
+    <BillId>ESB 6246</BillId>
+  </LegislativeDocument>
+  <LegislativeDocument>
+    <Name>6246.SL</Name>
+    <ShortFriendlyName>Session Law</ShortFriendlyName>
+    <Biennium>2025-26</Biennium>
+    <LongFriendlyName>Engrossed Senate Bill 6246 - Session Law Chapter 253 Year 2026</LongFriendlyName>
+    <Description>C 253 L 26</Description>
+    <Type>Session Laws</Type>
+    <Class>Bills</Class>
+    <HtmUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bills/Session Laws/Senate/6246.SL.htm</HtmUrl>
+    <HtmCreateDate>2026-04-01T13:43:47.613</HtmCreateDate>
+    <HtmLastModifiedDate>2026-04-01T13:43:47.613</HtmLastModifiedDate>
+    <PdfUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/Session Laws/Senate/6246.SL.pdf</PdfUrl>
+    <PdfCreateDate>2026-04-01T13:43:47.787</PdfCreateDate>
+    <PdfLastModifiedDate>2026-04-01T13:43:47.787</PdfLastModifiedDate>
+    <BillId>ESB 6246</BillId>
+  </LegislativeDocument>
+</ArrayOfLegislativeDocument>

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfLegislation xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://WSLWebServices.leg.wa.gov/">
+  <Legislation>
+    <Biennium>2025-26</Biennium>
+    <BillId>SB 5251</BillId>
+    <BillNumber>5251</BillNumber>
+    <SubstituteVersion>0</SubstituteVersion>
+    <EngrossedVersion>0</EngrossedVersion>
+    <ShortLegislationType>
+      <ShortLegislationType>B</ShortLegislationType>
+      <LongLegislationType>Bill</LongLegislationType>
+    </ShortLegislationType>
+    <OriginalAgency>Senate</OriginalAgency>
+    <Active>true</Active>
+    <StateFiscalNote>true</StateFiscalNote>
+    <LocalFiscalNote>true</LocalFiscalNote>
+    <Appropriations>false</Appropriations>
+    <RequestedByGovernor>false</RequestedByGovernor>
+    <RequestedByBudgetCommittee>false</RequestedByBudgetCommittee>
+    <RequestedByDepartment>false</RequestedByDepartment>
+    <RequestedByOther>false</RequestedByOther>
+    <ShortDescription>Lodging tax revenues</ShortDescription>
+    <Request>S-0410.1</Request>
+    <IntroducedDate>2025-01-14T00:00:00</IntroducedDate>
+    <CurrentStatus>
+      <BillId>SB 5251</BillId>
+      <HistoryLine>Due to Senate committee reorganization, referred to Business, Trade &amp; Economic Development.</HistoryLine>
+      <ActionDate>2026-01-12T00:00:00</ActionDate>
+      <AmendedByOppositeBody>false</AmendedByOppositeBody>
+      <PartialVeto>false</PartialVeto>
+      <Veto>false</Veto>
+      <AmendmentsExist>false</AmendmentsExist>
+      <Status>S Business, Trade</Status>
+    </CurrentStatus>
+    <Sponsor>(Christian)</Sponsor>
+    <PrimeSponsorID>18458</PrimeSponsorID>
+    <LongDescription>Concerning lodging tax revenues.</LongDescription>
+    <LegalTitle>AN ACT Relating to lodging tax revenues;</LegalTitle>
+    <Companions />
+  </Legislation>
+</ArrayOfLegislation>

@@ -1,0 +1,1676 @@
+{
+ "source": "co-leg",
+ "source_key": "SJM26-001",
+ "other_source_keys": [],
+ "jurisdiction_id": "ocd-jurisdiction/country:us/state:co/government",
+ "session_identifier": "2026A",
+ "bill_type": "SJM",
+ "base_number": 1,
+ "identifier": "SJM 1",
+ "origin_chamber_id": "co-upper",
+ "title": "Concerning memorializing Senator Faith Winter.",
+ "short_title": "Memorializing Senator Faith Winter",
+ "description": null,
+ "classification": [
+  "joint memorial"
+ ],
+ "subjects": [],
+ "introduced_on": "2026-02-10",
+ "effective_on": null,
+ "session_law_cite": null,
+ "actions": [
+  {
+   "acted_on": "2026-02-10",
+   "chamber_id": "co-upper",
+   "actor": "chamber",
+   "description": "Introduced In Senate - Assigned to",
+   "classification": [
+    "introduction"
+   ],
+   "committee_source_key": null
+  },
+  {
+   "acted_on": "2026-02-10",
+   "chamber_id": "co-upper",
+   "actor": "chamber",
+   "description": "Senate Third Reading Laid Over to 02/13/2026 - No Amendments",
+   "classification": [
+    "deferral"
+   ],
+   "committee_source_key": null
+  },
+  {
+   "acted_on": "2026-02-13",
+   "chamber_id": "co-upper",
+   "actor": "chamber",
+   "description": "Senate Third Reading Passed - No Amendments",
+   "classification": [
+    "reading-3",
+    "passage"
+   ],
+   "committee_source_key": null
+  },
+  {
+   "acted_on": "2026-02-17",
+   "chamber_id": "co-lower",
+   "actor": "chamber",
+   "description": "Introduced In House - Assigned to",
+   "classification": [
+    "introduction"
+   ],
+   "committee_source_key": null
+  },
+  {
+   "acted_on": "2026-02-19",
+   "chamber_id": "co-lower",
+   "actor": "chamber",
+   "description": "House Third Reading Laid Over Daily - No Amendments",
+   "classification": [
+    "deferral"
+   ],
+   "committee_source_key": null
+  },
+  {
+   "acted_on": "2026-03-06",
+   "chamber_id": "co-lower",
+   "actor": "chamber",
+   "description": "House Second Reading Laid Over Daily - No Amendments",
+   "classification": [
+    "deferral"
+   ],
+   "committee_source_key": null
+  },
+  {
+   "acted_on": "2026-04-17",
+   "chamber_id": "co-lower",
+   "actor": "chamber",
+   "description": "House Third Reading Passed - No Amendments",
+   "classification": [
+    "reading-3",
+    "passage"
+   ],
+   "committee_source_key": null
+  },
+  {
+   "acted_on": "2026-04-20",
+   "chamber_id": "co-upper",
+   "actor": "chamber",
+   "description": "Signed by the President of the Senate",
+   "classification": [],
+   "committee_source_key": null
+  },
+  {
+   "acted_on": "2026-04-20",
+   "chamber_id": "co-lower",
+   "actor": "chamber",
+   "description": "Signed by the Speaker of the House",
+   "classification": [],
+   "committee_source_key": null
+  }
+ ],
+ "versions": [
+  {
+   "source_version_key": "bill_files/111704",
+   "version_label": "Introduced",
+   "note": null,
+   "version_date": "2026-02-10",
+   "url": "https://leg.colorado.gov/bill_files/111704/download",
+   "media_type": "application/pdf"
+  },
+  {
+   "source_version_key": "bill_files/112003",
+   "version_label": "Engrossed",
+   "note": null,
+   "version_date": "2026-02-13",
+   "url": "https://leg.colorado.gov/bill_files/112003/download",
+   "media_type": "application/pdf"
+  },
+  {
+   "source_version_key": "bill_files/114838",
+   "version_label": "Revised",
+   "note": null,
+   "version_date": "2026-04-17",
+   "url": "https://leg.colorado.gov/bill_files/114838/download",
+   "media_type": "application/pdf"
+  },
+  {
+   "source_version_key": "bill_files/114868",
+   "version_label": "Resolution/Memorial",
+   "note": null,
+   "version_date": "2026-04-17",
+   "url": "https://leg.colorado.gov/bill_files/114868/download",
+   "media_type": "application/pdf"
+  },
+  {
+   "source_version_key": "bill_files/114927",
+   "version_label": "Signed Act",
+   "note": null,
+   "version_date": "2026-04-20",
+   "url": "https://leg.colorado.gov/bill_files/114927/download",
+   "media_type": "application/pdf"
+  }
+ ],
+ "sponsors": [
+  {
+   "name_raw": "L. Cutter",
+   "kind": "primary",
+   "ordinal": 1,
+   "person_id": null,
+   "source_member_id": "lisa-cutter",
+   "ocd_person_id": null,
+   "chamber_id": "co-upper",
+   "added_on": null,
+   "removed_on": null
+  },
+  {
+   "name_raw": "J. Marchman",
+   "kind": "primary",
+   "ordinal": 2,
+   "person_id": null,
+   "source_member_id": "janice-marchman",
+   "ocd_person_id": null,
+   "chamber_id": "co-upper",
+   "added_on": null,
+   "removed_on": null
+  },
+  {
+   "name_raw": "J. Willford",
+   "kind": "primary",
+   "ordinal": 3,
+   "person_id": null,
+   "source_member_id": "jenny-willford",
+   "ocd_person_id": null,
+   "chamber_id": "co-lower",
+   "added_on": null,
+   "removed_on": null
+  },
+  {
+   "name_raw": "J. Amabile",
+   "kind": "cosponsor",
+   "ordinal": 4,
+   "person_id": null,
+   "source_member_id": "judy-amabile",
+   "ocd_person_id": null,
+   "chamber_id": "co-upper",
+   "added_on": null,
+   "removed_on": null
+  },
+  {
+   "name_raw": "M. Ball",
+   "kind": "cosponsor",
+   "ordinal": 5,
+   "person_id": null,
+   "source_member_id": "matt-ball",
+   "ocd_person_id": null,
+   "chamber_id": "co-upper",
+   "added_on": null,
+   "removed_on": null
+  },
+  {
+   "name_raw": "J. Bridges",
+   "kind": "cosponsor",
+   "ordinal": 6,
+   "person_id": null,
+   "source_member_id": "jeff-bridges",
+   "ocd_person_id": null,
+   "chamber_id": "co-upper",
+   "added_on": null,
+   "removed_on": null
+  },
+  {
+   "name_raw": "S. Bright",
+   "kind": "cosponsor",
+   "ordinal": 7,
+   "person_id": null,
+   "source_member_id": "scott-bright",
+   "ocd_person_id": null,
+   "chamber_id": "co-upper",
+   "added_on": null,
+   "removed_on": null
+  },
+  {
+   "name_raw": "J. Carson",
+   "kind": "cosponsor",
+   "ordinal": 8,
+   "person_id": null,
+   "source_member_id": "john-carson",
+   "ocd_person_id": null,
+   "chamber_id": "co-upper",
+   "added_on": null,
+   "removed_on": null
+  },
+  {
+   "name_raw": "M. Catlin",
+   "kind": "cosponsor",
+   "ordinal": 9,
+   "person_id": null,
+   "source_member_id": "marc-catlin",
+   "ocd_person_id": null,
+   "chamber_id": "co-upper",
+   "added_on": null,
+   "removed_on": null
+  },
+  {
+   "name_raw": "J. Coleman",
+   "kind": "cosponsor",
+   "ordinal": 10,
+   "person_id": null,
+   "source_member_id": "james-coleman",
+   "ocd_person_id": null,
+   "chamber_id": "co-upper",
+   "added_on": null,
+   "removed_on": null
+  },
+  {
+   "name_raw": "J. Danielson",
+   "kind": "cosponsor",
+   "ordinal": 11,
+   "person_id": null,
+   "source_member_id": "jessie-danielson",
+   "ocd_person_id": null,
+   "chamber_id": "co-upper",
+   "added_on": null,
+   "removed_on": null
+  },
+  {
+   "name_raw": "T. Exum",
+   "kind": "cosponsor",
+   "ordinal": 12,
+   "person_id": null,
+   "source_member_id": "tony-exum",
+   "ocd_person_id": null,
+   "chamber_id": "co-upper",
+   "added_on": null,
+   "removed_on": null
+  },
+  {
+   "name_raw": "L. Frizell",
+   "kind": "cosponsor",
+   "ordinal": 13,
+   "person_id": null,
+   "source_member_id": "lisa-frizell",
+   "ocd_person_id": null,
+   "chamber_id": "co-upper",
+   "added_on": null,
+   "removed_on": null
+  },
+  {
+   "name_raw": "J. Gonzales",
+   "kind": "cosponsor",
+   "ordinal": 14,
+   "person_id": null,
+   "source_member_id": "julie-gonzales",
+   "ocd_person_id": null,
+   "chamber_id": "co-upper",
+   "added_on": null,
+   "removed_on": null
+  },
+  {
+   "name_raw": "N. Hinrichsen",
+   "kind": "cosponsor",
+   "ordinal": 15,
+   "person_id": null,
+   "source_member_id": "nick-hinrichsen",
+   "ocd_person_id": null,
+   "chamber_id": "co-upper",
+   "added_on": null,
+   "removed_on": null
+  },
+  {
+   "name_raw": "I. Jodeh",
+   "kind": "cosponsor",
+   "ordinal": 16,
+   "person_id": null,
+   "source_member_id": "iman-jodeh",
+   "ocd_person_id": null,
+   "chamber_id": "co-upper",
+   "added_on": null,
+   "removed_on": null
+  },
+  {
+   "name_raw": "C. Kipp",
+   "kind": "cosponsor",
+   "ordinal": 17,
+   "person_id": null,
+   "source_member_id": "cathy-kipp",
+   "ocd_person_id": null,
+   "chamber_id": "co-upper",
+   "added_on": null,
+   "removed_on": null
+  },
+  {
+   "name_raw": "B. Kirkmeyer",
+   "kind": "cosponsor",
+   "ordinal": 18,
+   "person_id": null,
+   "source_member_id": "barbara-kirkmeyer",
+   "ocd_person_id": null,
+   "chamber_id": "co-upper",
+   "added_on": null,
+   "removed_on": null
+  },
+  {
+   "name_raw": "C. Kolker",
+   "kind": "cosponsor",
+   "ordinal": 19,
+   "person_id": null,
+   "source_member_id": "chris-kolker",
+   "ocd_person_id": null,
+   "chamber_id": "co-upper",
+   "added_on": null,
+   "removed_on": null
+  },
+  {
+   "name_raw": "W. Lindstedt",
+   "kind": "cosponsor",
+   "ordinal": 20,
+   "person_id": null,
+   "source_member_id": "william-lindstedt",
+   "ocd_person_id": null,
+   "chamber_id": "co-upper",
+   "added_on": null,
+   "removed_on": null
+  },
+  {
+   "name_raw": "D. Michaelson Jenet",
+   "kind": "cosponsor",
+   "ordinal": 21,
+   "person_id": null,
+   "source_member_id": "dafna-michaelson-jenet",
+   "ocd_person_id": null,
+   "chamber_id": "co-upper",
+   "added_on": null,
+   "removed_on": null
+  },
+  {
+   "name_raw": "K. Mullica",
+   "kind": "cosponsor",
+   "ordinal": 22,
+   "person_id": null,
+   "source_member_id": "kyle-mullica",
+   "ocd_person_id": null,
+   "chamber_id": "co-upper",
+   "added_on": null,
+   "removed_on": null
+  },
+  {
+   "name_raw": "J. Rich",
+   "kind": "cosponsor",
+   "ordinal": 23,
+   "person_id": null,
+   "source_member_id": "janice-rich",
+   "ocd_person_id": null,
+   "chamber_id": "co-upper",
+   "added_on": null,
+   "removed_on": null
+  },
+  {
+   "name_raw": "R. Rodriguez",
+   "kind": "cosponsor",
+   "ordinal": 24,
+   "person_id": null,
+   "source_member_id": "robert-rodriguez",
+   "ocd_person_id": null,
+   "chamber_id": "co-upper",
+   "added_on": null,
+   "removed_on": null
+  },
+  {
+   "name_raw": "C. Simpson",
+   "kind": "cosponsor",
+   "ordinal": 25,
+   "person_id": null,
+   "source_member_id": "cleave-simpson",
+   "ocd_person_id": null,
+   "chamber_id": "co-upper",
+   "added_on": null,
+   "removed_on": null
+  },
+  {
+   "name_raw": "M. Snyder",
+   "kind": "cosponsor",
+   "ordinal": 26,
+   "person_id": null,
+   "source_member_id": "marc-snyder",
+   "ocd_person_id": null,
+   "chamber_id": "co-upper",
+   "added_on": null,
+   "removed_on": null
+  },
+  {
+   "name_raw": "T. Sullivan",
+   "kind": "cosponsor",
+   "ordinal": 27,
+   "person_id": null,
+   "source_member_id": "tom-sullivan",
+   "ocd_person_id": null,
+   "chamber_id": "co-upper",
+   "added_on": null,
+   "removed_on": null
+  },
+  {
+   "name_raw": "K. Wallace",
+   "kind": "cosponsor",
+   "ordinal": 28,
+   "person_id": null,
+   "source_member_id": "katie-wallace",
+   "ocd_person_id": null,
+   "chamber_id": "co-upper",
+   "added_on": null,
+   "removed_on": null
+  },
+  {
+   "name_raw": "M. Weissman",
+   "kind": "cosponsor",
+   "ordinal": 29,
+   "person_id": null,
+   "source_member_id": "mike-weissman",
+   "ocd_person_id": null,
+   "chamber_id": "co-upper",
+   "added_on": null,
+   "removed_on": null
+  },
+  {
+   "name_raw": "L. Zamora Wilson",
+   "kind": "cosponsor",
+   "ordinal": 30,
+   "person_id": null,
+   "source_member_id": "lynda-zamora-wilson",
+   "ocd_person_id": null,
+   "chamber_id": "co-upper",
+   "added_on": null,
+   "removed_on": null
+  },
+  {
+   "name_raw": "J. Bacon",
+   "kind": "cosponsor",
+   "ordinal": 31,
+   "person_id": null,
+   "source_member_id": "jennifer-bacon",
+   "ocd_person_id": null,
+   "chamber_id": "co-lower",
+   "added_on": null,
+   "removed_on": null
+  },
+  {
+   "name_raw": "A. Boesenecker",
+   "kind": "cosponsor",
+   "ordinal": 32,
+   "person_id": null,
+   "source_member_id": "andrew-boesenecker",
+   "ocd_person_id": null,
+   "chamber_id": "co-lower",
+   "added_on": null,
+   "removed_on": null
+  },
+  {
+   "name_raw": "K. Brown",
+   "kind": "cosponsor",
+   "ordinal": 33,
+   "person_id": null,
+   "source_member_id": "kyle-brown",
+   "ocd_person_id": null,
+   "chamber_id": "co-lower",
+   "added_on": null,
+   "removed_on": null
+  },
+  {
+   "name_raw": "S. Camacho",
+   "kind": "cosponsor",
+   "ordinal": 34,
+   "person_id": null,
+   "source_member_id": "sean-camacho",
+   "ocd_person_id": null,
+   "chamber_id": "co-lower",
+   "added_on": null,
+   "removed_on": null
+  },
+  {
+   "name_raw": "M. Carter",
+   "kind": "cosponsor",
+   "ordinal": 35,
+   "person_id": null,
+   "source_member_id": "michael-carter",
+   "ocd_person_id": null,
+   "chamber_id": "co-lower",
+   "added_on": null,
+   "removed_on": null
+  },
+  {
+   "name_raw": "C. Clifford",
+   "kind": "cosponsor",
+   "ordinal": 36,
+   "person_id": null,
+   "source_member_id": "chad-clifford",
+   "ocd_person_id": null,
+   "chamber_id": "co-lower",
+   "added_on": null,
+   "removed_on": null
+  },
+  {
+   "name_raw": "M. Duran",
+   "kind": "cosponsor",
+   "ordinal": 37,
+   "person_id": null,
+   "source_member_id": "monica-duran",
+   "ocd_person_id": null,
+   "chamber_id": "co-lower",
+   "added_on": null,
+   "removed_on": null
+  },
+  {
+   "name_raw": "R. English",
+   "kind": "cosponsor",
+   "ordinal": 38,
+   "person_id": null,
+   "source_member_id": "regina-english",
+   "ocd_person_id": null,
+   "chamber_id": "co-lower",
+   "added_on": null,
+   "removed_on": null
+  },
+  {
+   "name_raw": "C. Espenoza",
+   "kind": "cosponsor",
+   "ordinal": 39,
+   "person_id": null,
+   "source_member_id": "cecelia-espenoza",
+   "ocd_person_id": null,
+   "chamber_id": "co-lower",
+   "added_on": null,
+   "removed_on": null
+  },
+  {
+   "name_raw": "L. Feret",
+   "kind": "cosponsor",
+   "ordinal": 40,
+   "person_id": null,
+   "source_member_id": "lisa-feret",
+   "ocd_person_id": null,
+   "chamber_id": "co-lower",
+   "added_on": null,
+   "removed_on": null
+  },
+  {
+   "name_raw": "M. Froelich",
+   "kind": "cosponsor",
+   "ordinal": 41,
+   "person_id": null,
+   "source_member_id": "meg-froelich",
+   "ocd_person_id": null,
+   "chamber_id": "co-lower",
+   "added_on": null,
+   "removed_on": null
+  },
+  {
+   "name_raw": "L. García",
+   "kind": "cosponsor",
+   "ordinal": 42,
+   "person_id": null,
+   "source_member_id": "lorena-garcia",
+   "ocd_person_id": null,
+   "chamber_id": "co-lower",
+   "added_on": null,
+   "removed_on": null
+  },
+  {
+   "name_raw": "L. Gilchrist",
+   "kind": "cosponsor",
+   "ordinal": 43,
+   "person_id": null,
+   "source_member_id": "lindsay-gilchrist",
+   "ocd_person_id": null,
+   "chamber_id": "co-lower",
+   "added_on": null,
+   "removed_on": null
+  },
+  {
+   "name_raw": "L. Goldstein",
+   "kind": "cosponsor",
+   "ordinal": 44,
+   "person_id": null,
+   "source_member_id": "lori-goldstein",
+   "ocd_person_id": null,
+   "chamber_id": "co-lower",
+   "added_on": null,
+   "removed_on": null
+  },
+  {
+   "name_raw": "E. Hamrick",
+   "kind": "cosponsor",
+   "ordinal": 45,
+   "person_id": null,
+   "source_member_id": "eliza-hamrick",
+   "ocd_person_id": null,
+   "chamber_id": "co-lower",
+   "added_on": null,
+   "removed_on": null
+  },
+  {
+   "name_raw": "J. Jackson",
+   "kind": "cosponsor",
+   "ordinal": 46,
+   "person_id": null,
+   "source_member_id": "jamie-jackson",
+   "ocd_person_id": null,
+   "chamber_id": "co-lower",
+   "added_on": null,
+   "removed_on": null
+  },
+  {
+   "name_raw": "J. Joseph",
+   "kind": "cosponsor",
+   "ordinal": 47,
+   "person_id": null,
+   "source_member_id": "junie-joseph",
+   "ocd_person_id": null,
+   "chamber_id": "co-lower",
+   "added_on": null,
+   "removed_on": null
+  },
+  {
+   "name_raw": "S. Lieder",
+   "kind": "cosponsor",
+   "ordinal": 48,
+   "person_id": null,
+   "source_member_id": "sheila-lieder",
+   "ocd_person_id": null,
+   "chamber_id": "co-lower",
+   "added_on": null,
+   "removed_on": null
+  },
+  {
+   "name_raw": "M. Lindsay",
+   "kind": "cosponsor",
+   "ordinal": 49,
+   "person_id": null,
+   "source_member_id": "mandy-lindsay",
+   "ocd_person_id": null,
+   "chamber_id": "co-lower",
+   "added_on": null,
+   "removed_on": null
+  },
+  {
+   "name_raw": "M. Lukens",
+   "kind": "cosponsor",
+   "ordinal": 50,
+   "person_id": null,
+   "source_member_id": "meghan-lukens",
+   "ocd_person_id": null,
+   "chamber_id": "co-lower",
+   "added_on": null,
+   "removed_on": null
+  },
+  {
+   "name_raw": "J. Mabrey",
+   "kind": "cosponsor",
+   "ordinal": 51,
+   "person_id": null,
+   "source_member_id": "javier-mabrey",
+   "ocd_person_id": null,
+   "chamber_id": "co-lower",
+   "added_on": null,
+   "removed_on": null
+  },
+  {
+   "name_raw": "M. Martinez",
+   "kind": "cosponsor",
+   "ordinal": 52,
+   "person_id": null,
+   "source_member_id": "matthew-martinez",
+   "ocd_person_id": null,
+   "chamber_id": "co-lower",
+   "added_on": null,
+   "removed_on": null
+  },
+  {
+   "name_raw": "T. Mauro",
+   "kind": "cosponsor",
+   "ordinal": 53,
+   "person_id": null,
+   "source_member_id": "tisha-mauro",
+   "ocd_person_id": null,
+   "chamber_id": "co-lower",
+   "added_on": null,
+   "removed_on": null
+  },
+  {
+   "name_raw": "J. McCluskie",
+   "kind": "cosponsor",
+   "ordinal": 54,
+   "person_id": null,
+   "source_member_id": "julie-mccluskie",
+   "ocd_person_id": null,
+   "chamber_id": "co-lower",
+   "added_on": null,
+   "removed_on": null
+  },
+  {
+   "name_raw": "K. McCormick",
+   "kind": "cosponsor",
+   "ordinal": 55,
+   "person_id": null,
+   "source_member_id": "karen-mccormick",
+   "ocd_person_id": null,
+   "chamber_id": "co-lower",
+   "added_on": null,
+   "removed_on": null
+  },
+  {
+   "name_raw": "K. Nguyen",
+   "kind": "cosponsor",
+   "ordinal": 56,
+   "person_id": null,
+   "source_member_id": "kenny-nguyen",
+   "ocd_person_id": null,
+   "chamber_id": "co-lower",
+   "added_on": null,
+   "removed_on": null
+  },
+  {
+   "name_raw": "A. Paschal",
+   "kind": "cosponsor",
+   "ordinal": 57,
+   "person_id": null,
+   "source_member_id": "amy-paschal",
+   "ocd_person_id": null,
+   "chamber_id": "co-lower",
+   "added_on": null,
+   "removed_on": null
+  },
+  {
+   "name_raw": "J. Phillips",
+   "kind": "cosponsor",
+   "ordinal": 58,
+   "person_id": null,
+   "source_member_id": "jacque-phillips",
+   "ocd_person_id": null,
+   "chamber_id": "co-lower",
+   "added_on": null,
+   "removed_on": null
+  },
+  {
+   "name_raw": "M. Rutinel",
+   "kind": "cosponsor",
+   "ordinal": 59,
+   "person_id": null,
+   "source_member_id": "manny-rutinel",
+   "ocd_person_id": null,
+   "chamber_id": "co-lower",
+   "added_on": null,
+   "removed_on": null
+  },
+  {
+   "name_raw": "E. Sirota",
+   "kind": "cosponsor",
+   "ordinal": 60,
+   "person_id": null,
+   "source_member_id": "emily-sirota",
+   "ocd_person_id": null,
+   "chamber_id": "co-lower",
+   "added_on": null,
+   "removed_on": null
+  },
+  {
+   "name_raw": "L. Smith",
+   "kind": "cosponsor",
+   "ordinal": 61,
+   "person_id": null,
+   "source_member_id": "lesley-smith",
+   "ocd_person_id": null,
+   "chamber_id": "co-lower",
+   "added_on": null,
+   "removed_on": null
+  },
+  {
+   "name_raw": "M. Soper",
+   "kind": "cosponsor",
+   "ordinal": 62,
+   "person_id": null,
+   "source_member_id": "matt-soper",
+   "ocd_person_id": null,
+   "chamber_id": "co-lower",
+   "added_on": null,
+   "removed_on": null
+  },
+  {
+   "name_raw": "K. Stewart",
+   "kind": "cosponsor",
+   "ordinal": 63,
+   "person_id": null,
+   "source_member_id": "katie-stewart",
+   "ocd_person_id": null,
+   "chamber_id": "co-lower",
+   "added_on": null,
+   "removed_on": null
+  },
+  {
+   "name_raw": "R. Stewart",
+   "kind": "cosponsor",
+   "ordinal": 64,
+   "person_id": null,
+   "source_member_id": "rebekah-stewart",
+   "ocd_person_id": null,
+   "chamber_id": "co-lower",
+   "added_on": null,
+   "removed_on": null
+  },
+  {
+   "name_raw": "T. Story",
+   "kind": "cosponsor",
+   "ordinal": 65,
+   "person_id": null,
+   "source_member_id": "tammy-story",
+   "ocd_person_id": null,
+   "chamber_id": "co-lower",
+   "added_on": null,
+   "removed_on": null
+  },
+  {
+   "name_raw": "R. Taggart",
+   "kind": "cosponsor",
+   "ordinal": 66,
+   "person_id": null,
+   "source_member_id": "rick-taggart",
+   "ocd_person_id": null,
+   "chamber_id": "co-lower",
+   "added_on": null,
+   "removed_on": null
+  },
+  {
+   "name_raw": "B. Titone",
+   "kind": "cosponsor",
+   "ordinal": 67,
+   "person_id": null,
+   "source_member_id": "brianna-titone",
+   "ocd_person_id": null,
+   "chamber_id": "co-lower",
+   "added_on": null,
+   "removed_on": null
+  },
+  {
+   "name_raw": "E. Velasco",
+   "kind": "cosponsor",
+   "ordinal": 68,
+   "person_id": null,
+   "source_member_id": "elizabeth-velasco",
+   "ocd_person_id": null,
+   "chamber_id": "co-lower",
+   "added_on": null,
+   "removed_on": null
+  },
+  {
+   "name_raw": "S. Woodrow",
+   "kind": "cosponsor",
+   "ordinal": 69,
+   "person_id": null,
+   "source_member_id": "steven-woodrow",
+   "ocd_person_id": null,
+   "chamber_id": "co-lower",
+   "added_on": null,
+   "removed_on": null
+  },
+  {
+   "name_raw": "Y. Zokaie",
+   "kind": "cosponsor",
+   "ordinal": 70,
+   "person_id": null,
+   "source_member_id": "yara-zokaie",
+   "ocd_person_id": null,
+   "chamber_id": "co-lower",
+   "added_on": null,
+   "removed_on": null
+  }
+ ],
+ "votes": [
+  {
+   "source_key": "co-leg:bill_votes:28435",
+   "chamber_id": "co-upper",
+   "committee_source_key": null,
+   "voted_on": "2026-02-13",
+   "voted_at": "2026-02-13T13:12:50-07:00",
+   "motion": "Consideration of memorials, Memorial",
+   "motion_kind": "passage",
+   "direction": 1,
+   "threshold": "majority_voting",
+   "record_kind": "roll_call",
+   "result": "pass",
+   "reported_counts": {
+    "aye": 29,
+    "nay": 0,
+    "absent": 0,
+    "excused": 6,
+    "not_voting": 0,
+    "present": 0
+   },
+   "casts": [
+    {
+     "name_raw": "Amabile",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Baisley",
+     "position": "excused",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Ball",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Bridges",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Bright",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Carson",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Catlin",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Cutter",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Danielson",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Daugherty",
+     "position": "excused",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Exum",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Frizell",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Gonzales J.",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Hinrichsen",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Jodeh",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Kipp",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Kirkmeyer",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Kolker",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Lindstedt",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Liston",
+     "position": "excused",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Marchman",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Michaelson Jenet",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Mullica",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Pelton B.",
+     "position": "excused",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Pelton R.",
+     "position": "excused",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Rich",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Roberts",
+     "position": "excused",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Rodriguez",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Simpson",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Snyder",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Sullivan",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Wallace",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Weissman",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Zamora Wilson",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Coleman",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    }
+   ]
+  },
+  {
+   "source_key": "co-leg:bill_votes:29227",
+   "chamber_id": "co-lower",
+   "committee_source_key": null,
+   "voted_on": "2026-04-17",
+   "voted_at": "2026-04-17T09:31:05-06:00",
+   "motion": "Memorials, Mem",
+   "motion_kind": "passage",
+   "direction": 1,
+   "threshold": "majority_voting",
+   "record_kind": "roll_call",
+   "result": "pass",
+   "reported_counts": {
+    "aye": 50,
+    "nay": 0,
+    "absent": 0,
+    "excused": 15
+   },
+   "casts": [
+    {
+     "name_raw": "Bacon",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Barron",
+     "position": "excused",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Boesenecker",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Bottoms",
+     "position": "excused",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Bradfield",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Bradley",
+     "position": "excused",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Brooks",
+     "position": "excused",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Brown",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Caldwell",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Camacho",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Carter",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Clifford",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "DeGraaf",
+     "position": "excused",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Duran",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "English",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Espenoza",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Feret",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Flanell",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Froelich",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Garcia",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Garcia Sander",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Gilchrist",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Goldstein",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Gonzalez R.",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Hamrick",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Hartsook",
+     "position": "excused",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Jackson",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Johnson",
+     "position": "excused",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Joseph",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Keltie",
+     "position": "excused",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Lieder",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Lindsay",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Luck",
+     "position": "excused",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Lukens",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Mabrey",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Marshall",
+     "position": "excused",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Martinez",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Mauro",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "McCormick",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Nguyen",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Paschal",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Phillips",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Richardson",
+     "position": "excused",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Ricks",
+     "position": "excused",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Rutinel",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Rydin",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Sirota",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Slaugh",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Smith",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Soper",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Stewart K.",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Stewart R.",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Story",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Suckla",
+     "position": "excused",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Taggart",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Titone",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Valdez",
+     "position": "excused",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Velasco",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Weinberg",
+     "position": "excused",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Willford",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Winter T.",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Woodrow",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Woog",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "Zokaie",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    },
+    {
+     "name_raw": "McCluskie",
+     "position": "aye",
+     "person_id": null,
+     "ocd_person_id": null,
+     "source_member_id": null
+    }
+   ]
+  }
+ ],
+ "hearings": [],
+ "committees": [],
+ "unicameral": false,
+ "simple_resolution": false,
+ "session_ended": true
+}

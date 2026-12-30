@@ -1,0 +1,179 @@
+/* K-964 (decision 0863): every control is Kestrel's own, never the browser's stock one. The site's
+   check boxes, radios, range sliders, progress bars, file buttons, its one tooltip (lib/tips.ts) and its
+   field error line (lib/fieldErrors.ts), drawn alike in Chrome, Safari and Firefox, in both themes and
+   on the dark bands. No markup changes: these rules restyle the native elements. A component that
+   draws its own slider (the map's time range, the home map's year) keeps its rules. */
+
+/* The check drawn in the raised color, so it reads on the navy fill in every theme, as a primary
+   button's text does. A data URI cannot take a token, so each theme names its own. */
+:root {
+  --k-check: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%23FFFFFF' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m4 8.4 2.6 2.6L12 5.4'/%3E%3C/svg%3E");
+  --k-dash: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%23FFFFFF' stroke-width='2.2' stroke-linecap='round'%3E%3Cpath d='M4.5 8h7'/%3E%3C/svg%3E");
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --k-check: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%231B2029' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m4 8.4 2.6 2.6L12 5.4'/%3E%3C/svg%3E");
+    --k-dash: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%231B2029' stroke-width='2.2' stroke-linecap='round'%3E%3Cpath d='M4.5 8h7'/%3E%3C/svg%3E");
+  }
+}
+:root[data-theme="dark"] {
+  --k-check: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%231B2029' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m4 8.4 2.6 2.6L12 5.4'/%3E%3C/svg%3E");
+  --k-dash: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%231B2029' stroke-width='2.2' stroke-linecap='round'%3E%3Cpath d='M4.5 8h7'/%3E%3C/svg%3E");
+}
+.dark-band {
+  --k-check: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%2316283F' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m4 8.4 2.6 2.6L12 5.4'/%3E%3C/svg%3E");
+  --k-dash: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%2316283F' stroke-width='2.2' stroke-linecap='round'%3E%3Cpath d='M4.5 8h7'/%3E%3C/svg%3E");
+}
+
+/* Check boxes and radios (design spec section 4): 16 px, a --line-strong rim on --raised, filled navy
+   with the site's check (a dot for a radio) when chosen. The size and margins stay the browser's, so
+   no row moves; a label around the box keeps its 44 px touch target. */
+input[type="checkbox"], input[type="radio"] {
+  appearance: none; -webkit-appearance: none;
+  box-sizing: border-box; width: 16px; height: 16px; flex: none;
+  vertical-align: -3px;
+  border: 1px solid var(--line-strong); border-radius: 4px;
+  background: var(--raised) no-repeat center / 16px 16px;
+  cursor: pointer;
+  transition: background-color 120ms var(--ease), border-color 120ms var(--ease), box-shadow 120ms var(--ease);
+}
+input[type="radio"] { border-radius: 50%; }
+input[type="checkbox"]:hover, input[type="radio"]:hover { border-color: var(--navy); }
+input[type="checkbox"]:is(:checked, :indeterminate) { background-color: var(--navy); border-color: var(--navy); background-image: var(--k-check); }
+input[type="checkbox"]:indeterminate { background-image: var(--k-dash); }
+/* The dot: a ring of the raised color inside the navy rim. */
+input[type="radio"]:checked { background-color: var(--navy); border-color: var(--navy); box-shadow: inset 0 0 0 3px var(--raised); }
+input[type="checkbox"]:is(:checked, :indeterminate):hover, input[type="radio"]:checked:hover { background-color: var(--navy-hover); border-color: var(--navy-hover); }
+input[type="checkbox"]:focus-visible, input[type="radio"]:focus-visible { outline: 2px solid var(--navy); outline-offset: 2px; }
+input[type="checkbox"]:disabled, input[type="radio"]:disabled { cursor: default; opacity: 0.6; }
+input[type="checkbox"]:disabled:hover, input[type="radio"]:disabled:hover { border-color: var(--line-strong); }
+input[type="checkbox"]:is(:checked, :indeterminate):disabled:hover, input[type="radio"]:checked:disabled:hover { background-color: var(--navy); border-color: var(--navy); }
+/* Windows High Contrast and other forced colors: the system draws its own, which it can keep legible. */
+@media (forced-colors: active) {
+  input[type="checkbox"], input[type="radio"] { appearance: auto; -webkit-appearance: auto; }
+}
+/* A printed page keeps the fill and the check, which carry the meaning. */
+@media print {
+  input[type="checkbox"], input[type="radio"] { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+}
+
+/* Range sliders: a 4 px --line-strong track and a 16 px navy knob ringed in the raised color. Zero
+   specificity, so a slider a component draws itself (.krange-track, the home map's year) keeps its own. */
+:where(input[type="range"]):not(:where(.krange-track input, .rise-year input)) {
+  appearance: none; -webkit-appearance: none;
+  height: 24px; margin: 0; background: transparent; cursor: pointer; accent-color: var(--navy);
+}
+:where(input[type="range"]):not(:where(.krange-track input, .rise-year input))::-webkit-slider-runnable-track {
+  height: 4px; border-radius: 999px; background: var(--line-strong);
+}
+:where(input[type="range"]):not(:where(.krange-track input, .rise-year input))::-moz-range-track {
+  height: 4px; border-radius: 999px; background: var(--line-strong);
+}
+:where(input[type="range"]):not(:where(.krange-track input, .rise-year input))::-moz-range-progress {
+  height: 4px; border-radius: 999px; background: var(--navy);
+}
+:where(input[type="range"]):not(:where(.krange-track input, .rise-year input))::-webkit-slider-thumb {
+  -webkit-appearance: none; appearance: none;
+  width: 16px; height: 16px; margin-top: -6px; border: 2px solid var(--raised); border-radius: 50%;
+  background: var(--navy); box-shadow: 0 0 0 1px var(--navy); box-sizing: border-box;
+  transition: background-color 120ms var(--ease), box-shadow 120ms var(--ease);
+}
+:where(input[type="range"]):not(:where(.krange-track input, .rise-year input))::-moz-range-thumb {
+  width: 16px; height: 16px; border: 2px solid var(--raised); border-radius: 50%;
+  background: var(--navy); box-shadow: 0 0 0 1px var(--navy); box-sizing: border-box;
+  transition: background-color 120ms var(--ease), box-shadow 120ms var(--ease);
+}
+:where(input[type="range"]):not(:where(.krange-track input, .rise-year input)):hover::-webkit-slider-thumb { background: var(--navy-hover); }
+:where(input[type="range"]):not(:where(.krange-track input, .rise-year input)):hover::-moz-range-thumb { background: var(--navy-hover); }
+/* The site's 2 px focus outline stays on the slider; its knob also takes the soft ring. */
+:where(input[type="range"]):not(:where(.krange-track input, .rise-year input)):focus-visible::-webkit-slider-thumb { box-shadow: 0 0 0 1px var(--navy), 0 0 0 4px var(--ring); }
+:where(input[type="range"]):not(:where(.krange-track input, .rise-year input)):focus-visible::-moz-range-thumb { box-shadow: 0 0 0 1px var(--navy), 0 0 0 4px var(--ring); }
+:where(input[type="range"]):disabled { cursor: default; opacity: 0.6; }
+
+/* Progress bars: a rounded --track groove with a navy fill. An unknown amount sweeps a navy band. */
+:where(progress) {
+  appearance: none; -webkit-appearance: none;
+  height: 8px; border: 0; border-radius: 999px; overflow: hidden;
+  background: var(--track); color: var(--navy); accent-color: var(--navy); vertical-align: middle;
+}
+:where(progress)::-webkit-progress-bar { background: var(--track); border-radius: 999px; }
+:where(progress)::-webkit-progress-value { background: var(--navy); border-radius: 999px; transition: width 120ms var(--ease); }
+:where(progress)::-moz-progress-bar { background: var(--navy); border-radius: 999px; }
+@keyframes k-progress-sweep { from { background-position: 150% 0; } to { background-position: -50% 0; } }
+:where(progress):indeterminate {
+  background: var(--track) linear-gradient(90deg, transparent, var(--navy), transparent) no-repeat;
+  background-size: 40% 100%;
+  animation: k-progress-sweep 1.4s var(--ease) infinite;
+}
+:where(progress):indeterminate::-webkit-progress-bar { background: transparent; }
+:where(progress):indeterminate::-moz-progress-bar { background: transparent; }
+@media (forced-colors: active) { :where(progress) { appearance: auto; -webkit-appearance: auto; } }
+
+/* A file field's button is the plain pill (design spec section 4, "Buttons"). */
+:where(input[type="file"]) { font: var(--text-control) var(--sans); color: var(--ink-2); max-width: 100%; }
+:where(input[type="file"])::file-selector-button {
+  height: var(--control-h-sm); margin-right: 12px; padding: 0 16px;
+  font: 500 var(--text-control) var(--sans); color: var(--ink);
+  background: transparent; border: 1px solid var(--line-strong); border-radius: 999px; cursor: pointer;
+  transition: border-color 120ms var(--ease), color 120ms var(--ease);
+}
+:where(input[type="file"])::-webkit-file-upload-button {
+  height: var(--control-h-sm); margin-right: 12px; padding: 0 16px;
+  font: 500 var(--text-control) var(--sans); color: var(--ink);
+  background: transparent; border: 1px solid var(--line-strong); border-radius: 999px; cursor: pointer;
+}
+:where(input[type="file"]):hover::file-selector-button { border-color: var(--navy); }
+:where(input[type="file"]):focus-visible { outline: 2px solid var(--navy); outline-offset: 2px; border-radius: 999px; }
+
+/* A date field's own parts in the field's ink, so its digits and its separators match the text fields
+   (Safari and Chrome draw them in their own gray); the site's calendar replaces the picker (DatePick). */
+input[type="date"]::-webkit-datetime-edit { color: var(--ink); }
+input[type="date"]::-webkit-datetime-edit-fields-wrapper { padding: 0; }
+input[type="date"]::-webkit-datetime-edit-text { color: var(--muted); }
+input[type="date"]::-webkit-datetime-edit:is(:focus, :focus-within) { color: var(--ink); }
+input[type="date"]::-webkit-datetime-edit-month-field:focus,
+input[type="date"]::-webkit-datetime-edit-day-field:focus,
+input[type="date"]::-webkit-datetime-edit-year-field:focus { background: var(--sunk); color: var(--ink); border-radius: 4px; }
+input[type="date"]::-webkit-calendar-picker-indicator { cursor: pointer; }
+
+/* The one tooltip (lib/tips.ts): the header tooltips' bubble and motion (globals.css, [data-tip]),
+   a manual popover so it sits over dialogs, placed by script inside the window. */
+.k-tip {
+  position: fixed; inset: auto; left: 0; top: 0; z-index: 2147483000; margin: 0;
+  max-width: min(320px, calc(100vw - 16px)); box-sizing: border-box; overflow: visible;
+  padding: 4px 8px; border: 0; border-radius: 6px; background: var(--ink); color: var(--raised);
+  font: 500 var(--text-small)/1.3 var(--sans); white-space: pre-line; overflow-wrap: anywhere; text-align: left;
+  pointer-events: none; opacity: 0; transform: translateY(-2px);
+  transition: opacity 120ms var(--ease), transform 120ms var(--ease);
+}
+.k-tip[data-above] { transform: translateY(2px); }
+.k-tip[data-on] { opacity: 1; transform: none; transition: opacity 120ms var(--ease), transform 120ms var(--ease), left 120ms var(--ease), top 120ms var(--ease); }
+.k-tip[data-now]:not([data-on]) { transition: none; }
+@starting-style { .k-tip[data-on] { opacity: 0; transform: translateY(-2px); } }
+/* A title set aside while the mouse is on its element (lib/titleAside.ts) keeps the look [title] gives it. */
+abbr[data-k-title] { text-decoration: underline dotted var(--muted); text-underline-offset: 3px; cursor: help; }
+/* While the bubble shows, a header control's own CSS tooltip stays hidden, so two never show at once. */
+html[data-k-tip] [data-tip]::after { opacity: 0 !important; }
+@media print { .k-tip { display: none; } }
+
+/* The browser's "Please fill out this field" bubble, drawn as the site's field error (lib/fieldErrors.ts):
+   the line Field draws for a server error (.error.field-help), under the field, and the field's rim. */
+.k-field-error { margin: 4px 0 0; }
+[data-k-error]:is(input, select, textarea) { border-color: var(--bad); }
+
+/* K-964's menus in place of native selects. */
+/* The demo's menu takes the position menu's look; its caption sits over it like a field label. */
+.position-demo .demo-pick > .label { display: block; margin: 0 0 6px; font-size: var(--text-small); font-weight: 500; color: var(--ink-2); }
+/* The home map's legislature menu on the dark band keeps the old select's width and fill. */
+.landing .rise-ctl .sel > button { width: 200px; background-color: var(--bg); }
+.landing .rise-ctl .sel-sizer { grid-template-columns: minmax(0, 1fr); width: 100%; }
+/* The lobbying filters' menus keep the old selects' width, the whole row at phone width. */
+.lobby-field .sel > button { width: 14em; max-width: 100%; }
+.lobby-field .sel-sizer { grid-template-columns: minmax(0, 1fr); width: 100%; }
+@media (max-width: 640px) {
+  .lobby-field .sel, .lobby-field .sel > button { width: 100%; }
+}
+
+/* Found by K-964's width check, already on main: the topic alert examples are long sentences in quiet
+   buttons, which keep a button's one line and ran 97 px past a 320 px window. They wrap as text. */
+.topic-try .btn.link { white-space: normal; text-align: left; }

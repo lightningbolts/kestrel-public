@@ -1,0 +1,50 @@
+{
+  "backfill-page": {
+    "read": "https://legislature.maine.gov/backendLM/breeze/data/LegislativeItem?$filter=(LegislativeItemID%20eq%20280095566%20or%20LegislativeItemID%20eq%20280096134%20or%20LegislativeItemID%20eq%20280105255)%20and%20LDNum%20gt%200&$orderby=LegislativeItemID&$expand=Stamps,Sponsors,Rollcalls/RollcallDetails (as of the backfill: see record.as_of)",
+    "runner_url": "https://legislature.maine.gov/backendLM/breeze/data/LegislativeItem?$filter=SessionID%20eq%2016%20and%20LDNum%20gt%200%20and%20LegislativeItemID%20gt%200&$orderby=LegislativeItemID&$top=100&$expand=Stamps,Sponsors,Rollcalls/RollcallDetails"
+  },
+  "governor-backfill": {
+    "read": "https://legislature.maine.gov/backendLM/breeze/data/LegislativeItem?$filter=LDNum%20gt%200%20and%20GovernorActionDate%20ge%20datetime'2026-03-31T00%3A00%3A00'%20and%20GovernorActionDate%20le%20datetime'2026-04-14T23%3A59%3A59'%20and%20(LegislativeItemID%20eq%20280095566%20or%20LegislativeItemID%20eq%20280096134)&$orderby=LegislativeItemID&$select=LegislativeItemID,SessionID,LDNum,GovernorAction,GovernorActionDate,Chapter",
+    "runner_url": "https://legislature.maine.gov/backendLM/breeze/data/LegislativeItem?$filter=LDNum%20gt%200%20and%20GovernorActionDate%20ge%20datetime'2026-03-31T00%3A00%3A00'&$orderby=LegislativeItemID&$select=LegislativeItemID,SessionID,LDNum,GovernorAction,GovernorActionDate,Chapter"
+  },
+  "governor-live": {
+    "read": "https://legislature.maine.gov/backendLM/breeze/data/LegislativeItem?$filter=LDNum%20gt%200%20and%20GovernorActionDate%20ge%20datetime'2026-04-16T00%3A00%3A00'%20and%20(LegislativeItemID%20eq%20280095566%20or%20LegislativeItemID%20eq%20280096134)&$orderby=LegislativeItemID&$select=LegislativeItemID,SessionID,LDNum,GovernorAction,GovernorActionDate,Chapter",
+    "runner_url": "https://legislature.maine.gov/backendLM/breeze/data/LegislativeItem?$filter=LDNum%20gt%200%20and%20GovernorActionDate%20ge%20datetime'2026-04-16T00%3A00%3A00'&$orderby=LegislativeItemID&$select=LegislativeItemID,SessionID,LDNum,GovernorAction,GovernorActionDate,Chapter"
+  },
+  "items-live": {
+    "read": "https://legislature.maine.gov/backendLM/breeze/data/LegislativeItem?$filter=(LegislativeItemID%20eq%20280095566%20or%20LegislativeItemID%20eq%20280096134%20or%20LegislativeItemID%20eq%20280105255)%20and%20LDNum%20gt%200&$orderby=LegislativeItemID&$expand=Stamps,Sponsors,Rollcalls/RollcallDetails",
+    "runner_url": "https://legislature.maine.gov/backendLM/breeze/data/LegislativeItem?$filter=(LegislativeItemID%20eq%20280095566%20or%20LegislativeItemID%20eq%20280096134%20or%20LegislativeItemID%20eq%20280105255)%20and%20LDNum%20gt%200&$orderby=LegislativeItemID&$expand=Stamps,Sponsors,Rollcalls/RollcallDetails"
+  },
+  "last-rollcall": {
+    "read": "https://legislature.maine.gov/backendLM/breeze/data/Rollcall?$filter=RollcallID%20le%2015978&$orderby=RollcallID%20desc&$top=1&$select=RollcallID,LegislativeItemID,SessionID,Chamber,RollcallDateTime",
+    "runner_url": "https://legislature.maine.gov/backendLM/breeze/data/Rollcall?$orderby=RollcallID%20desc&$top=1&$select=RollcallID,LegislativeItemID,SessionID,Chamber,RollcallDateTime"
+  },
+  "last-stamp": {
+    "read": "https://legislature.maine.gov/backendLM/breeze/data/Stamp?$filter=StampID%20le%20339803&$orderby=StampID%20desc&$top=1",
+    "runner_url": "https://legislature.maine.gov/backendLM/breeze/data/Stamp?$orderby=StampID%20desc&$top=1"
+  },
+  "members": {
+    "read": "https://legislature.maine.gov/backendLM/breeze/data/Member",
+    "runner_url": "https://legislature.maine.gov/backendLM/breeze/data/Member"
+  },
+  "rollcalls-live": {
+    "read": "https://legislature.maine.gov/backendLM/breeze/data/Rollcall?$filter=RollcallID%20gt%2015978%20and%20(LegislativeItemID%20eq%20280095566%20or%20LegislativeItemID%20eq%20280096134%20or%20LegislativeItemID%20eq%20280105255)&$orderby=RollcallID&$top=500&$select=RollcallID,LegislativeItemID,SessionID,Chamber,RollcallDateTime",
+    "runner_url": "https://legislature.maine.gov/backendLM/breeze/data/Rollcall?$filter=RollcallID%20gt%2015978&$orderby=RollcallID&$top=500&$select=RollcallID,LegislativeItemID,SessionID,Chamber,RollcallDateTime"
+  },
+  "rollcalls-quiet": {
+    "read": "https://legislature.maine.gov/backendLM/breeze/data/Rollcall?$filter=RollcallID%20gt%2015989%20and%20(LegislativeItemID%20eq%20280095566%20or%20LegislativeItemID%20eq%20280096134%20or%20LegislativeItemID%20eq%20280105255)&$orderby=RollcallID&$top=500&$select=RollcallID,LegislativeItemID,SessionID,Chamber,RollcallDateTime",
+    "runner_url": "https://legislature.maine.gov/backendLM/breeze/data/Rollcall?$filter=RollcallID%20gt%2015989&$orderby=RollcallID&$top=500&$select=RollcallID,LegislativeItemID,SessionID,Chamber,RollcallDateTime"
+  },
+  "sessions": {
+    "read": "https://legislature.maine.gov/backendLM/breeze/data/LegislativeSession",
+    "runner_url": "https://legislature.maine.gov/backendLM/breeze/data/LegislativeSession"
+  },
+  "stamps-live": {
+    "read": "https://legislature.maine.gov/backendLM/breeze/data/Stamp?$filter=StampID%20gt%20339803%20and%20(LegislativeItemID%20eq%20280095566%20or%20LegislativeItemID%20eq%20280096134%20or%20LegislativeItemID%20eq%20280105255)&$orderby=StampID&$top=500",
+    "runner_url": "https://legislature.maine.gov/backendLM/breeze/data/Stamp?$filter=StampID%20gt%20339803&$orderby=StampID&$top=500"
+  },
+  "stamps-quiet": {
+    "read": "https://legislature.maine.gov/backendLM/breeze/data/Stamp?$filter=StampID%20gt%20340819%20and%20(LegislativeItemID%20eq%20280095566%20or%20LegislativeItemID%20eq%20280096134%20or%20LegislativeItemID%20eq%20280105255)&$orderby=StampID&$top=500",
+    "runner_url": "https://legislature.maine.gov/backendLM/breeze/data/Stamp?$filter=StampID%20gt%20340819&$orderby=StampID&$top=500"
+  }
+}

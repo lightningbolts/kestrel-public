@@ -1,0 +1,203 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfLegislativeStatus xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://WSLWebServices.leg.wa.gov/">
+  <LegislativeStatus>
+    <BillId>HB 2426</BillId>
+    <HistoryLine>First reading, referred to Environment &amp; Energy.</HistoryLine>
+    <ActionDate>2026-01-13T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>C 98 L 26      </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>HB 2426</BillId>
+    <HistoryLine>ENVI - Executive action taken by committee.</HistoryLine>
+    <ActionDate>2026-01-29T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>C 98 L 26      </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>HB 2426</BillId>
+    <HistoryLine>ENVI - Majority; do pass.</HistoryLine>
+    <ActionDate>2026-01-29T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>C 98 L 26      </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>HB 2426</BillId>
+    <HistoryLine>Minority; without recommendation.</HistoryLine>
+    <ActionDate>2026-01-29T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>C 98 L 26      </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>HB 2426</BillId>
+    <HistoryLine>Referred to Rules 2 Review.</HistoryLine>
+    <ActionDate>2026-02-03T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>C 98 L 26      </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>HB 2426</BillId>
+    <HistoryLine>Rules Committee relieved of further consideration.  Placed on second reading.</HistoryLine>
+    <ActionDate>2026-02-06T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>C 98 L 26      </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>HB 2426</BillId>
+    <HistoryLine>Rules suspended.  Placed on Third Reading.</HistoryLine>
+    <ActionDate>2026-02-11T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>C 98 L 26      </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>HB 2426</BillId>
+    <HistoryLine>Third reading, passed; yeas, 96; nays, 0; absent, 0; excused, 2.</HistoryLine>
+    <ActionDate>2026-02-11T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>C 98 L 26      </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>HB 2426</BillId>
+    <HistoryLine>First reading, referred to Environment, Energy &amp; Technology.</HistoryLine>
+    <ActionDate>2026-02-13T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>C 98 L 26      </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>HB 2426</BillId>
+    <HistoryLine>ENET - Majority; do pass.</HistoryLine>
+    <ActionDate>2026-02-20T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>C 98 L 26      </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>HB 2426</BillId>
+    <HistoryLine>Passed to Rules Committee for second reading.</HistoryLine>
+    <ActionDate>2026-02-23T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>C 98 L 26      </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>HB 2426</BillId>
+    <HistoryLine>Placed on second reading by Rules Committee.</HistoryLine>
+    <ActionDate>2026-03-05T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>C 98 L 26      </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>HB 2426</BillId>
+    <HistoryLine>Rules suspended.  Placed on Third Reading.</HistoryLine>
+    <ActionDate>2026-03-06T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>C 98 L 26      </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>HB 2426</BillId>
+    <HistoryLine>Third reading, passed; yeas, 48; nays, 0; absent, 0; excused, 1.</HistoryLine>
+    <ActionDate>2026-03-06T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>C 98 L 26      </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>HB 2426</BillId>
+    <HistoryLine>Speaker signed.</HistoryLine>
+    <ActionDate>2026-03-11T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>C 98 L 26      </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>HB 2426</BillId>
+    <HistoryLine>President signed.</HistoryLine>
+    <ActionDate>2026-03-12T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>C 98 L 26      </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>HB 2426</BillId>
+    <HistoryLine>Delivered to Governor.</HistoryLine>
+    <ActionDate>2026-03-12T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>C 98 L 26      </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>HB 2426</BillId>
+    <HistoryLine>Governor signed.</HistoryLine>
+    <ActionDate>2026-03-18T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>C 98 L 26      </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>HB 2426</BillId>
+    <HistoryLine>Chapter 98, 2026 Laws.</HistoryLine>
+    <ActionDate>2026-03-18T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>C 98 L 26      </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>HB 2426</BillId>
+    <HistoryLine>Effective date 6/11/2026.</HistoryLine>
+    <ActionDate>2026-03-18T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>false</AmendmentsExist>
+    <Status>C 98 L 26      </Status>
+  </LegislativeStatus>
+</ArrayOfLegislativeStatus>

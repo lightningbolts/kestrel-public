@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfSponsor xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://WSLWebServices.leg.wa.gov/">
+  <Sponsor>
+    <Id>16596</Id>
+    <Name>Pollet</Name>
+    <LongName>Representative Pollet</LongName>
+    <Agency>House</Agency>
+    <Acronym>POLL</Acronym>
+    <Type>Primary</Type>
+    <Order>0</Order>
+    <Phone>(360) 786-7886</Phone>
+    <Email>gerry.pollet@leg.wa.gov</Email>
+    <FirstName>Gerry</FirstName>
+    <LastName>Pollet</LastName>
+  </Sponsor>
+  <Sponsor>
+    <Id>20837</Id>
+    <Name>Rude</Name>
+    <LongName>Representative Rude</LongName>
+    <Agency>House</Agency>
+    <Acronym>RUDE</Acronym>
+    <Type>Secondary</Type>
+    <Order>1</Order>
+    <Phone>(360) 786-7828</Phone>
+    <Email>skyler.rude@leg.wa.gov</Email>
+    <FirstName>Skyler</FirstName>
+    <LastName>Rude</LastName>
+  </Sponsor>
+  <Sponsor>
+    <Id>34029</Id>
+    <Name>Couture</Name>
+    <LongName>Representative Couture</LongName>
+    <Agency>House</Agency>
+    <Acronym>COUT</Acronym>
+    <Type>Secondary</Type>
+    <Order>2</Order>
+    <Phone>(360) 786-7902</Phone>
+    <Email>Travis.Couture@leg.wa.gov</Email>
+    <FirstName>Travis</FirstName>
+    <LastName>Couture</LastName>
+  </Sponsor>
+  <Sponsor>
+    <Id>31528</Id>
+    <Name>Jacobsen</Name>
+    <LongName>Representative Jacobsen</LongName>
+    <Agency>House</Agency>
+    <Acronym>JACO</Acronym>
+    <Type>Secondary</Type>
+    <Order>3</Order>
+    <Phone>(360) 786-7968</Phone>
+    <Email>Cyndy.Jacobsen@leg.wa.gov</Email>
+    <FirstName>Cyndy</FirstName>
+    <LastName>Jacobsen</LastName>
+  </Sponsor>
+  <Sponsor>
+    <Id>15736</Id>
+    <Name>Ryu</Name>
+    <LongName>Representative Ryu</LongName>
+    <Agency>House</Agency>
+    <Acronym>RYUC</Acronym>
+    <Type>Secondary</Type>
+    <Order>4</Order>
+    <Phone>(360) 786-7880</Phone>
+    <Email>cindy.ryu@leg.wa.gov</Email>
+    <FirstName>Cindy</FirstName>
+    <LastName>Ryu</LastName>
+  </Sponsor>
+  <Sponsor>
+    <Id>34033</Id>
+    <Name>Reed</Name>
+    <LongName>Representative Reed</LongName>
+    <Agency>House</Agency>
+    <Acronym>REED</Acronym>
+    <Type>Secondary</Type>
+    <Order>5</Order>
+    <Phone>(360) 786-7814</Phone>
+    <Email>Julia.Reed@leg.wa.gov</Email>
+    <FirstName>Julia</FirstName>
+    <LastName>Reed</LastName>
+  </Sponsor>
+  <Sponsor>
+    <Id>35430</Id>
+    <Name>Scott</Name>
+    <LongName>Representative Scott</LongName>
+    <Agency>House</Agency>
+    <Acronym>SCOT</Acronym>
+    <Type>Secondary</Type>
+    <Order>6</Order>
+    <Phone>(360) 786-7920</Phone>
+    <Email>Shaun.Scott@leg.wa.gov</Email>
+    <FirstName>Shaun</FirstName>
+    <LastName>Scott</LastName>
+  </Sponsor>
+  <Sponsor>
+    <Id>34760</Id>
+    <Name>Nance</Name>
+    <LongName>Representative Nance</LongName>
+    <Agency>House</Agency>
+    <Acronym>NANC</Acronym>
+    <Type>Secondary</Type>
+    <Order>7</Order>
+    <Phone>(360) 786-7842</Phone>
+    <Email>Greg.Nance@leg.wa.gov</Email>
+    <FirstName>Greg</FirstName>
+    <LastName>Nance</LastName>
+  </Sponsor>
+  <Sponsor>
+    <Id>26168</Id>
+    <Name>Kloba</Name>
+    <LongName>Representative Kloba</LongName>
+    <Agency>House</Agency>
+    <Acronym>KLOB</Acronym>
+    <Type>Secondary</Type>
+    <Order>8</Order>
+    <Phone>(360) 786-7900</Phone>
+    <Email>shelley.kloba@leg.wa.gov</Email>
+    <FirstName>Shelley</FirstName>
+    <LastName>Kloba</LastName>
+  </Sponsor>
+  <Sponsor>
+    <Id>27988</Id>
+    <Name>Eslick</Name>
+    <LongName>Representative Eslick</LongName>
+    <Agency>House</Agency>
+    <Acronym>ESLI</Acronym>
+    <Type>Secondary</Type>
+    <Order>9</Order>
+    <Phone>(360) 786-7816</Phone>
+    <Email>carolyn.eslick@leg.wa.gov</Email>
+    <FirstName>Carolyn</FirstName>
+    <LastName>Eslick</LastName>
+  </Sponsor>
+  <Sponsor>
+    <Id>31527</Id>
+    <Name>Simmons</Name>
+    <LongName>Representative Simmons</LongName>
+    <Agency>House</Agency>
+    <Acronym>SIMM</Acronym>
+    <Type>Secondary</Type>
+    <Order>10</Order>
+    <Phone>(360) 786-7934</Phone>
+    <Email>Tarra.Simmons@leg.wa.gov</Email>
+    <FirstName>Tarra</FirstName>
+    <LastName>Simmons</LastName>
+  </Sponsor>
+</ArrayOfSponsor>

@@ -1,0 +1,130 @@
+name: worker-job
+
+# Named jobs on the worker server, started by hand (decision 0043). Production changes still go
+# through CI: this workflow, not a person's shell, starts them. It runs
+# `infra/worker/job.sh <job>` at whatever commit the worker has deployed (the deploy workflow
+# sets that), so it never checks out code of its own. job.sh accepts only the names below.
+#   k03-start        starts the one-time K-03 Open States load, detached; prints its PID
+#   k03-status       its status, log tail, free disk, and the size report once done
+#   k03-stop         stops a running K-03 load, so the archbox can take it over (decision 0086)
+#   k03-finish       after the archbox loaded every state: the size report and k03-done here
+#   k03-relink       after the load, links vote casts of states loaded before their legislators
+#   people-start     loads every state's legislators from openstates/people now, detached
+#   people-status    whether that load is running, and its log tail
+#   legislators-start   loads the members of Congress from congress-legislators now, detached
+#   committees-start    loads every state's and Congress's committees and seats now, detached
+#   retired-people-start  loads every state's former members and links their casts, detached
+#   congress-votes-backfill-start  loads the 119th Congress's 2025 roll calls, no events, detached
+#   legislators-status  whether that load is running, and its log tail
+#   orders-start     reads every executive order list and every order's text once, detached
+#   orders-status    whether that read is running, and its log tail
+#   rcw-start        reads the Revised Code of Washington (decision 0599), detached; about 15
+#                    hours the first time
+#   rcw-status       whether that read is running, and its log tail
+#   us-code-start    reads the United States Code (K-561, decision 0602), detached
+#   us-code-status   whether that read is running, and its log tail
+#   fiscal-start     reads OFM's fiscal note list and every package PDF not yet read, detached
+#   fiscal-status    whether that read is running, and its log tail
+#   text-backfill    queues text jobs for stored versions with no text yet (decision 0057)
+#   text-sections    queues stored versions with no section past the title to be split again
+#   text-retry-dead  text-backfill, and also the versions whose text job is dead (decision 0077)
+#   census-population-start   loads 2020 Census district population, detached (decision 0084)
+#   census-population-status  whether that load is running, and its log tail
+#   scrapers-status  recent lines from the Open States run logs, and which keyed states have
+#                    their key (names only, decision 0045)
+# Secrets: the deploy workflow's WORKER_SSH_HOST, WORKER_SSH_USER, WORKER_SSH_KEY, and
+# WORKER_SSH_KNOWN_HOSTS (decision 0007).
+
+on:
+  workflow_dispatch:
+    inputs:
+      job:
+        description: Job to run on the worker server
+        type: choice
+        required: true
+        default: k03-status
+        options:
+          - k03-status
+          - k03-start
+          - k03-stop
+          - k03-finish
+          - k03-relink
+          - people-start
+          - people-status
+          - committees-start
+          - retired-people-start
+          - congress-votes-backfill-start
+          - legislators-start
+          - legislators-status
+          - orders-start
+          - orders-status
+          - rcw-start
+          - rcw-status
+          - us-code-start
+          - us-code-status
+          - fiscal-start
+          - fiscal-status
+          - text-backfill
+          - text-sections
+          - text-retry-dead
+          - census-population-start
+          - census-population-status
+          - prior-session-start
+          - prior-session-status
+          - hearings-backfill-start
+          - hearings-backfill-status
+          - scrapers-status
+
+permissions:
+  contents: read
+
+concurrency:
+  group: worker-job
+  cancel-in-progress: false
+
+jobs:
+  run:
+    # Only the workflow file on main may use the production secrets.
+    if: github.ref == 'refs/heads/main'
+    runs-on: [self-hosted, archbox]
+    environment: production
+    timeout-minutes: 10
+    steps:
+      - name: Run the job over SSH
+        env:
+          JOB: ${{ inputs.job }}
+          HOST: ${{ secrets.WORKER_SSH_HOST }}
+          USER_NAME: ${{ secrets.WORKER_SSH_USER }}
+          KEY: ${{ secrets.WORKER_SSH_KEY }}
+          KNOWN_HOSTS: ${{ secrets.WORKER_SSH_KNOWN_HOSTS }}
+        run: |
+          case "$JOB" in
+            k03-start|k03-status|k03-stop|k03-finish|k03-relink|people-start|people-status|committees-start|retired-people-start|congress-votes-backfill-start|legislators-start|legislators-status|orders-start|orders-status|rcw-start|rcw-status|us-code-start|us-code-status|fiscal-start|fiscal-status|text-backfill|text-sections|text-retry-dead|census-population-start|census-population-status|prior-session-start|prior-session-status|hearings-backfill-start|hearings-backfill-status|scrapers-status) ;;
+            *) echo "unknown job: $JOB" >&2; exit 2 ;;
+          esac
+          if [ -z "$HOST" ] || [ -z "$USER_NAME" ] || [ -z "$KEY" ] || [ -z "$KNOWN_HOSTS" ]; then
+            echo "The worker SSH secrets are not set (decision 0007)." | tee -a "$GITHUB_STEP_SUMMARY"
+            exit 1
+          fi
+          # The runner is persistent (decision 0089): the key lives in this job's temp directory,
+          # never in ~/.ssh, and the last step removes it.
+          umask 077
+          printf '%s\n' "$KEY" > "$RUNNER_TEMP/id_deploy"
+          printf '%s\n' "$KNOWN_HOSTS" > "$RUNNER_TEMP/known_hosts"
+          status=0
+          ssh -i "$RUNNER_TEMP/id_deploy" -o UserKnownHostsFile="$RUNNER_TEMP/known_hosts" \
+            -o BatchMode=yes -o ConnectTimeout=30 "$USER_NAME@$HOST" \
+            "cd /srv/kestrel && infra/worker/job.sh '$JOB'" > out.txt 2>&1 || status=$?
+          cat out.txt
+          {
+            echo "### Worker job \`$JOB\` (exit $status)"
+            echo
+            echo '```'
+            # The step summary holds at most 1 MiB.
+            tail -c 900000 out.txt
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+          exit "$status"
+      - name: Remove the SSH key
+        if: always()
+        run: rm -f "$RUNNER_TEMP/id_deploy" "$RUNNER_TEMP/known_hosts"

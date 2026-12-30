@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfHearing xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://WSLWebServices.leg.wa.gov/">
+  <Hearing>
+    <BillId>SB 5000</BillId>
+    <Biennium>2025-26</Biennium>
+    <CommitteeMeeting>
+      <AgendaId>32427</AgendaId>
+      <Agency>Senate</Agency>
+      <Committees>
+        <Committee>
+          <Id>28245</Id>
+          <Name>State Government, Tribal Affairs &amp; Elections</Name>
+          <LongName>Senate State Government, Tribal Affairs &amp; Elections</LongName>
+          <Agency>Senate</Agency>
+          <Acronym>SGTE</Acronym>
+          <Phone />
+        </Committee>
+      </Committees>
+      <Room>Senate Hearing Rm 2 and Virtual</Room>
+      <Building>J.A. Cherberg</Building>
+      <Address>Olympia, WA</Address>
+      <City>Olympia</City>
+      <State>WA</State>
+      <ZipCode>0</ZipCode>
+      <Date>2025-01-14T13:30:00</Date>
+      <Cancelled>false</Cancelled>
+      <RevisedDate>2025-01-14T07:25:06.23</RevisedDate>
+      <ContactInformation />
+      <CommitteeType>Full Committee</CommitteeType>
+      <Notes>Possible executive session on bills heard in committee. Possible other business.
+
+See https://app.leg.wa.gov/CSI/Senate for testimony options. To view committee meetings or access the committee meeting documents, visit the Legislature's committee schedules, agendas, and documents website:  https://app.leg.wa.gov/committeeschedules</Notes>
+    </CommitteeMeeting>
+    <HearingType>Public</HearingType>
+    <HearingTypeDescription>Adopting the evergreen state as the state nickname. (Remote Testimony Available).</HearingTypeDescription>
+  </Hearing>
+  <Hearing>
+    <BillId>SB 5000</BillId>
+    <Biennium>2025-26</Biennium>
+    <CommitteeMeeting>
+      <AgendaId>32428</AgendaId>
+      <Agency>Senate</Agency>
+      <Committees>
+        <Committee>
+          <Id>28245</Id>
+          <Name>State Government, Tribal Affairs &amp; Elections</Name>
+          <LongName>Senate State Government, Tribal Affairs &amp; Elections</LongName>
+          <Agency>Senate</Agency>
+          <Acronym>SGTE</Acronym>
+          <Phone />
+        </Committee>
+      </Committees>
+      <Room>Senate Hearing Rm 2 and Virtual</Room>
+      <Building>J.A. Cherberg</Building>
+      <Address>Olympia, WA</Address>
+      <City>Olympia</City>
+      <State>WA</State>
+      <ZipCode>0</ZipCode>
+      <Date>2025-01-17T10:30:00</Date>
+      <Cancelled>false</Cancelled>
+      <RevisedDate>2025-01-15T14:44:03.653</RevisedDate>
+      <ContactInformation />
+      <CommitteeType>Full Committee</CommitteeType>
+      <Notes>Possible other business.
+
+See https://app.leg.wa.gov/CSI/Senate for testimony options. To view committee meetings or access the committee meeting documents, visit the Legislature's committee schedules, agendas, and documents website:  https://app.leg.wa.gov/committeeschedules</Notes>
+    </CommitteeMeeting>
+    <HearingType>Executive</HearingType>
+    <HearingTypeDescription>Adopting the evergreen state as the state nickname.</HearingTypeDescription>
+  </Hearing>
+  <Hearing>
+    <BillId>SB 5000</BillId>
+    <Biennium>2025-26</Biennium>
+    <CommitteeMeeting>
+      <AgendaId>32989</AgendaId>
+      <Agency>House</Agency>
+      <Committees>
+        <Committee>
+          <Id>31650</Id>
+          <Name>State Government &amp; Tribal Relations</Name>
+          <LongName>House State Government &amp; Tribal Relations</LongName>
+          <Agency>House</Agency>
+          <Acronym>SGOV</Acronym>
+          <Phone />
+        </Committee>
+      </Committees>
+      <Room>House Hearing Rm E and Virtual</Room>
+      <Building>John L. O'Brien Building</Building>
+      <Address>Olympia, WA</Address>
+      <City>Olympia</City>
+      <State>WA</State>
+      <ZipCode>0</ZipCode>
+      <Date>2025-03-14T08:15:00</Date>
+      <Cancelled>false</Cancelled>
+      <RevisedDate>2025-03-10T15:37:39.38</RevisedDate>
+      <ContactInformation />
+      <CommitteeType>Full Committee</CommitteeType>
+      <Notes>See https://app.leg.wa.gov/csi/house for information about viewing and providing public testimony at committee meetings.
+
+To view committee meetings or access the committee meeting documents, visit the Legislature's committee schedules, agendas, and documents website:  https://app.leg.wa.gov/committeeschedules</Notes>
+    </CommitteeMeeting>
+    <HearingType>Public</HearingType>
+    <HearingTypeDescription>Adopting the evergreen state as the state nickname. (Remote Testimony Available).</HearingTypeDescription>
+  </Hearing>
+  <Hearing>
+    <BillId>SB 5000</BillId>
+    <Biennium>2025-26</Biennium>
+    <CommitteeMeeting>
+      <AgendaId>34028</AgendaId>
+      <Agency>House</Agency>
+      <Committees>
+        <Committee>
+          <Id>31650</Id>
+          <Name>State Government &amp; Tribal Relations</Name>
+          <LongName>House State Government &amp; Tribal Relations</LongName>
+          <Agency>House</Agency>
+          <Acronym>SGOV</Acronym>
+          <Phone />
+        </Committee>
+      </Committees>
+      <Room>House Hearing Rm E and Virtual</Room>
+      <Building>John L. O'Brien Building</Building>
+      <Address>Olympia, WA</Address>
+      <City>Olympia</City>
+      <State>WA</State>
+      <ZipCode>0</ZipCode>
+      <Date>2026-02-24T13:30:00</Date>
+      <Cancelled>false</Cancelled>
+      <RevisedDate>2026-02-20T11:07:07.797</RevisedDate>
+      <ContactInformation />
+      <CommitteeType>Full Committee</CommitteeType>
+      <Notes>See https://app.leg.wa.gov/csi/house for information about viewing and providing public testimony at committee meetings.
+
+To view committee meetings or access the committee meeting documents, visit the Legislature's committee schedules, agendas, and documents website:  https://app.leg.wa.gov/committeeschedules</Notes>
+    </CommitteeMeeting>
+    <HearingType>Public</HearingType>
+    <HearingTypeDescription>Adopting the evergreen state as the state nickname. (Remote Testimony Available).</HearingTypeDescription>
+  </Hearing>
+  <Hearing>
+    <BillId>SB 5000</BillId>
+    <Biennium>2025-26</Biennium>
+    <CommitteeMeeting>
+      <AgendaId>34029</AgendaId>
+      <Agency>House</Agency>
+      <Committees>
+        <Committee>
+          <Id>31650</Id>
+          <Name>State Government &amp; Tribal Relations</Name>
+          <LongName>House State Government &amp; Tribal Relations</LongName>
+          <Agency>House</Agency>
+          <Acronym>SGOV</Acronym>
+          <Phone />
+        </Committee>
+      </Committees>
+      <Room>House Hearing Rm E and Virtual</Room>
+      <Building>John L. O'Brien Building</Building>
+      <Address>Olympia, WA</Address>
+      <City>Olympia</City>
+      <State>WA</State>
+      <ZipCode>0</ZipCode>
+      <Date>2026-02-25T13:30:00</Date>
+      <Cancelled>false</Cancelled>
+      <RevisedDate>2026-02-24T15:52:21.38</RevisedDate>
+      <ContactInformation />
+      <CommitteeType>Full Committee</CommitteeType>
+      <Notes>To view committee meetings or access the committee meeting documents, visit the Legislature's committee schedules, agendas, and documents website:  https://app.leg.wa.gov/committeeschedules</Notes>
+    </CommitteeMeeting>
+    <HearingType>Executive</HearingType>
+    <HearingTypeDescription>Adopting the evergreen state as the state nickname.</HearingTypeDescription>
+  </Hearing>
+</ArrayOfHearing>

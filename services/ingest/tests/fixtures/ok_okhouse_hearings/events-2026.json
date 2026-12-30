@@ -1,0 +1,948 @@
+{
+ "events": {
+  "__typename": "EventEntityResponseCollection",
+  "data": [
+   {
+    "__typename": "EventEntity",
+    "id": "43488",
+    "attributes": {
+     "__typename": "Event",
+     "slug": "agri-20260202-15000000",
+     "title": "Agriculture",
+     "startDatetime": "2026-02-02T20:00:00.000Z",
+     "endDatetime": null,
+     "allDay": false,
+     "customId": "AGRI-20260202-15000000",
+     "location": "ROOM 206",
+     "isCancelled": true,
+     "agenda": [],
+     "info": null,
+     "committee": {
+      "__typename": "CommitteeEntityResponse",
+      "data": {
+       "__typename": "CommitteeEntity",
+       "id": "12",
+       "attributes": {
+        "__typename": "Committee",
+        "slug": "agri",
+        "name": "Agriculture",
+        "labelCommittee": {
+         "__typename": "LabelCommitteeEntityResponse",
+         "data": {
+          "__typename": "LabelCommitteeEntity",
+          "attributes": {
+           "__typename": "LabelCommittee",
+           "name": "House Committee",
+           "slug": "house"
+          }
+         }
+        },
+        "parentCommittee": {
+         "__typename": "CommitteeEntityResponse",
+         "data": {
+          "__typename": "CommitteeEntity",
+          "attributes": {
+           "__typename": "Committee",
+           "name": "Energy and Natural Resources Oversight",
+           "slug": "enr",
+           "labelCommittee": {
+            "__typename": "LabelCommitteeEntityResponse",
+            "data": {
+             "__typename": "LabelCommitteeEntity",
+             "attributes": {
+              "__typename": "LabelCommittee",
+              "name": "House Committee",
+              "slug": "house"
+             }
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     },
+     "measure": {
+      "__typename": "MeasureEntityResponse",
+      "data": null
+     },
+     "hasLive": false,
+     "image": {
+      "__typename": "UploadFileEntityResponse",
+      "data": null
+     },
+     "links": []
+    }
+   },
+   {
+    "__typename": "EventEntity",
+    "id": "44032",
+    "attributes": {
+     "__typename": "Event",
+     "slug": "eduos-20260302-15000000",
+     "title": "Education Oversight",
+     "startDatetime": "2026-03-02T21:00:00.000Z",
+     "endDatetime": null,
+     "allDay": false,
+     "customId": "EDUOS-20260302-15000000",
+     "location": "ROOM 4S5",
+     "isCancelled": false,
+     "agenda": [
+      {
+       "__typename": "ComponentElementAgenda",
+       "id": "12852",
+       "customId": "EDUOS-20260302-15000000-1",
+       "availableToConsider": null,
+       "info": "<div><strong>Item Number:</strong>  1</div><div><strong>Description:</strong> Welcome and Introductions</div>",
+       "measure": {
+        "__typename": "MeasureEntityResponse",
+        "data": null
+       },
+       "status": null
+      },
+      {
+       "__typename": "ComponentElementAgenda",
+       "id": "12853",
+       "customId": "EDUOS-20260302-15000000-2",
+       "availableToConsider": null,
+       "info": "<div><strong>Item Number:</strong>  2</div><div><strong>Measure Number: </strong> <a href=\"http://www.oklegislature.gov/BillInfo.aspx?Bill=HB2987&Session=2600\" target=\"_blank\" rel=\"noreferrer\">HB2987</a></div><div><strong>Description:</strong> Education; disapproving subject matter standards when the Legislature fails to adopt a joint resolution; effective date.</div><div><strong>Authors:</strong> Rosecrants</div>",
+       "measure": {
+        "__typename": "MeasureEntityResponse",
+        "data": null
+       },
+       "status": null
+      },
+      {
+       "__typename": "ComponentElementAgenda",
+       "id": "12854",
+       "customId": "EDUOS-20260302-15000000-3",
+       "availableToConsider": null,
+       "info": "<div><strong>Item Number:</strong>  3</div><div><strong>Measure Number: </strong> <a href=\"http://www.oklegislature.gov/BillInfo.aspx?Bill=HB3026&Session=2600\" target=\"_blank\" rel=\"noreferrer\">HB3026</a></div><div><strong>Description:</strong> Schools; requiring school districts to set different kindergarten age requirements for international military dependents; effective date; emergency.</div><div><strong>Authors:</strong> Lowe (Dick), Hines, Hines</div>",
+       "measure": {
+        "__typename": "MeasureEntityResponse",
+        "data": null
+       },
+       "status": null
+      },
+      {
+       "__typename": "ComponentElementAgenda",
+       "id": "12855",
+       "customId": "EDUOS-20260302-15000000-4",
+       "availableToConsider": null,
+       "info": "<div><strong>Item Number:</strong>  4</div><div><strong>Measure Number: </strong> <a href=\"http://www.oklegislature.gov/BillInfo.aspx?Bill=HB3076&Session=2600\" target=\"_blank\" rel=\"noreferrer\">HB3076</a></div><div><strong>Description:</strong> Teachers; new and innovative pathways toward teacher certification; alternative teacher preparation programs; alternative placement teaching certificates; effective date; emergency.</div><div><strong>Authors:</strong> Lepak</div>",
+       "measure": {
+        "__typename": "MeasureEntityResponse",
+        "data": null
+       },
+       "status": null
+      },
+      {
+       "__typename": "ComponentElementAgenda",
+       "id": "12856",
+       "customId": "EDUOS-20260302-15000000-5",
+       "availableToConsider": null,
+       "info": "<div><strong>Item Number:</strong>  5</div><div><strong>Measure Number: </strong> <a href=\"http://www.oklegislature.gov/BillInfo.aspx?Bill=HB3288&Session=2600\" target=\"_blank\" rel=\"noreferrer\">HB3288</a></div><div><strong>Description:</strong> Schools; physical education programs; prekindergarten and elementary school; physical education instruction; recess; increases; grades six through twelve; effective date.</div><div><strong>Authors:</strong> Roe</div>",
+       "measure": {
+        "__typename": "MeasureEntityResponse",
+        "data": null
+       },
+       "status": null
+      },
+      {
+       "__typename": "ComponentElementAgenda",
+       "id": "12857",
+       "customId": "EDUOS-20260302-15000000-6",
+       "availableToConsider": null,
+       "info": "<div><strong>Item Number:</strong>  6</div><div><strong>Measure Number: </strong> <a href=\"http://www.oklegislature.gov/BillInfo.aspx?Bill=HB3315&Session=2600\" target=\"_blank\" rel=\"noreferrer\">HB3315</a></div><div><strong>Description:</strong> Higher education; State Regents for Higher Education; feasibility study for three-year bachelor''s degrees; effective date; emergency.</div><div><strong>Authors:</strong> Eaves</div>",
+       "measure": {
+        "__typename": "MeasureEntityResponse",
+        "data": null
+       },
+       "status": null
+      },
+      {
+       "__typename": "ComponentElementAgenda",
+       "id": "12858",
+       "customId": "EDUOS-20260302-15000000-7",
+       "availableToConsider": null,
+       "info": "<div><strong>Item Number:</strong>  7</div><div><strong>Measure Number: </strong> <a href=\"http://www.oklegislature.gov/BillInfo.aspx?Bill=HB3467&Session=2600\" target=\"_blank\" rel=\"noreferrer\">HB3467</a></div><div><strong>Description:</strong> Education employees; maternity leave; adoption; purpose; effective date.</div><div><strong>Authors:</strong> Boles</div>",
+       "measure": {
+        "__typename": "MeasureEntityResponse",
+        "data": null
+       },
+       "status": null
+      },
+      {
+       "__typename": "ComponentElementAgenda",
+       "id": "12859",
+       "customId": "EDUOS-20260302-15000000-8",
+       "availableToConsider": null,
+       "info": "<div><strong>Item Number:</strong>  8</div><div><strong>Measure Number: </strong> <a href=\"http://www.oklegislature.gov/BillInfo.aspx?Bill=HB3711&Session=2600\" target=\"_blank\" rel=\"noreferrer\">HB3711</a></div><div><strong>Description:</strong> Schools; School District Transparency Act; instructional expenditure disclosures on district website; bond proposals, and bond guarantee applications; effective date; emergency.</div><div><strong>Authors:</strong> Caldwell (Chad)</div>",
+       "measure": {
+        "__typename": "MeasureEntityResponse",
+        "data": null
+       },
+       "status": null
+      },
+      {
+       "__typename": "ComponentElementAgenda",
+       "id": "12860",
+       "customId": "EDUOS-20260302-15000000-9",
+       "availableToConsider": null,
+       "info": "<div><strong>Item Number:</strong>  9</div><div><strong>Measure Number: </strong> <a href=\"http://www.oklegislature.gov/BillInfo.aspx?Bill=HB3885&Session=2600\" target=\"_blank\" rel=\"noreferrer\">HB3885</a></div><div><strong>Description:</strong> Schools; subjecting certain students in grades three through five to school suspensions; effective date; emergency.</div><div><strong>Authors:</strong> Cantrell</div>",
+       "measure": {
+        "__typename": "MeasureEntityResponse",
+        "data": null
+       },
+       "status": null
+      },
+      {
+       "__typename": "ComponentElementAgenda",
+       "id": "12861",
+       "customId": "EDUOS-20260302-15000000-10",
+       "availableToConsider": null,
+       "info": "<div><strong>Item Number:</strong>  10</div><div><strong>Measure Number: </strong> <a href=\"http://www.oklegislature.gov/BillInfo.aspx?Bill=HB4427&Session=2600\" target=\"_blank\" rel=\"noreferrer\">HB4427</a></div><div><strong>Description:</strong> Adjunct teachers; qualifications; requirements; prohibiting adjunct teachers from teaching core curriculum subjects to certain grades; waiver; certificate; effective date; emergency.</div><div><strong>Authors:</strong> Hilbert, Seifried, Seifried</div>",
+       "measure": {
+        "__typename": "MeasureEntityResponse",
+        "data": null
+       },
+       "status": null
+      },
+      {
+       "__typename": "ComponentElementAgenda",
+       "id": "12862",
+       "customId": "EDUOS-20260302-15000000-11",
+       "availableToConsider": null,
+       "info": "<div><strong>Item Number:</strong>  11</div><div><strong>Measure Number: </strong> <a href=\"http://www.oklegislature.gov/BillInfo.aspx?Bill=HB4359&Session=2600\" target=\"_blank\" rel=\"noreferrer\">HB4359</a></div><div><strong>Description:</strong> Schools; requiring statewide assessments to be held in May each year; effective date; emergency.</div><div><strong>Authors:</strong> Moore, Seifried, Seifried</div>",
+       "measure": {
+        "__typename": "MeasureEntityResponse",
+        "data": null
+       },
+       "status": null
+      },
+      {
+       "__typename": "ComponentElementAgenda",
+       "id": "12863",
+       "customId": "EDUOS-20260302-15000000-12",
+       "availableToConsider": null,
+       "info": "<div><strong>Item Number:</strong>  12</div><div><strong>Measure Number: </strong> <a href=\"http://www.oklegislature.gov/BillInfo.aspx?Bill=HB4363&Session=2600\" target=\"_blank\" rel=\"noreferrer\">HB4363</a></div><div><strong>Description:</strong> Higher education; Board of Trustees for Oklahoma State University/Tulsa; striking authorization; selection of president; effective date.</div><div><strong>Authors:</strong> Moore, Gollihare, Gollihare</div>",
+       "measure": {
+        "__typename": "MeasureEntityResponse",
+        "data": null
+       },
+       "status": null
+      },
+      {
+       "__typename": "ComponentElementAgenda",
+       "id": "12864",
+       "customId": "EDUOS-20260302-15000000-13",
+       "availableToConsider": null,
+       "info": "<div><strong>Item Number:</strong>  13</div><div><strong>Description:</strong> Other Business and Adjournment</div>",
+       "measure": {
+        "__typename": "MeasureEntityResponse",
+        "data": null
+       },
+       "status": null
+      }
+     ],
+     "info": null,
+     "committee": {
+      "__typename": "CommitteeEntityResponse",
+      "data": {
+       "__typename": "CommitteeEntity",
+       "id": "99",
+       "attributes": {
+        "__typename": "Committee",
+        "slug": "eduos",
+        "name": "Education Oversight",
+        "labelCommittee": {
+         "__typename": "LabelCommitteeEntityResponse",
+         "data": {
+          "__typename": "LabelCommitteeEntity",
+          "attributes": {
+           "__typename": "LabelCommittee",
+           "name": "House Committee",
+           "slug": "house"
+          }
+         }
+        },
+        "parentCommittee": {
+         "__typename": "CommitteeEntityResponse",
+         "data": null
+        }
+       }
+      }
+     },
+     "measure": {
+      "__typename": "MeasureEntityResponse",
+      "data": null
+     },
+     "hasLive": false,
+     "image": {
+      "__typename": "UploadFileEntityResponse",
+      "data": null
+     },
+     "links": [
+      {
+       "__typename": "ComponentElementLink",
+       "label": "Meeting Notice",
+       "route": "http://webserver1.lsb.state.ok.us/2025-26HB/CMN-EDUOS-20260302-15000000.pdf",
+       "target": null
+      }
+     ]
+    }
+   },
+   {
+    "__typename": "EventEntity",
+    "id": "44048",
+    "attributes": {
+     "__typename": "Event",
+     "slug": "rules-20260303-13300000",
+     "title": "Rules",
+     "startDatetime": "2026-03-03T19:30:00.000Z",
+     "endDatetime": null,
+     "allDay": false,
+     "customId": "RULES-20260303-13300000",
+     "location": "ROOM 206",
+     "isCancelled": false,
+     "agenda": [
+      {
+       "__typename": "ComponentElementAgenda",
+       "id": "12870",
+       "customId": "RULES-20260303-13300000-1",
+       "availableToConsider": null,
+       "info": "<div><strong>Item Number:</strong>  1</div><div><strong>Description:</strong> Welcome and Introductions</div>",
+       "measure": {
+        "__typename": "MeasureEntityResponse",
+        "data": null
+       },
+       "status": null
+      },
+      {
+       "__typename": "ComponentElementAgenda",
+       "id": "12871",
+       "customId": "RULES-20260303-13300000-2",
+       "availableToConsider": null,
+       "info": "<div><strong>Item Number:</strong>  2</div><div><strong>Measure Number: </strong> <a href=\"http://www.oklegislature.gov/BillInfo.aspx?Bill=HB3015&Session=2600\" target=\"_blank\" rel=\"noreferrer\">HB3015</a></div><div><strong>Description:</strong> Service Oklahoma; creating the Service Oklahoma Efficiency Act of 2026; effective date.</div><div><strong>Authors:</strong> Kerbs</div>",
+       "measure": {
+        "__typename": "MeasureEntityResponse",
+        "data": null
+       },
+       "status": null
+      },
+      {
+       "__typename": "ComponentElementAgenda",
+       "id": "12872",
+       "customId": "RULES-20260303-13300000-3",
+       "availableToConsider": null,
+       "info": "<div><strong>Item Number:</strong>  3</div><div><strong>Measure Number: </strong> <a href=\"http://www.oklegislature.gov/BillInfo.aspx?Bill=HB3114&Session=2600\" target=\"_blank\" rel=\"noreferrer\">HB3114</a></div><div><strong>Description:</strong> Prison and reformatories; providing for mandatory inmate transfers and receptions within certain period of time; effective date.</div><div><strong>Authors:</strong> Wilk</div>",
+       "measure": {
+        "__typename": "MeasureEntityResponse",
+        "data": null
+       },
+       "status": null
+      },
+      {
+       "__typename": "ComponentElementAgenda",
+       "id": "12873",
+       "customId": "RULES-20260303-13300000-4",
+       "availableToConsider": null,
+       "info": "<div><strong>Item Number:</strong>  4</div><div><strong>Measure Number: </strong> <a href=\"http://www.oklegislature.gov/BillInfo.aspx?Bill=HB3411&Session=2600\" target=\"_blank\" rel=\"noreferrer\">HB3411</a></div><div><strong>Description:</strong> Agriculture; Oklahoma Agriculture Act of 2026; effective date.</div><div><strong>Authors:</strong> George</div>",
+       "measure": {
+        "__typename": "MeasureEntityResponse",
+        "data": null
+       },
+       "status": null
+      },
+      {
+       "__typename": "ComponentElementAgenda",
+       "id": "12874",
+       "customId": "RULES-20260303-13300000-5",
+       "availableToConsider": null,
+       "info": "<div><strong>Item Number:</strong>  5</div><div><strong>Measure Number: </strong> <a href=\"http://www.oklegislature.gov/BillInfo.aspx?Bill=HB3567&Session=2600\" target=\"_blank\" rel=\"noreferrer\">HB3567</a></div><div><strong>Description:</strong> Elections; campaign funds; candidate; family members; services rendered; anti-kickback certification; Ethics Commission; penalties; effective date.</div><div><strong>Authors:</strong> Wolfley</div>",
+       "measure": {
+        "__typename": "MeasureEntityResponse",
+        "data": null
+       },
+       "status": null
+      },
+      {
+       "__typename": "ComponentElementAgenda",
+       "id": "12875",
+       "customId": "RULES-20260303-13300000-6",
+       "availableToConsider": null,
+       "info": "<div><strong>Item Number:</strong>  6</div><div><strong>Measure Number: </strong> <a href=\"http://www.oklegislature.gov/BillInfo.aspx?Bill=HB3568&Session=2600\" target=\"_blank\" rel=\"noreferrer\">HB3568</a></div><div><strong>Description:</strong> Political contributions; advocacy organizations; political parties; disclosure; Oklahoma Ethics Commission; effective date.</div><div><strong>Authors:</strong> Wolfley</div>",
+       "measure": {
+        "__typename": "MeasureEntityResponse",
+        "data": null
+       },
+       "status": null
+      },
+      {
+       "__typename": "ComponentElementAgenda",
+       "id": "12876",
+       "customId": "RULES-20260303-13300000-7",
+       "availableToConsider": null,
+       "info": "<div><strong>Item Number:</strong>  7</div><div><strong>Measure Number: </strong> <a href=\"http://www.oklegislature.gov/BillInfo.aspx?Bill=HB3749&Session=2600\" target=\"_blank\" rel=\"noreferrer\">HB3749</a></div><div><strong>Description:</strong> Counties and county officers; Counties and County Officers Act of 2026; effective date.</div><div><strong>Authors:</strong> Travis</div>",
+       "measure": {
+        "__typename": "MeasureEntityResponse",
+        "data": null
+       },
+       "status": null
+      },
+      {
+       "__typename": "ComponentElementAgenda",
+       "id": "12877",
+       "customId": "RULES-20260303-13300000-8",
+       "availableToConsider": null,
+       "info": "<div><strong>Item Number:</strong>  8</div><div><strong>Measure Number: </strong> <a href=\"http://www.oklegislature.gov/BillInfo.aspx?Bill=HB3891&Session=2600\" target=\"_blank\" rel=\"noreferrer\">HB3891</a></div><div><strong>Description:</strong> Counties and county officers; basic salaries; county officers; excise board members; Department of Transportation; CIRB; repealer; effective date.</div><div><strong>Authors:</strong> Cantrell</div>",
+       "measure": {
+        "__typename": "MeasureEntityResponse",
+        "data": null
+       },
+       "status": null
+      },
+      {
+       "__typename": "ComponentElementAgenda",
+       "id": "12878",
+       "customId": "RULES-20260303-13300000-9",
+       "availableToConsider": null,
+       "info": "<div><strong>Item Number:</strong>  9</div><div><strong>Measure Number: </strong> <a href=\"http://www.oklegislature.gov/BillInfo.aspx?Bill=HB4229&Session=2600\" target=\"_blank\" rel=\"noreferrer\">HB4229</a></div><div><strong>Description:</strong> Public buildings and public works; school districts; public schools; emergency declarations; emergency contracts; effective date.</div><div><strong>Authors:</strong> Kannady</div>",
+       "measure": {
+        "__typename": "MeasureEntityResponse",
+        "data": null
+       },
+       "status": null
+      },
+      {
+       "__typename": "ComponentElementAgenda",
+       "id": "12879",
+       "customId": "RULES-20260303-13300000-10",
+       "availableToConsider": null,
+       "info": "<div><strong>Item Number:</strong>  10</div><div><strong>Measure Number: </strong> <a href=\"http://www.oklegislature.gov/BillInfo.aspx?Bill=HB4237&Session=2600\" target=\"_blank\" rel=\"noreferrer\">HB4237</a></div><div><strong>Description:</strong> Criminal procedure; creating the Oklahoma Criminal Procedure Act of 2026; effective date.</div><div><strong>Authors:</strong> Kannady</div>",
+       "measure": {
+        "__typename": "MeasureEntityResponse",
+        "data": null
+       },
+       "status": null
+      },
+      {
+       "__typename": "ComponentElementAgenda",
+       "id": "12880",
+       "customId": "RULES-20260303-13300000-11",
+       "availableToConsider": null,
+       "info": "<div><strong>Item Number:</strong>  11</div><div><strong>Measure Number: </strong> <a href=\"http://www.oklegislature.gov/BillInfo.aspx?Bill=HB4253&Session=2600\" target=\"_blank\" rel=\"noreferrer\">HB4253</a></div><div><strong>Description:</strong> Public finance; Taxpayer Dollars Protect Workers Act; findings; definitions; state economic development incentives; employers; labor organizations; contracts; effective date.</div><div><strong>Authors:</strong> Kannady</div>",
+       "measure": {
+        "__typename": "MeasureEntityResponse",
+        "data": null
+       },
+       "status": null
+      },
+      {
+       "__typename": "ComponentElementAgenda",
+       "id": "12881",
+       "customId": "RULES-20260303-13300000-12",
+       "availableToConsider": null,
+       "info": "<div><strong>Item Number:</strong>  12</div><div><strong>Measure Number: </strong> <a href=\"http://www.oklegislature.gov/BillInfo.aspx?Bill=HJR1019&Session=2600\" target=\"_blank\" rel=\"noreferrer\">HJR1019</a></div><div><strong>Description:</strong> Oklahoma Constitution; resolution; Article III; general election; ballot title; filing.</div><div><strong>Authors:</strong> Roberts</div>",
+       "measure": {
+        "__typename": "MeasureEntityResponse",
+        "data": null
+       },
+       "status": null
+      },
+      {
+       "__typename": "ComponentElementAgenda",
+       "id": "12882",
+       "customId": "RULES-20260303-13300000-13",
+       "availableToConsider": null,
+       "info": "<div><strong>Item Number:</strong>  13</div><div><strong>Measure Number: </strong> <a href=\"http://www.oklegislature.gov/BillInfo.aspx?Bill=HJR1046&Session=2600\" target=\"_blank\" rel=\"noreferrer\">HJR1046</a></div><div><strong>Description:</strong> Oklahoma Constitution; ad valorem; property exempt; meteorological event; ballot title; filing.</div><div><strong>Authors:</strong> Smith</div>",
+       "measure": {
+        "__typename": "MeasureEntityResponse",
+        "data": null
+       },
+       "status": null
+      },
+      {
+       "__typename": "ComponentElementAgenda",
+       "id": "12883",
+       "customId": "RULES-20260303-13300000-14",
+       "availableToConsider": null,
+       "info": "<div><strong>Item Number:</strong>  14</div><div><strong>Measure Number: </strong> <a href=\"http://www.oklegislature.gov/BillInfo.aspx?Bill=HJR1084&Session=2600\" target=\"_blank\" rel=\"noreferrer\">HJR1084</a></div><div><strong>Description:</strong> Oklahoma Constitution; Oklahoma Constitution Policy Act of 2026; ballot title; filing.</div><div><strong>Authors:</strong> Woolley</div>",
+       "measure": {
+        "__typename": "MeasureEntityResponse",
+        "data": null
+       },
+       "status": null
+      },
+      {
+       "__typename": "ComponentElementAgenda",
+       "id": "12884",
+       "customId": "RULES-20260303-13300000-15",
+       "availableToConsider": null,
+       "info": "<div><strong>Item Number:</strong>  15</div><div><strong>Description:</strong> Other Business and Adjournment</div>",
+       "measure": {
+        "__typename": "MeasureEntityResponse",
+        "data": null
+       },
+       "status": null
+      }
+     ],
+     "info": null,
+     "committee": {
+      "__typename": "CommitteeEntityResponse",
+      "data": {
+       "__typename": "CommitteeEntity",
+       "id": "30",
+       "attributes": {
+        "__typename": "Committee",
+        "slug": "rules",
+        "name": "Rules",
+        "labelCommittee": {
+         "__typename": "LabelCommitteeEntityResponse",
+         "data": {
+          "__typename": "LabelCommitteeEntity",
+          "attributes": {
+           "__typename": "LabelCommittee",
+           "name": "House Committee",
+           "slug": "house"
+          }
+         }
+        },
+        "parentCommittee": {
+         "__typename": "CommitteeEntityResponse",
+         "data": null
+        }
+       }
+      }
+     },
+     "measure": {
+      "__typename": "MeasureEntityResponse",
+      "data": null
+     },
+     "hasLive": false,
+     "image": {
+      "__typename": "UploadFileEntityResponse",
+      "data": null
+     },
+     "links": [
+      {
+       "__typename": "ComponentElementLink",
+       "label": "Meeting Notice",
+       "route": "http://webserver1.lsb.state.ok.us/2025-26HB/CMN-RULES-20260303-13300000.pdf",
+       "target": null
+      }
+     ]
+    }
+   },
+   {
+    "__typename": "EventEntity",
+    "id": "44170",
+    "attributes": {
+     "__typename": "Event",
+     "slug": "rules-20260324-09150000",
+     "title": "Rules",
+     "startDatetime": "2026-03-24T14:15:00.000Z",
+     "endDatetime": null,
+     "allDay": false,
+     "customId": "RULES-20260324-09150000",
+     "location": "ROOM 450",
+     "isCancelled": false,
+     "agenda": [
+      {
+       "__typename": "ComponentElementAgenda",
+       "id": "13205",
+       "customId": "RULES-20260324-09150000-1",
+       "availableToConsider": null,
+       "info": "<div><strong>Item Number:</strong>  1</div><div><strong>Description:</strong> Welcome and Introductions</div>",
+       "measure": {
+        "__typename": "MeasureEntityResponse",
+        "data": null
+       },
+       "status": null
+      },
+      {
+       "__typename": "ComponentElementAgenda",
+       "id": "13206",
+       "customId": "RULES-20260324-09150000-2",
+       "availableToConsider": null,
+       "info": "<div><strong>Item Number:</strong>  2</div><div><strong>Measure Number: </strong> <a href=\"http://www.oklegislature.gov/BillInfo.aspx?Bill=HB3329&Session=2600\" target=\"_blank\" rel=\"noreferrer\">HB3329</a></div><div><strong>Description:</strong> Sunsets; Long-Term Care Facility Advisory Board; effective date; emergency.</div><div><strong>Authors:</strong> Osburn</div>",
+       "measure": {
+        "__typename": "MeasureEntityResponse",
+        "data": null
+       },
+       "status": null
+      },
+      {
+       "__typename": "ComponentElementAgenda",
+       "id": "13207",
+       "customId": "RULES-20260324-09150000-3",
+       "availableToConsider": null,
+       "info": "<div><strong>Item Number:</strong>  3</div><div><strong>Description:</strong> Other Business and Adjournment</div>",
+       "measure": {
+        "__typename": "MeasureEntityResponse",
+        "data": null
+       },
+       "status": null
+      }
+     ],
+     "info": null,
+     "committee": {
+      "__typename": "CommitteeEntityResponse",
+      "data": {
+       "__typename": "CommitteeEntity",
+       "id": "30",
+       "attributes": {
+        "__typename": "Committee",
+        "slug": "rules",
+        "name": "Rules",
+        "labelCommittee": {
+         "__typename": "LabelCommitteeEntityResponse",
+         "data": {
+          "__typename": "LabelCommitteeEntity",
+          "attributes": {
+           "__typename": "LabelCommittee",
+           "name": "House Committee",
+           "slug": "house"
+          }
+         }
+        },
+        "parentCommittee": {
+         "__typename": "CommitteeEntityResponse",
+         "data": null
+        }
+       }
+      }
+     },
+     "measure": {
+      "__typename": "MeasureEntityResponse",
+      "data": null
+     },
+     "hasLive": false,
+     "image": {
+      "__typename": "UploadFileEntityResponse",
+      "data": null
+     },
+     "links": [
+      {
+       "__typename": "ComponentElementLink",
+       "label": "Meeting Notice",
+       "route": "http://webserver1.lsb.state.ok.us/2025-26HB/CMN-RULES-20260324-09150000.pdf",
+       "target": null
+      }
+     ]
+    }
+   },
+   {
+    "__typename": "EventEntity",
+    "id": "44182",
+    "attributes": {
+     "__typename": "Event",
+     "slug": "ap-trans-20260330-10000000",
+     "title": "A&B Transportation Subcommittee",
+     "startDatetime": "2026-03-30T15:00:00.000Z",
+     "endDatetime": null,
+     "allDay": false,
+     "customId": "AP-TRANS-20260330-10000000",
+     "location": "ROOM 4S5",
+     "isCancelled": false,
+     "agenda": [
+      {
+       "__typename": "ComponentElementAgenda",
+       "id": "13208",
+       "customId": "AP-TRANS-20260330-10000000-1",
+       "availableToConsider": null,
+       "info": "<div><strong>Item Number:</strong>  1</div><div><strong>Description:</strong> Welcome and Introductions</div>",
+       "measure": {
+        "__typename": "MeasureEntityResponse",
+        "data": null
+       },
+       "status": null
+      },
+      {
+       "__typename": "ComponentElementAgenda",
+       "id": "13209",
+       "customId": "AP-TRANS-20260330-10000000-2",
+       "availableToConsider": null,
+       "info": "<div><strong>Item Number:</strong>  2</div><div><strong>Description:</strong> 10:00a.m.- ODAA/OSIDA</div>",
+       "measure": {
+        "__typename": "MeasureEntityResponse",
+        "data": null
+       },
+       "status": null
+      },
+      {
+       "__typename": "ComponentElementAgenda",
+       "id": "13210",
+       "customId": "AP-TRANS-20260330-10000000-3",
+       "availableToConsider": null,
+       "info": "<div><strong>Item Number:</strong>  3</div><div><strong>Description:</strong> 11:00a.m.- ODOT</div>",
+       "measure": {
+        "__typename": "MeasureEntityResponse",
+        "data": null
+       },
+       "status": null
+      },
+      {
+       "__typename": "ComponentElementAgenda",
+       "id": "13211",
+       "customId": "AP-TRANS-20260330-10000000-4",
+       "availableToConsider": null,
+       "info": "<div><strong>Item Number:</strong>  4</div><div><strong>Description:</strong> Other Business and Adjournment</div>",
+       "measure": {
+        "__typename": "MeasureEntityResponse",
+        "data": null
+       },
+       "status": null
+      }
+     ],
+     "info": null,
+     "committee": {
+      "__typename": "CommitteeEntityResponse",
+      "data": {
+       "__typename": "CommitteeEntity",
+       "id": "45",
+       "attributes": {
+        "__typename": "Committee",
+        "slug": "ap-trans",
+        "name": "A&B Transportation Subcommittee",
+        "labelCommittee": {
+         "__typename": "LabelCommitteeEntityResponse",
+         "data": {
+          "__typename": "LabelCommitteeEntity",
+          "attributes": {
+           "__typename": "LabelCommittee",
+           "name": "House Committee",
+           "slug": "house"
+          }
+         }
+        },
+        "parentCommittee": {
+         "__typename": "CommitteeEntityResponse",
+         "data": {
+          "__typename": "CommitteeEntity",
+          "attributes": {
+           "__typename": "Committee",
+           "name": "Appropriations and Budget",
+           "slug": "approp",
+           "labelCommittee": {
+            "__typename": "LabelCommitteeEntityResponse",
+            "data": {
+             "__typename": "LabelCommitteeEntity",
+             "attributes": {
+              "__typename": "LabelCommittee",
+              "name": "House Committee",
+              "slug": "house"
+             }
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     },
+     "measure": {
+      "__typename": "MeasureEntityResponse",
+      "data": null
+     },
+     "hasLive": false,
+     "image": {
+      "__typename": "UploadFileEntityResponse",
+      "data": null
+     },
+     "links": [
+      {
+       "__typename": "ComponentElementLink",
+       "label": "Meeting Notice",
+       "route": "http://webserver1.lsb.state.ok.us/2025-26HB/CMN-AP-TRANS-20260330-10000000.pdf",
+       "target": null
+      }
+     ]
+    }
+   },
+   {
+    "__typename": "EventEntity",
+    "id": "44316",
+    "attributes": {
+     "__typename": "Event",
+     "slug": "bus-20260331-10300000",
+     "title": "Business",
+     "startDatetime": "2026-03-31T15:30:00.000Z",
+     "endDatetime": null,
+     "allDay": false,
+     "customId": "BUS-20260331-10300000",
+     "location": "ROOM 4S5",
+     "isCancelled": false,
+     "agenda": [
+      {
+       "__typename": "ComponentElementAgenda",
+       "id": "13217",
+       "customId": "BUS-20260331-10300000-1",
+       "availableToConsider": null,
+       "info": "<div><strong>Item Number:</strong>  1</div><div><strong>Description:</strong> Welcome and Introductions</div>",
+       "measure": {
+        "__typename": "MeasureEntityResponse",
+        "data": null
+       },
+       "status": null
+      },
+      {
+       "__typename": "ComponentElementAgenda",
+       "id": "13270",
+       "customId": "BUS-20260331-10300000-2",
+       "availableToConsider": null,
+       "info": "<div><strong>Item Number:</strong>  2</div><div><strong>Measure Number: </strong> <a href=\"http://www.oklegislature.gov/BillInfo.aspx?Bill=SB1873&Session=2600\" target=\"_blank\" rel=\"noreferrer\">SB1873</a></div><div><strong>Description:</strong> Roofing Contractor Registration Act; requiring continuing education to be determined and approved by certain persons; requiring valid endorsement to work. Effective date. Emergency.</div><div><strong>Authors:</strong> Dempsey, Logan, Logan</div>",
+       "measure": {
+        "__typename": "MeasureEntityResponse",
+        "data": null
+       },
+       "status": null
+      },
+      {
+       "__typename": "ComponentElementAgenda",
+       "id": "13271",
+       "customId": "BUS-20260331-10300000-3",
+       "availableToConsider": null,
+       "info": "<div><strong>Item Number:</strong>  3</div><div><strong>Measure Number: </strong> <a href=\"http://www.oklegislature.gov/BillInfo.aspx?Bill=SB1948&Session=2600\" target=\"_blank\" rel=\"noreferrer\">SB1948</a></div><div><strong>Description:</strong> Fireworks; removing requirement to sell fireworks within certain time frame; prohibiting counties from restricting certain firework display under certain circumstances. Effective date.</div><div><strong>Authors:</strong> Fetgatter, Logan, Logan</div>",
+       "measure": {
+        "__typename": "MeasureEntityResponse",
+        "data": null
+       },
+       "status": null
+      },
+      {
+       "__typename": "ComponentElementAgenda",
+       "id": "13272",
+       "customId": "BUS-20260331-10300000-4",
+       "availableToConsider": null,
+       "info": "<div><strong>Item Number:</strong>  4</div><div><strong>Measure Number: </strong> <a href=\"http://www.oklegislature.gov/BillInfo.aspx?Bill=SB540&Session=2600\" target=\"_blank\" rel=\"noreferrer\">SB540</a></div><div><strong>Description:</strong> Professions and occupations; enacting the Dentist and Dental Hygienist Compact and authorizing the Governor to enter into Compact with certain jurisdictions. Effective date.</div><div><strong>Authors:</strong> Harris, Stanley, Stanley</div>",
+       "measure": {
+        "__typename": "MeasureEntityResponse",
+        "data": null
+       },
+       "status": null
+      },
+      {
+       "__typename": "ComponentElementAgenda",
+       "id": "13273",
+       "customId": "BUS-20260331-10300000-5",
+       "availableToConsider": null,
+       "info": "<div><strong>Item Number:</strong>  5</div><div><strong>Measure Number: </strong> <a href=\"http://www.oklegislature.gov/BillInfo.aspx?Bill=SB1653&Session=2600\" target=\"_blank\" rel=\"noreferrer\">SB1653</a></div><div><strong>Description:</strong> Professions and occupations; enacting the Occupational Therapy Licensure Compact. Effective date.</div><div><strong>Authors:</strong> Miller, Haste, Haste</div>",
+       "measure": {
+        "__typename": "MeasureEntityResponse",
+        "data": null
+       },
+       "status": null
+      },
+      {
+       "__typename": "ComponentElementAgenda",
+       "id": "13274",
+       "customId": "BUS-20260331-10300000-6",
+       "availableToConsider": null,
+       "info": "<div><strong>Item Number:</strong>  6</div><div><strong>Measure Number: </strong> <a href=\"http://www.oklegislature.gov/BillInfo.aspx?Bill=SB1061&Session=2600\" target=\"_blank\" rel=\"noreferrer\">SB1061</a></div><div><strong>Description:</strong> Oklahoma Secure and Fair Enforcement for Mortgage Licensing Act; defining term. Effective date.</div><div><strong>Authors:</strong> Moore, Reinhardt, Reinhardt</div>",
+       "measure": {
+        "__typename": "MeasureEntityResponse",
+        "data": null
+       },
+       "status": null
+      },
+      {
+       "__typename": "ComponentElementAgenda",
+       "id": "13275",
+       "customId": "BUS-20260331-10300000-7",
+       "availableToConsider": null,
+       "info": "<div><strong>Item Number:</strong>  7</div><div><strong>Measure Number: </strong> <a href=\"http://www.oklegislature.gov/BillInfo.aspx?Bill=SB1534&Session=2600\" target=\"_blank\" rel=\"noreferrer\">SB1534</a></div><div><strong>Description:</strong> Corporations; modifying requirements related to charitable organizations and solicitation of charitable contributions; prohibiting certain actions by charitable nonprofit corporations. Effective date.</div><div><strong>Authors:</strong> Moore, Haste, Haste</div>",
+       "measure": {
+        "__typename": "MeasureEntityResponse",
+        "data": null
+       },
+       "status": null
+      },
+      {
+       "__typename": "ComponentElementAgenda",
+       "id": "13276",
+       "customId": "BUS-20260331-10300000-8",
+       "availableToConsider": null,
+       "info": "<div><strong>Item Number:</strong>  8</div><div><strong>Description:</strong> Other Business and Adjournment</div>",
+       "measure": {
+        "__typename": "MeasureEntityResponse",
+        "data": null
+       },
+       "status": null
+      }
+     ],
+     "info": null,
+     "committee": {
+      "__typename": "CommitteeEntityResponse",
+      "data": {
+       "__typename": "CommitteeEntity",
+       "id": "15",
+       "attributes": {
+        "__typename": "Committee",
+        "slug": "bus",
+        "name": "Business",
+        "labelCommittee": {
+         "__typename": "LabelCommitteeEntityResponse",
+         "data": {
+          "__typename": "LabelCommitteeEntity",
+          "attributes": {
+           "__typename": "LabelCommittee",
+           "name": "House Committee",
+           "slug": "house"
+          }
+         }
+        },
+        "parentCommittee": {
+         "__typename": "CommitteeEntityResponse",
+         "data": {
+          "__typename": "CommitteeEntity",
+          "attributes": {
+           "__typename": "Committee",
+           "name": "Commerce & Economic Development Oversight",
+           "slug": "cedos",
+           "labelCommittee": {
+            "__typename": "LabelCommitteeEntityResponse",
+            "data": {
+             "__typename": "LabelCommitteeEntity",
+             "attributes": {
+              "__typename": "LabelCommittee",
+              "name": "House Committee",
+              "slug": "house"
+             }
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     },
+     "measure": {
+      "__typename": "MeasureEntityResponse",
+      "data": null
+     },
+     "hasLive": false,
+     "image": {
+      "__typename": "UploadFileEntityResponse",
+      "data": null
+     },
+     "links": [
+      {
+       "__typename": "ComponentElementLink",
+       "label": "Meeting Notice",
+       "route": "http://webserver1.lsb.state.ok.us/2025-26HB/CMN-BUS-20260331-10300000.pdf",
+       "target": null
+      }
+     ]
+    }
+   }
+  ],
+  "meta": {
+   "__typename": "ResponseCollectionMeta",
+   "pagination": {
+    "__typename": "Pagination",
+    "total": 6
+   }
+  }
+ }
+}

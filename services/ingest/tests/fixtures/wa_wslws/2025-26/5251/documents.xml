@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfLegislativeDocument xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://WSLWebServices.leg.wa.gov/">
+  <LegislativeDocument>
+    <Name>5251</Name>
+    <ShortFriendlyName>Original Bill</ShortFriendlyName>
+    <Biennium>2025-26</Biennium>
+    <LongFriendlyName>Senate Bill 5251</LongFriendlyName>
+    <Description />
+    <Type>Senate Bills</Type>
+    <Class>Bills</Class>
+    <HtmUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bills/Senate Bills/5251.htm</HtmUrl>
+    <HtmCreateDate>2025-01-13T15:13:07.263</HtmCreateDate>
+    <HtmLastModifiedDate>2025-01-13T15:13:07.263</HtmLastModifiedDate>
+    <PdfUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/Senate Bills/5251.pdf</PdfUrl>
+    <PdfCreateDate>2025-01-13T15:13:07.453</PdfCreateDate>
+    <PdfLastModifiedDate>2025-01-13T15:13:07.453</PdfLastModifiedDate>
+    <BillId>SB 5251</BillId>
+  </LegislativeDocument>
+</ArrayOfLegislativeDocument>

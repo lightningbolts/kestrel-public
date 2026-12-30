@@ -1,0 +1,22 @@
+{
+  "history": {
+    "disposition": "Attachment;filename=PA-Bill-History-2025-RegularSession-202611261932.zip",
+    "head_disposition": "Attachment;filename=PA-Bill-History-2025-RegularSession-202611261932.zip",
+    "media_type": "application/xml",
+    "etag": null,
+    "last_modified": null,
+    "bytes": 1744238
+  },
+  "votes-h": {
+    "media_type": "application/xml",
+    "etag": null
+  },
+  "votes-s": {
+    "media_type": "application/xml",
+    "etag": null
+  },
+  "reports": {
+    "media_type": "application/xml",
+    "etag": null
+  }
+}

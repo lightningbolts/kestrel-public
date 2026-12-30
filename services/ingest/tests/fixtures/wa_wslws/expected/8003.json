@@ -1,0 +1,701 @@
+{
+ "actions": [
+  {
+   "acted_on": "2025-01-13",
+   "actor": "chamber",
+   "chamber_id": "wa-upper",
+   "classification": [
+    "introduction",
+    "reading-1",
+    "referral-committee"
+   ],
+   "committee_ref": "Transportation",
+   "committee_source_key": null,
+   "description": "First reading, referred to Transportation."
+  },
+  {
+   "acted_on": "2025-02-13",
+   "actor": "committee",
+   "chamber_id": "wa-upper",
+   "classification": [
+    "committee-passage"
+   ],
+   "committee_ref": "TRAN",
+   "committee_source_key": null,
+   "description": "TRAN - Majority; 1st substitute bill be substituted, do pass."
+  },
+  {
+   "acted_on": "2025-02-17",
+   "actor": "chamber",
+   "chamber_id": "wa-upper",
+   "classification": [],
+   "committee_source_key": null,
+   "description": "Passed to Rules Committee for second reading."
+  },
+  {
+   "acted_on": "2025-02-19",
+   "actor": "chamber",
+   "chamber_id": "wa-upper",
+   "classification": [
+    "reading-2"
+   ],
+   "committee_source_key": null,
+   "description": "Placed on second reading consent calendar."
+  },
+  {
+   "acted_on": "2025-02-25",
+   "actor": "chamber",
+   "chamber_id": "wa-upper",
+   "classification": [],
+   "committee_source_key": null,
+   "description": "1st substitute bill substituted."
+  },
+  {
+   "acted_on": "2025-02-25",
+   "actor": "chamber",
+   "chamber_id": "wa-upper",
+   "classification": [],
+   "committee_source_key": null,
+   "description": "Rules suspended. Placed on Third Reading."
+  },
+  {
+   "acted_on": "2025-02-25",
+   "actor": "chamber",
+   "chamber_id": "wa-upper",
+   "classification": [
+    "passage"
+   ],
+   "committee_source_key": null,
+   "description": "Third reading, passed; yeas, 49; nays, 0; absent, 0; excused, 0."
+  },
+  {
+   "acted_on": "2025-02-27",
+   "actor": "chamber",
+   "chamber_id": "wa-lower",
+   "classification": [
+    "reading-1",
+    "referral-committee"
+   ],
+   "committee_ref": "Transportation",
+   "committee_source_key": null,
+   "description": "First reading, referred to Transportation."
+  },
+  {
+   "acted_on": "2025-03-19",
+   "actor": "committee",
+   "chamber_id": "wa-lower",
+   "classification": [],
+   "committee_ref": "TR",
+   "committee_source_key": null,
+   "description": "TR - Executive action taken by committee."
+  },
+  {
+   "acted_on": "2025-03-19",
+   "actor": "committee",
+   "chamber_id": "wa-lower",
+   "classification": [
+    "committee-passage"
+   ],
+   "committee_ref": "TR",
+   "committee_source_key": null,
+   "description": "TR - Majority; do pass."
+  },
+  {
+   "acted_on": "2025-03-27",
+   "actor": "chamber",
+   "chamber_id": "wa-lower",
+   "classification": [
+    "referral-committee"
+   ],
+   "committee_ref": "Rules 2 Review",
+   "committee_source_key": null,
+   "description": "Referred to Rules 2 Review."
+  },
+  {
+   "acted_on": "2025-04-08",
+   "actor": "chamber",
+   "chamber_id": "wa-lower",
+   "classification": [
+    "reading-2"
+   ],
+   "committee_source_key": null,
+   "description": "Rules Committee relieved of further consideration. Placed on second reading."
+  },
+  {
+   "acted_on": "2025-04-27",
+   "actor": "chamber",
+   "chamber_id": "wa-upper",
+   "classification": [],
+   "committee_source_key": null,
+   "description": "By resolution, returned to Senate Rules Committee for third reading."
+  },
+  {
+   "acted_on": "2026-01-12",
+   "actor": "chamber",
+   "chamber_id": "wa-upper",
+   "classification": [],
+   "committee_source_key": null,
+   "description": "By resolution, reintroduced and retained in present status."
+  },
+  {
+   "acted_on": "2026-02-04",
+   "actor": "chamber",
+   "chamber_id": "wa-upper",
+   "classification": [],
+   "committee_source_key": null,
+   "description": "Placed on third reading consent calendar."
+  },
+  {
+   "acted_on": "2026-02-05",
+   "actor": "chamber",
+   "chamber_id": "wa-upper",
+   "classification": [
+    "reading-2"
+   ],
+   "committee_source_key": null,
+   "description": "Placed on second reading."
+  },
+  {
+   "acted_on": "2026-02-26",
+   "actor": "chamber",
+   "chamber_id": "wa-upper",
+   "classification": [],
+   "committee_source_key": null,
+   "description": "Senate Rules \"X\" file."
+  }
+ ],
+ "base_number": 8003,
+ "bill_type": "SJM",
+ "classification": [
+  "joint memorial"
+ ],
+ "committees": [],
+ "description": null,
+ "effective_on": null,
+ "hearings": [
+  {
+   "agenda_url": null,
+   "chamber_id": "wa-upper",
+   "committee_name": "Senate Transportation",
+   "committee_source_key": "wa-wslws:committee:438",
+   "items": [
+    {
+     "description": "Requesting the transportation commission to designate a section of Interstate 82 as the Washington state patrol trooper Charles Frank Noble, Jr. memorial highway. (Remote Testimony Available).",
+     "item_kind": "public_hearing"
+    }
+   ],
+   "kind": "committee",
+   "location": "Senate Hearing Rm 1 and Virtual, J.A. Cherberg",
+   "source_key": "wa-wslws:agenda:32628",
+   "starts_at": "2025-02-06T16:00:00-08:00",
+   "status": "scheduled"
+  },
+  {
+   "agenda_url": null,
+   "chamber_id": "wa-upper",
+   "committee_name": "Senate Transportation",
+   "committee_source_key": "wa-wslws:committee:438",
+   "items": [
+    {
+     "description": "Requesting the transportation commission to designate a section of Interstate 82 as the Washington state patrol trooper Charles Frank Noble, Jr. memorial highway.",
+     "item_kind": "executive_action"
+    }
+   ],
+   "kind": "committee",
+   "location": "Senate Hearing Rm 1 and Virtual, J.A. Cherberg",
+   "source_key": "wa-wslws:agenda:32731",
+   "starts_at": "2025-02-13T16:00:00-08:00",
+   "status": "scheduled"
+  },
+  {
+   "agenda_url": null,
+   "chamber_id": "wa-lower",
+   "committee_name": "House Transportation",
+   "committee_source_key": "wa-wslws:committee:31651",
+   "items": [
+    {
+     "description": "Requesting the transportation commission to designate the overpass over Interstate 82 as the Washington state patrol trooper Charles Frank Noble, Jr. memorial overpass. (Remote Testimony Available).",
+     "item_kind": "public_hearing"
+    }
+   ],
+   "kind": "committee",
+   "location": "House Hearing Rm B and Virtual, John L. O'Brien Building",
+   "source_key": "wa-wslws:agenda:32961",
+   "starts_at": "2025-03-13T16:00:00-07:00",
+   "status": "scheduled"
+  },
+  {
+   "agenda_url": null,
+   "chamber_id": "wa-lower",
+   "committee_name": "House Transportation",
+   "committee_source_key": "wa-wslws:committee:31651",
+   "items": [
+    {
+     "description": "Requesting the transportation commission to designate the overpass over Interstate 82 as the Washington state patrol trooper Charles Frank Noble, Jr. memorial overpass.",
+     "item_kind": "executive_action"
+    }
+   ],
+   "kind": "committee",
+   "location": "House Hearing Rm B and Virtual, John L. O'Brien Building",
+   "source_key": "wa-wslws:agenda:33028",
+   "starts_at": "2025-03-19T16:00:00-07:00",
+   "status": "scheduled"
+  }
+ ],
+ "identifier": "SJM 8003",
+ "introduced_on": "2025-01-13",
+ "jurisdiction_id": "ocd-jurisdiction/country:us/state:wa/government",
+ "origin_chamber_id": "wa-upper",
+ "other_source_keys": [],
+ "session_ended": false,
+ "session_identifier": "2025-2026",
+ "session_law_cite": null,
+ "short_title": "I-82/Charles Frank Noble, Jr",
+ "simple_resolution": false,
+ "source": "wa-wslws",
+ "source_key": "2025-26/SJM 8003",
+ "sponsors": [
+  {
+   "added_on": null,
+   "chamber_id": "wa-upper",
+   "kind": "primary",
+   "name_raw": "Torres",
+   "ocd_person_id": null,
+   "ordinal": 0,
+   "person_id": null,
+   "removed_on": null,
+   "source_member_id": "34047"
+  },
+  {
+   "added_on": null,
+   "chamber_id": "wa-upper",
+   "kind": "cosponsor",
+   "name_raw": "Lovick",
+   "ocd_person_id": null,
+   "ordinal": 1,
+   "person_id": null,
+   "removed_on": null,
+   "source_member_id": "3476"
+  },
+  {
+   "added_on": null,
+   "chamber_id": "wa-upper",
+   "kind": "cosponsor",
+   "name_raw": "Dozier",
+   "ocd_person_id": null,
+   "ordinal": 2,
+   "person_id": null,
+   "removed_on": null,
+   "source_member_id": "31535"
+  },
+  {
+   "added_on": null,
+   "chamber_id": "wa-upper",
+   "kind": "cosponsor",
+   "name_raw": "Nobles",
+   "ocd_person_id": null,
+   "ordinal": 3,
+   "person_id": null,
+   "removed_on": null,
+   "source_member_id": "31536"
+  },
+  {
+   "added_on": null,
+   "chamber_id": "wa-upper",
+   "kind": "cosponsor",
+   "name_raw": "Wellman",
+   "ocd_person_id": null,
+   "ordinal": 4,
+   "person_id": null,
+   "removed_on": null,
+   "source_member_id": "27211"
+  }
+ ],
+ "subjects": [],
+ "title": "Requesting the transportation commission to designate the overpass over Interstate 82 as the Washington state patrol trooper Charles Frank Noble, Jr. memorial overpass.",
+ "unicameral": false,
+ "versions": [
+  {
+   "media_type": "application/pdf",
+   "note": "Senate Joint Memorial 8003",
+   "source_version_key": "8003",
+   "url": "http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/Senate Joint Memorials/8003-I-82-Charles Frank Noble, Jr.pdf",
+   "version_date": "2024-12-23",
+   "version_label": "Original Bill"
+  },
+  {
+   "media_type": "application/pdf",
+   "note": "Substitute Senate Joint Memorial 8003 as Recommended by Transportation",
+   "source_version_key": "8003-S",
+   "url": "http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/Senate Joint Memorials/8003-S-I-82-Charles Frank Noble, Jr.pdf",
+   "version_date": "2025-02-17",
+   "version_label": "Substitute Bill"
+  }
+ ],
+ "votes": [
+  {
+   "casts": [
+    {
+     "name_raw": "Alvarado",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "34024"
+    },
+    {
+     "name_raw": "Bateman",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "17117"
+    },
+    {
+     "name_raw": "Boehnke",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "29094"
+    },
+    {
+     "name_raw": "Braun",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "17289"
+    },
+    {
+     "name_raw": "Chapman",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "26176"
+    },
+    {
+     "name_raw": "Christian",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "18458"
+    },
+    {
+     "name_raw": "Cleveland",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "17294"
+    },
+    {
+     "name_raw": "Conway",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "972"
+    },
+    {
+     "name_raw": "Cortes",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "35473"
+    },
+    {
+     "name_raw": "Dhingra",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "28022"
+    },
+    {
+     "name_raw": "Dozier",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "31535"
+    },
+    {
+     "name_raw": "Fortunato",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "3474"
+    },
+    {
+     "name_raw": "Frame",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "23902"
+    },
+    {
+     "name_raw": "Gildon",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "29101"
+    },
+    {
+     "name_raw": "Goehner",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "29096"
+    },
+    {
+     "name_raw": "Hansen",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "16499"
+    },
+    {
+     "name_raw": "Harris",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "15813"
+    },
+    {
+     "name_raw": "Hasegawa",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "10030"
+    },
+    {
+     "name_raw": "Holy",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "17223"
+    },
+    {
+     "name_raw": "Kauffman",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "12073"
+    },
+    {
+     "name_raw": "King",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "13199"
+    },
+    {
+     "name_raw": "Krishnadasan",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "35470"
+    },
+    {
+     "name_raw": "Liias",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "13546"
+    },
+    {
+     "name_raw": "Lovelett",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "29548"
+    },
+    {
+     "name_raw": "Lovick",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "3476"
+    },
+    {
+     "name_raw": "MacEwen",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "17221"
+    },
+    {
+     "name_raw": "McCune",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "2584"
+    },
+    {
+     "name_raw": "Muzzall",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "29908"
+    },
+    {
+     "name_raw": "Nobles",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "31536"
+    },
+    {
+     "name_raw": "Orwall",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "14205"
+    },
+    {
+     "name_raw": "Pedersen",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "12002"
+    },
+    {
+     "name_raw": "Ramos",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "29091"
+    },
+    {
+     "name_raw": "Riccelli",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "15706"
+    },
+    {
+     "name_raw": "Robinson",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "18265"
+    },
+    {
+     "name_raw": "Saldaña",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "27290"
+    },
+    {
+     "name_raw": "Salomon",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "29089"
+    },
+    {
+     "name_raw": "Schoesler",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "652"
+    },
+    {
+     "name_raw": "Shewmake",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "29108"
+    },
+    {
+     "name_raw": "Short",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "11952"
+    },
+    {
+     "name_raw": "Slatter",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "27504"
+    },
+    {
+     "name_raw": "Stanford",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "15809"
+    },
+    {
+     "name_raw": "Torres",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "34047"
+    },
+    {
+     "name_raw": "Trudeau",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "20732"
+    },
+    {
+     "name_raw": "Valdez",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "27975"
+    },
+    {
+     "name_raw": "Wagoner",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "28317"
+    },
+    {
+     "name_raw": "Warnick",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "12084"
+    },
+    {
+     "name_raw": "Wellman",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "27211"
+    },
+    {
+     "name_raw": "Wilson, C.",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "29090"
+    },
+    {
+     "name_raw": "Wilson, J.",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "31537"
+    }
+   ],
+   "chamber_id": "wa-upper",
+   "committee_source_key": null,
+   "direction": 1,
+   "motion": "3rd Reading & Final Passage",
+   "motion_kind": "passage",
+   "record_kind": "roll_call",
+   "reported_counts": {
+    "absent": 0,
+    "aye": 49,
+    "excused": 0,
+    "nay": 0
+   },
+   "result": "pass",
+   "source_key": "wa-wslws:2025-26:Senate:10:2025-02-25",
+   "threshold": "majority_elected",
+   "voted_at": null,
+   "voted_on": "2025-02-25"
+  }
+ ]
+}

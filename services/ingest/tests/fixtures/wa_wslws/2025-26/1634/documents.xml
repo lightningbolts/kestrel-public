@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfLegislativeDocument xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://WSLWebServices.leg.wa.gov/">
+  <LegislativeDocument>
+    <Name>1634</Name>
+    <ShortFriendlyName>Original Bill</ShortFriendlyName>
+    <Biennium>2025-26</Biennium>
+    <LongFriendlyName>House Bill 1634</LongFriendlyName>
+    <Description />
+    <Type>House Bills</Type>
+    <Class>Bills</Class>
+    <HtmUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bills/House Bills/1634.htm</HtmUrl>
+    <HtmCreateDate>2025-01-27T11:33:23.2</HtmCreateDate>
+    <HtmLastModifiedDate>2025-01-27T11:33:23.2</HtmLastModifiedDate>
+    <PdfUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/House Bills/1634.pdf</PdfUrl>
+    <PdfCreateDate>2025-01-27T11:33:23.387</PdfCreateDate>
+    <PdfLastModifiedDate>2025-01-27T11:33:23.387</PdfLastModifiedDate>
+    <BillId>HB 1634</BillId>
+  </LegislativeDocument>
+  <LegislativeDocument>
+    <Name>1634-S</Name>
+    <ShortFriendlyName>Substitute Bill</ShortFriendlyName>
+    <Biennium>2025-26</Biennium>
+    <LongFriendlyName>Substitute House Bill 1634 as Recommended by Education</LongFriendlyName>
+    <Description />
+    <Type>House Bills</Type>
+    <Class>Bills</Class>
+    <HtmUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bills/House Bills/1634-S.htm</HtmUrl>
+    <HtmCreateDate>2025-02-21T08:28:18.767</HtmCreateDate>
+    <HtmLastModifiedDate>2025-02-21T08:28:18.767</HtmLastModifiedDate>
+    <PdfUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/House Bills/1634-S.pdf</PdfUrl>
+    <PdfCreateDate>2025-02-21T08:28:18.953</PdfCreateDate>
+    <PdfLastModifiedDate>2025-02-21T08:28:18.953</PdfLastModifiedDate>
+    <BillId>SHB 1634</BillId>
+  </LegislativeDocument>
+  <LegislativeDocument>
+    <Name>1634-S2</Name>
+    <ShortFriendlyName>Second Substitute</ShortFriendlyName>
+    <Biennium>2025-26</Biennium>
+    <LongFriendlyName>Second Substitute House Bill 1634 as Recommended by Education</LongFriendlyName>
+    <Description />
+    <Type>House Bills</Type>
+    <Class>Bills</Class>
+    <HtmUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bills/House Bills/1634-S2.htm</HtmUrl>
+    <HtmCreateDate>2026-01-23T10:57:33.807</HtmCreateDate>
+    <HtmLastModifiedDate>2026-01-23T10:57:33.807</HtmLastModifiedDate>
+    <PdfUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/House Bills/1634-S2.pdf</PdfUrl>
+    <PdfCreateDate>2026-01-23T10:57:33.99</PdfCreateDate>
+    <PdfLastModifiedDate>2026-01-23T10:57:33.99</PdfLastModifiedDate>
+    <BillId>2SHB 1634</BillId>
+  </LegislativeDocument>
+  <LegislativeDocument>
+    <Name>1634-S3</Name>
+    <ShortFriendlyName>Third Substitute</ShortFriendlyName>
+    <Biennium>2025-26</Biennium>
+    <LongFriendlyName>Third Substitute House Bill 1634 as Recommended by Appropriations</LongFriendlyName>
+    <Description />
+    <Type>House Bills</Type>
+    <Class>Bills</Class>
+    <HtmUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bills/House Bills/1634-S3.htm</HtmUrl>
+    <HtmCreateDate>2026-02-10T13:48:20.923</HtmCreateDate>
+    <HtmLastModifiedDate>2026-02-10T13:48:20.923</HtmLastModifiedDate>
+    <PdfUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/House Bills/1634-S3.pdf</PdfUrl>
+    <PdfCreateDate>2026-02-10T13:48:21.1</PdfCreateDate>
+    <PdfLastModifiedDate>2026-02-10T13:48:21.1</PdfLastModifiedDate>
+    <BillId>E3SHB 1634</BillId>
+  </LegislativeDocument>
+  <LegislativeDocument>
+    <Name>1634-S3.E</Name>
+    <ShortFriendlyName>Engrossed Third Substitute</ShortFriendlyName>
+    <Biennium>2025-26</Biennium>
+    <LongFriendlyName>Engrossed Third Substitute House Bill 1634 as Recommended by Appropriations</LongFriendlyName>
+    <Description />
+    <Type>House Bills</Type>
+    <Class>Bills</Class>
+    <HtmUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bills/House Bills/1634-S3.E.htm</HtmUrl>
+    <HtmCreateDate>2026-02-17T16:35:27.53</HtmCreateDate>
+    <HtmLastModifiedDate>2026-02-17T16:35:27.53</HtmLastModifiedDate>
+    <PdfUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/House Bills/1634-S3.E.pdf</PdfUrl>
+    <PdfCreateDate>2026-02-17T16:35:27.74</PdfCreateDate>
+    <PdfLastModifiedDate>2026-02-17T16:35:27.74</PdfLastModifiedDate>
+    <BillId>E3SHB 1634</BillId>
+  </LegislativeDocument>
+  <LegislativeDocument>
+    <Name>1634-S3.PL</Name>
+    <ShortFriendlyName>Bill as Passed Legislature</ShortFriendlyName>
+    <Biennium>2025-26</Biennium>
+    <LongFriendlyName>Engrossed Third Substitute House Bill 1634 as Recommended by Appropriations - as passed by the Legislature</LongFriendlyName>
+    <Description />
+    <Type>House Passed Legislature</Type>
+    <Class>Bills</Class>
+    <HtmUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bills/House Passed Legislature/1634-S3.PL.htm</HtmUrl>
+    <HtmCreateDate>2026-03-12T20:45:11.287</HtmCreateDate>
+    <HtmLastModifiedDate>2026-03-12T20:45:11.287</HtmLastModifiedDate>
+    <PdfUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/House Passed Legislature/1634-S3.PL.pdf</PdfUrl>
+    <PdfCreateDate>2026-03-12T20:45:11.427</PdfCreateDate>
+    <PdfLastModifiedDate>2026-03-12T20:45:11.427</PdfLastModifiedDate>
+    <BillId>E3SHB 1634</BillId>
+  </LegislativeDocument>
+  <LegislativeDocument>
+    <Name>1634-S3.SL</Name>
+    <ShortFriendlyName>Session Law</ShortFriendlyName>
+    <Biennium>2025-26</Biennium>
+    <LongFriendlyName>Engrossed Third Substitute House Bill 1634 - Session Law Chapter 129 Year 2026 as Recommended by Appropriations</LongFriendlyName>
+    <Description>C 129 L 26</Description>
+    <Type>Session Laws</Type>
+    <Class>Bills</Class>
+    <HtmUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bills/Session Laws/House/1634-S3.SL.htm</HtmUrl>
+    <HtmCreateDate>2026-03-25T10:49:13.067</HtmCreateDate>
+    <HtmLastModifiedDate>2026-03-25T10:49:13.067</HtmLastModifiedDate>
+    <PdfUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/Session Laws/House/1634-S3.SL.pdf</PdfUrl>
+    <PdfCreateDate>2026-03-25T10:49:13.21</PdfCreateDate>
+    <PdfLastModifiedDate>2026-03-25T10:49:13.21</PdfLastModifiedDate>
+    <BillId>E3SHB 1634</BillId>
+  </LegislativeDocument>
+</ArrayOfLegislativeDocument>

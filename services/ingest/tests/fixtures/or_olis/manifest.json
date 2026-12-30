@@ -1,0 +1,96 @@
+{
+  "recorded_at": "2026-11-27T07:03:08+00:00",
+  "user_agent": "Kestrel/0.0.0 (+https://github.com/lightningbolts/kestrel)",
+  "session": "2026R1",
+  "bills": [
+    "HB 4014",
+    "HB 4145",
+    "HB 4177",
+    "HCR 201",
+    "SB 1501",
+    "SB 1514"
+  ],
+  "window": [
+    "2026-03-06T14:20:00",
+    "2026-03-06T17:00:00"
+  ],
+  "files": {
+    "listing-2026R1": {
+      "url": "https://api.oregonlegislature.gov/odata/odataservice.svc/Measures?$format=json&$select=SessionKey,MeasurePrefix,MeasureNumber&$filter=SessionKey%20eq%20'2026R1'&$orderby=MeasurePrefix,MeasureNumber",
+      "status": 200,
+      "bytes": 20217,
+      "rows": 304,
+      "sha256": "9718dbc66a984c1818c224140c90caed70a44f0a44fa32d40a2f7f80fc6fccc0"
+    },
+    "measures": {
+      "url": "https://api.oregonlegislature.gov/odata/odataservice.svc/Measures?$format=json&$filter=SessionKey%20eq%20'2026R1'%20and%20((MeasurePrefix%20eq%20'HB'%20and%20(MeasureNumber%20eq%204014%20or%20MeasureNumber%20eq%204145%20or%20MeasureNumber%20eq%204177))%20or%20(MeasurePrefix%20eq%20'HCR'%20and%20(MeasureNumber%20eq%20201))%20or%20(MeasurePrefix%20eq%20'SB'%20and%20(MeasureNumber%20eq%201501%20or%20MeasureNumber%20eq%201514)))&$expand=MeasureSponsors,MeasureDocuments,MeasureHistoryActions/MeasureVotes",
+      "status": 200,
+      "bytes": 264492,
+      "rows": 6,
+      "sha256": "a5b3ab495585ea41440de24ba42b7d95b1a8470a6093355f0be633b056827490"
+    },
+    "agenda": {
+      "url": "https://api.oregonlegislature.gov/odata/odataservice.svc/CommitteeAgendaItems?$format=json&$filter=SessionKey%20eq%20'2026R1'%20and%20((MeasurePrefix%20eq%20'HB'%20and%20(MeasureNumber%20eq%204014%20or%20MeasureNumber%20eq%204145%20or%20MeasureNumber%20eq%204177))%20or%20(MeasurePrefix%20eq%20'HCR'%20and%20(MeasureNumber%20eq%20201))%20or%20(MeasurePrefix%20eq%20'SB'%20and%20(MeasureNumber%20eq%201501%20or%20MeasureNumber%20eq%201514)))&$expand=CommitteeVotes,CommitteeMeeting/Committee",
+      "status": 200,
+      "bytes": 87699,
+      "rows": 20,
+      "sha256": "8b55a755693e0b173b3dee15217b09b2e0aecc751e6c32ca7d4b517bf39bd7de"
+    },
+    "changes-actions": {
+      "url": "https://api.oregonlegislature.gov/odata/odataservice.svc/MeasureHistoryActions?$format=json&$select=MeasureHistoryId,SessionKey,MeasurePrefix,MeasureNumber,CreatedDate,ModifiedDate&$filter=(SessionKey%20eq%20'2026R1')%20and%20(CreatedDate%20gt%20datetime'2026-03-06T14:20:00'%20or%20ModifiedDate%20gt%20datetime'2026-03-06T14:20:00')%20and%20((CreatedDate%20gt%20datetime'2026-03-06T14:20:00'%20and%20CreatedDate%20le%20datetime'2026-03-06T17:00:00')%20or%20(ModifiedDate%20gt%20datetime'2026-03-06T14:20:00'%20and%20ModifiedDate%20le%20datetime'2026-03-06T17:00:00'))%20and%20(SessionKey%20eq%20'2026R1'%20and%20((MeasurePrefix%20eq%20'HB'%20and%20(MeasureNumber%20eq%204014%20or%20MeasureNumber%20eq%204145%20or%20MeasureNumber%20eq%204177))%20or%20(MeasurePrefix%20eq%20'HCR'%20and%20(MeasureNumber%20eq%20201))%20or%20(MeasurePrefix%20eq%20'SB'%20and%20(MeasureNumber%20eq%201501%20or%20MeasureNumber%20eq%201514))))",
+      "status": 200,
+      "bytes": 999,
+      "rows": 5,
+      "sha256": "021674a83bf683ae6c599bc074c63b71169bdf9388c160243d085e10c2a86437"
+    },
+    "changes-votes": {
+      "url": "https://api.oregonlegislature.gov/odata/odataservice.svc/MeasureVotes?$format=json&$select=MeasureVoteId,SessionKey,MeasurePrefix,MeasureNumber,CreatedDate,ModifiedDate&$filter=(SessionKey%20eq%20'2026R1')%20and%20(CreatedDate%20gt%20datetime'2026-03-06T14:20:00'%20or%20ModifiedDate%20gt%20datetime'2026-03-06T14:20:00')%20and%20((CreatedDate%20gt%20datetime'2026-03-06T14:20:00'%20and%20CreatedDate%20le%20datetime'2026-03-06T17:00:00')%20or%20(ModifiedDate%20gt%20datetime'2026-03-06T14:20:00'%20and%20ModifiedDate%20le%20datetime'2026-03-06T17:00:00'))%20and%20(SessionKey%20eq%20'2026R1'%20and%20((MeasurePrefix%20eq%20'HB'%20and%20(MeasureNumber%20eq%204014%20or%20MeasureNumber%20eq%204145%20or%20MeasureNumber%20eq%204177))%20or%20(MeasurePrefix%20eq%20'HCR'%20and%20(MeasureNumber%20eq%20201))%20or%20(MeasurePrefix%20eq%20'SB'%20and%20(MeasureNumber%20eq%201501%20or%20MeasureNumber%20eq%201514))))",
+      "status": 200,
+      "bytes": 13336,
+      "rows": 90,
+      "sha256": "e62d03c01f27da5511b4a679d705c0b386de1a695ec24d33bf035ce02b188efa"
+    },
+    "changes-committee_votes": {
+      "url": "https://api.oregonlegislature.gov/odata/odataservice.svc/CommitteeVotes?$format=json&$select=CommitteeVoteId,SessionKey,MeasurePrefix,MeasureNumber,CreatedDate,ModifiedDate&$filter=(SessionKey%20eq%20'2026R1')%20and%20(CreatedDate%20gt%20datetime'2026-03-06T14:20:00'%20or%20ModifiedDate%20gt%20datetime'2026-03-06T14:20:00')%20and%20((CreatedDate%20gt%20datetime'2026-03-06T14:20:00'%20and%20CreatedDate%20le%20datetime'2026-03-06T17:00:00')%20or%20(ModifiedDate%20gt%20datetime'2026-03-06T14:20:00'%20and%20ModifiedDate%20le%20datetime'2026-03-06T17:00:00'))%20and%20(SessionKey%20eq%20'2026R1'%20and%20((MeasurePrefix%20eq%20'HB'%20and%20(MeasureNumber%20eq%204014%20or%20MeasureNumber%20eq%204145%20or%20MeasureNumber%20eq%204177))%20or%20(MeasurePrefix%20eq%20'HCR'%20and%20(MeasureNumber%20eq%20201))%20or%20(MeasurePrefix%20eq%20'SB'%20and%20(MeasureNumber%20eq%201501%20or%20MeasureNumber%20eq%201514))))",
+      "status": 200,
+      "bytes": 201,
+      "rows": 0,
+      "sha256": "f5d6ed302b96092d2effaf971f4d1ce937e2236f3eec2067e3dd9dd9bcd35c83"
+    },
+    "changes-measures": {
+      "url": "https://api.oregonlegislature.gov/odata/odataservice.svc/Measures?$format=json&$select=SessionKey,MeasurePrefix,MeasureNumber,CreatedDate,ModifiedDate&$filter=(SessionKey%20eq%20'2026R1')%20and%20(CreatedDate%20gt%20datetime'2026-03-06T14:20:00'%20or%20ModifiedDate%20gt%20datetime'2026-03-06T14:20:00')%20and%20((CreatedDate%20gt%20datetime'2026-03-06T14:20:00'%20and%20CreatedDate%20le%20datetime'2026-03-06T17:00:00')%20or%20(ModifiedDate%20gt%20datetime'2026-03-06T14:20:00'%20and%20ModifiedDate%20le%20datetime'2026-03-06T17:00:00'))%20and%20(SessionKey%20eq%20'2026R1'%20and%20((MeasurePrefix%20eq%20'HB'%20and%20(MeasureNumber%20eq%204014%20or%20MeasureNumber%20eq%204145%20or%20MeasureNumber%20eq%204177))%20or%20(MeasurePrefix%20eq%20'HCR'%20and%20(MeasureNumber%20eq%20201))%20or%20(MeasurePrefix%20eq%20'SB'%20and%20(MeasureNumber%20eq%201501%20or%20MeasureNumber%20eq%201514))))",
+      "status": 200,
+      "bytes": 179,
+      "rows": 0,
+      "sha256": "5b8b26847fe81066cfd84007eda77c67d2695a84a900981559d866f3fae48ee0"
+    },
+    "changes-documents": {
+      "url": "https://api.oregonlegislature.gov/odata/odataservice.svc/MeasureDocuments?$format=json&$select=VersionDescription,SessionKey,MeasurePrefix,MeasureNumber,CreatedDate,ModifiedDate&$filter=(SessionKey%20eq%20'2026R1')%20and%20(CreatedDate%20gt%20datetime'2026-03-06T14:20:00'%20or%20ModifiedDate%20gt%20datetime'2026-03-06T14:20:00')%20and%20((CreatedDate%20gt%20datetime'2026-03-06T14:20:00'%20and%20CreatedDate%20le%20datetime'2026-03-06T17:00:00')%20or%20(ModifiedDate%20gt%20datetime'2026-03-06T14:20:00'%20and%20ModifiedDate%20le%20datetime'2026-03-06T17:00:00'))%20and%20(SessionKey%20eq%20'2026R1'%20and%20((MeasurePrefix%20eq%20'HB'%20and%20(MeasureNumber%20eq%204014%20or%20MeasureNumber%20eq%204145%20or%20MeasureNumber%20eq%204177))%20or%20(MeasurePrefix%20eq%20'HCR'%20and%20(MeasureNumber%20eq%20201))%20or%20(MeasurePrefix%20eq%20'SB'%20and%20(MeasureNumber%20eq%201501%20or%20MeasureNumber%20eq%201514))))",
+      "status": 200,
+      "bytes": 206,
+      "rows": 0,
+      "sha256": "a29ca06e89f68dd01abfdd462e477653d0a8a23d36b9f0299f492c95e6f58af6"
+    },
+    "changes-sponsors": {
+      "url": "https://api.oregonlegislature.gov/odata/odataservice.svc/MeasureSponsors?$format=json&$select=MeasureSponsorId,SessionKey,MeasurePrefix,MeasureNumber,CreatedDate,ModifiedDate&$filter=(SessionKey%20eq%20'2026R1')%20and%20(CreatedDate%20gt%20datetime'2026-03-06T14:20:00'%20or%20ModifiedDate%20gt%20datetime'2026-03-06T14:20:00')%20and%20((CreatedDate%20gt%20datetime'2026-03-06T14:20:00'%20and%20CreatedDate%20le%20datetime'2026-03-06T17:00:00')%20or%20(ModifiedDate%20gt%20datetime'2026-03-06T14:20:00'%20and%20ModifiedDate%20le%20datetime'2026-03-06T17:00:00'))%20and%20(SessionKey%20eq%20'2026R1'%20and%20((MeasurePrefix%20eq%20'HB'%20and%20(MeasureNumber%20eq%204014%20or%20MeasureNumber%20eq%204145%20or%20MeasureNumber%20eq%204177))%20or%20(MeasurePrefix%20eq%20'HCR'%20and%20(MeasureNumber%20eq%20201))%20or%20(MeasurePrefix%20eq%20'SB'%20and%20(MeasureNumber%20eq%201501%20or%20MeasureNumber%20eq%201514))))",
+      "status": 200,
+      "bytes": 203,
+      "rows": 0,
+      "sha256": "b2d8cfcea211925196c7888d289b1a09c1905614bd7b39b1fa804198548a25c0"
+    },
+    "changes-agenda_items": {
+      "url": "https://api.oregonlegislature.gov/odata/odataservice.svc/CommitteeAgendaItems?$format=json&$select=CommitteeAgendaItemId,SessionKey,MeasurePrefix,MeasureNumber,CreatedDate,ModifiedDate&$filter=(SessionKey%20eq%20'2026R1')%20and%20(CreatedDate%20gt%20datetime'2026-03-06T14:20:00'%20or%20ModifiedDate%20gt%20datetime'2026-03-06T14:20:00')%20and%20((CreatedDate%20gt%20datetime'2026-03-06T14:20:00'%20and%20CreatedDate%20le%20datetime'2026-03-06T17:00:00')%20or%20(ModifiedDate%20gt%20datetime'2026-03-06T14:20:00'%20and%20ModifiedDate%20le%20datetime'2026-03-06T17:00:00'))%20and%20(SessionKey%20eq%20'2026R1'%20and%20((MeasurePrefix%20eq%20'HB'%20and%20(MeasureNumber%20eq%204014%20or%20MeasureNumber%20eq%204145%20or%20MeasureNumber%20eq%204177))%20or%20(MeasurePrefix%20eq%20'HCR'%20and%20(MeasureNumber%20eq%20201))%20or%20(MeasurePrefix%20eq%20'SB'%20and%20(MeasureNumber%20eq%201501%20or%20MeasureNumber%20eq%201514))))",
+      "status": 200,
+      "bytes": 213,
+      "rows": 0,
+      "sha256": "f058a391fde2a13aed377ae96a891c42ed35137203ea252d28933e6390c3951a"
+    },
+    "changes-meetings": {
+      "url": "https://api.oregonlegislature.gov/odata/odataservice.svc/CommitteeAgendaItems?$format=json&$select=CommitteeAgendaItemId,SessionKey,MeasurePrefix,MeasureNumber,CommitteeMeeting/CreatedDate,CommitteeMeeting/ModifiedDate&$filter=(SessionKey%20eq%20'2026R1')%20and%20(CommitteeMeeting/CreatedDate%20gt%20datetime'2026-03-06T14:20:00'%20or%20CommitteeMeeting/ModifiedDate%20gt%20datetime'2026-03-06T14:20:00')%20and%20((CommitteeMeeting/CreatedDate%20gt%20datetime'2026-03-06T14:20:00'%20and%20CommitteeMeeting/CreatedDate%20le%20datetime'2026-03-06T17:00:00')%20or%20(CommitteeMeeting/ModifiedDate%20gt%20datetime'2026-03-06T14:20:00'%20and%20CommitteeMeeting/ModifiedDate%20le%20datetime'2026-03-06T17:00:00'))%20and%20(SessionKey%20eq%20'2026R1'%20and%20((MeasurePrefix%20eq%20'HB'%20and%20(MeasureNumber%20eq%204014%20or%20MeasureNumber%20eq%204145%20or%20MeasureNumber%20eq%204177))%20or%20(MeasurePrefix%20eq%20'HCR'%20and%20(MeasureNumber%20eq%20201))%20or%20(MeasurePrefix%20eq%20'SB'%20and%20(MeasureNumber%20eq%201501%20or%20MeasureNumber%20eq%201514))))&$expand=CommitteeMeeting",
+      "status": 200,
+      "bytes": 247,
+      "rows": 0,
+      "sha256": "f76557257ed756167408ac99f4487d29bf27e286485d6c01933f2be18b80b09f"
+    }
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "user_agent": "Kestrel/0.0.0 (+https://github.com/lightningbolts/kestrel)",
+  "files": {
+    "minutes-00000359.htm": {
+      "url": "https://le.utah.gov/interim/2026/html/00000359.htm",
+      "etag": "W/\"b368a2d168fdc1:0\"",
+      "last_modified": "Mon, 26 Jan 2026 22:49:39 GMT",
+      "media_type": "text/html",
+      "bytes": 13160,
+      "sha256": "c0e475c1ba34af51c72af8982912b1527a5fb92a25548f944aa74bf821e55215",
+      "recorded_at": "2026-12-01T21:16:23+00:00"
+    },
+    "minutes-00000480.htm": {
+      "url": "https://le.utah.gov/interim/2026/html/00000480.htm",
+      "etag": "W/\"fa597836a894dc1:0\"",
+      "last_modified": "Tue, 03 Feb 2026 00:58:30 GMT",
+      "media_type": "text/html",
+      "bytes": 14506,
+      "sha256": "7262cba427ed84a38bcdd688c401ec5c20de174b600856ccf1b1bb1a69011eaf",
+      "recorded_at": "2026-12-01T21:16:33+00:00"
+    },
+    "minutes-00002062.htm": {
+      "url": "https://le.utah.gov/interim/2026/html/00002062.htm",
+      "etag": "W/\"2d0ffe9dfacdc1:0\"",
+      "last_modified": "Thu, 05 Mar 2026 20:37:41 GMT",
+      "media_type": "text/html",
+      "bytes": 19547,
+      "sha256": "d7c9545ac70577c2ae16d8166e43d87f68ff09d7875a8a250640629023918446",
+      "recorded_at": "2026-12-01T21:16:43+00:00"
+    },
+    "minutes-00001808.htm": {
+      "url": "https://le.utah.gov/interim/2026/html/00001808.htm",
+      "etag": "W/\"96401ca775a7dc1:0\"",
+      "last_modified": "Thu, 26 Feb 2026 23:14:27 GMT",
+      "media_type": "text/html",
+      "bytes": 11997,
+      "sha256": "65177109fe0e003ac29ddf7eac5f2db095f5e5699c5a81b54414b3dc76560ccd",
+      "recorded_at": "2026-12-01T21:16:53+00:00"
+    },
+    "minutes-00001146.htm": {
+      "url": "https://le.utah.gov/interim/2026/html/00001146.htm",
+      "etag": "W/\"4c4fb92d3f96dc1:0\"",
+      "last_modified": "Thu, 05 Feb 2026 01:31:40 GMT",
+      "media_type": "text/html",
+      "bytes": 21346,
+      "sha256": "c9794805deaee8ba097a7aa117311185c3191aca231390e4dd0c77900cbe837f",
+      "recorded_at": "2026-12-01T21:19:54+00:00"
+    },
+    "minutes-00000953.htm": {
+      "url": "https://le.utah.gov/interim/2026/html/00000953.htm",
+      "etag": "W/\"aacff32b97a7dc1:0\"",
+      "last_modified": "Fri, 27 Feb 2026 03:14:23 GMT",
+      "media_type": "text/html",
+      "bytes": 7871,
+      "sha256": "b31228bf8db18cb7e6154fddc37bec7de9460d238e5054150738b1ed0233ff87",
+      "recorded_at": "2026-12-01T21:20:04+00:00"
+    },
+    "minutes-00000389.htm": {
+      "url": "https://le.utah.gov/interim/2026/html/00000389.htm",
+      "etag": "W/\"7341e40fe91dc1:0\"",
+      "last_modified": "Fri, 30 Jan 2026 15:35:03 GMT",
+      "media_type": "text/html",
+      "bytes": 11258,
+      "sha256": "4fb468ef3529feb4d734b0835f32600f3927329c4f872e38dceb8907a662fdeb",
+      "recorded_at": "2026-12-01T21:20:14+00:00"
+    }
+  }
+}

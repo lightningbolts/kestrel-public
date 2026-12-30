@@ -1,0 +1,243 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfLegislativeStatus xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://WSLWebServices.leg.wa.gov/">
+  <LegislativeStatus>
+    <BillId>EHB 2294</BillId>
+    <HistoryLine>Prefiled for introduction.</HistoryLine>
+    <ActionDate>2026-01-07T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 24 L 26      </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>EHB 2294</BillId>
+    <HistoryLine>First reading, referred to Consumer Protection &amp; Business.</HistoryLine>
+    <ActionDate>2026-01-12T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 24 L 26      </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>EHB 2294</BillId>
+    <HistoryLine>CPB - Executive action taken by committee.</HistoryLine>
+    <ActionDate>2026-01-27T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 24 L 26      </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>EHB 2294</BillId>
+    <HistoryLine>CPB - Majority; do pass.</HistoryLine>
+    <ActionDate>2026-01-27T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 24 L 26      </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>EHB 2294</BillId>
+    <HistoryLine>Minority; do not pass.</HistoryLine>
+    <ActionDate>2026-01-27T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 24 L 26      </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>EHB 2294</BillId>
+    <HistoryLine>Minority; without recommendation.</HistoryLine>
+    <ActionDate>2026-01-27T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 24 L 26      </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>EHB 2294</BillId>
+    <HistoryLine>Referred to Rules 2 Review.</HistoryLine>
+    <ActionDate>2026-01-30T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 24 L 26      </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>EHB 2294</BillId>
+    <HistoryLine>Rules Committee relieved of further consideration.  Placed on second reading.</HistoryLine>
+    <ActionDate>2026-02-12T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 24 L 26      </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>EHB 2294</BillId>
+    <HistoryLine>Floor amendment(s) adopted.</HistoryLine>
+    <ActionDate>2026-02-13T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 24 L 26      </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>EHB 2294</BillId>
+    <HistoryLine>Rules suspended.  Placed on Third Reading.</HistoryLine>
+    <ActionDate>2026-02-13T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 24 L 26      </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>EHB 2294</BillId>
+    <HistoryLine>Third reading, passed; yeas, 69; nays, 25; absent, 0; excused, 4.</HistoryLine>
+    <ActionDate>2026-02-13T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 24 L 26      </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>EHB 2294</BillId>
+    <HistoryLine>First reading, referred to Business, Trade &amp; Economic Development.</HistoryLine>
+    <ActionDate>2026-02-17T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 24 L 26      </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>EHB 2294</BillId>
+    <HistoryLine>BTE - Majority; do pass.</HistoryLine>
+    <ActionDate>2026-02-25T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 24 L 26      </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>EHB 2294</BillId>
+    <HistoryLine>Minority; without recommendation.</HistoryLine>
+    <ActionDate>2026-02-25T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 24 L 26      </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>EHB 2294</BillId>
+    <HistoryLine>Passed to Rules Committee for second reading.</HistoryLine>
+    <ActionDate>2026-02-25T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 24 L 26      </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>EHB 2294</BillId>
+    <HistoryLine>Placed on second reading by Rules Committee.</HistoryLine>
+    <ActionDate>2026-02-27T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 24 L 26      </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>EHB 2294</BillId>
+    <HistoryLine>Rules suspended.  Placed on Third Reading.</HistoryLine>
+    <ActionDate>2026-03-03T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 24 L 26      </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>EHB 2294</BillId>
+    <HistoryLine>Third reading, passed; yeas, 35; nays, 14; absent, 0; excused, 0.</HistoryLine>
+    <ActionDate>2026-03-03T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 24 L 26      </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>EHB 2294</BillId>
+    <HistoryLine>Speaker signed.</HistoryLine>
+    <ActionDate>2026-03-04T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 24 L 26      </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>EHB 2294</BillId>
+    <HistoryLine>President signed.</HistoryLine>
+    <ActionDate>2026-03-04T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 24 L 26      </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>EHB 2294</BillId>
+    <HistoryLine>Delivered to Governor.</HistoryLine>
+    <ActionDate>2026-03-05T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 24 L 26      </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>EHB 2294</BillId>
+    <HistoryLine>Governor signed.</HistoryLine>
+    <ActionDate>2026-03-11T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 24 L 26      </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>EHB 2294</BillId>
+    <HistoryLine>Chapter 24, 2026 Laws.</HistoryLine>
+    <ActionDate>2026-03-11T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 24 L 26      </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>EHB 2294</BillId>
+    <HistoryLine>Effective date 6/11/2026.</HistoryLine>
+    <ActionDate>2026-03-11T00:00:00</ActionDate>
+    <AmendedByOppositeBody>false</AmendedByOppositeBody>
+    <PartialVeto>false</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 24 L 26      </Status>
+  </LegislativeStatus>
+</ArrayOfLegislativeStatus>

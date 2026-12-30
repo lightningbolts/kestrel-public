@@ -1,0 +1,20 @@
+{
+  "documents": {
+    "wa1": ["Establishing a child care workforce standards board", "wa_text/2025-26/1128/1128.pdf"],
+    "wa2": ["Establishing a child care workforce standards board", "wa_text/2025-26/1128/1128-S.pdf"],
+    "wa3": ["Establishing a child care workforce standards board", "wa_text/2025-26/1128/1128-S2.SL.pdf"],
+    "us1": ["Congressional disapproval of the Central Yukon Record of Decision and Approved Resource Management Plan", "govinfo_text/119hjres106/BILLS-119hjres106ih.pdf"],
+    "us2": ["Congressional disapproval of the Central Yukon Record of Decision and Approved Resource Management Plan", "govinfo_text/119hjres106/BILLS-119hjres106enr.pdf"],
+    "ak2": ["Establishing the driving while under the influence diversion program", "k251_text/snapshots/ak-HB0002A.html.txt"],
+    "ak9": ["Relating to the surrender of infants", "k251_text/snapshots/ak-SB0009Z.html.txt"],
+    "sc996": ["Fingerprint-based background checks", "k251_text/snapshots/sc-996.htm.txt"],
+    "sc5111": ["Public water systems connections", "k251_text/snapshots/sc-5111.htm.txt"],
+    "mn2614": ["Prohibiting certain governing bodies from requiring or incentivizing creation of homeowners associations", "plain_text/snapshots/mn-HF2614-v0.html.txt"]
+  },
+  "pairs": [
+    ["wa1", "wa2", true], ["wa2", "wa3", true], ["wa1", "wa3", true],
+    ["us1", "us2", true], ["wa1", "sc996", false], ["wa3", "ak9", false],
+    ["ak2", "ak9", false], ["sc996", "sc5111", false], ["mn2614", "sc5111", false],
+    ["us1", "mn2614", false], ["ak2", "sc996", false], ["wa2", "us2", false]
+  ]
+}

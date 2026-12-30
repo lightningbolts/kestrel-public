@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfLegislation xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://WSLWebServices.leg.wa.gov/">
+  <Legislation>
+    <Biennium>2025-26</Biennium>
+    <BillId>SB 6005</BillId>
+    <BillNumber>6005</BillNumber>
+    <SubstituteVersion>0</SubstituteVersion>
+    <EngrossedVersion>0</EngrossedVersion>
+    <ShortLegislationType>
+      <ShortLegislationType>B</ShortLegislationType>
+      <LongLegislationType>Bill</LongLegislationType>
+    </ShortLegislationType>
+    <OriginalAgency>Senate</OriginalAgency>
+    <Active>false</Active>
+    <StateFiscalNote>false</StateFiscalNote>
+    <LocalFiscalNote>false</LocalFiscalNote>
+    <Appropriations>false</Appropriations>
+    <RequestedByGovernor>false</RequestedByGovernor>
+    <RequestedByBudgetCommittee>false</RequestedByBudgetCommittee>
+    <RequestedByDepartment>true</RequestedByDepartment>
+    <RequestedByOther>false</RequestedByOther>
+    <ShortDescription>Transportation budget, supp.</ShortDescription>
+    <Request>Z-0564.2</Request>
+    <IntroducedDate>2026-01-12T00:00:00</IntroducedDate>
+    <CurrentStatus>
+      <BillId>SB 6005</BillId>
+      <HistoryLine>1st substitute bill substituted.</HistoryLine>
+      <ActionDate>2026-02-27T00:00:00</ActionDate>
+      <AmendedByOppositeBody>false</AmendedByOppositeBody>
+      <PartialVeto>false</PartialVeto>
+      <Veto>false</Veto>
+      <AmendmentsExist>false</AmendmentsExist>
+      <Status>S subst for</Status>
+    </CurrentStatus>
+    <Sponsor>(Liias)</Sponsor>
+    <PrimeSponsorID>13546</PrimeSponsorID>
+    <LongDescription>Making supplemental transportation appropriations for the 2025-2027 fiscal biennium.</LongDescription>
+    <LegalTitle>AN ACT Relating to transportation funding and appropriations;</LegalTitle>
+    <Companions>
+      <Companion>
+        <Biennium>2025-26</Biennium>
+        <BillId>HB 2306</BillId>
+        <Status>HRules R</Status>
+      </Companion>
+    </Companions>
+  </Legislation>
+  <Legislation>
+    <Biennium>2025-26</Biennium>
+    <BillId>ESSB 6005</BillId>
+    <BillNumber>6005</BillNumber>
+    <SubstituteVersion>1</SubstituteVersion>
+    <EngrossedVersion>1</EngrossedVersion>
+    <ShortLegislationType>
+      <ShortLegislationType>B</ShortLegislationType>
+      <LongLegislationType>Bill</LongLegislationType>
+    </ShortLegislationType>
+    <OriginalAgency>Senate</OriginalAgency>
+    <Active>true</Active>
+    <StateFiscalNote>false</StateFiscalNote>
+    <LocalFiscalNote>false</LocalFiscalNote>
+    <Appropriations>false</Appropriations>
+    <RequestedByGovernor>false</RequestedByGovernor>
+    <RequestedByBudgetCommittee>false</RequestedByBudgetCommittee>
+    <RequestedByDepartment>true</RequestedByDepartment>
+    <RequestedByOther>false</RequestedByOther>
+    <ShortDescription>Transportation budget, supp.</ShortDescription>
+    <Request>S-5430.2</Request>
+    <IntroducedDate>2026-02-26T00:00:00</IntroducedDate>
+    <CurrentStatus>
+      <BillId>ESSB 6005</BillId>
+      <HistoryLine>Effective date 3/31/2026.</HistoryLine>
+      <ActionDate>2026-03-31T00:00:00</ActionDate>
+      <AmendedByOppositeBody>true</AmendedByOppositeBody>
+      <PartialVeto>true</PartialVeto>
+      <Veto>false</Veto>
+      <AmendmentsExist>true</AmendmentsExist>
+      <Status>C 257 L 26</Status>
+    </CurrentStatus>
+    <Sponsor>TRAN(Liias)</Sponsor>
+    <PrimeSponsorID>13546</PrimeSponsorID>
+    <LongDescription>Making supplemental transportation appropriations for the 2025-2027 fiscal biennium.</LongDescription>
+    <LegalTitle>AN ACT Relating to transportation fiscal matters;</LegalTitle>
+    <Companions />
+  </Legislation>
+  <Legislation>
+    <Biennium>2025-26</Biennium>
+    <BillId>SSB 6005</BillId>
+    <BillNumber>6005</BillNumber>
+    <SubstituteVersion>1</SubstituteVersion>
+    <EngrossedVersion>0</EngrossedVersion>
+    <ShortLegislationType>
+      <ShortLegislationType>B</ShortLegislationType>
+      <LongLegislationType>Bill</LongLegislationType>
+    </ShortLegislationType>
+    <OriginalAgency>Senate</OriginalAgency>
+    <Active>false</Active>
+    <StateFiscalNote>false</StateFiscalNote>
+    <LocalFiscalNote>false</LocalFiscalNote>
+    <Appropriations>false</Appropriations>
+    <RequestedByGovernor>false</RequestedByGovernor>
+    <RequestedByBudgetCommittee>false</RequestedByBudgetCommittee>
+    <RequestedByDepartment>true</RequestedByDepartment>
+    <RequestedByOther>false</RequestedByOther>
+    <ShortDescription>Transportation budget, supp.</ShortDescription>
+    <IntroducedDate>2026-02-26T00:00:00</IntroducedDate>
+    <CurrentStatus>
+      <BillId>SSB 6005</BillId>
+      <ActionDate>0001-01-01T00:00:00</ActionDate>
+      <AmendedByOppositeBody>false</AmendedByOppositeBody>
+      <PartialVeto>false</PartialVeto>
+      <Veto>false</Veto>
+      <AmendmentsExist>false</AmendmentsExist>
+      <Status>S subst for</Status>
+    </CurrentStatus>
+    <Sponsor>TRAN(Liias)</Sponsor>
+    <PrimeSponsorID>13546</PrimeSponsorID>
+    <LongDescription>Making supplemental transportation appropriations for the 2025-2027 fiscal biennium.</LongDescription>
+    <LegalTitle>AN ACT Relating to transportation fiscal matters;</LegalTitle>
+    <Companions />
+  </Legislation>
+</ArrayOfLegislation>

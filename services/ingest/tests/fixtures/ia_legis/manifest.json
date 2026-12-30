@@ -1,0 +1,103 @@
+{
+  "https://www.legis.iowa.gov/docs/publications/HJNL/20260930_HJNL.pdf": {
+    "etag": null,
+    "last_modified": null,
+    "media_type": "text/html",
+    "status": 404
+  },
+  "https://www.legis.iowa.gov/docs/publications/HJNL/20261001_HJNL.pdf": {
+    "etag": null,
+    "last_modified": null,
+    "media_type": "text/html",
+    "status": 404
+  },
+  "https://www.legis.iowa.gov/docs/publications/HJNL/20261002_HJNL.pdf": {
+    "etag": null,
+    "file": "hjnl-20261002.pdf",
+    "last_modified": "Mon, 05 Oct 2026 13:32:39 GMT",
+    "media_type": "application/pdf",
+    "status": 200
+  },
+  "https://www.legis.iowa.gov/docs/publications/SJNL/20260930_SJNL.pdf": {
+    "etag": null,
+    "last_modified": null,
+    "media_type": "text/html",
+    "status": 404
+  },
+  "https://www.legis.iowa.gov/docs/publications/SJNL/20261001_SJNL.pdf": {
+    "etag": null,
+    "last_modified": null,
+    "media_type": "text/html",
+    "status": 404
+  },
+  "https://www.legis.iowa.gov/docs/publications/SJNL/20261002_SJNL.pdf": {
+    "etag": null,
+    "file": "sjnl-20261002.pdf",
+    "last_modified": "Fri, 16 Oct 2026 13:31:22 GMT",
+    "media_type": "application/pdf",
+    "status": 200
+  },
+  "https://www.legis.iowa.gov/legislation/BillBook?ga=91&ba=HF2801": {
+    "etag": null,
+    "file": "billbook-HF2801.html.gz",
+    "last_modified": null,
+    "media_type": "text/html",
+    "status": 200
+  },
+  "https://www.legis.iowa.gov/legislation/BillBook?ga=91&ba=HSB785": {
+    "etag": null,
+    "file": "billbook-HSB785.html.gz",
+    "last_modified": null,
+    "media_type": "text/html",
+    "status": 200
+  },
+  "https://www.legis.iowa.gov/legislation/BillBook?ga=91&ba=SF2508": {
+    "etag": null,
+    "file": "billbook-SF2508.html.gz",
+    "last_modified": null,
+    "media_type": "text/html",
+    "status": 200
+  },
+  "https://www.legis.iowa.gov/legislation/billTracking/billHistory?ga=91&billName=HF2801": {
+    "etag": null,
+    "file": "history-HF2801.html.gz",
+    "last_modified": null,
+    "media_type": "text/html",
+    "status": 200
+  },
+  "https://www.legis.iowa.gov/legislation/billTracking/billHistory?ga=91&billName=HSB785": {
+    "etag": null,
+    "file": "history-HSB785.html.gz",
+    "last_modified": null,
+    "media_type": "text/html",
+    "status": 200
+  },
+  "https://www.legis.iowa.gov/legislation/billTracking/billHistory?ga=91&billName=SF2508": {
+    "etag": null,
+    "file": "history-SF2508.html.gz",
+    "last_modified": null,
+    "media_type": "text/html",
+    "status": 200
+  },
+  "https://www.legis.iowa.gov/legislation/billTracking/sessiondaily?action=getSessionDailyBills&v.template=legislation/sessionDailyTable&layout=false&date=09/30/2026&ga=91&dailyAction=1,2,3,4,5,6,7,8,9": {
+    "etag": null,
+    "file": "daily-20260930.html.gz",
+    "last_modified": null,
+    "media_type": "text/html",
+    "status": 200
+  },
+  "https://www.legis.iowa.gov/legislation/billTracking/sessiondaily?action=getSessionDailyBills&v.template=legislation/sessionDailyTable&layout=false&date=10/01/2026&ga=91&dailyAction=1,2,3,4,5,6,7,8,9": {
+    "etag": null,
+    "file": "daily-20261001.html.gz",
+    "last_modified": null,
+    "media_type": "text/html",
+    "status": 200
+  },
+  "https://www.legis.iowa.gov/legislation/billTracking/sessiondaily?action=getSessionDailyBills&v.template=legislation/sessionDailyTable&layout=false&date=10/02/2026&ga=91&dailyAction=1,2,3,4,5,6,7,8,9": {
+    "etag": null,
+    "file": "daily-20261002.html.gz",
+    "last_modified": null,
+    "media_type": "text/html",
+    "status": 200
+  }
+}

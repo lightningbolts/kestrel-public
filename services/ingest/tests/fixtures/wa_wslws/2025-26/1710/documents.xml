@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfLegislativeDocument xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://WSLWebServices.leg.wa.gov/">
+  <LegislativeDocument>
+    <Name>1710</Name>
+    <ShortFriendlyName>Original Bill</ShortFriendlyName>
+    <Biennium>2025-26</Biennium>
+    <LongFriendlyName>House Bill 1710</LongFriendlyName>
+    <Description />
+    <Type>House Bills</Type>
+    <Class>Bills</Class>
+    <HtmUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bills/House Bills/1710.htm</HtmUrl>
+    <HtmCreateDate>2025-01-28T11:20:01.283</HtmCreateDate>
+    <HtmLastModifiedDate>2025-01-28T11:20:01.283</HtmLastModifiedDate>
+    <PdfUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/House Bills/1710.pdf</PdfUrl>
+    <PdfCreateDate>2025-01-28T11:20:01.54</PdfCreateDate>
+    <PdfLastModifiedDate>2025-01-28T11:20:01.54</PdfLastModifiedDate>
+    <BillId>HB 1710</BillId>
+  </LegislativeDocument>
+  <LegislativeDocument>
+    <Name>1710-S</Name>
+    <ShortFriendlyName>Substitute Bill</ShortFriendlyName>
+    <Biennium>2025-26</Biennium>
+    <LongFriendlyName>Substitute House Bill 1710 as Recommended by State Government &amp; Tribal Relations</LongFriendlyName>
+    <Description />
+    <Type>House Bills</Type>
+    <Class>Bills</Class>
+    <HtmUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bills/House Bills/1710-S.htm</HtmUrl>
+    <HtmCreateDate>2025-02-13T12:06:48.937</HtmCreateDate>
+    <HtmLastModifiedDate>2025-02-13T12:06:48.937</HtmLastModifiedDate>
+    <PdfUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/House Bills/1710-S.pdf</PdfUrl>
+    <PdfCreateDate>2025-02-13T12:06:49.247</PdfCreateDate>
+    <PdfLastModifiedDate>2025-02-13T12:06:49.247</PdfLastModifiedDate>
+    <BillId>SHB 1710</BillId>
+  </LegislativeDocument>
+  <LegislativeDocument>
+    <Name>1710-S2</Name>
+    <ShortFriendlyName>Second Substitute</ShortFriendlyName>
+    <Biennium>2025-26</Biennium>
+    <LongFriendlyName>Second Substitute House Bill 1710 as Recommended by Appropriations</LongFriendlyName>
+    <Description />
+    <Type>House Bills</Type>
+    <Class>Bills</Class>
+    <HtmUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bills/House Bills/1710-S2.htm</HtmUrl>
+    <HtmCreateDate>2025-02-28T16:20:38.41</HtmCreateDate>
+    <HtmLastModifiedDate>2025-02-28T16:20:38.41</HtmLastModifiedDate>
+    <PdfUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/House Bills/1710-S2.pdf</PdfUrl>
+    <PdfCreateDate>2025-02-28T16:20:38.59</PdfCreateDate>
+    <PdfLastModifiedDate>2025-02-28T16:20:38.59</PdfLastModifiedDate>
+    <BillId>2SHB 1710</BillId>
+  </LegislativeDocument>
+  <LegislativeDocument>
+    <Name>1710-S3</Name>
+    <ShortFriendlyName>Third Substitute</ShortFriendlyName>
+    <Biennium>2025-26</Biennium>
+    <LongFriendlyName>Third Substitute House Bill 1710 as Recommended by Appropriations</LongFriendlyName>
+    <Description />
+    <Type>House Bills</Type>
+    <Class>Bills</Class>
+    <HtmUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bills/House Bills/1710-S3.htm</HtmUrl>
+    <HtmCreateDate>2026-02-04T08:47:21.19</HtmCreateDate>
+    <HtmLastModifiedDate>2026-02-04T08:47:21.19</HtmLastModifiedDate>
+    <PdfUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/House Bills/1710-S3.pdf</PdfUrl>
+    <PdfCreateDate>2026-02-04T08:47:21.533</PdfCreateDate>
+    <PdfLastModifiedDate>2026-02-04T08:47:21.533</PdfLastModifiedDate>
+    <BillId>E3SHB 1710</BillId>
+  </LegislativeDocument>
+  <LegislativeDocument>
+    <Name>1710-S3.E</Name>
+    <ShortFriendlyName>Engrossed Third Substitute</ShortFriendlyName>
+    <Biennium>2025-26</Biennium>
+    <LongFriendlyName>Engrossed Third Substitute House Bill 1710 as Recommended by Appropriations</LongFriendlyName>
+    <Description />
+    <Type>House Bills</Type>
+    <Class>Bills</Class>
+    <HtmUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bills/House Bills/1710-S3.E.htm</HtmUrl>
+    <HtmCreateDate>2026-02-12T22:05:31.673</HtmCreateDate>
+    <HtmLastModifiedDate>2026-02-12T22:05:31.673</HtmLastModifiedDate>
+    <PdfUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/House Bills/1710-S3.E.pdf</PdfUrl>
+    <PdfCreateDate>2026-02-12T22:05:31.963</PdfCreateDate>
+    <PdfLastModifiedDate>2026-02-12T22:05:31.963</PdfLastModifiedDate>
+    <BillId>E3SHB 1710</BillId>
+  </LegislativeDocument>
+  <LegislativeDocument>
+    <Name>1710-S3.PL</Name>
+    <ShortFriendlyName>Bill as Passed Legislature</ShortFriendlyName>
+    <Biennium>2025-26</Biennium>
+    <LongFriendlyName>Engrossed Third Substitute House Bill 1710 as Recommended by Appropriations - as passed by the Legislature</LongFriendlyName>
+    <Description />
+    <Type>House Passed Legislature</Type>
+    <Class>Bills</Class>
+    <HtmUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bills/House Passed Legislature/1710-S3.PL.htm</HtmUrl>
+    <HtmCreateDate>2026-03-11T18:11:06.84</HtmCreateDate>
+    <HtmLastModifiedDate>2026-03-11T18:11:06.84</HtmLastModifiedDate>
+    <PdfUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/House Passed Legislature/1710-S3.PL.pdf</PdfUrl>
+    <PdfCreateDate>2026-03-11T18:11:07.013</PdfCreateDate>
+    <PdfLastModifiedDate>2026-03-11T18:11:07.013</PdfLastModifiedDate>
+    <BillId>E3SHB 1710</BillId>
+  </LegislativeDocument>
+  <LegislativeDocument>
+    <Name>1710-S3.SL</Name>
+    <ShortFriendlyName>Session Law</ShortFriendlyName>
+    <Biennium>2025-26</Biennium>
+    <LongFriendlyName>Engrossed Third Substitute House Bill 1710 - Session Law Chapter 211 Year 2026 as Recommended by Appropriations</LongFriendlyName>
+    <Description>C 211 L 26</Description>
+    <Type>Session Laws</Type>
+    <Class>Bills</Class>
+    <HtmUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bills/Session Laws/House/1710-S3.SL.htm</HtmUrl>
+    <HtmCreateDate>2026-03-31T11:50:54.257</HtmCreateDate>
+    <HtmLastModifiedDate>2026-03-31T11:50:54.257</HtmLastModifiedDate>
+    <PdfUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/Session Laws/House/1710-S3.SL.pdf</PdfUrl>
+    <PdfCreateDate>2026-03-31T11:50:54.423</PdfCreateDate>
+    <PdfLastModifiedDate>2026-03-31T11:50:54.423</PdfLastModifiedDate>
+    <BillId>E3SHB 1710</BillId>
+  </LegislativeDocument>
+</ArrayOfLegislativeDocument>

@@ -1,0 +1,57 @@
+/* The workspace pages fixed in K-600 that had no board of their own: the alert settings' one form
+   per section, the alert bell's title and new mark, the followed-legislators filter, the quiet
+   report Delete, and the drafting screen's aside below the editor under 1600 px. */
+
+/* One alert form per section (audit W21): each row keeps its name, its alert switch, and its
+   activity and delivery choices folded away while the alert is off. */
+.alert-section-form > .alert-rows { padding: 0 20px; }
+.alert-section-form .follow-alert-row { padding: 16px 0; }
+.alert-section-form .alert-on { margin: 8px 0 0; font-weight: 500; }
+.alert-details { margin-top: 10px; }
+.alert-details > summary { cursor: pointer; color: var(--muted); font-size: var(--text-row); }
+.alert-details fieldset { display: grid; gap: 8px; margin: 12px 0 0; }
+.alert-details fieldset legend { margin-bottom: 4px; }
+.alert-details fieldset label.check { font-weight: 400; }
+
+/* The followed legislators' filter: plain links, so it works with scripts off (audit W20). */
+/* One height whether the count is loading, zero, or beside its button, so the feed never moves (K-1067). */
+.ws-people .seen-bar { box-sizing: border-box; min-height: 66px; }
+@media (max-width: 480px) { .ws-people .seen-bar { min-height: 109px; } }
+.feed-filter { display: flex; flex-wrap: wrap; gap: 4px 16px; margin: 0 0 28px; }
+.feed-filter a { color: var(--muted); font-size: var(--text-small); }
+.feed-filter a[aria-current="page"] { color: var(--ink); }
+
+/* Members and settings (audit W22): space before the quiet Remove. */
+.member-actions { padding-left: 28px; }
+
+/* Reports (audit W18): Delete is a quiet text button, set apart from Run now. */
+
+/* The drafting screen (audit W16): under 1600 px the editor and redline take the main width and
+   the aside folds below them. */
+@media (max-width: 1599px) {
+  .ws-draft .aside-layout { grid-template-columns: minmax(0, 1fr); gap: 36px; }
+}
+
+@media (max-width: 900px) {
+  .alert-section-form > .alert-rows { padding: 0; }
+    .member-actions { padding-left: 0; }
+}
+
+/* Starting a workspace from a topic (K-966): the two starts sit closer under "Track your first
+   bills" at the next smaller heading size, so neither reads as an empty section. */
+.ws-area .onboarding .section { margin-top: var(--space-5); }
+.ws-area .onboarding .section > h3 { font-size: var(--text-lede); line-height: 1.3; letter-spacing: 0; }
+/* The bill tick and number sit in one cell, and on a phone the cell keeps its full width so the box
+   stays beside the bill number. */
+.start-bill-cell { display: flex; align-items: flex-start; gap: var(--space-2); min-width: 0; }
+/* K-1044: 6 px in from the table's edge, so the box's 2 px focus ring (2 px out) is never cut by the scroll box. */
+.start-bill-cell > input { flex: none; margin: 3px 0 0 6px; }
+.start-bill-main { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px var(--space-2); min-width: 0; }
+.start-bill-main > span { min-width: 0; }
+@media (max-width: 640px) {
+  .ws-area .start-topic-choice .t.stack td.start-bill-td[data-label] { display: block; width: 100%; }
+  .ws-area .start-topic-choice .t.stack td.start-bill-td[data-label]::before { display: none; content: none; }
+}
+/* K-1068: what is new, and the way to it beside the count. */
+.ws-new-switch { margin: 0 0 28px; }
+.ws-area .seen-bar > span { margin-right: auto; }

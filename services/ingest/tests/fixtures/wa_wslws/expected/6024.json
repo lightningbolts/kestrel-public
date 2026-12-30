@@ -1,0 +1,708 @@
+{
+ "actions": [
+  {
+   "acted_on": "2026-01-07",
+   "actor": "chamber",
+   "chamber_id": "wa-upper",
+   "classification": [
+    "filing"
+   ],
+   "committee_source_key": null,
+   "description": "Prefiled for introduction."
+  },
+  {
+   "acted_on": "2026-01-12",
+   "actor": "chamber",
+   "chamber_id": "wa-upper",
+   "classification": [
+    "introduction",
+    "reading-1",
+    "referral-committee"
+   ],
+   "committee_ref": "Human Services",
+   "committee_source_key": null,
+   "description": "First reading, referred to Human Services."
+  },
+  {
+   "acted_on": "2026-01-27",
+   "actor": "committee",
+   "chamber_id": "wa-upper",
+   "classification": [
+    "committee-passage"
+   ],
+   "committee_ref": "HS",
+   "committee_source_key": null,
+   "description": "HS - Majority; do pass."
+  },
+  {
+   "acted_on": "2026-01-28",
+   "actor": "chamber",
+   "chamber_id": "wa-upper",
+   "classification": [],
+   "committee_source_key": null,
+   "description": "Passed to Rules Committee for second reading."
+  },
+  {
+   "acted_on": "2026-02-04",
+   "actor": "chamber",
+   "chamber_id": "wa-upper",
+   "classification": [
+    "reading-2"
+   ],
+   "committee_source_key": null,
+   "description": "Placed on second reading consent calendar."
+  },
+  {
+   "acted_on": "2026-02-04",
+   "actor": "chamber",
+   "chamber_id": "wa-upper",
+   "classification": [
+    "reading-2"
+   ],
+   "committee_source_key": null,
+   "description": "Placed on second reading."
+  },
+  {
+   "acted_on": "2026-02-10",
+   "actor": "chamber",
+   "chamber_id": "wa-upper",
+   "classification": [
+    "amendment-passage"
+   ],
+   "committee_source_key": null,
+   "description": "Floor amendment(s) adopted."
+  },
+  {
+   "acted_on": "2026-02-10",
+   "actor": "chamber",
+   "chamber_id": "wa-upper",
+   "classification": [],
+   "committee_source_key": null,
+   "description": "Rules suspended. Placed on Third Reading."
+  },
+  {
+   "acted_on": "2026-02-10",
+   "actor": "chamber",
+   "chamber_id": "wa-upper",
+   "classification": [
+    "passage"
+   ],
+   "committee_source_key": null,
+   "description": "Third reading, passed; yeas, 48; nays, 0; absent, 0; excused, 1."
+  },
+  {
+   "acted_on": "2026-02-12",
+   "actor": "chamber",
+   "chamber_id": "wa-lower",
+   "classification": [
+    "reading-1",
+    "referral-committee"
+   ],
+   "committee_ref": "Early Learning & Human Services",
+   "committee_source_key": null,
+   "description": "First reading, referred to Early Learning & Human Services."
+  },
+  {
+   "acted_on": "2026-03-12",
+   "actor": "chamber",
+   "chamber_id": "wa-upper",
+   "classification": [],
+   "committee_source_key": null,
+   "description": "By resolution, returned to Senate Rules Committee for third reading."
+  }
+ ],
+ "base_number": 6024,
+ "bill_type": "SB",
+ "classification": [
+  "bill"
+ ],
+ "committees": [],
+ "description": "AN ACT Relating to improving the efficient delivery of services to persons with developmental disabilities by streamlining monitoring and oversight activities related to community residential service business  providers;",
+ "effective_on": null,
+ "hearings": [
+  {
+   "agenda_url": null,
+   "chamber_id": "wa-upper",
+   "committee_name": "Senate Human Services",
+   "committee_source_key": "wa-wslws:committee:28243",
+   "items": [
+    {
+     "description": "Streamlining monitoring and oversight activities related to community residential service business providers. (Remote Testimony Available).",
+     "item_kind": "public_hearing"
+    }
+   ],
+   "kind": "committee",
+   "location": "Senate Hearing Rm 4 and Virtual, J.A. Cherberg Building",
+   "source_key": "wa-wslws:agenda:33677",
+   "starts_at": "2026-01-19T13:30:00-08:00",
+   "status": "scheduled"
+  },
+  {
+   "agenda_url": null,
+   "chamber_id": "wa-upper",
+   "committee_name": "Senate Human Services",
+   "committee_source_key": "wa-wslws:committee:28243",
+   "items": [
+    {
+     "description": "Streamlining monitoring and oversight activities related to community residential service business providers.",
+     "item_kind": "executive_action"
+    }
+   ],
+   "kind": "committee",
+   "location": "Senate Hearing Rm 4 and Virtual, J.A. Cherberg Building",
+   "source_key": "wa-wslws:agenda:33789",
+   "starts_at": "2026-01-27T13:30:00-08:00",
+   "status": "scheduled"
+  },
+  {
+   "agenda_url": null,
+   "chamber_id": "wa-lower",
+   "committee_name": "House Early Learning & Human Services",
+   "committee_source_key": "wa-wslws:committee:31631",
+   "items": [
+    {
+     "description": "Streamlining monitoring and oversight activities related to community residential service business providers. (Remote Testimony Available).",
+     "item_kind": "public_hearing"
+    }
+   ],
+   "kind": "committee",
+   "location": "House Hearing Rm D and Virtual, John L. O'Brien Building",
+   "source_key": "wa-wslws:agenda:33984",
+   "starts_at": "2026-02-18T13:30:00-08:00",
+   "status": "scheduled"
+  }
+ ],
+ "identifier": "SB 6024",
+ "introduced_on": "2026-01-12",
+ "jurisdiction_id": "ocd-jurisdiction/country:us/state:wa/government",
+ "origin_chamber_id": "wa-upper",
+ "other_source_keys": [],
+ "session_ended": false,
+ "session_identifier": "2025-2026",
+ "session_law_cite": null,
+ "short_title": "DD res. service providers",
+ "simple_resolution": false,
+ "source": "wa-wslws",
+ "source_key": "2025-26/SB 6024",
+ "sponsors": [
+  {
+   "added_on": null,
+   "chamber_id": "wa-upper",
+   "kind": "primary",
+   "name_raw": "Gildon",
+   "ocd_person_id": null,
+   "ordinal": 0,
+   "person_id": null,
+   "removed_on": null,
+   "source_member_id": "29101"
+  },
+  {
+   "added_on": null,
+   "chamber_id": "wa-upper",
+   "kind": "primary",
+   "name_raw": "Gildon",
+   "ocd_person_id": null,
+   "ordinal": 0,
+   "person_id": null,
+   "removed_on": null,
+   "source_member_id": "29101"
+  },
+  {
+   "added_on": null,
+   "chamber_id": "wa-upper",
+   "kind": "cosponsor",
+   "name_raw": "C. Wilson",
+   "ocd_person_id": null,
+   "ordinal": 1,
+   "person_id": null,
+   "removed_on": null,
+   "source_member_id": "29090"
+  },
+  {
+   "added_on": null,
+   "chamber_id": "wa-upper",
+   "kind": "cosponsor",
+   "name_raw": "C. Wilson",
+   "ocd_person_id": null,
+   "ordinal": 1,
+   "person_id": null,
+   "removed_on": null,
+   "source_member_id": "29090"
+  },
+  {
+   "added_on": null,
+   "chamber_id": "wa-upper",
+   "kind": "cosponsor",
+   "name_raw": "Dhingra",
+   "ocd_person_id": null,
+   "ordinal": 2,
+   "person_id": null,
+   "removed_on": null,
+   "source_member_id": "28022"
+  },
+  {
+   "added_on": null,
+   "chamber_id": "wa-upper",
+   "kind": "cosponsor",
+   "name_raw": "Dhingra",
+   "ocd_person_id": null,
+   "ordinal": 2,
+   "person_id": null,
+   "removed_on": null,
+   "source_member_id": "28022"
+  },
+  {
+   "added_on": null,
+   "chamber_id": "wa-upper",
+   "kind": "cosponsor",
+   "name_raw": "Nobles",
+   "ocd_person_id": null,
+   "ordinal": 3,
+   "person_id": null,
+   "removed_on": null,
+   "source_member_id": "31536"
+  },
+  {
+   "added_on": null,
+   "chamber_id": "wa-upper",
+   "kind": "cosponsor",
+   "name_raw": "Nobles",
+   "ocd_person_id": null,
+   "ordinal": 3,
+   "person_id": null,
+   "removed_on": null,
+   "source_member_id": "31536"
+  },
+  {
+   "added_on": null,
+   "chamber_id": "wa-upper",
+   "kind": "cosponsor",
+   "name_raw": "Riccelli",
+   "ocd_person_id": null,
+   "ordinal": 4,
+   "person_id": null,
+   "removed_on": null,
+   "source_member_id": "15706"
+  },
+  {
+   "added_on": null,
+   "chamber_id": "wa-upper",
+   "kind": "cosponsor",
+   "name_raw": "Riccelli",
+   "ocd_person_id": null,
+   "ordinal": 4,
+   "person_id": null,
+   "removed_on": null,
+   "source_member_id": "15706"
+  },
+  {
+   "added_on": null,
+   "chamber_id": "wa-upper",
+   "kind": "cosponsor",
+   "name_raw": "Trudeau",
+   "ocd_person_id": null,
+   "ordinal": 5,
+   "person_id": null,
+   "removed_on": null,
+   "source_member_id": "20732"
+  },
+  {
+   "added_on": null,
+   "chamber_id": "wa-upper",
+   "kind": "cosponsor",
+   "name_raw": "Trudeau",
+   "ocd_person_id": null,
+   "ordinal": 5,
+   "person_id": null,
+   "removed_on": null,
+   "source_member_id": "20732"
+  }
+ ],
+ "subjects": [],
+ "title": "Streamlining monitoring and oversight activities related to community residential service business providers.",
+ "unicameral": false,
+ "versions": [
+  {
+   "media_type": "application/pdf",
+   "note": "Senate Bill 6024",
+   "source_version_key": "6024",
+   "url": "http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/Senate Bills/6024.pdf",
+   "version_date": "2026-01-07",
+   "version_label": "Original Bill"
+  },
+  {
+   "media_type": "application/pdf",
+   "note": "Engrossed Senate Bill 6024",
+   "source_version_key": "6024.E",
+   "url": "http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/Senate Bills/6024.E.pdf",
+   "version_date": "2026-02-10",
+   "version_label": "Engrossed Bill"
+  }
+ ],
+ "votes": [
+  {
+   "casts": [
+    {
+     "name_raw": "Alvarado",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "34024"
+    },
+    {
+     "name_raw": "Bateman",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "17117"
+    },
+    {
+     "name_raw": "Boehnke",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "29094"
+    },
+    {
+     "name_raw": "Braun",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "17289"
+    },
+    {
+     "name_raw": "Chapman",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "26176"
+    },
+    {
+     "name_raw": "Christian",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "18458"
+    },
+    {
+     "name_raw": "Cleveland",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "17294"
+    },
+    {
+     "name_raw": "Conway",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "972"
+    },
+    {
+     "name_raw": "Cortes",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "35473"
+    },
+    {
+     "name_raw": "Dhingra",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "28022"
+    },
+    {
+     "name_raw": "Dozier",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "31535"
+    },
+    {
+     "name_raw": "Fortunato",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "3474"
+    },
+    {
+     "name_raw": "Frame",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "23902"
+    },
+    {
+     "name_raw": "Gildon",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "29101"
+    },
+    {
+     "name_raw": "Goehner",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "29096"
+    },
+    {
+     "name_raw": "Hansen",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "16499"
+    },
+    {
+     "name_raw": "Harris",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "15813"
+    },
+    {
+     "name_raw": "Hasegawa",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "10030"
+    },
+    {
+     "name_raw": "Holy",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "17223"
+    },
+    {
+     "name_raw": "Hunt",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "35410"
+    },
+    {
+     "name_raw": "Kauffman",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "12073"
+    },
+    {
+     "name_raw": "King",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "13199"
+    },
+    {
+     "name_raw": "Krishnadasan",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "35470"
+    },
+    {
+     "name_raw": "Liias",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "13546"
+    },
+    {
+     "name_raw": "Lovelett",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "29548"
+    },
+    {
+     "name_raw": "Lovick",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "3476"
+    },
+    {
+     "name_raw": "MacEwen",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "17221"
+    },
+    {
+     "name_raw": "McCune",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "2584"
+    },
+    {
+     "name_raw": "Muzzall",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "29908"
+    },
+    {
+     "name_raw": "Nobles",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "31536"
+    },
+    {
+     "name_raw": "Orwall",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "14205"
+    },
+    {
+     "name_raw": "Pedersen",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "12002"
+    },
+    {
+     "name_raw": "Riccelli",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "15706"
+    },
+    {
+     "name_raw": "Robinson",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "18265"
+    },
+    {
+     "name_raw": "Saldaña",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "27290"
+    },
+    {
+     "name_raw": "Salomon",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "excused",
+     "source_member_id": "29089"
+    },
+    {
+     "name_raw": "Schoesler",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "652"
+    },
+    {
+     "name_raw": "Shewmake",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "29108"
+    },
+    {
+     "name_raw": "Short",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "11952"
+    },
+    {
+     "name_raw": "Slatter",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "27504"
+    },
+    {
+     "name_raw": "Stanford",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "15809"
+    },
+    {
+     "name_raw": "Torres",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "34047"
+    },
+    {
+     "name_raw": "Trudeau",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "20732"
+    },
+    {
+     "name_raw": "Valdez",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "27975"
+    },
+    {
+     "name_raw": "Wagoner",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "28317"
+    },
+    {
+     "name_raw": "Warnick",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "12084"
+    },
+    {
+     "name_raw": "Wellman",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "27211"
+    },
+    {
+     "name_raw": "Wilson, C.",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "29090"
+    },
+    {
+     "name_raw": "Wilson, J.",
+     "ocd_person_id": null,
+     "person_id": null,
+     "position": "aye",
+     "source_member_id": "31537"
+    }
+   ],
+   "chamber_id": "wa-upper",
+   "committee_source_key": null,
+   "direction": 1,
+   "motion": "3rd Reading & Final Passage",
+   "motion_kind": "passage",
+   "record_kind": "roll_call",
+   "reported_counts": {
+    "absent": 0,
+    "aye": 48,
+    "excused": 1,
+    "nay": 0
+   },
+   "result": "pass",
+   "source_key": "wa-wslws:2025-26:Senate:8:2026-02-10",
+   "threshold": "majority_elected",
+   "voted_at": null,
+   "voted_on": "2026-02-10"
+  }
+ ]
+}

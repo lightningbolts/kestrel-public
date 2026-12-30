@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<?xml-stylesheet type="text/xsl" href="../../dtds_xslts/history.xslt"?>
+ 
+<!DOCTYPE HISTORY SYSTEM "../../dtds_xslts/history.dtd">
+ 
+<HISTORY>
+	<YEAR>2026</YEAR>
+	<SESSION>Regular Session</SESSION>
+	<SHORTTITLE>Herman Smith; commend for service to the Vicksburg Bridge Commission and flag raising tradition.</SHORTTITLE>
+	<LONGTITLE>A RESOLUTION RECOGNIZING AND COMMENDING MR. HERMAN SMITH FOR OVER 20 YEARS OF OUTSTANDING SERVICE TO THE VICKSBURG BRIDGE COMMISSION AND FLAG RAISING TRADITION.</LONGTITLE>
+	<DATETIMELASTCHG>04/21/26 at 11:24</DATETIMELASTCHG>
+ 
+	<MEASURE>
+		<MSR_HS>H</MSR_HS>
+		<MSR_TYPE>R</MSR_TYPE>
+		<MSR_NUM>   1</MSR_NUM>
+		<FORMAT_MSRID>House Resolution    1</FORMAT_MSRID>
+		<SHORT_MSRID>HR 1</SHORT_MSRID>
+		<OWNER>H</OWNER>
+	</MEASURE>
+ 
+	<BACKGROUND>
+		<DISPOSITION>Adopted</DISPOSITION>
+		<DEADLINE>None</DEADLINE>
+		<REVENUE>No</REVENUE>
+		<VOTETYPE>Majority</VOTETYPE>
+		<EFFECTIVEDATE>No Effective Date</EFFECTIVEDATE>
+	</BACKGROUND>
+	<COMMITTEES>
+		<HOUSE>
+			<H_NAME>Rules</H_NAME>
+			<H_INCMTE>F</H_INCMTE>
+			<H_LINK>../../House_cmtes/RU.xml</H_LINK>
+		</HOUSE>
+	</COMMITTEES>
+	<AUTHORS>
+		<PRINCIPAL>
+			<P_NAME>Ford (54th)</P_NAME>
+			<P_LINK>../../House_authors/Ford_(54th).xml</P_LINK>
+		</PRINCIPAL>
+	</AUTHORS>
+	<ACTION>
+		<ACT_NUMBER> 1</ACT_NUMBER>
+		<ACT_DESC>01/07 (H) Referred To Rules</ACT_DESC>
+	</ACTION>
+	<ACTION>
+		<ACT_NUMBER> 2</ACT_NUMBER>
+		<ACT_DESC>01/07 (H) Title Suff Do Be Adopted</ACT_DESC>
+	</ACTION>
+	<ACTION>
+		<ACT_NUMBER> 3</ACT_NUMBER>
+		<ACT_DESC>01/08 (H) Adopted</ACT_DESC>
+	</ACTION>
+	<ACTION>
+		<ACT_NUMBER> 4</ACT_NUMBER>
+		<ACT_DESC>01/09 (H) Enrolled Bill Signed</ACT_DESC>
+	</ACTION>
+	<DOCUMENTS>
+		<CURRENT>
+			<CURRENT_PDF>../../../../documents/2026/pdf/HR/HR0001PS.pdf</CURRENT_PDF>
+			<CURRENT_OTHER>../../../../documents/2026/html/HR/HR0001PS.htm</CURRENT_OTHER>
+		</CURRENT>
+		<INTRO>
+			<INTRO_PDF>../../../../documents/2026/pdf/HR/HR0001IN.pdf</INTRO_PDF>
+			<INTRO_OTHER>../../../../documents/2026/html/HR/HR0001IN.htm</INTRO_OTHER>
+		</INTRO>
+		<PASSED>
+			<PASSED_PDF>../../../../documents/2026/pdf/HR/HR0001PS.pdf</PASSED_PDF>
+			<PASSED_OTHER>../../../../documents/2026/html/HR/HR0001PS.htm</PASSED_OTHER>
+		</PASSED>
+		<FISCALNOTE>
+			<FISCALNOTEFLAG>N</FISCALNOTEFLAG>
+			<FISCALNOTEPATH>../../../../documents/2026/pdf/fiscalnotes/HR0001.pdf</FISCALNOTEPATH>
+		</FISCALNOTE>
+	</DOCUMENTS>
+</HISTORY>

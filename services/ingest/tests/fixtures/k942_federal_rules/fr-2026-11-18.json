@@ -1,0 +1,78 @@
+{
+ "description": "Documents published from 11/18/2026 to 11/18/2026 and of type Rule, Proposed Rule, and Notice",
+ "count": 1,
+ "total_pages": 1,
+ "results": [
+  {
+   "document_number": "2026-23416",
+   "title": "Proposed Third-Party Risk Management Guidance; Extension of Comment Period",
+   "type": "Notice",
+   "action": "Proposed interagency guidance and request for comment; extension of comment period.",
+   "abstract": "On September 15, 2026, the OCC, Board, FDIC, and NCUA (collectively, the agencies) published in the Federal Register a proposed interagency guidance and request for comment on third-party risk management. The proposed guidance would reflect the agencies' supervisory experience and lessons learned through examining banking organizations' third-party risk management practices and would discuss the potential benefits that may accrue when a banking organization aligns its third-party risk management practices in relation to the reasonably assessed risk levels specific to each of its third-party relationships, among other things. Public comments were requested by November 16, 2026. The agencies have determined that an extension of the comment period until December 16, 2026, is appropriate.",
+   "agencies": [
+    {
+     "raw_name": "DEPARTMENT OF THE TREASURY",
+     "name": "Treasury Department",
+     "id": 497,
+     "url": "https://www.federalregister.gov/agencies/treasury-department",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/497",
+     "parent_id": null,
+     "slug": "treasury-department"
+    },
+    {
+     "raw_name": "Office of the Comptroller of the Currency",
+     "name": "Comptroller of the Currency",
+     "id": 80,
+     "url": "https://www.federalregister.gov/agencies/comptroller-of-the-currency",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/80",
+     "parent_id": 497,
+     "slug": "comptroller-of-the-currency"
+    },
+    {
+     "raw_name": "FEDERAL RESERVE SYSTEM",
+     "name": "Federal Reserve System",
+     "id": 188,
+     "url": "https://www.federalregister.gov/agencies/federal-reserve-system",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/188",
+     "parent_id": null,
+     "slug": "federal-reserve-system"
+    },
+    {
+     "raw_name": "FEDERAL DEPOSIT INSURANCE CORPORATION",
+     "name": "Federal Deposit Insurance Corporation",
+     "id": 164,
+     "url": "https://www.federalregister.gov/agencies/federal-deposit-insurance-corporation",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/164",
+     "parent_id": null,
+     "slug": "federal-deposit-insurance-corporation"
+    },
+    {
+     "raw_name": "NATIONAL CREDIT UNION ADMINISTRATION",
+     "name": "National Credit Union Administration",
+     "id": 335,
+     "url": "https://www.federalregister.gov/agencies/national-credit-union-administration",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/335",
+     "parent_id": null,
+     "slug": "national-credit-union-administration"
+    }
+   ],
+   "comments_close_on": "2026-12-16",
+   "cfr_references": [],
+   "docket_ids": [
+    "Docket ID OCC-2026-0793",
+    "Docket No. OP-1881",
+    "Docket No. NCUA-2026-1684"
+   ],
+   "regulation_id_numbers": [
+    "1557-ZA18",
+    "3064-ZA58",
+    "3133-ZA54"
+   ],
+   "publication_date": "2026-11-18",
+   "effective_on": null,
+   "comment_url": null,
+   "html_url": "https://www.federalregister.gov/documents/2026/11/18/2026-23416/proposed-third-party-risk-management-guidance-extension-of-comment-period",
+   "full_text_xml_url": "https://www.federalregister.gov/documents/full_text/xml/2026/11/18/2026-23416.xml"
+  }
+ ]
+}

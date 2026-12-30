@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfLegislativeDocument xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://WSLWebServices.leg.wa.gov/">
+  <LegislativeDocument>
+    <Name>8003</Name>
+    <ShortFriendlyName>Original Bill</ShortFriendlyName>
+    <Biennium>2025-26</Biennium>
+    <LongFriendlyName>Senate Joint Memorial 8003</LongFriendlyName>
+    <Description />
+    <Type>Senate Joint Memorials</Type>
+    <Class>Bills</Class>
+    <HtmUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bills/Senate Joint Memorials/8003-I-82-Charles Frank Noble, Jr.htm</HtmUrl>
+    <HtmCreateDate>2024-12-23T13:37:59.467</HtmCreateDate>
+    <HtmLastModifiedDate>2024-12-23T13:37:59.467</HtmLastModifiedDate>
+    <PdfUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/Senate Joint Memorials/8003-I-82-Charles Frank Noble, Jr.pdf</PdfUrl>
+    <PdfCreateDate>2024-12-23T13:37:59.717</PdfCreateDate>
+    <PdfLastModifiedDate>2024-12-23T13:37:59.717</PdfLastModifiedDate>
+    <BillId>SJM 8003</BillId>
+  </LegislativeDocument>
+  <LegislativeDocument>
+    <Name>8003-S</Name>
+    <ShortFriendlyName>Substitute Bill</ShortFriendlyName>
+    <Biennium>2025-26</Biennium>
+    <LongFriendlyName>Substitute Senate Joint Memorial 8003 as Recommended by Transportation</LongFriendlyName>
+    <Description />
+    <Type>Senate Joint Memorials</Type>
+    <Class>Bills</Class>
+    <HtmUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bills/Senate Joint Memorials/8003-S-I-82-Charles Frank Noble, Jr.htm</HtmUrl>
+    <HtmCreateDate>2025-02-17T11:18:18.203</HtmCreateDate>
+    <HtmLastModifiedDate>2025-02-17T11:18:18.203</HtmLastModifiedDate>
+    <PdfUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/Senate Joint Memorials/8003-S-I-82-Charles Frank Noble, Jr.pdf</PdfUrl>
+    <PdfCreateDate>2025-02-17T11:18:18.39</PdfCreateDate>
+    <PdfLastModifiedDate>2025-02-17T11:18:18.39</PdfLastModifiedDate>
+    <BillId>SSJM 8003</BillId>
+  </LegislativeDocument>
+</ArrayOfLegislativeDocument>

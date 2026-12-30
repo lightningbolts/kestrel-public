@@ -1,0 +1,87 @@
+{
+ "actions": [
+  {
+   "acted_on": "2026-03-03",
+   "actor": "chamber",
+   "chamber_id": "wa-upper",
+   "classification": [
+    "introduction",
+    "reading-1",
+    "referral-committee"
+   ],
+   "committee_ref": "Ways & Means",
+   "committee_source_key": null,
+   "description": "First reading, referred to Ways & Means."
+  }
+ ],
+ "base_number": 6357,
+ "bill_type": "SB",
+ "classification": [
+  "bill"
+ ],
+ "committees": [],
+ "description": "AN ACT Relating to budget sustainability;",
+ "effective_on": null,
+ "hearings": [],
+ "identifier": "SB 6357",
+ "introduced_on": "2026-03-03",
+ "jurisdiction_id": "ocd-jurisdiction/country:us/state:wa/government",
+ "origin_chamber_id": "wa-upper",
+ "other_source_keys": [],
+ "session_ended": false,
+ "session_identifier": "2025-2026",
+ "session_law_cite": null,
+ "short_title": "Budget sustainability",
+ "simple_resolution": false,
+ "source": "wa-wslws",
+ "source_key": "2025-26/SB 6357",
+ "sponsors": [
+  {
+   "added_on": null,
+   "chamber_id": "wa-upper",
+   "kind": "primary",
+   "name_raw": "Robinson",
+   "ocd_person_id": null,
+   "ordinal": 0,
+   "person_id": null,
+   "removed_on": null,
+   "source_member_id": "18265"
+  },
+  {
+   "added_on": null,
+   "chamber_id": "wa-upper",
+   "kind": "cosponsor",
+   "name_raw": "Stanford",
+   "ocd_person_id": null,
+   "ordinal": 1,
+   "person_id": null,
+   "removed_on": null,
+   "source_member_id": "15809"
+  },
+  {
+   "added_on": null,
+   "chamber_id": "wa-upper",
+   "kind": "cosponsor",
+   "name_raw": "Dhingra",
+   "ocd_person_id": null,
+   "ordinal": 2,
+   "person_id": null,
+   "removed_on": null,
+   "source_member_id": "28022"
+  }
+ ],
+ "subjects": [],
+ "title": "Concerning budget sustainability.",
+ "unicameral": false,
+ "versions": [
+  {
+   "media_type": "application/pdf",
+   "note": "Senate Bill 6357",
+   "source_version_key": "6357",
+   "url": "http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/Senate Bills/6357.pdf",
+   "version_date": "2026-03-02",
+   "version_label": "Original Bill"
+  }
+ ],
+ "votes": []
+}

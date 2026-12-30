@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<?xml-stylesheet type="text/xsl" href="../../dtds_xslts/history.xslt"?>
+ 
+<!DOCTYPE HISTORY SYSTEM "../../dtds_xslts/history.dtd">
+ 
+<HISTORY>
+	<YEAR>2026</YEAR>
+	<SESSION>First Extraordinary Session</SESSION>
+	<SHORTTITLE>Appropriation; Department of Human Services of.</SHORTTITLE>
+	<LONGTITLE>AN ACT MAKING AN ADDITIONAL APPROPRIATION OF GENERAL FUNDS AND SPECIAL FUNDS FOR FISCAL YEAR 2027 TO DEFRAY THE EXPENSES OF THE DEPARTMENT OF HUMAN SERVICES AND THE DEPARTMENT OF PUBLIC SAFETY.</LONGTITLE>
+	<DATETIMELASTCHG>07/17/2026 at 17:16</DATETIMELASTCHG>
+ 
+	<MEASURE>
+		<MSR_HS>H</MSR_HS>
+		<MSR_TYPE>B</MSR_TYPE>
+		<MSR_NUM>   2</MSR_NUM>
+		<FORMAT_MSRID>House Bill    2</FORMAT_MSRID>
+		<SHORT_MSRID>HB 2</SHORT_MSRID>
+		<OWNER>H</OWNER>
+	</MEASURE>
+ 
+	<BACKGROUND>
+		<DISPOSITION>Law</DISPOSITION>
+		<DEADLINE>Appropriation</DEADLINE>
+		<REVENUE>No</REVENUE>
+		<VOTETYPE>Majority</VOTETYPE>
+		<EFFECTIVEDATE>Passage</EFFECTIVEDATE>
+	</BACKGROUND>
+	<COMMITTEES>
+		<HOUSE>
+			<H_NAME>Appropriations A</H_NAME>
+			<H_INCMTE>F</H_INCMTE>
+			<H_LINK>../../House_cmtes/AP.xml</H_LINK>
+		</HOUSE>
+		<SENATE>
+			<S_NAME>Appropriations</S_NAME>
+			<S_INCMTE>F</S_INCMTE>
+			<S_LINK>../../Senate_cmtes/AP.xml</S_LINK>
+		</SENATE>
+	</COMMITTEES>
+	<AUTHORS>
+		<PRINCIPAL>
+			<P_NAME>Horan</P_NAME>
+			<P_LINK>../../House_authors/Horan.xml</P_LINK>
+		</PRINCIPAL>
+	</AUTHORS>
+	<ACTION>
+		<ACT_NUMBER> 1</ACT_NUMBER>
+		<ACT_DESC>07/16 (H) Referred To Appropriations A</ACT_DESC>
+	</ACTION>
+	<ACTION>
+		<ACT_NUMBER> 2</ACT_NUMBER>
+		<ACT_DESC>07/16 (H) Title Suff Do Pass Comm Sub</ACT_DESC>
+	</ACTION>
+	<ACTION>
+		<ACT_NUMBER> 3</ACT_NUMBER>
+		<ACT_DESC>07/16 (H) Committee Substitute Adopted</ACT_DESC>
+	</ACTION>
+	<ACTION>
+		<ACT_NUMBER> 4</ACT_NUMBER>
+		<ACT_DESC>07/16 (H) Passed</ACT_DESC>
+	</ACTION>
+	<ACTION>
+		<ACT_NUMBER> 5</ACT_NUMBER>
+		<ACT_DESC>07/16 (H) Motion to Reconsider Entered (Massengill, Read, Cockerham)</ACT_DESC>
+	</ACTION>
+	<ACTION>
+		<ACT_NUMBER> 6</ACT_NUMBER>
+		<ACT_DESC>07/16 (H) Motion to Reconsider W/Drawn</ACT_DESC>
+	</ACTION>
+	<ACTION>
+		<ACT_NUMBER> 7</ACT_NUMBER>
+		<ACT_DESC>07/16 (H) Immediate Release</ACT_DESC>
+	</ACTION>
+	<ACTION>
+		<ACT_NUMBER> 8</ACT_NUMBER>
+		<ACT_DESC>07/16 (H) Transmitted To Senate</ACT_DESC>
+	</ACTION>
+	<ACTION>
+		<ACT_NUMBER> 9</ACT_NUMBER>
+		<ACT_DESC>07/16 (S) Referred To Appropriations</ACT_DESC>
+	</ACTION>
+	<ACTION>
+		<ACT_NUMBER>10</ACT_NUMBER>
+		<ACT_DESC>07/16 (S) Title Suff Do Pass</ACT_DESC>
+	</ACTION>
+	<ACTION>
+		<ACT_NUMBER>11</ACT_NUMBER>
+		<ACT_DESC>07/16 (S) Passed</ACT_DESC>
+		<ACT_VOTE>../../../../20261E/pdf/votes/senate/0020004.pdf</ACT_VOTE>
+	</ACTION>
+	<ACTION>
+		<ACT_NUMBER>12</ACT_NUMBER>
+		<ACT_DESC>07/16 (S) Immediate Release</ACT_DESC>
+	</ACTION>
+	<ACTION>
+		<ACT_NUMBER>13</ACT_NUMBER>
+		<ACT_DESC>07/16 (S) Returned For Enrolling</ACT_DESC>
+	</ACTION>
+	<ACTION>
+		<ACT_NUMBER>14</ACT_NUMBER>
+		<ACT_DESC>07/17 (H) Enrolled Bill Signed</ACT_DESC>
+	</ACTION>
+	<ACTION>
+		<ACT_NUMBER>15</ACT_NUMBER>
+		<ACT_DESC>07/17 (S) Enrolled Bill Signed</ACT_DESC>
+	</ACTION>
+	<ACTION>
+		<ACT_NUMBER>16</ACT_NUMBER>
+		<ACT_DESC>07/17 Approved by Governor</ACT_DESC>
+	</ACTION>
+	<DOCUMENTS>
+		<CURRENT>
+			<CURRENT_PDF>../../../../documents/20261E/pdf/HB/0001-0099/HB0002SG.pdf</CURRENT_PDF>
+			<CURRENT_OTHER>../../../../documents/20261E/html/HB/0001-0099/HB0002SG.htm</CURRENT_OTHER>
+		</CURRENT>
+		<INTRO>
+			<INTRO_PDF>../../../../documents/20261E/pdf/HB/0001-0099/HB0002IN.pdf</INTRO_PDF>
+			<INTRO_OTHER>../../../../documents/20261E/html/HB/0001-0099/HB0002IN.htm</INTRO_OTHER>
+		</INTRO>
+		<CMTESUB>
+			<CMTESUB_PDF>../../../../documents/20261E/pdf/HB/0001-0099/HB0002CS.pdf</CMTESUB_PDF>
+			<CMTESUB_OTHER>../../../../documents/20261E/html/HB/0001-0099/HB0002CS.htm</CMTESUB_OTHER>
+		</CMTESUB>
+		<PASSED>
+			<PASSED_PDF>../../../../documents/20261E/pdf/HB/0001-0099/HB0002PS.pdf</PASSED_PDF>
+			<PASSED_OTHER>../../../../documents/20261E/html/HB/0001-0099/HB0002PS.htm</PASSED_OTHER>
+		</PASSED>
+		<ASG>
+			<ASG_PDF>../../../../documents/20261E/pdf/HB/0001-0099/HB0002SG.pdf</ASG_PDF>
+			<ASG_OTHER>../../../../documents/20261E/html/HB/0001-0099/HB0002SG.htm</ASG_OTHER>
+		</ASG>
+		<AMENDMENTS>
+			<HAM>
+				<HAM_DESC>Amendment No 1 (Cmte Sub)</HAM_DESC>
+				<HAM_DISP>Adopted</HAM_DISP>
+				<HAM_PDF>../../../../documents/20261E/pdf/ham/HB0002_H_(Cmte_Sub)_Amend_01.htm</HAM_PDF>
+				<HAM_OTHER>../../../../../documents/20261E/html/ham/HB0002_H_(Cmte_Sub)_Amend_01.htm</HAM_OTHER>
+			</HAM>
+		</AMENDMENTS>
+		<FISCALNOTE>
+			<FISCALNOTEFLAG>N</FISCALNOTEFLAG>
+			<FISCALNOTEPATH>../../../../documents/20261E/pdf/fiscalnotes/HB0002.pdf</FISCALNOTEPATH>
+		</FISCALNOTE>
+	</DOCUMENTS>
+</HISTORY>

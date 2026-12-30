@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfCommittee xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://WSLWebServices.leg.wa.gov/">
+  <Committee>
+    <Id>28239</Id>
+    <Name>Agriculture &amp; Natural Resources</Name>
+    <LongName>Senate Committee on Agriculture &amp; Natural Resources</LongName>
+    <Agency>Senate</Agency>
+    <Acronym>ANR</Acronym>
+    <Phone>(360) 786-7411</Phone>
+  </Committee>
+  <Committee>
+    <Id>29195</Id>
+    <Name>Business, Trade &amp; Economic Development</Name>
+    <LongName>Senate Committee on Business, Trade &amp; Economic Development</LongName>
+    <Agency>Senate</Agency>
+    <Acronym>BTE</Acronym>
+    <Phone>(360) 786-7400</Phone>
+  </Committee>
+  <Committee>
+    <Id>12228</Id>
+    <Name>Early Learning &amp; K-12 Education</Name>
+    <LongName>Senate Committee on Early Learning &amp; K-12 Education</LongName>
+    <Agency>Senate</Agency>
+    <Acronym>EDU</Acronym>
+    <Phone>(360) 786-7420</Phone>
+  </Committee>
+  <Committee>
+    <Id>28240</Id>
+    <Name>Environment, Energy &amp; Technology</Name>
+    <LongName>Senate Committee on Environment, Energy &amp; Technology</LongName>
+    <Agency>Senate</Agency>
+    <Acronym>ENET</Acronym>
+    <Phone>(360) 786-7406</Phone>
+  </Committee>
+  <Committee>
+    <Id>28241</Id>
+    <Name>Health &amp; Long-Term Care</Name>
+    <LongName>Senate Committee on Health &amp; Long-Term Care</LongName>
+    <Agency>Senate</Agency>
+    <Acronym>HLTC</Acronym>
+    <Phone>(360) 786-7456</Phone>
+  </Committee>
+  <Committee>
+    <Id>28242</Id>
+    <Name>Higher Education &amp; Workforce Development</Name>
+    <LongName>Senate Committee on Higher Education &amp; Workforce Development</LongName>
+    <Agency>Senate</Agency>
+    <Acronym>HEWD</Acronym>
+    <Phone>(360) 786-7415</Phone>
+  </Committee>
+  <Committee>
+    <Id>34078</Id>
+    <Name>Housing</Name>
+    <LongName>Senate Committee on Housing</LongName>
+    <Agency>Senate</Agency>
+    <Acronym>HSG</Acronym>
+    <Phone />
+  </Committee>
+  <Committee>
+    <Id>28243</Id>
+    <Name>Human Services</Name>
+    <LongName>Senate Committee on Human Services</LongName>
+    <Agency>Senate</Agency>
+    <Acronym>HS</Acronym>
+    <Phone>(360) 786-7414</Phone>
+  </Committee>
+  <Committee>
+    <Id>28244</Id>
+    <Name>Labor &amp; Commerce</Name>
+    <LongName>Senate Committee on Labor &amp; Commerce</LongName>
+    <Agency>Senate</Agency>
+    <Acronym>LC</Acronym>
+    <Phone>(360) 786-7426</Phone>
+  </Committee>
+  <Committee>
+    <Id>17548</Id>
+    <Name>Law &amp; Justice</Name>
+    <LongName>Senate Committee on Law &amp; Justice</LongName>
+    <Agency>Senate</Agency>
+    <Acronym>LAW</Acronym>
+    <Phone>(360) 786-7455</Phone>
+  </Committee>
+  <Committee>
+    <Id>34080</Id>
+    <Name>Local Government</Name>
+    <LongName>Senate Committee on Local Government</LongName>
+    <Agency>Senate</Agency>
+    <Acronym>LGV</Acronym>
+    <Phone />
+  </Committee>
+  <Committee>
+    <Id>209</Id>
+    <Name>Rules</Name>
+    <LongName>Senate Committee on Rules</LongName>
+    <Agency>Senate</Agency>
+    <Acronym>RULE</Acronym>
+    <Phone />
+  </Committee>
+  <Committee>
+    <Id>28245</Id>
+    <Name>State Government, Tribal Affairs &amp; Elections</Name>
+    <LongName>Senate Committee on State Government, Tribal Affairs &amp; Elections</LongName>
+    <Agency>Senate</Agency>
+    <Acronym>SGTE</Acronym>
+    <Phone>(360) 786-7473</Phone>
+  </Committee>
+  <Committee>
+    <Id>438</Id>
+    <Name>Transportation</Name>
+    <LongName>Senate Committee on Transportation</LongName>
+    <Agency>Senate</Agency>
+    <Acronym>TRAN</Acronym>
+    <Phone>(360) 786-7300</Phone>
+  </Committee>
+  <Committee>
+    <Id>456</Id>
+    <Name>Ways &amp; Means</Name>
+    <LongName>Senate Committee on Ways &amp; Means</LongName>
+    <Agency>Senate</Agency>
+    <Acronym>WM</Acronym>
+    <Phone>(360) 786-7715</Phone>
+  </Committee>
+</ArrayOfCommittee>

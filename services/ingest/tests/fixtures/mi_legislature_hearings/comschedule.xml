@@ -1,0 +1,42 @@
+<rss version="2.0">
+  <channel>
+    <title>Michigan Legislature Bill Updates</title>
+    <link>https://legislature.mi.gov</link>
+    <description>This Committee Meeting file is updated every 5 minutes</description>
+    <language>en-us</language>
+    <lastBuildDate>Thu, 03 Dec 2026 23:59:10 GMT</lastBuildDate>
+    <pubDate>Thu, 03 Dec 2026 23:59:10 GMT</pubDate>
+    <docs>https://cyber.harvard.edu/rss/rss.html</docs>
+    <generator>Michigan Legislative Web Site</generator>
+    <managingEditor>LITDEV@legislature.mi.gov</managingEditor>
+    <webMaster>LITDEV@legislature.mi.gov</webMaster>
+    <item>
+      <title>House Meeting - Economic Competitiveness 12/3/2026 10:30 AM</title>
+      <link>https://legislature.mi.gov/Committees/Meeting?meetingID=6219</link>
+      <description>House Economic Competitiveness - 12/3/2026 10:30 AM - Canceled</description>
+      <pubDate>Thu, 03 Dec 2026 23:59:10 GMT</pubDate>
+      <guid>6219</guid>
+    </item>
+    <item>
+      <title>House Meeting - Rules 12/3/2026 10:30 AM</title>
+      <link>https://legislature.mi.gov/Committees/Meeting?meetingID=6221</link>
+      <description>House Rules - 12/3/2026 10:30 AM - updated 12/02/2026!!</description>
+      <pubDate>Thu, 03 Dec 2026 23:59:10 GMT</pubDate>
+      <guid>6221</guid>
+    </item>
+    <item>
+      <title>House Meeting - Government Operations 12/3/2026 09:00 AM</title>
+      <link>https://legislature.mi.gov/Committees/Meeting?meetingID=6213</link>
+      <description>House Government Operations - 12/3/2026 09:00 AM - updated 11/25/2026!!</description>
+      <pubDate>Thu, 03 Dec 2026 23:59:10 GMT</pubDate>
+      <guid>6213</guid>
+    </item>
+    <item>
+      <title>House Meeting - Appropriations 12/2/2026 09:00 AM</title>
+      <link>https://legislature.mi.gov/Committees/Meeting?meetingID=6220</link>
+      <description>House Appropriations - 12/2/2026 09:00 AM - updated 12/01/2026!!</description>
+      <pubDate>Thu, 03 Dec 2026 23:59:10 GMT</pubDate>
+      <guid>6220</guid>
+    </item>
+  </channel>
+</rss>

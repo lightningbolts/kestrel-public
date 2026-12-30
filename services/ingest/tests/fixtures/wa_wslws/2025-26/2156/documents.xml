@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfLegislativeDocument xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://WSLWebServices.leg.wa.gov/">
+  <LegislativeDocument>
+    <Name>2156</Name>
+    <ShortFriendlyName>Original Bill</ShortFriendlyName>
+    <Biennium>2025-26</Biennium>
+    <LongFriendlyName>House Bill 2156</LongFriendlyName>
+    <Description />
+    <Type>House Bills</Type>
+    <Class>Bills</Class>
+    <HtmUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bills/House Bills/2156.htm</HtmUrl>
+    <HtmCreateDate>2025-12-16T10:39:22.533</HtmCreateDate>
+    <HtmLastModifiedDate>2025-12-16T10:39:22.533</HtmLastModifiedDate>
+    <PdfUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/House Bills/2156.pdf</PdfUrl>
+    <PdfCreateDate>2025-12-16T10:39:22.67</PdfCreateDate>
+    <PdfLastModifiedDate>2025-12-16T10:39:22.67</PdfLastModifiedDate>
+    <BillId>EHB 2156</BillId>
+  </LegislativeDocument>
+  <LegislativeDocument>
+    <Name>2156.E</Name>
+    <ShortFriendlyName>Engrossed Bill</ShortFriendlyName>
+    <Biennium>2025-26</Biennium>
+    <LongFriendlyName>Engrossed House Bill 2156</LongFriendlyName>
+    <Description />
+    <Type>House Bills</Type>
+    <Class>Bills</Class>
+    <HtmUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bills/House Bills/2156.E.htm</HtmUrl>
+    <HtmCreateDate>2026-02-16T22:01:01.413</HtmCreateDate>
+    <HtmLastModifiedDate>2026-02-16T22:01:01.413</HtmLastModifiedDate>
+    <PdfUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/House Bills/2156.E.pdf</PdfUrl>
+    <PdfCreateDate>2026-02-16T22:01:01.607</PdfCreateDate>
+    <PdfLastModifiedDate>2026-02-16T22:01:01.607</PdfLastModifiedDate>
+    <BillId>EHB 2156</BillId>
+  </LegislativeDocument>
+  <LegislativeDocument>
+    <Name>2156.PL</Name>
+    <ShortFriendlyName>Bill as Passed Legislature</ShortFriendlyName>
+    <Biennium>2025-26</Biennium>
+    <LongFriendlyName>Engrossed House Bill 2156 - as passed by the Legislature</LongFriendlyName>
+    <Description />
+    <Type>House Passed Legislature</Type>
+    <Class>Bills</Class>
+    <HtmUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bills/House Passed Legislature/2156.PL.htm</HtmUrl>
+    <HtmCreateDate>2026-03-11T14:42:49.823</HtmCreateDate>
+    <HtmLastModifiedDate>2026-03-11T14:42:49.823</HtmLastModifiedDate>
+    <PdfUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/House Passed Legislature/2156.PL.pdf</PdfUrl>
+    <PdfCreateDate>2026-03-11T14:42:49.973</PdfCreateDate>
+    <PdfLastModifiedDate>2026-03-11T14:42:49.973</PdfLastModifiedDate>
+    <BillId>EHB 2156</BillId>
+  </LegislativeDocument>
+  <LegislativeDocument>
+    <Name>2156.SL</Name>
+    <ShortFriendlyName>Session Law</ShortFriendlyName>
+    <Biennium>2025-26</Biennium>
+    <LongFriendlyName>Engrossed House Bill 2156 - Session Law Chapter 242 Year 2026</LongFriendlyName>
+    <Description>C 242 L 26</Description>
+    <Type>Session Laws</Type>
+    <Class>Bills</Class>
+    <HtmUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bills/Session Laws/House/2156.SL.htm</HtmUrl>
+    <HtmCreateDate>2026-04-01T12:28:22.977</HtmCreateDate>
+    <HtmLastModifiedDate>2026-04-01T12:28:22.977</HtmLastModifiedDate>
+    <PdfUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/Session Laws/House/2156.SL.pdf</PdfUrl>
+    <PdfCreateDate>2026-04-01T12:28:23.13</PdfCreateDate>
+    <PdfLastModifiedDate>2026-04-01T12:28:23.13</PdfLastModifiedDate>
+    <BillId>EHB 2156</BillId>
+  </LegislativeDocument>
+</ArrayOfLegislativeDocument>

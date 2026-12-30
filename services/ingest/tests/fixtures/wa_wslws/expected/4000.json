@@ -1,0 +1,201 @@
+{
+ "actions": [
+  {
+   "acted_on": "2025-01-09",
+   "actor": "chamber",
+   "chamber_id": "wa-lower",
+   "classification": [
+    "filing"
+   ],
+   "committee_source_key": null,
+   "description": "Prefiled for introduction."
+  },
+  {
+   "acted_on": "2025-01-13",
+   "actor": "chamber",
+   "chamber_id": "wa-lower",
+   "classification": [
+    "introduction",
+    "reading-1",
+    "referral-committee"
+   ],
+   "committee_ref": "Transportation",
+   "committee_source_key": null,
+   "description": "First reading, referred to Transportation."
+  },
+  {
+   "acted_on": "2025-01-29",
+   "actor": "committee",
+   "chamber_id": "wa-lower",
+   "classification": [],
+   "committee_ref": "TR",
+   "committee_source_key": null,
+   "description": "TR - Executive action taken by committee."
+  },
+  {
+   "acted_on": "2025-01-29",
+   "actor": "committee",
+   "chamber_id": "wa-lower",
+   "classification": [
+    "committee-passage"
+   ],
+   "committee_ref": "TR",
+   "committee_source_key": null,
+   "description": "TR - Majority; 1st substitute bill be substituted, do pass."
+  },
+  {
+   "acted_on": "2025-02-12",
+   "actor": "chamber",
+   "chamber_id": "wa-lower",
+   "classification": [
+    "referral-committee"
+   ],
+   "committee_ref": "Rules 2 Review",
+   "committee_source_key": null,
+   "description": "Referred to Rules 2 Review."
+  },
+  {
+   "acted_on": "2026-01-12",
+   "actor": "chamber",
+   "chamber_id": "wa-lower",
+   "classification": [],
+   "committee_source_key": null,
+   "description": "By resolution, reintroduced and retained in present status."
+  }
+ ],
+ "base_number": 4000,
+ "bill_type": "HJM",
+ "classification": [
+  "joint memorial"
+ ],
+ "committees": [],
+ "description": null,
+ "effective_on": null,
+ "hearings": [
+  {
+   "agenda_url": null,
+   "chamber_id": "wa-lower",
+   "committee_name": "House Transportation",
+   "committee_source_key": "wa-wslws:committee:31651",
+   "items": [
+    {
+     "description": "Extending the naming of Martin Luther King, Jr. Way. (Remote Testimony Available).",
+     "item_kind": "public_hearing"
+    }
+   ],
+   "kind": "committee",
+   "location": "House Hearing Rm B and Virtual, John L. O'Brien Building",
+   "source_key": "wa-wslws:agenda:32474",
+   "starts_at": "2025-01-23T16:00:00-08:00",
+   "status": "scheduled"
+  },
+  {
+   "agenda_url": null,
+   "chamber_id": "wa-lower",
+   "committee_name": "House Transportation",
+   "committee_source_key": "wa-wslws:committee:31651",
+   "items": [
+    {
+     "description": "Extending the naming of Martin Luther King, Jr. Way.",
+     "item_kind": "executive_action"
+    }
+   ],
+   "kind": "committee",
+   "location": "House Hearing Rm B and Virtual, John L. O'Brien Building",
+   "source_key": "wa-wslws:agenda:32536",
+   "starts_at": "2025-01-29T16:00:00-08:00",
+   "status": "scheduled"
+  }
+ ],
+ "identifier": "HJM 4000",
+ "introduced_on": "2025-01-13",
+ "jurisdiction_id": "ocd-jurisdiction/country:us/state:wa/government",
+ "origin_chamber_id": "wa-lower",
+ "other_source_keys": [],
+ "session_ended": false,
+ "session_identifier": "2025-2026",
+ "session_law_cite": null,
+ "short_title": "Martin Luther King, Jr. Way",
+ "simple_resolution": false,
+ "source": "wa-wslws",
+ "source_key": "2025-26/HJM 4000",
+ "sponsors": [
+  {
+   "added_on": null,
+   "chamber_id": "wa-lower",
+   "kind": "primary",
+   "name_raw": "Gregerson",
+   "ocd_person_id": null,
+   "ordinal": 0,
+   "person_id": null,
+   "removed_on": null,
+   "source_member_id": "18264"
+  },
+  {
+   "added_on": null,
+   "chamber_id": "wa-lower",
+   "kind": "cosponsor",
+   "name_raw": "Obras",
+   "ocd_person_id": null,
+   "ordinal": 1,
+   "person_id": null,
+   "removed_on": null,
+   "source_member_id": "35464"
+  },
+  {
+   "added_on": null,
+   "chamber_id": "wa-lower",
+   "kind": "cosponsor",
+   "name_raw": "Street",
+   "ocd_person_id": null,
+   "ordinal": 2,
+   "person_id": null,
+   "removed_on": null,
+   "source_member_id": "34036"
+  },
+  {
+   "added_on": null,
+   "chamber_id": "wa-lower",
+   "kind": "cosponsor",
+   "name_raw": "Ormsby",
+   "ocd_person_id": null,
+   "ordinal": 3,
+   "person_id": null,
+   "removed_on": null,
+   "source_member_id": "9207"
+  },
+  {
+   "added_on": null,
+   "chamber_id": "wa-lower",
+   "kind": "cosponsor",
+   "name_raw": "Hill",
+   "ocd_person_id": null,
+   "ordinal": 4,
+   "person_id": null,
+   "removed_on": null,
+   "source_member_id": "35429"
+  }
+ ],
+ "subjects": [],
+ "title": "Extending the naming of Martin Luther King, Jr. Way.",
+ "unicameral": false,
+ "versions": [
+  {
+   "media_type": "application/pdf",
+   "note": "House Joint Memorial 4000",
+   "source_version_key": "4000",
+   "url": "http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/House Joint Memorials/4000-Martin Luther King, Jr. Way.pdf",
+   "version_date": "2025-01-09",
+   "version_label": "Original Bill"
+  },
+  {
+   "media_type": "application/pdf",
+   "note": "Substitute House Joint Memorial 4000 as Recommended by Transportation",
+   "source_version_key": "4000-S",
+   "url": "http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/House Joint Memorials/4000-S-Martin Luther King, Jr. Way.pdf",
+   "version_date": "2025-02-11",
+   "version_label": "Substitute Bill"
+  }
+ ],
+ "votes": []
+}

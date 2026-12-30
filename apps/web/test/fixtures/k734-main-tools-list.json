@@ -1,0 +1,2190 @@
+{
+  "public": [
+    {
+      "name": "search_bills",
+      "title": "Search bills",
+      "description": "Find state and federal bills by words or a bill number (such as \"HB 1234\"), newest action first. Returns up to 25 bills with their jurisdiction, session, title, stage, and last action, and a bill_id for the other tools. Kestrel's paid plans add list_workspaces, get_list, and recent_events, which read the user's own lists and the events on their bills.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string",
+            "description": "Words or a bill number."
+          },
+          "state": {
+            "type": "string",
+            "description": "Two-letter code of one legislature, such as wa. Optional."
+          },
+          "limit": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 25,
+            "description": "How many bills, up to 25. Default 10."
+          }
+        },
+        "required": [
+          "query"
+        ],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": false,
+        "idempotentHint": true
+      }
+    },
+    {
+      "name": "get_bill",
+      "title": "Get a bill",
+      "description": "One bill: status, sponsors, the latest 50 actions, its versions, and its roll calls with Aye and Nay counts, with the official source link.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "bill_id": {
+            "type": "string",
+            "description": "A bill_id from search_bills."
+          }
+        },
+        "required": [
+          "bill_id"
+        ],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": false,
+        "idempotentHint": true
+      }
+    },
+    {
+      "name": "get_bill_text",
+      "title": "Read a bill's text",
+      "description": "The text of one version of a bill (the newest with text unless version_id is given), from character `start`. Returns up to 20,000 characters a call on a paid plan and 5,000 on the free plan; next_start continues. A start inside a stretch no section holds moves to the next section, and the result's start says where the page begins.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "bill_id": {
+            "type": "string",
+            "description": "A bill_id from search_bills."
+          },
+          "version_id": {
+            "type": "string",
+            "description": "A version_id from get_bill. Optional."
+          },
+          "start": {
+            "type": "integer",
+            "minimum": 0,
+            "description": "Character to start at. Default 0."
+          },
+          "max_chars": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 20000,
+            "description": "Characters to return, up to the plan's cap."
+          }
+        },
+        "required": [
+          "bill_id"
+        ],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": false,
+        "idempotentHint": true
+      }
+    },
+    {
+      "name": "get_vote",
+      "title": "Get a roll call",
+      "description": "One roll call, member by member, with party, district, and position (Aye, Nay, Excused, and so on).",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "vote_id": {
+            "type": "string",
+            "description": "A vote_id from get_bill."
+          }
+        },
+        "required": [
+          "vote_id"
+        ],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": false,
+        "idempotentHint": true
+      }
+    },
+    {
+      "name": "search_people",
+      "title": "Search people",
+      "description": "Find sitting legislators by name, district, or committee, up to 25 people, with a person_id for the other tools. Free.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string",
+            "description": "Words or a name."
+          },
+          "state": {
+            "type": "string",
+            "description": "Two-letter code of one legislature, such as wa. Optional."
+          },
+          "chamber": {
+            "type": "string",
+            "enum": [
+              "lower",
+              "upper"
+            ],
+            "description": "House (lower) or Senate (upper). Optional."
+          },
+          "limit": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 25,
+            "description": "How many people, up to 25. Default 10."
+          }
+        },
+        "required": [
+          "query"
+        ],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": false,
+        "idempotentHint": true
+      }
+    },
+    {
+      "name": "get_person",
+      "title": "Get a person",
+      "description": "One legislator: seat, contact links, committees, the latest 25 bills they sponsored, and the latest 20 votes. Free.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "person_id": {
+            "type": "string",
+            "description": "A person_id from search_people."
+          }
+        },
+        "required": [
+          "person_id"
+        ],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": false,
+        "idempotentHint": true
+      }
+    },
+    {
+      "name": "get_person_votes",
+      "title": "Get a person's votes",
+      "description": "One legislator's roll call votes, newest first, up to 100 a call, with a cursor for older pages. Free.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "person_id": {
+            "type": "string",
+            "description": "A person_id from search_people."
+          },
+          "session": {
+            "type": "string",
+            "description": "A session id from get_person_votes' sessions. Optional."
+          },
+          "cursor": {
+            "type": "string",
+            "description": "The cursor from the previous page. Optional."
+          },
+          "limit": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 100,
+            "description": "How many votes, up to 100. Default 40."
+          }
+        },
+        "required": [
+          "person_id"
+        ],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": false,
+        "idempotentHint": true
+      }
+    },
+    {
+      "name": "get_committee",
+      "title": "Get a committee",
+      "description": "One committee: its members, its next hearings, and its latest 25 past hearings. Free.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "committee_id": {
+            "type": "string",
+            "description": "A committee_id from get_person."
+          }
+        },
+        "required": [
+          "committee_id"
+        ],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": false,
+        "idempotentHint": true
+      }
+    },
+    {
+      "name": "get_hearings",
+      "title": "Get hearings",
+      "description": "Hearings by legislature, committee, and date, up to 50 a call, with each agenda's bills. Free.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "state": {
+            "type": "string",
+            "description": "Two-letter code of one legislature, such as wa. Optional."
+          },
+          "committee_id": {
+            "type": "string",
+            "description": "Only this committee's hearings. Optional."
+          },
+          "from": {
+            "type": "string",
+            "description": "A date, YYYY-MM-DD. Optional."
+          },
+          "to": {
+            "type": "string",
+            "description": "A date, YYYY-MM-DD. A date already past lists past hearings. Optional."
+          },
+          "limit": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 50,
+            "description": "How many hearings, up to 50. Default 20."
+          }
+        },
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": false,
+        "idempotentHint": true
+      }
+    },
+    {
+      "name": "get_dashboard",
+      "title": "Get a dashboard",
+      "description": "One legislature's dashboard for one bill type: every panel's figures and their sources. One legislature and one bill type a call. Free.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "scope": {
+            "type": "string",
+            "description": "A two-letter legislature code, such as wa."
+          },
+          "type": {
+            "type": "string",
+            "enum": [
+              "all",
+              "bills",
+              "resolutions",
+              "joint-resolutions",
+              "concurrent-resolutions",
+              "simple-resolutions",
+              "memorials"
+            ],
+            "description": "A dashboard bill type. Default all."
+          },
+          "panel": {
+            "type": "string",
+            "enum": [
+              "summary",
+              "makeup",
+              "pace",
+              "topics",
+              "bottlenecks",
+              "passage_time",
+              "sponsors",
+              "sponsor_success",
+              "bipartisan",
+              "committees",
+              "unity"
+            ],
+            "description": "Only this panel. Optional."
+          }
+        },
+        "required": [
+          "scope"
+        ],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": false,
+        "idempotentHint": true
+      }
+    },
+    {
+      "name": "get_trends",
+      "title": "Get trends",
+      "description": "A legislature's weekly bill counts for one bill type, up to 104 weeks, newest last. Free.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "scope": {
+            "type": "string",
+            "description": "A two-letter legislature code, such as wa."
+          },
+          "type": {
+            "type": "string",
+            "enum": [
+              "all",
+              "bills",
+              "resolutions",
+              "joint-resolutions",
+              "concurrent-resolutions",
+              "simple-resolutions",
+              "memorials"
+            ],
+            "description": "A dashboard bill type. Default all."
+          },
+          "weeks": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 104,
+            "description": "How many weeks back, up to 104. Default 104."
+          }
+        },
+        "required": [
+          "scope"
+        ],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": false,
+        "idempotentHint": true
+      }
+    },
+    {
+      "name": "get_district",
+      "title": "Get a district",
+      "description": "One district on a district map, with its current members and its figures. One district a call. Free.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "map": {
+            "type": "string",
+            "description": "A district map key, such as wa-lower."
+          },
+          "district": {
+            "type": "string",
+            "description": "A district code, such as 43, or its id."
+          }
+        },
+        "required": [
+          "map",
+          "district"
+        ],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": false,
+        "idempotentHint": true
+      }
+    },
+    {
+      "name": "get_ai_answers",
+      "title": "Get saved AI answers",
+      "description": "The public saved AI answers for a bill version, up to 10, newest first. Free.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "subject": {
+            "type": "string",
+            "description": "bill_version:<version_id> for a bill version's saved answers."
+          }
+        },
+        "required": [
+          "subject"
+        ],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": false,
+        "idempotentHint": true
+      }
+    }
+  ],
+  "advocate": [
+    {
+      "name": "search_bills",
+      "title": "Search bills",
+      "description": "Find state and federal bills by words or a bill number (such as \"HB 1234\"), newest action first. Returns up to 25 bills with their jurisdiction, session, title, stage, and last action, and a bill_id for the other tools. Kestrel's paid plans add list_workspaces, get_list, and recent_events, which read the user's own lists and the events on their bills.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string",
+            "description": "Words or a bill number."
+          },
+          "state": {
+            "type": "string",
+            "description": "Two-letter code of one legislature, such as wa. Optional."
+          },
+          "limit": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 25,
+            "description": "How many bills, up to 25. Default 10."
+          }
+        },
+        "required": [
+          "query"
+        ],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": false,
+        "idempotentHint": true
+      }
+    },
+    {
+      "name": "get_bill",
+      "title": "Get a bill",
+      "description": "One bill: status, sponsors, the latest 50 actions, its versions, and its roll calls with Aye and Nay counts, with the official source link.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "bill_id": {
+            "type": "string",
+            "description": "A bill_id from search_bills."
+          }
+        },
+        "required": [
+          "bill_id"
+        ],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": false,
+        "idempotentHint": true
+      }
+    },
+    {
+      "name": "get_bill_text",
+      "title": "Read a bill's text",
+      "description": "The text of one version of a bill (the newest with text unless version_id is given), from character `start`. Returns up to 20,000 characters a call on a paid plan and 5,000 on the free plan; next_start continues. A start inside a stretch no section holds moves to the next section, and the result's start says where the page begins.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "bill_id": {
+            "type": "string",
+            "description": "A bill_id from search_bills."
+          },
+          "version_id": {
+            "type": "string",
+            "description": "A version_id from get_bill. Optional."
+          },
+          "start": {
+            "type": "integer",
+            "minimum": 0,
+            "description": "Character to start at. Default 0."
+          },
+          "max_chars": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 20000,
+            "description": "Characters to return, up to the plan's cap."
+          }
+        },
+        "required": [
+          "bill_id"
+        ],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": false,
+        "idempotentHint": true
+      }
+    },
+    {
+      "name": "get_vote",
+      "title": "Get a roll call",
+      "description": "One roll call, member by member, with party, district, and position (Aye, Nay, Excused, and so on).",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "vote_id": {
+            "type": "string",
+            "description": "A vote_id from get_bill."
+          }
+        },
+        "required": [
+          "vote_id"
+        ],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": false,
+        "idempotentHint": true
+      }
+    },
+    {
+      "name": "search_people",
+      "title": "Search people",
+      "description": "Find sitting legislators by name, district, or committee, up to 25 people, with a person_id for the other tools. Free.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string",
+            "description": "Words or a name."
+          },
+          "state": {
+            "type": "string",
+            "description": "Two-letter code of one legislature, such as wa. Optional."
+          },
+          "chamber": {
+            "type": "string",
+            "enum": [
+              "lower",
+              "upper"
+            ],
+            "description": "House (lower) or Senate (upper). Optional."
+          },
+          "limit": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 25,
+            "description": "How many people, up to 25. Default 10."
+          }
+        },
+        "required": [
+          "query"
+        ],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": false,
+        "idempotentHint": true
+      }
+    },
+    {
+      "name": "get_person",
+      "title": "Get a person",
+      "description": "One legislator: seat, contact links, committees, the latest 25 bills they sponsored, and the latest 20 votes. Free.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "person_id": {
+            "type": "string",
+            "description": "A person_id from search_people."
+          }
+        },
+        "required": [
+          "person_id"
+        ],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": false,
+        "idempotentHint": true
+      }
+    },
+    {
+      "name": "get_person_votes",
+      "title": "Get a person's votes",
+      "description": "One legislator's roll call votes, newest first, up to 100 a call, with a cursor for older pages. Free.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "person_id": {
+            "type": "string",
+            "description": "A person_id from search_people."
+          },
+          "session": {
+            "type": "string",
+            "description": "A session id from get_person_votes' sessions. Optional."
+          },
+          "cursor": {
+            "type": "string",
+            "description": "The cursor from the previous page. Optional."
+          },
+          "limit": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 100,
+            "description": "How many votes, up to 100. Default 40."
+          }
+        },
+        "required": [
+          "person_id"
+        ],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": false,
+        "idempotentHint": true
+      }
+    },
+    {
+      "name": "get_committee",
+      "title": "Get a committee",
+      "description": "One committee: its members, its next hearings, and its latest 25 past hearings. Free.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "committee_id": {
+            "type": "string",
+            "description": "A committee_id from get_person."
+          }
+        },
+        "required": [
+          "committee_id"
+        ],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": false,
+        "idempotentHint": true
+      }
+    },
+    {
+      "name": "get_hearings",
+      "title": "Get hearings",
+      "description": "Hearings by legislature, committee, and date, up to 50 a call, with each agenda's bills. Free.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "state": {
+            "type": "string",
+            "description": "Two-letter code of one legislature, such as wa. Optional."
+          },
+          "committee_id": {
+            "type": "string",
+            "description": "Only this committee's hearings. Optional."
+          },
+          "from": {
+            "type": "string",
+            "description": "A date, YYYY-MM-DD. Optional."
+          },
+          "to": {
+            "type": "string",
+            "description": "A date, YYYY-MM-DD. A date already past lists past hearings. Optional."
+          },
+          "limit": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 50,
+            "description": "How many hearings, up to 50. Default 20."
+          }
+        },
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": false,
+        "idempotentHint": true
+      }
+    },
+    {
+      "name": "get_dashboard",
+      "title": "Get a dashboard",
+      "description": "One legislature's dashboard for one bill type: every panel's figures and their sources. One legislature and one bill type a call. Free.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "scope": {
+            "type": "string",
+            "description": "A two-letter legislature code, such as wa."
+          },
+          "type": {
+            "type": "string",
+            "enum": [
+              "all",
+              "bills",
+              "resolutions",
+              "joint-resolutions",
+              "concurrent-resolutions",
+              "simple-resolutions",
+              "memorials"
+            ],
+            "description": "A dashboard bill type. Default all."
+          },
+          "panel": {
+            "type": "string",
+            "enum": [
+              "summary",
+              "makeup",
+              "pace",
+              "topics",
+              "bottlenecks",
+              "passage_time",
+              "sponsors",
+              "sponsor_success",
+              "bipartisan",
+              "committees",
+              "unity"
+            ],
+            "description": "Only this panel. Optional."
+          }
+        },
+        "required": [
+          "scope"
+        ],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": false,
+        "idempotentHint": true
+      }
+    },
+    {
+      "name": "get_trends",
+      "title": "Get trends",
+      "description": "A legislature's weekly bill counts for one bill type, up to 104 weeks, newest last. Free.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "scope": {
+            "type": "string",
+            "description": "A two-letter legislature code, such as wa."
+          },
+          "type": {
+            "type": "string",
+            "enum": [
+              "all",
+              "bills",
+              "resolutions",
+              "joint-resolutions",
+              "concurrent-resolutions",
+              "simple-resolutions",
+              "memorials"
+            ],
+            "description": "A dashboard bill type. Default all."
+          },
+          "weeks": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 104,
+            "description": "How many weeks back, up to 104. Default 104."
+          }
+        },
+        "required": [
+          "scope"
+        ],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": false,
+        "idempotentHint": true
+      }
+    },
+    {
+      "name": "get_district",
+      "title": "Get a district",
+      "description": "One district on a district map, with its current members and its figures. One district a call. Free.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "map": {
+            "type": "string",
+            "description": "A district map key, such as wa-lower."
+          },
+          "district": {
+            "type": "string",
+            "description": "A district code, such as 43, or its id."
+          }
+        },
+        "required": [
+          "map",
+          "district"
+        ],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": false,
+        "idempotentHint": true
+      }
+    },
+    {
+      "name": "get_ai_answers",
+      "title": "Get saved AI answers",
+      "description": "The public saved AI answers for a bill version, up to 10, newest first. Free.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "subject": {
+            "type": "string",
+            "description": "bill_version:<version_id> for a bill version's saved answers."
+          }
+        },
+        "required": [
+          "subject"
+        ],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": false,
+        "idempotentHint": true
+      }
+    },
+    {
+      "name": "list_workspaces",
+      "title": "List my workspaces",
+      "description": "The user's Kestrel workspaces on the Advocate, Team, or Firm plan, and the lists in each with their bill counts. Advocate and up.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": false,
+        "idempotentHint": true
+      }
+    },
+    {
+      "name": "get_list",
+      "title": "Get a list",
+      "description": "The bills on one list, up to 200, with each bill's stage and last action. Advocate and up.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "workspace": {
+            "type": "string",
+            "description": "A workspace name (its web address) from list_workspaces."
+          },
+          "list_id": {
+            "type": "string",
+            "description": "A list_id from list_workspaces."
+          }
+        },
+        "required": [
+          "workspace",
+          "list_id"
+        ],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": false,
+        "idempotentHint": true
+      }
+    },
+    {
+      "name": "recent_events",
+      "title": "Recent events on my bills",
+      "description": "What happened to the bills on a workspace's lists (new actions, votes, versions, hearings) since a date, newest first. Up to 100 events and 30 days back. Advocate and up.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "workspace": {
+            "type": "string",
+            "description": "A workspace name (its web address) from list_workspaces."
+          },
+          "list_id": {
+            "type": "string",
+            "description": "Only this list's bills. Optional."
+          },
+          "since": {
+            "type": "string",
+            "description": "A date such as 2027-02-01. Default 7 days ago; at most 30 days back."
+          },
+          "limit": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 100,
+            "description": "Up to 100. Default 100."
+          }
+        },
+        "required": [
+          "workspace"
+        ],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": false,
+        "idempotentHint": true
+      }
+    },
+    {
+      "name": "get_workspace_insights",
+      "title": "Get workspace insights",
+      "description": "One Team or Firm workspace's dashboard: its pipeline, this week, cutoffs, positions, districts, votes, sponsors, team, and allies, each with its sources and as-of time. One panel or all. Team and Firm.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "workspace": {
+            "type": "string",
+            "description": "A workspace name (its web address) from list_workspaces."
+          },
+          "panel": {
+            "type": "string",
+            "enum": [
+              "pipeline",
+              "this_week",
+              "movers",
+              "scoreboard",
+              "stale",
+              "states",
+              "attention",
+              "cutoffs",
+              "districts",
+              "votes",
+              "sponsors",
+              "team",
+              "allies"
+            ],
+            "description": "Only this panel. Optional."
+          }
+        },
+        "required": [
+          "workspace"
+        ],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": false,
+        "idempotentHint": true
+      }
+    },
+    {
+      "name": "get_workspace_trends",
+      "title": "Get workspace trends",
+      "description": "A Team or Firm workspace's tracked bills by day, by stage group and position, up to 120 days. Team and Firm.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "workspace": {
+            "type": "string",
+            "description": "A workspace name (its web address) from list_workspaces."
+          },
+          "side": {
+            "type": "string",
+            "enum": [
+              "all",
+              "support",
+              "oppose"
+            ],
+            "description": "All bills, support, or oppose. Default all."
+          },
+          "days": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 120,
+            "description": "How many days back, up to 120. Default 120."
+          }
+        },
+        "required": [
+          "workspace"
+        ],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": false,
+        "idempotentHint": true
+      }
+    }
+  ],
+  "team": [
+    {
+      "name": "search_bills",
+      "title": "Search bills",
+      "description": "Find state and federal bills by words or a bill number (such as \"HB 1234\"), newest action first. Returns up to 25 bills with their jurisdiction, session, title, stage, and last action, and a bill_id for the other tools. Kestrel's paid plans add list_workspaces, get_list, and recent_events, which read the user's own lists and the events on their bills.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string",
+            "description": "Words or a bill number."
+          },
+          "state": {
+            "type": "string",
+            "description": "Two-letter code of one legislature, such as wa. Optional."
+          },
+          "limit": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 25,
+            "description": "How many bills, up to 25. Default 10."
+          }
+        },
+        "required": [
+          "query"
+        ],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": false,
+        "idempotentHint": true
+      }
+    },
+    {
+      "name": "get_bill",
+      "title": "Get a bill",
+      "description": "One bill: status, sponsors, the latest 50 actions, its versions, and its roll calls with Aye and Nay counts, with the official source link.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "bill_id": {
+            "type": "string",
+            "description": "A bill_id from search_bills."
+          }
+        },
+        "required": [
+          "bill_id"
+        ],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": false,
+        "idempotentHint": true
+      }
+    },
+    {
+      "name": "get_bill_text",
+      "title": "Read a bill's text",
+      "description": "The text of one version of a bill (the newest with text unless version_id is given), from character `start`. Returns up to 20,000 characters a call on a paid plan and 5,000 on the free plan; next_start continues. A start inside a stretch no section holds moves to the next section, and the result's start says where the page begins.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "bill_id": {
+            "type": "string",
+            "description": "A bill_id from search_bills."
+          },
+          "version_id": {
+            "type": "string",
+            "description": "A version_id from get_bill. Optional."
+          },
+          "start": {
+            "type": "integer",
+            "minimum": 0,
+            "description": "Character to start at. Default 0."
+          },
+          "max_chars": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 20000,
+            "description": "Characters to return, up to the plan's cap."
+          }
+        },
+        "required": [
+          "bill_id"
+        ],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": false,
+        "idempotentHint": true
+      }
+    },
+    {
+      "name": "get_vote",
+      "title": "Get a roll call",
+      "description": "One roll call, member by member, with party, district, and position (Aye, Nay, Excused, and so on).",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "vote_id": {
+            "type": "string",
+            "description": "A vote_id from get_bill."
+          }
+        },
+        "required": [
+          "vote_id"
+        ],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": false,
+        "idempotentHint": true
+      }
+    },
+    {
+      "name": "search_people",
+      "title": "Search people",
+      "description": "Find sitting legislators by name, district, or committee, up to 25 people, with a person_id for the other tools. Free.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string",
+            "description": "Words or a name."
+          },
+          "state": {
+            "type": "string",
+            "description": "Two-letter code of one legislature, such as wa. Optional."
+          },
+          "chamber": {
+            "type": "string",
+            "enum": [
+              "lower",
+              "upper"
+            ],
+            "description": "House (lower) or Senate (upper). Optional."
+          },
+          "limit": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 25,
+            "description": "How many people, up to 25. Default 10."
+          }
+        },
+        "required": [
+          "query"
+        ],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": false,
+        "idempotentHint": true
+      }
+    },
+    {
+      "name": "get_person",
+      "title": "Get a person",
+      "description": "One legislator: seat, contact links, committees, the latest 25 bills they sponsored, and the latest 20 votes. Free.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "person_id": {
+            "type": "string",
+            "description": "A person_id from search_people."
+          }
+        },
+        "required": [
+          "person_id"
+        ],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": false,
+        "idempotentHint": true
+      }
+    },
+    {
+      "name": "get_person_votes",
+      "title": "Get a person's votes",
+      "description": "One legislator's roll call votes, newest first, up to 100 a call, with a cursor for older pages. Free.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "person_id": {
+            "type": "string",
+            "description": "A person_id from search_people."
+          },
+          "session": {
+            "type": "string",
+            "description": "A session id from get_person_votes' sessions. Optional."
+          },
+          "cursor": {
+            "type": "string",
+            "description": "The cursor from the previous page. Optional."
+          },
+          "limit": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 100,
+            "description": "How many votes, up to 100. Default 40."
+          }
+        },
+        "required": [
+          "person_id"
+        ],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": false,
+        "idempotentHint": true
+      }
+    },
+    {
+      "name": "get_committee",
+      "title": "Get a committee",
+      "description": "One committee: its members, its next hearings, and its latest 25 past hearings. Free.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "committee_id": {
+            "type": "string",
+            "description": "A committee_id from get_person."
+          }
+        },
+        "required": [
+          "committee_id"
+        ],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": false,
+        "idempotentHint": true
+      }
+    },
+    {
+      "name": "get_hearings",
+      "title": "Get hearings",
+      "description": "Hearings by legislature, committee, and date, up to 50 a call, with each agenda's bills. Free.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "state": {
+            "type": "string",
+            "description": "Two-letter code of one legislature, such as wa. Optional."
+          },
+          "committee_id": {
+            "type": "string",
+            "description": "Only this committee's hearings. Optional."
+          },
+          "from": {
+            "type": "string",
+            "description": "A date, YYYY-MM-DD. Optional."
+          },
+          "to": {
+            "type": "string",
+            "description": "A date, YYYY-MM-DD. A date already past lists past hearings. Optional."
+          },
+          "limit": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 50,
+            "description": "How many hearings, up to 50. Default 20."
+          }
+        },
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": false,
+        "idempotentHint": true
+      }
+    },
+    {
+      "name": "get_dashboard",
+      "title": "Get a dashboard",
+      "description": "One legislature's dashboard for one bill type: every panel's figures and their sources. One legislature and one bill type a call. Free.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "scope": {
+            "type": "string",
+            "description": "A two-letter legislature code, such as wa."
+          },
+          "type": {
+            "type": "string",
+            "enum": [
+              "all",
+              "bills",
+              "resolutions",
+              "joint-resolutions",
+              "concurrent-resolutions",
+              "simple-resolutions",
+              "memorials"
+            ],
+            "description": "A dashboard bill type. Default all."
+          },
+          "panel": {
+            "type": "string",
+            "enum": [
+              "summary",
+              "makeup",
+              "pace",
+              "topics",
+              "bottlenecks",
+              "passage_time",
+              "sponsors",
+              "sponsor_success",
+              "bipartisan",
+              "committees",
+              "unity"
+            ],
+            "description": "Only this panel. Optional."
+          }
+        },
+        "required": [
+          "scope"
+        ],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": false,
+        "idempotentHint": true
+      }
+    },
+    {
+      "name": "get_trends",
+      "title": "Get trends",
+      "description": "A legislature's weekly bill counts for one bill type, up to 104 weeks, newest last. Free.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "scope": {
+            "type": "string",
+            "description": "A two-letter legislature code, such as wa."
+          },
+          "type": {
+            "type": "string",
+            "enum": [
+              "all",
+              "bills",
+              "resolutions",
+              "joint-resolutions",
+              "concurrent-resolutions",
+              "simple-resolutions",
+              "memorials"
+            ],
+            "description": "A dashboard bill type. Default all."
+          },
+          "weeks": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 104,
+            "description": "How many weeks back, up to 104. Default 104."
+          }
+        },
+        "required": [
+          "scope"
+        ],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": false,
+        "idempotentHint": true
+      }
+    },
+    {
+      "name": "get_district",
+      "title": "Get a district",
+      "description": "One district on a district map, with its current members and its figures. One district a call. Free.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "map": {
+            "type": "string",
+            "description": "A district map key, such as wa-lower."
+          },
+          "district": {
+            "type": "string",
+            "description": "A district code, such as 43, or its id."
+          }
+        },
+        "required": [
+          "map",
+          "district"
+        ],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": false,
+        "idempotentHint": true
+      }
+    },
+    {
+      "name": "get_ai_answers",
+      "title": "Get saved AI answers",
+      "description": "The public saved AI answers for a bill version, up to 10, newest first. Free.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "subject": {
+            "type": "string",
+            "description": "bill_version:<version_id> for a bill version's saved answers."
+          }
+        },
+        "required": [
+          "subject"
+        ],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": false,
+        "idempotentHint": true
+      }
+    },
+    {
+      "name": "list_workspaces",
+      "title": "List my workspaces",
+      "description": "The user's Kestrel workspaces on the Advocate, Team, or Firm plan, and the lists in each with their bill counts. Advocate and up.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": false,
+        "idempotentHint": true
+      }
+    },
+    {
+      "name": "get_list",
+      "title": "Get a list",
+      "description": "The bills on one list, up to 200, with each bill's stage and last action. Advocate and up.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "workspace": {
+            "type": "string",
+            "description": "A workspace name (its web address) from list_workspaces."
+          },
+          "list_id": {
+            "type": "string",
+            "description": "A list_id from list_workspaces."
+          }
+        },
+        "required": [
+          "workspace",
+          "list_id"
+        ],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": false,
+        "idempotentHint": true
+      }
+    },
+    {
+      "name": "recent_events",
+      "title": "Recent events on my bills",
+      "description": "What happened to the bills on a workspace's lists (new actions, votes, versions, hearings) since a date, newest first. Up to 100 events and 30 days back. Advocate and up.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "workspace": {
+            "type": "string",
+            "description": "A workspace name (its web address) from list_workspaces."
+          },
+          "list_id": {
+            "type": "string",
+            "description": "Only this list's bills. Optional."
+          },
+          "since": {
+            "type": "string",
+            "description": "A date such as 2027-02-01. Default 7 days ago; at most 30 days back."
+          },
+          "limit": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 100,
+            "description": "Up to 100. Default 100."
+          }
+        },
+        "required": [
+          "workspace"
+        ],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": false,
+        "idempotentHint": true
+      }
+    },
+    {
+      "name": "get_workspace_insights",
+      "title": "Get workspace insights",
+      "description": "One Team or Firm workspace's dashboard: its pipeline, this week, cutoffs, positions, districts, votes, sponsors, team, and allies, each with its sources and as-of time. One panel or all. Team and Firm.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "workspace": {
+            "type": "string",
+            "description": "A workspace name (its web address) from list_workspaces."
+          },
+          "panel": {
+            "type": "string",
+            "enum": [
+              "pipeline",
+              "this_week",
+              "movers",
+              "scoreboard",
+              "stale",
+              "states",
+              "attention",
+              "cutoffs",
+              "districts",
+              "votes",
+              "sponsors",
+              "team",
+              "allies"
+            ],
+            "description": "Only this panel. Optional."
+          }
+        },
+        "required": [
+          "workspace"
+        ],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": false,
+        "idempotentHint": true
+      }
+    },
+    {
+      "name": "get_workspace_trends",
+      "title": "Get workspace trends",
+      "description": "A Team or Firm workspace's tracked bills by day, by stage group and position, up to 120 days. Team and Firm.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "workspace": {
+            "type": "string",
+            "description": "A workspace name (its web address) from list_workspaces."
+          },
+          "side": {
+            "type": "string",
+            "enum": [
+              "all",
+              "support",
+              "oppose"
+            ],
+            "description": "All bills, support, or oppose. Default all."
+          },
+          "days": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 120,
+            "description": "How many days back, up to 120. Default 120."
+          }
+        },
+        "required": [
+          "workspace"
+        ],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": false,
+        "idempotentHint": true
+      }
+    }
+  ],
+  "firm": [
+    {
+      "name": "search_bills",
+      "title": "Search bills",
+      "description": "Find state and federal bills by words or a bill number (such as \"HB 1234\"), newest action first. Returns up to 25 bills with their jurisdiction, session, title, stage, and last action, and a bill_id for the other tools. Kestrel's paid plans add list_workspaces, get_list, and recent_events, which read the user's own lists and the events on their bills.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string",
+            "description": "Words or a bill number."
+          },
+          "state": {
+            "type": "string",
+            "description": "Two-letter code of one legislature, such as wa. Optional."
+          },
+          "limit": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 25,
+            "description": "How many bills, up to 25. Default 10."
+          }
+        },
+        "required": [
+          "query"
+        ],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": false,
+        "idempotentHint": true
+      }
+    },
+    {
+      "name": "get_bill",
+      "title": "Get a bill",
+      "description": "One bill: status, sponsors, the latest 50 actions, its versions, and its roll calls with Aye and Nay counts, with the official source link.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "bill_id": {
+            "type": "string",
+            "description": "A bill_id from search_bills."
+          }
+        },
+        "required": [
+          "bill_id"
+        ],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": false,
+        "idempotentHint": true
+      }
+    },
+    {
+      "name": "get_bill_text",
+      "title": "Read a bill's text",
+      "description": "The text of one version of a bill (the newest with text unless version_id is given), from character `start`. Returns up to 20,000 characters a call on a paid plan and 5,000 on the free plan; next_start continues. A start inside a stretch no section holds moves to the next section, and the result's start says where the page begins.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "bill_id": {
+            "type": "string",
+            "description": "A bill_id from search_bills."
+          },
+          "version_id": {
+            "type": "string",
+            "description": "A version_id from get_bill. Optional."
+          },
+          "start": {
+            "type": "integer",
+            "minimum": 0,
+            "description": "Character to start at. Default 0."
+          },
+          "max_chars": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 20000,
+            "description": "Characters to return, up to the plan's cap."
+          }
+        },
+        "required": [
+          "bill_id"
+        ],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": false,
+        "idempotentHint": true
+      }
+    },
+    {
+      "name": "get_vote",
+      "title": "Get a roll call",
+      "description": "One roll call, member by member, with party, district, and position (Aye, Nay, Excused, and so on).",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "vote_id": {
+            "type": "string",
+            "description": "A vote_id from get_bill."
+          }
+        },
+        "required": [
+          "vote_id"
+        ],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": false,
+        "idempotentHint": true
+      }
+    },
+    {
+      "name": "search_people",
+      "title": "Search people",
+      "description": "Find sitting legislators by name, district, or committee, up to 25 people, with a person_id for the other tools. Free.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string",
+            "description": "Words or a name."
+          },
+          "state": {
+            "type": "string",
+            "description": "Two-letter code of one legislature, such as wa. Optional."
+          },
+          "chamber": {
+            "type": "string",
+            "enum": [
+              "lower",
+              "upper"
+            ],
+            "description": "House (lower) or Senate (upper). Optional."
+          },
+          "limit": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 25,
+            "description": "How many people, up to 25. Default 10."
+          }
+        },
+        "required": [
+          "query"
+        ],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": false,
+        "idempotentHint": true
+      }
+    },
+    {
+      "name": "get_person",
+      "title": "Get a person",
+      "description": "One legislator: seat, contact links, committees, the latest 25 bills they sponsored, and the latest 20 votes. Free.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "person_id": {
+            "type": "string",
+            "description": "A person_id from search_people."
+          }
+        },
+        "required": [
+          "person_id"
+        ],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": false,
+        "idempotentHint": true
+      }
+    },
+    {
+      "name": "get_person_votes",
+      "title": "Get a person's votes",
+      "description": "One legislator's roll call votes, newest first, up to 100 a call, with a cursor for older pages. Free.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "person_id": {
+            "type": "string",
+            "description": "A person_id from search_people."
+          },
+          "session": {
+            "type": "string",
+            "description": "A session id from get_person_votes' sessions. Optional."
+          },
+          "cursor": {
+            "type": "string",
+            "description": "The cursor from the previous page. Optional."
+          },
+          "limit": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 100,
+            "description": "How many votes, up to 100. Default 40."
+          }
+        },
+        "required": [
+          "person_id"
+        ],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": false,
+        "idempotentHint": true
+      }
+    },
+    {
+      "name": "get_committee",
+      "title": "Get a committee",
+      "description": "One committee: its members, its next hearings, and its latest 25 past hearings. Free.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "committee_id": {
+            "type": "string",
+            "description": "A committee_id from get_person."
+          }
+        },
+        "required": [
+          "committee_id"
+        ],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": false,
+        "idempotentHint": true
+      }
+    },
+    {
+      "name": "get_hearings",
+      "title": "Get hearings",
+      "description": "Hearings by legislature, committee, and date, up to 50 a call, with each agenda's bills. Free.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "state": {
+            "type": "string",
+            "description": "Two-letter code of one legislature, such as wa. Optional."
+          },
+          "committee_id": {
+            "type": "string",
+            "description": "Only this committee's hearings. Optional."
+          },
+          "from": {
+            "type": "string",
+            "description": "A date, YYYY-MM-DD. Optional."
+          },
+          "to": {
+            "type": "string",
+            "description": "A date, YYYY-MM-DD. A date already past lists past hearings. Optional."
+          },
+          "limit": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 50,
+            "description": "How many hearings, up to 50. Default 20."
+          }
+        },
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": false,
+        "idempotentHint": true
+      }
+    },
+    {
+      "name": "get_dashboard",
+      "title": "Get a dashboard",
+      "description": "One legislature's dashboard for one bill type: every panel's figures and their sources. One legislature and one bill type a call. Free.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "scope": {
+            "type": "string",
+            "description": "A two-letter legislature code, such as wa."
+          },
+          "type": {
+            "type": "string",
+            "enum": [
+              "all",
+              "bills",
+              "resolutions",
+              "joint-resolutions",
+              "concurrent-resolutions",
+              "simple-resolutions",
+              "memorials"
+            ],
+            "description": "A dashboard bill type. Default all."
+          },
+          "panel": {
+            "type": "string",
+            "enum": [
+              "summary",
+              "makeup",
+              "pace",
+              "topics",
+              "bottlenecks",
+              "passage_time",
+              "sponsors",
+              "sponsor_success",
+              "bipartisan",
+              "committees",
+              "unity"
+            ],
+            "description": "Only this panel. Optional."
+          }
+        },
+        "required": [
+          "scope"
+        ],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": false,
+        "idempotentHint": true
+      }
+    },
+    {
+      "name": "get_trends",
+      "title": "Get trends",
+      "description": "A legislature's weekly bill counts for one bill type, up to 104 weeks, newest last. Free.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "scope": {
+            "type": "string",
+            "description": "A two-letter legislature code, such as wa."
+          },
+          "type": {
+            "type": "string",
+            "enum": [
+              "all",
+              "bills",
+              "resolutions",
+              "joint-resolutions",
+              "concurrent-resolutions",
+              "simple-resolutions",
+              "memorials"
+            ],
+            "description": "A dashboard bill type. Default all."
+          },
+          "weeks": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 104,
+            "description": "How many weeks back, up to 104. Default 104."
+          }
+        },
+        "required": [
+          "scope"
+        ],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": false,
+        "idempotentHint": true
+      }
+    },
+    {
+      "name": "get_district",
+      "title": "Get a district",
+      "description": "One district on a district map, with its current members and its figures. One district a call. Free.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "map": {
+            "type": "string",
+            "description": "A district map key, such as wa-lower."
+          },
+          "district": {
+            "type": "string",
+            "description": "A district code, such as 43, or its id."
+          }
+        },
+        "required": [
+          "map",
+          "district"
+        ],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": false,
+        "idempotentHint": true
+      }
+    },
+    {
+      "name": "get_ai_answers",
+      "title": "Get saved AI answers",
+      "description": "The public saved AI answers for a bill version, up to 10, newest first. Free.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "subject": {
+            "type": "string",
+            "description": "bill_version:<version_id> for a bill version's saved answers."
+          }
+        },
+        "required": [
+          "subject"
+        ],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": false,
+        "idempotentHint": true
+      }
+    },
+    {
+      "name": "list_workspaces",
+      "title": "List my workspaces",
+      "description": "The user's Kestrel workspaces on the Advocate, Team, or Firm plan, and the lists in each with their bill counts. Advocate and up.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": false,
+        "idempotentHint": true
+      }
+    },
+    {
+      "name": "get_list",
+      "title": "Get a list",
+      "description": "The bills on one list, up to 200, with each bill's stage and last action. Advocate and up.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "workspace": {
+            "type": "string",
+            "description": "A workspace name (its web address) from list_workspaces."
+          },
+          "list_id": {
+            "type": "string",
+            "description": "A list_id from list_workspaces."
+          }
+        },
+        "required": [
+          "workspace",
+          "list_id"
+        ],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": false,
+        "idempotentHint": true
+      }
+    },
+    {
+      "name": "recent_events",
+      "title": "Recent events on my bills",
+      "description": "What happened to the bills on a workspace's lists (new actions, votes, versions, hearings) since a date, newest first. Up to 100 events and 30 days back. Advocate and up.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "workspace": {
+            "type": "string",
+            "description": "A workspace name (its web address) from list_workspaces."
+          },
+          "list_id": {
+            "type": "string",
+            "description": "Only this list's bills. Optional."
+          },
+          "since": {
+            "type": "string",
+            "description": "A date such as 2027-02-01. Default 7 days ago; at most 30 days back."
+          },
+          "limit": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 100,
+            "description": "Up to 100. Default 100."
+          }
+        },
+        "required": [
+          "workspace"
+        ],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": false,
+        "idempotentHint": true
+      }
+    },
+    {
+      "name": "get_workspace_insights",
+      "title": "Get workspace insights",
+      "description": "One Team or Firm workspace's dashboard: its pipeline, this week, cutoffs, positions, districts, votes, sponsors, team, and allies, each with its sources and as-of time. One panel or all. Team and Firm.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "workspace": {
+            "type": "string",
+            "description": "A workspace name (its web address) from list_workspaces."
+          },
+          "panel": {
+            "type": "string",
+            "enum": [
+              "pipeline",
+              "this_week",
+              "movers",
+              "scoreboard",
+              "stale",
+              "states",
+              "attention",
+              "cutoffs",
+              "districts",
+              "votes",
+              "sponsors",
+              "team",
+              "allies"
+            ],
+            "description": "Only this panel. Optional."
+          }
+        },
+        "required": [
+          "workspace"
+        ],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": false,
+        "idempotentHint": true
+      }
+    },
+    {
+      "name": "get_workspace_trends",
+      "title": "Get workspace trends",
+      "description": "A Team or Firm workspace's tracked bills by day, by stage group and position, up to 120 days. Team and Firm.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "workspace": {
+            "type": "string",
+            "description": "A workspace name (its web address) from list_workspaces."
+          },
+          "side": {
+            "type": "string",
+            "enum": [
+              "all",
+              "support",
+              "oppose"
+            ],
+            "description": "All bills, support, or oppose. Default all."
+          },
+          "days": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 120,
+            "description": "How many days back, up to 120. Default 120."
+          }
+        },
+        "required": [
+          "workspace"
+        ],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": false,
+        "idempotentHint": true
+      }
+    }
+  ]
+}

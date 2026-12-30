@@ -1,0 +1,850 @@
+{
+ "opencivicdata_bill": [
+  {
+   "citations": [
+    {
+     "citation": "VAT § 1242",
+     "citation_type": "proposed",
+     "effective": null,
+     "expires": null,
+     "publication": "New York Laws",
+     "url": "https://www.nysenate.gov/legislation/laws/VAT/"
+    }
+   ],
+   "classification": [
+    "bill"
+   ],
+   "created_at": "2023-01-10T19:34:17.854917+00:00",
+   "extras": {},
+   "first_action_date": "2023-01-10",
+   "from_organization_id": "ocd-organization/8291a233-623d-40e8-882d-21ec2d382c87",
+   "id": "ocd-bill/27c1d7e5-5465-44f5-b093-8988c2393c1e",
+   "identifier": "S 1123",
+   "latest_action_date": "2024-01-03",
+   "latest_action_description": "REFERRED TO TRANSPORTATION",
+   "latest_passage_date": null,
+   "legislative_session_id": "71c1bb8a-6c23-4c37-baa3-9e0e8c8b76ef",
+   "subject": [],
+   "title": "Repeals certain provisions of the vehicle and traffic law relating to the operation of bicycles with electric assist",
+   "updated_at": "2024-04-19T19:43:40.351781+00:00"
+  },
+  {
+   "citations": [],
+   "classification": [
+    "bill"
+   ],
+   "created_at": "2023-08-11T07:37:10.313078+00:00",
+   "extras": {},
+   "first_action_date": "2023-08-09",
+   "from_organization_id": "ocd-organization/47760e16-8071-49dd-bd9f-354198c8b653",
+   "id": "ocd-bill/40c5a82c-1d45-4c05-8574-b3ba62b3466f",
+   "identifier": "HB 7004",
+   "latest_action_date": "2023-08-28",
+   "latest_action_description": "Received from House, Passed on First Consideration",
+   "latest_passage_date": "2023-08-24",
+   "legislative_session_id": "d3706168-0ddb-4fd2-8741-a206231beb0a",
+   "subject": [
+    "Dept. of",
+    "Mental Health & Substance Abuse Services"
+   ],
+   "title": "Mental Health & Substance Abuse Services, Dept. of - As introduced, requires the court or chief officer of a mental health facility that orders the release of a person from the mental health facility to notify the law enforcement agency that transported the person to the mental health facility of the person's release. - Amends TCA Title 8, Chapter 8 and Title 33.",
+   "updated_at": "2023-08-28T19:07:56.08106+00:00"
+  },
+  {
+   "citations": [],
+   "classification": [
+    "bill"
+   ],
+   "created_at": "2023-08-21T22:57:26.846926+00:00",
+   "extras": {},
+   "first_action_date": "2023-08-09",
+   "from_organization_id": "ocd-organization/d4c442c8-d4d7-4ea9-a3fd-b856b2904d8b",
+   "id": "ocd-bill/43ffb723-a94d-4917-a803-54c405b71ac2",
+   "identifier": "SB 7081",
+   "latest_action_date": "2023-08-28",
+   "latest_action_description": "Received from House, Passed on First Consideration",
+   "latest_passage_date": "2023-08-24",
+   "legislative_session_id": "d3706168-0ddb-4fd2-8741-a206231beb0a",
+   "subject": [
+    "Dept. of",
+    "Mental Health & Substance Abuse Services"
+   ],
+   "title": "Mental Health & Substance Abuse Services, Dept. of - As introduced, requires the court or chief officer of a mental health facility that orders the release of a person from the mental health facility to notify the law enforcement agency that transported the person to the mental health facility of the person's release. - Amends TCA Title 8, Chapter 8 and Title 33.",
+   "updated_at": "2023-08-28T19:07:32.372658+00:00"
+  },
+  {
+   "citations": [
+    {
+     "citation": "VAT § 1242",
+     "citation_type": "proposed",
+     "effective": null,
+     "expires": null,
+     "publication": "New York Laws",
+     "url": "https://www.nysenate.gov/legislation/laws/VAT/"
+    }
+   ],
+   "classification": [
+    "bill"
+   ],
+   "created_at": "2023-01-27T20:45:16.804306+00:00",
+   "extras": {},
+   "first_action_date": "2023-01-26",
+   "from_organization_id": "ocd-organization/26bb6306-85f0-4d10-bff7-d1cd5bdc0865",
+   "id": "ocd-bill/6769829f-ce86-4c6a-9dea-04bb23705102",
+   "identifier": "A 2627",
+   "latest_action_date": "2024-01-03",
+   "latest_action_description": "REFERRED TO TRANSPORTATION",
+   "latest_passage_date": null,
+   "legislative_session_id": "71c1bb8a-6c23-4c37-baa3-9e0e8c8b76ef",
+   "subject": [],
+   "title": "Repeals certain provisions of the vehicle and traffic law relating to the operation of bicycles with electric assist",
+   "updated_at": "2024-06-05T02:05:58.768534+00:00"
+  }
+ ],
+ "opencivicdata_billaction": [
+  {
+   "bill_id": "ocd-bill/27c1d7e5-5465-44f5-b093-8988c2393c1e",
+   "classification": [
+    "referral-committee"
+   ],
+   "date": "2023-01-10",
+   "description": "REFERRED TO TRANSPORTATION",
+   "id": "51ded9a2-b2eb-4360-ad45-0923a99b3c1e",
+   "order": 0,
+   "organization_id": "ocd-organization/8291a233-623d-40e8-882d-21ec2d382c87"
+  },
+  {
+   "bill_id": "ocd-bill/27c1d7e5-5465-44f5-b093-8988c2393c1e",
+   "classification": [
+    "referral-committee"
+   ],
+   "date": "2024-01-03",
+   "description": "REFERRED TO TRANSPORTATION",
+   "id": "2b355fe3-bcca-4fc7-b763-c384293aa41f",
+   "order": 1,
+   "organization_id": "ocd-organization/8291a233-623d-40e8-882d-21ec2d382c87"
+  },
+  {
+   "bill_id": "ocd-bill/40c5a82c-1d45-4c05-8574-b3ba62b3466f",
+   "classification": [
+    "filing"
+   ],
+   "date": "2023-08-09",
+   "description": "Filed for introduction",
+   "id": "0967ec4a-a120-463e-989e-26419e917302",
+   "order": 0,
+   "organization_id": "ocd-organization/47760e16-8071-49dd-bd9f-354198c8b653"
+  },
+  {
+   "bill_id": "ocd-bill/40c5a82c-1d45-4c05-8574-b3ba62b3466f",
+   "classification": [
+    "introduction"
+   ],
+   "date": "2023-08-21",
+   "description": "Intro., P1C.",
+   "id": "eeafe8bd-85ef-4732-9422-4ba117fd8873",
+   "order": 1,
+   "organization_id": "ocd-organization/47760e16-8071-49dd-bd9f-354198c8b653"
+  },
+  {
+   "bill_id": "ocd-bill/40c5a82c-1d45-4c05-8574-b3ba62b3466f",
+   "classification": [],
+   "date": "2023-08-21",
+   "description": "Placed on Senate Health and Welfare Committee calendar for 8/23/2023",
+   "id": "47f7d971-de9e-4b75-bfc7-efc1eea93560",
+   "order": 2,
+   "organization_id": "ocd-organization/d4c442c8-d4d7-4ea9-a3fd-b856b2904d8b"
+  },
+  {
+   "bill_id": "ocd-bill/40c5a82c-1d45-4c05-8574-b3ba62b3466f",
+   "classification": [
+    "introduction"
+   ],
+   "date": "2023-08-21",
+   "description": "Introduced, Passed on First Consideration",
+   "id": "71be79be-5991-42cf-a33e-4ec65892e645",
+   "order": 3,
+   "organization_id": "ocd-organization/d4c442c8-d4d7-4ea9-a3fd-b856b2904d8b"
+  },
+  {
+   "bill_id": "ocd-bill/40c5a82c-1d45-4c05-8574-b3ba62b3466f",
+   "classification": [
+    "filing"
+   ],
+   "date": "2023-08-21",
+   "description": "Filed for introduction",
+   "id": "8c6fa441-d616-46a5-ab40-3a6ef14d70a3",
+   "order": 4,
+   "organization_id": "ocd-organization/d4c442c8-d4d7-4ea9-a3fd-b856b2904d8b"
+  },
+  {
+   "bill_id": "ocd-bill/40c5a82c-1d45-4c05-8574-b3ba62b3466f",
+   "classification": [],
+   "date": "2023-08-22",
+   "description": "Placed on cal. Health Committee for 8/23/2023",
+   "id": "b54ca141-06c2-4020-a44a-c311869e5077",
+   "order": 5,
+   "organization_id": "ocd-organization/47760e16-8071-49dd-bd9f-354198c8b653"
+  },
+  {
+   "bill_id": "ocd-bill/40c5a82c-1d45-4c05-8574-b3ba62b3466f",
+   "classification": [
+    "sponsorship"
+   ],
+   "date": "2023-08-22",
+   "description": "Sponsor(s) Added.",
+   "id": "94c20bfe-45fe-401a-a023-3cb468d7633e",
+   "order": 6,
+   "organization_id": "ocd-organization/47760e16-8071-49dd-bd9f-354198c8b653"
+  },
+  {
+   "bill_id": "ocd-bill/40c5a82c-1d45-4c05-8574-b3ba62b3466f",
+   "classification": [
+    "committee-passage-favorable"
+   ],
+   "date": "2023-08-22",
+   "description": "Rec. for pass by s/c ref. to Health Committee",
+   "id": "5c99b347-4898-4824-9ec2-b54205f7b81a",
+   "order": 7,
+   "organization_id": "ocd-organization/47760e16-8071-49dd-bd9f-354198c8b653"
+  },
+  {
+   "bill_id": "ocd-bill/40c5a82c-1d45-4c05-8574-b3ba62b3466f",
+   "classification": [],
+   "date": "2023-08-22",
+   "description": "Placed on s/c cal Health Subcommittee for 8/22/2023",
+   "id": "875a1664-15a6-468f-a64b-05954fcc7c8b",
+   "order": 8,
+   "organization_id": "ocd-organization/47760e16-8071-49dd-bd9f-354198c8b653"
+  },
+  {
+   "bill_id": "ocd-bill/40c5a82c-1d45-4c05-8574-b3ba62b3466f",
+   "classification": [
+    "referral-committee"
+   ],
+   "date": "2023-08-22",
+   "description": "Assigned to s/c Health Subcommittee",
+   "id": "2080c1e0-96f4-4106-b249-6327323c2fcc",
+   "order": 9,
+   "organization_id": "ocd-organization/47760e16-8071-49dd-bd9f-354198c8b653"
+  },
+  {
+   "bill_id": "ocd-bill/40c5a82c-1d45-4c05-8574-b3ba62b3466f",
+   "classification": [
+    "referral-committee"
+   ],
+   "date": "2023-08-22",
+   "description": "P2C, ref. to Health Committee",
+   "id": "fa3c7f6b-dd4b-4a3c-8a1d-e444e00b5afe",
+   "order": 10,
+   "organization_id": "ocd-organization/47760e16-8071-49dd-bd9f-354198c8b653"
+  },
+  {
+   "bill_id": "ocd-bill/40c5a82c-1d45-4c05-8574-b3ba62b3466f",
+   "classification": [
+    "passage"
+   ],
+   "date": "2023-08-22",
+   "description": "Passed on Second Consideration, refer to Senate Health and Welfare Committee",
+   "id": "0621999c-bdbc-49fa-b921-2d151a7f1d16",
+   "order": 11,
+   "organization_id": "ocd-organization/d4c442c8-d4d7-4ea9-a3fd-b856b2904d8b"
+  },
+  {
+   "bill_id": "ocd-bill/40c5a82c-1d45-4c05-8574-b3ba62b3466f",
+   "classification": [
+    "committee-passage-favorable"
+   ],
+   "date": "2023-08-23",
+   "description": "Rec. for pass; ref to Calendar & Rules Committee of 1st Extraordinary Session",
+   "id": "3c5ce89f-73de-4e2b-9698-0eebfe0048ea",
+   "order": 12,
+   "organization_id": "ocd-organization/47760e16-8071-49dd-bd9f-354198c8b653"
+  },
+  {
+   "bill_id": "ocd-bill/40c5a82c-1d45-4c05-8574-b3ba62b3466f",
+   "classification": [],
+   "date": "2023-08-23",
+   "description": "Lay on the Table",
+   "id": "4aecb8ad-0443-4db6-99e1-81881e2c327d",
+   "order": 13,
+   "organization_id": "ocd-organization/d4c442c8-d4d7-4ea9-a3fd-b856b2904d8b"
+  },
+  {
+   "bill_id": "ocd-bill/40c5a82c-1d45-4c05-8574-b3ba62b3466f",
+   "classification": [
+    "sponsorship"
+   ],
+   "date": "2023-08-24",
+   "description": "Sponsor(s) Added.",
+   "id": "c379fae9-90ce-4108-bb55-f12e9cd6ef5c",
+   "order": 14,
+   "organization_id": "ocd-organization/47760e16-8071-49dd-bd9f-354198c8b653"
+  },
+  {
+   "bill_id": "ocd-bill/40c5a82c-1d45-4c05-8574-b3ba62b3466f",
+   "classification": [
+    "passage"
+   ],
+   "date": "2023-08-24",
+   "description": "Passed H., Ayes 88, Nays 4, PNV 3",
+   "id": "25911bc9-0892-4fc6-83b9-14e8636b552d",
+   "order": 15,
+   "organization_id": "ocd-organization/47760e16-8071-49dd-bd9f-354198c8b653"
+  },
+  {
+   "bill_id": "ocd-bill/40c5a82c-1d45-4c05-8574-b3ba62b3466f",
+   "classification": [],
+   "date": "2023-08-24",
+   "description": "H. Placed on Regular Calendar for 8/24/23",
+   "id": "dedd4f15-792e-4240-8f7c-1d6f8c6c0d63",
+   "order": 16,
+   "organization_id": "ocd-organization/47760e16-8071-49dd-bd9f-354198c8b653"
+  },
+  {
+   "bill_id": "ocd-bill/40c5a82c-1d45-4c05-8574-b3ba62b3466f",
+   "classification": [],
+   "date": "2023-08-24",
+   "description": "Placed on cal. Calendar & Rules Committee of 1st Extraordinary Session for 8/24/2023",
+   "id": "4a416ac3-1638-4a9e-821c-e10627c207c5",
+   "order": 17,
+   "organization_id": "ocd-organization/47760e16-8071-49dd-bd9f-354198c8b653"
+  },
+  {
+   "bill_id": "ocd-bill/40c5a82c-1d45-4c05-8574-b3ba62b3466f",
+   "classification": [
+    "receipt"
+   ],
+   "date": "2023-08-25",
+   "description": "Engrossed; ready for transmission to Sen.",
+   "id": "0c21ef44-4f84-4081-913d-f0eaa107e63d",
+   "order": 18,
+   "organization_id": "ocd-organization/47760e16-8071-49dd-bd9f-354198c8b653"
+  },
+  {
+   "bill_id": "ocd-bill/40c5a82c-1d45-4c05-8574-b3ba62b3466f",
+   "classification": [
+    "introduction"
+   ],
+   "date": "2023-08-28",
+   "description": "Received from House, Passed on First Consideration",
+   "id": "12d19644-d579-48fa-9cfa-43794ec57d7c",
+   "order": 19,
+   "organization_id": "ocd-organization/47760e16-8071-49dd-bd9f-354198c8b653"
+  },
+  {
+   "bill_id": "ocd-bill/43ffb723-a94d-4917-a803-54c405b71ac2",
+   "classification": [
+    "filing"
+   ],
+   "date": "2023-08-09",
+   "description": "Filed for introduction",
+   "id": "ecdfc9ba-3a80-44b4-8bac-0460824c4eca",
+   "order": 0,
+   "organization_id": "ocd-organization/47760e16-8071-49dd-bd9f-354198c8b653"
+  },
+  {
+   "bill_id": "ocd-bill/43ffb723-a94d-4917-a803-54c405b71ac2",
+   "classification": [],
+   "date": "2023-08-21",
+   "description": "Placed on Senate Health and Welfare Committee calendar for 8/23/2023",
+   "id": "530fc898-d7c9-4c75-ab58-225171cae40e",
+   "order": 1,
+   "organization_id": "ocd-organization/d4c442c8-d4d7-4ea9-a3fd-b856b2904d8b"
+  },
+  {
+   "bill_id": "ocd-bill/43ffb723-a94d-4917-a803-54c405b71ac2",
+   "classification": [
+    "introduction"
+   ],
+   "date": "2023-08-21",
+   "description": "Introduced, Passed on First Consideration",
+   "id": "c1318665-780b-4e80-9624-71b510b56286",
+   "order": 2,
+   "organization_id": "ocd-organization/d4c442c8-d4d7-4ea9-a3fd-b856b2904d8b"
+  },
+  {
+   "bill_id": "ocd-bill/43ffb723-a94d-4917-a803-54c405b71ac2",
+   "classification": [
+    "filing"
+   ],
+   "date": "2023-08-21",
+   "description": "Filed for introduction",
+   "id": "49e46f36-ef3b-4e5a-b01f-022fcaa86620",
+   "order": 3,
+   "organization_id": "ocd-organization/d4c442c8-d4d7-4ea9-a3fd-b856b2904d8b"
+  },
+  {
+   "bill_id": "ocd-bill/43ffb723-a94d-4917-a803-54c405b71ac2",
+   "classification": [
+    "introduction"
+   ],
+   "date": "2023-08-21",
+   "description": "Intro., P1C.",
+   "id": "101e9ac8-b9c3-4f53-ba97-9fe875dca013",
+   "order": 4,
+   "organization_id": "ocd-organization/47760e16-8071-49dd-bd9f-354198c8b653"
+  },
+  {
+   "bill_id": "ocd-bill/43ffb723-a94d-4917-a803-54c405b71ac2",
+   "classification": [
+    "passage"
+   ],
+   "date": "2023-08-22",
+   "description": "Passed on Second Consideration, refer to Senate Health and Welfare Committee",
+   "id": "f0ca682b-f24e-46cb-98a5-eb42fab1662f",
+   "order": 5,
+   "organization_id": "ocd-organization/d4c442c8-d4d7-4ea9-a3fd-b856b2904d8b"
+  },
+  {
+   "bill_id": "ocd-bill/43ffb723-a94d-4917-a803-54c405b71ac2",
+   "classification": [],
+   "date": "2023-08-22",
+   "description": "Placed on cal. Health Committee for 8/23/2023",
+   "id": "bd0c77e6-16d2-40ed-8b1e-23c882658cf7",
+   "order": 6,
+   "organization_id": "ocd-organization/47760e16-8071-49dd-bd9f-354198c8b653"
+  },
+  {
+   "bill_id": "ocd-bill/43ffb723-a94d-4917-a803-54c405b71ac2",
+   "classification": [
+    "sponsorship"
+   ],
+   "date": "2023-08-22",
+   "description": "Sponsor(s) Added.",
+   "id": "7d21009f-9e08-4eb8-aced-57c7e68cddc5",
+   "order": 7,
+   "organization_id": "ocd-organization/47760e16-8071-49dd-bd9f-354198c8b653"
+  },
+  {
+   "bill_id": "ocd-bill/43ffb723-a94d-4917-a803-54c405b71ac2",
+   "classification": [
+    "committee-passage-favorable"
+   ],
+   "date": "2023-08-22",
+   "description": "Rec. for pass by s/c ref. to Health Committee",
+   "id": "1749ea8a-6023-4f6d-b117-6b64bb57211f",
+   "order": 8,
+   "organization_id": "ocd-organization/47760e16-8071-49dd-bd9f-354198c8b653"
+  },
+  {
+   "bill_id": "ocd-bill/43ffb723-a94d-4917-a803-54c405b71ac2",
+   "classification": [],
+   "date": "2023-08-22",
+   "description": "Placed on s/c cal Health Subcommittee for 8/22/2023",
+   "id": "1462d9d2-63ab-49f1-ba45-401949537bae",
+   "order": 9,
+   "organization_id": "ocd-organization/47760e16-8071-49dd-bd9f-354198c8b653"
+  },
+  {
+   "bill_id": "ocd-bill/43ffb723-a94d-4917-a803-54c405b71ac2",
+   "classification": [
+    "referral-committee"
+   ],
+   "date": "2023-08-22",
+   "description": "Assigned to s/c Health Subcommittee",
+   "id": "a18f1aac-f027-4656-a2fe-d89b74b97489",
+   "order": 10,
+   "organization_id": "ocd-organization/47760e16-8071-49dd-bd9f-354198c8b653"
+  },
+  {
+   "bill_id": "ocd-bill/43ffb723-a94d-4917-a803-54c405b71ac2",
+   "classification": [
+    "referral-committee"
+   ],
+   "date": "2023-08-22",
+   "description": "P2C, ref. to Health Committee",
+   "id": "17a98860-73cc-4da8-ac82-f6655abfbe62",
+   "order": 11,
+   "organization_id": "ocd-organization/47760e16-8071-49dd-bd9f-354198c8b653"
+  },
+  {
+   "bill_id": "ocd-bill/43ffb723-a94d-4917-a803-54c405b71ac2",
+   "classification": [],
+   "date": "2023-08-23",
+   "description": "Lay on the Table",
+   "id": "30686a28-63d7-45c9-a4d7-736ac1ac9d54",
+   "order": 12,
+   "organization_id": "ocd-organization/d4c442c8-d4d7-4ea9-a3fd-b856b2904d8b"
+  },
+  {
+   "bill_id": "ocd-bill/43ffb723-a94d-4917-a803-54c405b71ac2",
+   "classification": [
+    "committee-passage-favorable"
+   ],
+   "date": "2023-08-23",
+   "description": "Rec. for pass; ref to Calendar & Rules Committee of 1st Extraordinary Session",
+   "id": "a2864672-664a-4227-9d78-8818ab675218",
+   "order": 13,
+   "organization_id": "ocd-organization/47760e16-8071-49dd-bd9f-354198c8b653"
+  },
+  {
+   "bill_id": "ocd-bill/43ffb723-a94d-4917-a803-54c405b71ac2",
+   "classification": [
+    "sponsorship"
+   ],
+   "date": "2023-08-24",
+   "description": "Sponsor(s) Added.",
+   "id": "f60b78ed-897a-4156-ace4-f0a76e7d71fb",
+   "order": 14,
+   "organization_id": "ocd-organization/47760e16-8071-49dd-bd9f-354198c8b653"
+  },
+  {
+   "bill_id": "ocd-bill/43ffb723-a94d-4917-a803-54c405b71ac2",
+   "classification": [
+    "passage"
+   ],
+   "date": "2023-08-24",
+   "description": "Passed H., Ayes 88, Nays 4, PNV 3",
+   "id": "7a65cfc5-69ee-42de-bd2c-895c52bdb27a",
+   "order": 15,
+   "organization_id": "ocd-organization/47760e16-8071-49dd-bd9f-354198c8b653"
+  },
+  {
+   "bill_id": "ocd-bill/43ffb723-a94d-4917-a803-54c405b71ac2",
+   "classification": [],
+   "date": "2023-08-24",
+   "description": "H. Placed on Regular Calendar for 8/24/23",
+   "id": "a6a2c4ae-7710-48d5-8125-88e5fa740bb4",
+   "order": 16,
+   "organization_id": "ocd-organization/47760e16-8071-49dd-bd9f-354198c8b653"
+  },
+  {
+   "bill_id": "ocd-bill/43ffb723-a94d-4917-a803-54c405b71ac2",
+   "classification": [],
+   "date": "2023-08-24",
+   "description": "Placed on cal. Calendar & Rules Committee of 1st Extraordinary Session for 8/24/2023",
+   "id": "19ba14bd-0516-42aa-87a5-52a609ed074f",
+   "order": 17,
+   "organization_id": "ocd-organization/47760e16-8071-49dd-bd9f-354198c8b653"
+  },
+  {
+   "bill_id": "ocd-bill/43ffb723-a94d-4917-a803-54c405b71ac2",
+   "classification": [
+    "receipt"
+   ],
+   "date": "2023-08-25",
+   "description": "Engrossed; ready for transmission to Sen.",
+   "id": "114cf3f9-36d7-413a-827a-e03a08ab891a",
+   "order": 18,
+   "organization_id": "ocd-organization/47760e16-8071-49dd-bd9f-354198c8b653"
+  },
+  {
+   "bill_id": "ocd-bill/43ffb723-a94d-4917-a803-54c405b71ac2",
+   "classification": [
+    "introduction"
+   ],
+   "date": "2023-08-28",
+   "description": "Received from House, Passed on First Consideration",
+   "id": "6f028372-0c9e-43c4-b2e1-353184b98ac8",
+   "order": 19,
+   "organization_id": "ocd-organization/47760e16-8071-49dd-bd9f-354198c8b653"
+  },
+  {
+   "bill_id": "ocd-bill/6769829f-ce86-4c6a-9dea-04bb23705102",
+   "classification": [
+    "referral-committee"
+   ],
+   "date": "2023-01-26",
+   "description": "REFERRED TO TRANSPORTATION",
+   "id": "35cec7e7-9d62-45fb-a50e-c888b3347ec4",
+   "order": 0,
+   "organization_id": "ocd-organization/26bb6306-85f0-4d10-bff7-d1cd5bdc0865"
+  },
+  {
+   "bill_id": "ocd-bill/6769829f-ce86-4c6a-9dea-04bb23705102",
+   "classification": [
+    "referral-committee"
+   ],
+   "date": "2024-01-03",
+   "description": "REFERRED TO TRANSPORTATION",
+   "id": "8542da37-5c72-4042-84d9-942a5a6c4c9a",
+   "order": 1,
+   "organization_id": "ocd-organization/26bb6306-85f0-4d10-bff7-d1cd5bdc0865"
+  }
+ ],
+ "opencivicdata_billsponsorship": [
+  {
+   "bill_id": "ocd-bill/27c1d7e5-5465-44f5-b093-8988c2393c1e",
+   "classification": "primary",
+   "entity_type": "person",
+   "id": "a064c375-b172-4026-9128-5b7875474580",
+   "name": "Jeremy Cooney",
+   "organization_id": null,
+   "person_id": "ocd-person/6d73b968-c1db-434e-9876-de2fdff30d89",
+   "primary": true
+  },
+  {
+   "bill_id": "ocd-bill/40c5a82c-1d45-4c05-8574-b3ba62b3466f",
+   "classification": "primary",
+   "entity_type": "person",
+   "id": "e8b081d3-de40-4aad-a56d-d6754e303e1b",
+   "name": "Lamberth",
+   "organization_id": null,
+   "person_id": "ocd-person/5026d19f-d4ec-47b2-b106-f318a45e8585",
+   "primary": true
+  },
+  {
+   "bill_id": "ocd-bill/40c5a82c-1d45-4c05-8574-b3ba62b3466f",
+   "classification": "primary",
+   "entity_type": "person",
+   "id": "fe7f1e3c-8b5d-4bc7-b764-44007555aa09",
+   "name": "Stevens",
+   "organization_id": null,
+   "person_id": null,
+   "primary": true
+  },
+  {
+   "bill_id": "ocd-bill/43ffb723-a94d-4917-a803-54c405b71ac2",
+   "classification": "primary",
+   "entity_type": "person",
+   "id": "1a1c167f-bfe6-460f-bbd4-690c84fbf247",
+   "name": "Stevens",
+   "organization_id": null,
+   "person_id": null,
+   "primary": true
+  },
+  {
+   "bill_id": "ocd-bill/43ffb723-a94d-4917-a803-54c405b71ac2",
+   "classification": "primary",
+   "entity_type": "person",
+   "id": "31eec114-9f40-4c0b-80f7-fc701103b266",
+   "name": "Lamberth",
+   "organization_id": null,
+   "person_id": "ocd-person/5026d19f-d4ec-47b2-b106-f318a45e8585",
+   "primary": true
+  },
+  {
+   "bill_id": "ocd-bill/6769829f-ce86-4c6a-9dea-04bb23705102",
+   "classification": "cosponsor",
+   "entity_type": "person",
+   "id": "132a93be-3309-4231-9ba6-ea56c6d5dd14",
+   "name": "Sarahana Shrestha",
+   "organization_id": null,
+   "person_id": "ocd-person/01fc9264-bdd4-4259-9e51-dbf2c888b285",
+   "primary": false
+  },
+  {
+   "bill_id": "ocd-bill/6769829f-ce86-4c6a-9dea-04bb23705102",
+   "classification": "primary",
+   "entity_type": "person",
+   "id": "c8a8c51f-701f-4f95-90cd-39e84dfc62a6",
+   "name": "Amy Paulin",
+   "organization_id": null,
+   "person_id": "ocd-person/f0f08f55-cf1f-477c-a5f8-a7f2382e5fa8",
+   "primary": true
+  }
+ ],
+ "opencivicdata_jurisdiction": [
+  {
+   "classification": "state",
+   "created_at": "2017-07-15T05:06:43.425464+00:00",
+   "division_id": "ocd-division/country:us/state:ny",
+   "extras": {},
+   "id": "ocd-jurisdiction/country:us/state:ny/government",
+   "latest_bill_update": "2026-10-31T22:05:04.328872+00:00",
+   "latest_people_update": "2026-10-22T07:54:01.39527+00:00",
+   "name": "New York",
+   "updated_at": "2020-04-29T05:17:09.49845+00:00",
+   "url": "http://public.leginfo.state.ny.us/"
+  },
+  {
+   "classification": "state",
+   "created_at": "2017-07-18T06:15:38.341688+00:00",
+   "division_id": "ocd-division/country:us/state:tn",
+   "extras": {},
+   "id": "ocd-jurisdiction/country:us/state:tn/government",
+   "latest_bill_update": "2026-10-31T16:22:01.885644+00:00",
+   "latest_people_update": "2026-10-29T20:21:16.547494+00:00",
+   "name": "Tennessee",
+   "updated_at": "2026-10-30T04:21:57.578204+00:00",
+   "url": "http://www.capitol.tn.gov/"
+  }
+ ],
+ "opencivicdata_legislativesession": [
+  {
+   "active": false,
+   "classification": "",
+   "end_date": "2022-06-10",
+   "id": "19a4db61-3302-474a-ad97-984fd1b0c104",
+   "identifier": "2021-2022",
+   "jurisdiction_id": "ocd-jurisdiction/country:us/state:ny/government",
+   "name": "2021 Regular Session",
+   "start_date": "2021-01-06"
+  },
+  {
+   "active": false,
+   "classification": "",
+   "end_date": "2024-06-06",
+   "id": "71c1bb8a-6c23-4c37-baa3-9e0e8c8b76ef",
+   "identifier": "2023-2024",
+   "jurisdiction_id": "ocd-jurisdiction/country:us/state:ny/government",
+   "name": "2023 Regular Session",
+   "start_date": "2023-01-04"
+  },
+  {
+   "active": false,
+   "classification": "special",
+   "end_date": "2023-08-29",
+   "id": "d3706168-0ddb-4fd2-8741-a206231beb0a",
+   "identifier": "113S1",
+   "jurisdiction_id": "ocd-jurisdiction/country:us/state:tn/government",
+   "name": "113th First Extraordinary Session (August 2023)",
+   "start_date": "2023-08-09"
+  }
+ ],
+ "opencivicdata_organization": [
+  {
+   "classification": "legislature",
+   "created_at": "2017-07-18T06:15:38.382859+00:00",
+   "extras": {},
+   "id": "ocd-organization/2010a137-d178-48fe-a66e-692e97a12fcf",
+   "jurisdiction_id": "ocd-jurisdiction/country:us/state:tn/government",
+   "links": [],
+   "name": "Tennessee General Assembly",
+   "other_names": [],
+   "parent_id": null,
+   "sources": [],
+   "updated_at": "2017-07-18T06:15:38.382875+00:00"
+  },
+  {
+   "classification": "lower",
+   "created_at": "2017-07-15T05:06:43.545792+00:00",
+   "extras": {},
+   "id": "ocd-organization/26bb6306-85f0-4d10-bff7-d1cd5bdc0865",
+   "jurisdiction_id": "ocd-jurisdiction/country:us/state:ny/government",
+   "links": [],
+   "name": "Assembly",
+   "other_names": [],
+   "parent_id": "ocd-organization/700d3e60-3b1a-4cba-9aa4-06278aa7605d",
+   "sources": [],
+   "updated_at": "2020-04-29T05:17:09.503163+00:00"
+  },
+  {
+   "classification": "lower",
+   "created_at": "2017-07-18T06:15:38.407086+00:00",
+   "extras": {},
+   "id": "ocd-organization/47760e16-8071-49dd-bd9f-354198c8b653",
+   "jurisdiction_id": "ocd-jurisdiction/country:us/state:tn/government",
+   "links": [],
+   "name": "House",
+   "other_names": [],
+   "parent_id": "ocd-organization/2010a137-d178-48fe-a66e-692e97a12fcf",
+   "sources": [],
+   "updated_at": "2020-04-29T05:20:29.769317+00:00"
+  },
+  {
+   "classification": "legislature",
+   "created_at": "2017-07-15T05:06:43.465629+00:00",
+   "extras": {},
+   "id": "ocd-organization/700d3e60-3b1a-4cba-9aa4-06278aa7605d",
+   "jurisdiction_id": "ocd-jurisdiction/country:us/state:ny/government",
+   "links": [],
+   "name": "New York Legislature",
+   "other_names": [],
+   "parent_id": null,
+   "sources": [],
+   "updated_at": "2017-07-15T05:06:43.465647+00:00"
+  },
+  {
+   "classification": "upper",
+   "created_at": "2017-07-15T05:06:43.559419+00:00",
+   "extras": {},
+   "id": "ocd-organization/8291a233-623d-40e8-882d-21ec2d382c87",
+   "jurisdiction_id": "ocd-jurisdiction/country:us/state:ny/government",
+   "links": [],
+   "name": "Senate",
+   "other_names": [],
+   "parent_id": "ocd-organization/700d3e60-3b1a-4cba-9aa4-06278aa7605d",
+   "sources": [],
+   "updated_at": "2020-04-29T05:17:09.973513+00:00"
+  },
+  {
+   "classification": "upper",
+   "created_at": "2017-07-18T06:15:38.401622+00:00",
+   "extras": {},
+   "id": "ocd-organization/d4c442c8-d4d7-4ea9-a3fd-b856b2904d8b",
+   "jurisdiction_id": "ocd-jurisdiction/country:us/state:tn/government",
+   "links": [],
+   "name": "Senate",
+   "other_names": [],
+   "parent_id": "ocd-organization/2010a137-d178-48fe-a66e-692e97a12fcf",
+   "sources": [],
+   "updated_at": "2020-04-29T05:20:29.990448+00:00"
+  }
+ ],
+ "opencivicdata_relatedbill": [
+  {
+   "bill_id": "ocd-bill/27c1d7e5-5465-44f5-b093-8988c2393c1e",
+   "id": "0fd3463e-a557-4cfe-a8aa-dfd0ca8fc639",
+   "identifier": "A 8656",
+   "legislative_session": "2021-2022",
+   "related_bill_id": "ocd-bill/21709b18-6f48-4be9-83f3-4c9cde4b3f99",
+   "relation_type": "prior-session"
+  },
+  {
+   "bill_id": "ocd-bill/27c1d7e5-5465-44f5-b093-8988c2393c1e",
+   "id": "114d0bb7-6529-4972-845c-384d9c4975c3",
+   "identifier": "A 2627",
+   "legislative_session": "2023-2024",
+   "related_bill_id": "ocd-bill/6769829f-ce86-4c6a-9dea-04bb23705102",
+   "relation_type": "companion"
+  },
+  {
+   "bill_id": "ocd-bill/27c1d7e5-5465-44f5-b093-8988c2393c1e",
+   "id": "73dd8d9d-0288-44d9-8f9f-4732a6ebddc0",
+   "identifier": "A 2627",
+   "legislative_session": "2023-2024",
+   "related_bill_id": "ocd-bill/6769829f-ce86-4c6a-9dea-04bb23705102",
+   "relation_type": "companion"
+  },
+  {
+   "bill_id": "ocd-bill/27c1d7e5-5465-44f5-b093-8988c2393c1e",
+   "id": "bf84a177-4cea-46b5-92e9-b9fe01f26d43",
+   "identifier": "S 8680",
+   "legislative_session": "2021-2022",
+   "related_bill_id": "ocd-bill/98d4e5e1-121e-4567-b1f4-87ddf136e096",
+   "relation_type": "prior-session"
+  },
+  {
+   "bill_id": "ocd-bill/40c5a82c-1d45-4c05-8574-b3ba62b3466f",
+   "id": "ccb6c1d5-5830-480b-b907-91f6f8536e41",
+   "identifier": "SB 7081",
+   "legislative_session": "113S1",
+   "related_bill_id": "ocd-bill/43ffb723-a94d-4917-a803-54c405b71ac2",
+   "relation_type": "companion"
+  },
+  {
+   "bill_id": "ocd-bill/43ffb723-a94d-4917-a803-54c405b71ac2",
+   "id": "0910d16d-4293-4924-ad46-cc2dac74bfa5",
+   "identifier": "HB 7004",
+   "legislative_session": "113S1",
+   "related_bill_id": "ocd-bill/40c5a82c-1d45-4c05-8574-b3ba62b3466f",
+   "relation_type": "companion"
+  },
+  {
+   "bill_id": "ocd-bill/6769829f-ce86-4c6a-9dea-04bb23705102",
+   "id": "39c1bc63-7c4a-46c7-8897-80f445263472",
+   "identifier": "A 8656",
+   "legislative_session": "2021-2022",
+   "related_bill_id": "ocd-bill/21709b18-6f48-4be9-83f3-4c9cde4b3f99",
+   "relation_type": "prior-session"
+  },
+  {
+   "bill_id": "ocd-bill/6769829f-ce86-4c6a-9dea-04bb23705102",
+   "id": "61bf9595-c101-4f0a-9f43-25afb6853fe9",
+   "identifier": "S 1123",
+   "legislative_session": "2023-2024",
+   "related_bill_id": "ocd-bill/27c1d7e5-5465-44f5-b093-8988c2393c1e",
+   "relation_type": "companion"
+  },
+  {
+   "bill_id": "ocd-bill/6769829f-ce86-4c6a-9dea-04bb23705102",
+   "id": "df50b6d3-5719-4df0-8797-593134cffed7",
+   "identifier": "S 1123",
+   "legislative_session": "2023-2024",
+   "related_bill_id": "ocd-bill/27c1d7e5-5465-44f5-b093-8988c2393c1e",
+   "relation_type": "companion"
+  }
+ ]
+}

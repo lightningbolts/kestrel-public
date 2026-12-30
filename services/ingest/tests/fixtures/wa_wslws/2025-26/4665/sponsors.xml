@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfSponsor xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://WSLWebServices.leg.wa.gov/">
+  <Sponsor>
+    <Id>13198</Id>
+    <Name>Fitzgibbon</Name>
+    <LongName>Representative Fitzgibbon</LongName>
+    <Agency>House</Agency>
+    <Acronym>FITZ</Acronym>
+    <Type>Primary</Type>
+    <Order>0</Order>
+    <Phone>(360) 786-7952</Phone>
+    <Email>joe.fitzgibbon@leg.wa.gov</Email>
+    <FirstName>Joe</FirstName>
+    <LastName>Fitzgibbon</LastName>
+  </Sponsor>
+  <Sponsor>
+    <Id>29097</Id>
+    <Name>Corry</Name>
+    <LongName>Representative Corry</LongName>
+    <Agency>House</Agency>
+    <Acronym>CORR</Acronym>
+    <Type>Secondary</Type>
+    <Order>1</Order>
+    <Phone>(360) 786-7810</Phone>
+    <Email>chris.corry@leg.wa.gov</Email>
+    <FirstName>Chris</FirstName>
+    <LastName>Corry</LastName>
+  </Sponsor>
+</ArrayOfSponsor>

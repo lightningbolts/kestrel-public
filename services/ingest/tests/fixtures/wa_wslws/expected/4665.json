@@ -1,0 +1,84 @@
+{
+ "actions": [
+  {
+   "acted_on": "2026-01-12",
+   "actor": "chamber",
+   "chamber_id": "wa-lower",
+   "classification": [
+    "introduction",
+    "reading-1"
+   ],
+   "committee_source_key": null,
+   "description": "Introduced."
+  },
+  {
+   "acted_on": "2026-01-12",
+   "actor": "chamber",
+   "chamber_id": "wa-lower",
+   "classification": [
+    "passage"
+   ],
+   "committee_source_key": null,
+   "description": "Adopted."
+  }
+ ],
+ "base_number": 4665,
+ "bill_type": "HR",
+ "classification": [
+  "resolution"
+ ],
+ "committees": [],
+ "description": null,
+ "effective_on": null,
+ "hearings": [],
+ "identifier": "HR 4665",
+ "introduced_on": "2026-01-12",
+ "jurisdiction_id": "ocd-jurisdiction/country:us/state:wa/government",
+ "origin_chamber_id": "wa-lower",
+ "other_source_keys": [],
+ "session_ended": false,
+ "session_identifier": "2025-2026",
+ "session_law_cite": null,
+ "short_title": "House organized, ready",
+ "simple_resolution": false,
+ "source": "wa-wslws",
+ "source_key": "2025-26/HR 4665",
+ "sponsors": [
+  {
+   "added_on": null,
+   "chamber_id": "wa-lower",
+   "kind": "primary",
+   "name_raw": "Fitzgibbon",
+   "ocd_person_id": null,
+   "ordinal": 0,
+   "person_id": null,
+   "removed_on": null,
+   "source_member_id": "13198"
+  },
+  {
+   "added_on": null,
+   "chamber_id": "wa-lower",
+   "kind": "cosponsor",
+   "name_raw": "Corry",
+   "ocd_person_id": null,
+   "ordinal": 1,
+   "person_id": null,
+   "removed_on": null,
+   "source_member_id": "29097"
+  }
+ ],
+ "subjects": [],
+ "title": "Notifying the Governor that the House of Representatives is organized and ready to conduct business.",
+ "unicameral": false,
+ "versions": [
+  {
+   "media_type": "application/pdf",
+   "note": "House Resolution 4665",
+   "source_version_key": "4665",
+   "url": "http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/House Resolutions/4665-House organized, ready.pdf",
+   "version_date": "2025-12-08",
+   "version_label": "Original Bill"
+  }
+ ],
+ "votes": []
+}

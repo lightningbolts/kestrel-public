@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfSponsor xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://WSLWebServices.leg.wa.gov/">
+  <Sponsor>
+    <Id>27504</Id>
+    <Name>Slatter</Name>
+    <LongName>Senator Slatter</LongName>
+    <Agency>Senate</Agency>
+    <Acronym>SLAT</Acronym>
+    <Type>Primary</Type>
+    <Order>0</Order>
+    <Phone>(360) 786-7694</Phone>
+    <Email>vandana.slatter@leg.wa.gov</Email>
+    <FirstName>Vandana</FirstName>
+    <LastName>Slatter</LastName>
+  </Sponsor>
+  <Sponsor>
+    <Id>27504</Id>
+    <Name>Slatter</Name>
+    <LongName>Senator Slatter</LongName>
+    <Agency>Senate</Agency>
+    <Acronym>SLAT</Acronym>
+    <Type>Primary</Type>
+    <Order>0</Order>
+    <Phone>(360) 786-7694</Phone>
+    <Email>vandana.slatter@leg.wa.gov</Email>
+    <FirstName>Vandana</FirstName>
+    <LastName>Slatter</LastName>
+  </Sponsor>
+  <Sponsor>
+    <Id>29108</Id>
+    <Name>Shewmake</Name>
+    <LongName>Senator Shewmake</LongName>
+    <Agency>Senate</Agency>
+    <Acronym>SHEW</Acronym>
+    <Type>Secondary</Type>
+    <Order>1</Order>
+    <Phone>(360) 786-7682</Phone>
+    <Email>sharon.shewmake@leg.wa.gov</Email>
+    <FirstName>Sharon</FirstName>
+    <LastName>Shewmake</LastName>
+  </Sponsor>
+  <Sponsor>
+    <Id>29108</Id>
+    <Name>Shewmake</Name>
+    <LongName>Senator Shewmake</LongName>
+    <Agency>Senate</Agency>
+    <Acronym>SHEW</Acronym>
+    <Type>Secondary</Type>
+    <Order>1</Order>
+    <Phone>(360) 786-7682</Phone>
+    <Email>sharon.shewmake@leg.wa.gov</Email>
+    <FirstName>Sharon</FirstName>
+    <LastName>Shewmake</LastName>
+  </Sponsor>
+  <Sponsor>
+    <Id>27290</Id>
+    <Name>Saldaña</Name>
+    <LongName>Senator Saldaña</LongName>
+    <Agency>Senate</Agency>
+    <Acronym>SALD</Acronym>
+    <Type>Secondary</Type>
+    <Order>2</Order>
+    <Phone>(360) 786-7688</Phone>
+    <Email>rebecca.saldana@leg.wa.gov</Email>
+    <FirstName>Rebecca</FirstName>
+    <LastName>Saldaña</LastName>
+  </Sponsor>
+  <Sponsor>
+    <Id>27290</Id>
+    <Name>Saldaña</Name>
+    <LongName>Senator Saldaña</LongName>
+    <Agency>Senate</Agency>
+    <Acronym>SALD</Acronym>
+    <Type>Secondary</Type>
+    <Order>2</Order>
+    <Phone>(360) 786-7688</Phone>
+    <Email>rebecca.saldana@leg.wa.gov</Email>
+    <FirstName>Rebecca</FirstName>
+    <LastName>Saldaña</LastName>
+  </Sponsor>
+</ArrayOfSponsor>

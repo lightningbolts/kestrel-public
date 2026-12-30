@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfLegislativeDocument xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://WSLWebServices.leg.wa.gov/">
+  <LegislativeDocument>
+    <Name>5105</Name>
+    <ShortFriendlyName>Original Bill</ShortFriendlyName>
+    <Biennium>2025-26</Biennium>
+    <LongFriendlyName>Senate Bill 5105</LongFriendlyName>
+    <Description />
+    <Type>Senate Bills</Type>
+    <Class>Bills</Class>
+    <HtmUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bills/Senate Bills/5105.htm</HtmUrl>
+    <HtmCreateDate>2024-12-23T13:37:29.21</HtmCreateDate>
+    <HtmLastModifiedDate>2024-12-23T13:37:29.21</HtmLastModifiedDate>
+    <PdfUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/Senate Bills/5105.pdf</PdfUrl>
+    <PdfCreateDate>2024-12-23T13:37:29.383</PdfCreateDate>
+    <PdfLastModifiedDate>2024-12-23T13:37:29.383</PdfLastModifiedDate>
+    <BillId>SB 5105</BillId>
+  </LegislativeDocument>
+  <LegislativeDocument>
+    <Name>5105-S</Name>
+    <ShortFriendlyName>Substitute Bill</ShortFriendlyName>
+    <Biennium>2025-26</Biennium>
+    <LongFriendlyName>Substitute Senate Bill 5105 as Recommended by Law &amp; Justice</LongFriendlyName>
+    <Description />
+    <Type>Senate Bills</Type>
+    <Class>Bills</Class>
+    <HtmUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bills/Senate Bills/5105-S.htm</HtmUrl>
+    <HtmCreateDate>2025-01-24T09:38:35.343</HtmCreateDate>
+    <HtmLastModifiedDate>2025-01-24T09:38:35.343</HtmLastModifiedDate>
+    <PdfUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/Senate Bills/5105-S.pdf</PdfUrl>
+    <PdfCreateDate>2025-01-24T09:38:35.577</PdfCreateDate>
+    <PdfLastModifiedDate>2025-01-24T09:38:35.577</PdfLastModifiedDate>
+    <BillId>2ESSB 5105</BillId>
+  </LegislativeDocument>
+  <LegislativeDocument>
+    <Name>5105-S.E</Name>
+    <ShortFriendlyName>Engrossed Substitute</ShortFriendlyName>
+    <Biennium>2025-26</Biennium>
+    <LongFriendlyName>Engrossed Substitute Senate Bill 5105 as Recommended by Law &amp; Justice</LongFriendlyName>
+    <Description />
+    <Type>Senate Bills</Type>
+    <Class>Bills</Class>
+    <HtmUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bills/Senate Bills/5105-S.E.htm</HtmUrl>
+    <HtmCreateDate>2025-02-06T08:06:42.267</HtmCreateDate>
+    <HtmLastModifiedDate>2025-02-06T08:06:42.267</HtmLastModifiedDate>
+    <PdfUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/Senate Bills/5105-S.E.pdf</PdfUrl>
+    <PdfCreateDate>2025-02-06T08:06:42.47</PdfCreateDate>
+    <PdfLastModifiedDate>2025-02-06T08:06:42.47</PdfLastModifiedDate>
+    <BillId>2ESSB 5105</BillId>
+  </LegislativeDocument>
+  <LegislativeDocument>
+    <Name>5105-S.E2</Name>
+    <ShortFriendlyName>Second Engrossed Substitute</ShortFriendlyName>
+    <Biennium>2025-26</Biennium>
+    <LongFriendlyName>Second Engrossed Substitute Senate Bill 5105 as Recommended by Law &amp; Justice</LongFriendlyName>
+    <Description />
+    <Type>Senate Bills</Type>
+    <Class>Bills</Class>
+    <HtmUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bills/Senate Bills/5105-S.E2.htm</HtmUrl>
+    <HtmCreateDate>2026-01-28T17:30:50.817</HtmCreateDate>
+    <HtmLastModifiedDate>2026-01-28T17:30:50.817</HtmLastModifiedDate>
+    <PdfUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/Senate Bills/5105-S.E2.pdf</PdfUrl>
+    <PdfCreateDate>2026-01-28T17:30:51.177</PdfCreateDate>
+    <PdfLastModifiedDate>2026-01-28T17:30:51.177</PdfLastModifiedDate>
+    <BillId>2ESSB 5105</BillId>
+  </LegislativeDocument>
+  <LegislativeDocument>
+    <Name>5105-S.PL</Name>
+    <ShortFriendlyName>Bill as Passed Legislature</ShortFriendlyName>
+    <Biennium>2025-26</Biennium>
+    <LongFriendlyName>Second Engrossed Substitute Senate Bill 5105 as Recommended by Law &amp; Justice - as passed by the Legislature</LongFriendlyName>
+    <Description />
+    <Type>Senate Passed Legislature</Type>
+    <Class>Bills</Class>
+    <HtmUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bills/Senate Passed Legislature/5105-S.PL.htm</HtmUrl>
+    <HtmCreateDate>2026-03-09T11:49:59.397</HtmCreateDate>
+    <HtmLastModifiedDate>2026-03-09T11:49:59.397</HtmLastModifiedDate>
+    <PdfUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/Senate Passed Legislature/5105-S.PL.pdf</PdfUrl>
+    <PdfCreateDate>2026-03-09T11:49:59.567</PdfCreateDate>
+    <PdfLastModifiedDate>2026-03-09T11:49:59.567</PdfLastModifiedDate>
+    <BillId>2ESSB 5105</BillId>
+  </LegislativeDocument>
+  <LegislativeDocument>
+    <Name>5105-S.SL</Name>
+    <ShortFriendlyName>Session Law</ShortFriendlyName>
+    <Biennium>2025-26</Biennium>
+    <LongFriendlyName>Second Engrossed Substitute Senate Bill 5105 - Session Law Chapter 223 Year 2026 as Recommended by Law &amp; Justice</LongFriendlyName>
+    <Description>C 223 L 26</Description>
+    <Type>Session Laws</Type>
+    <Class>Bills</Class>
+    <HtmUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bills/Session Laws/Senate/5105-S.SL.htm</HtmUrl>
+    <HtmCreateDate>2026-03-31T11:51:04.507</HtmCreateDate>
+    <HtmLastModifiedDate>2026-03-31T11:51:04.507</HtmLastModifiedDate>
+    <PdfUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/Session Laws/Senate/5105-S.SL.pdf</PdfUrl>
+    <PdfCreateDate>2026-03-31T11:51:04.68</PdfCreateDate>
+    <PdfLastModifiedDate>2026-03-31T11:51:04.68</PdfLastModifiedDate>
+    <BillId>2ESSB 5105</BillId>
+  </LegislativeDocument>
+</ArrayOfLegislativeDocument>

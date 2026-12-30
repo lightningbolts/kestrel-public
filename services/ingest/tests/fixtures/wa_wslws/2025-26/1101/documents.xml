@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfLegislativeDocument xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://WSLWebServices.leg.wa.gov/">
+  <LegislativeDocument>
+    <Name>1101</Name>
+    <ShortFriendlyName>Original Bill</ShortFriendlyName>
+    <Biennium>2025-26</Biennium>
+    <LongFriendlyName>House Bill 1101</LongFriendlyName>
+    <Description />
+    <Type>House Bills</Type>
+    <Class>Bills</Class>
+    <HtmUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bills/House Bills/1101.htm</HtmUrl>
+    <HtmCreateDate>2024-12-19T11:10:09.41</HtmCreateDate>
+    <HtmLastModifiedDate>2024-12-19T11:10:09.41</HtmLastModifiedDate>
+    <PdfUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/House Bills/1101.pdf</PdfUrl>
+    <PdfCreateDate>2024-12-19T11:10:09.613</PdfCreateDate>
+    <PdfLastModifiedDate>2024-12-19T11:10:09.613</PdfLastModifiedDate>
+    <BillId>HB 1101</BillId>
+  </LegislativeDocument>
+  <LegislativeDocument>
+    <Name>1101-S</Name>
+    <ShortFriendlyName>Substitute Bill</ShortFriendlyName>
+    <Biennium>2025-26</Biennium>
+    <LongFriendlyName>Substitute House Bill 1101 as Recommended by Community Safety</LongFriendlyName>
+    <Description />
+    <Type>House Bills</Type>
+    <Class>Bills</Class>
+    <HtmUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bills/House Bills/1101-S.htm</HtmUrl>
+    <HtmCreateDate>2025-01-31T08:09:40.573</HtmCreateDate>
+    <HtmLastModifiedDate>2025-01-31T08:09:40.573</HtmLastModifiedDate>
+    <PdfUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/House Bills/1101-S.pdf</PdfUrl>
+    <PdfCreateDate>2025-01-31T08:09:40.807</PdfCreateDate>
+    <PdfLastModifiedDate>2025-01-31T08:09:40.807</PdfLastModifiedDate>
+    <BillId>SHB 1101</BillId>
+  </LegislativeDocument>
+</ArrayOfLegislativeDocument>

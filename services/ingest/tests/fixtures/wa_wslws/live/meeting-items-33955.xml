@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfCommitteeMeetingItem xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://WSLWebServices.leg.wa.gov/">
+  <CommitteeMeetingItem>
+    <AgendaId>33955</AgendaId>
+    <HearingType>Public</HearingType>
+    <HearingTypeDescription>Public Hearing</HearingTypeDescription>
+    <BillId>SGA 9267</BillId>
+    <ItemDescription>Gauri Shrotriya, Member, Washington State Women’s Commission.</ItemDescription>
+    <Order>1</Order>
+    <Biennium>2025-26</Biennium>
+    <SortOrderString>1</SortOrderString>
+  </CommitteeMeetingItem>
+  <CommitteeMeetingItem>
+    <AgendaId>33955</AgendaId>
+    <HearingType>Public</HearingType>
+    <HearingTypeDescription>Public Hearing</HearingTypeDescription>
+    <BillId>HB 1759</BillId>
+    <ItemDescription>Designating the twelfth day of December as the day of the 12s. (Remote Testimony Available).</ItemDescription>
+    <Order>2</Order>
+    <Biennium>2025-26</Biennium>
+    <SortOrderString>2</SortOrderString>
+  </CommitteeMeetingItem>
+  <CommitteeMeetingItem>
+    <AgendaId>33955</AgendaId>
+    <HearingType>Public</HearingType>
+    <HearingTypeDescription>Public Hearing</HearingTypeDescription>
+    <BillId>E3SHB 1710</BillId>
+    <ItemDescription>Concerning compliance with the Washington voting rights act of 2018. (Hearing is on the Proposed Striking Amendment.) (Remote Testimony Available).</ItemDescription>
+    <Order>3</Order>
+    <Biennium>2025-26</Biennium>
+    <SortOrderString>3</SortOrderString>
+  </CommitteeMeetingItem>
+  <CommitteeMeetingItem>
+    <AgendaId>33955</AgendaId>
+    <HearingType>Public</HearingType>
+    <HearingTypeDescription>Public Hearing</HearingTypeDescription>
+    <BillId>E2SHB 1750</BillId>
+    <ItemDescription>Creating guidelines for voter suppression and vote dilution claims under the Washington voting rights act. (Remote Testimony Available).</ItemDescription>
+    <Order>4</Order>
+    <Biennium>2025-26</Biennium>
+    <SortOrderString>4</SortOrderString>
+  </CommitteeMeetingItem>
+  <CommitteeMeetingItem>
+    <AgendaId>33955</AgendaId>
+    <HearingType>Public</HearingType>
+    <HearingTypeDescription>Public Hearing</HearingTypeDescription>
+    <BillId>SHB 2475</BillId>
+    <ItemDescription>Concerning language accessible public programs, activities, and services conducted, operated, or administered by state agencies. (Remote Testimony Available).</ItemDescription>
+    <Order>5</Order>
+    <Biennium>2025-26</Biennium>
+    <SortOrderString>5</SortOrderString>
+  </CommitteeMeetingItem>
+  <CommitteeMeetingItem>
+    <AgendaId>33955</AgendaId>
+    <HearingType>Public</HearingType>
+    <HearingTypeDescription>Public Hearing</HearingTypeDescription>
+    <BillId>HB 2632</BillId>
+    <ItemDescription>Modernizing terminology when referring to individuals who are not citizens or nationals of the United States. (Remote Testimony Available).</ItemDescription>
+    <Order>6</Order>
+    <Biennium>2025-26</Biennium>
+    <SortOrderString>6</SortOrderString>
+  </CommitteeMeetingItem>
+  <CommitteeMeetingItem>
+    <AgendaId>33955</AgendaId>
+    <HearingType>Public</HearingType>
+    <HearingTypeDescription>Public Hearing</HearingTypeDescription>
+    <BillId>SHB 2420</BillId>
+    <ItemDescription>Increasing small works roster contract limits. (Remote Testimony Available).</ItemDescription>
+    <Order>7</Order>
+    <Biennium>2025-26</Biennium>
+    <SortOrderString>7</SortOrderString>
+  </CommitteeMeetingItem>
+  <CommitteeMeetingItem>
+    <AgendaId>33955</AgendaId>
+    <HearingType>Public</HearingType>
+    <HearingTypeDescription>Public Hearing</HearingTypeDescription>
+    <BillId>HB 2574</BillId>
+    <ItemDescription>Concerning the removal of deceased candidates for nonpartisan office from ballots. (Remote Testimony Available).</ItemDescription>
+    <Order>8</Order>
+    <Biennium>2025-26</Biennium>
+    <SortOrderString>8</SortOrderString>
+  </CommitteeMeetingItem>
+  <CommitteeMeetingItem>
+    <AgendaId>33955</AgendaId>
+    <HearingType>Public</HearingType>
+    <HearingTypeDescription>Public Hearing</HearingTypeDescription>
+    <BillId>E2SHB 2637</BillId>
+    <ItemDescription>Safeguarding personal information entrusted to agencies that is of no legitimate concern to the public. (Remote Testimony Available).</ItemDescription>
+    <Order>9</Order>
+    <Biennium>2025-26</Biennium>
+    <SortOrderString>9</SortOrderString>
+  </CommitteeMeetingItem>
+  <CommitteeMeetingItem>
+    <AgendaId>33955</AgendaId>
+    <HearingType>Public</HearingType>
+    <HearingTypeDescription>Public Hearing</HearingTypeDescription>
+    <BillId>SHB 2123</BillId>
+    <ItemDescription>Concerning foreign national participation in Washington state elections. (Remote Testimony Available).</ItemDescription>
+    <Order>10</Order>
+    <Biennium>2025-26</Biennium>
+    <SortOrderString>10</SortOrderString>
+  </CommitteeMeetingItem>
+  <CommitteeMeetingItem>
+    <AgendaId>33955</AgendaId>
+    <HearingType>Public</HearingType>
+    <HearingTypeDescription>Public Hearing</HearingTypeDescription>
+    <BillId>HB 2235</BillId>
+    <ItemDescription>Concerning public records act exemptions regarding concealed pistol licenses, permits to purchase firearms, and firearms purchases or transfers. (Remote Testimony Available).</ItemDescription>
+    <Order>11</Order>
+    <Biennium>2025-26</Biennium>
+    <SortOrderString>11</SortOrderString>
+  </CommitteeMeetingItem>
+</ArrayOfCommitteeMeetingItem>

@@ -1,0 +1,12 @@
+data: {"id":"chatcmpl-K691","object":"chat.completion.chunk","created":1796789000,"model":"gpt-5-mini-2025-08-07","service_tier":"default","system_fingerprint":null,"choices":[{"index":0,"delta":{"role":"assistant","content":"","refusal":null},"logprobs":null,"finish_reason":null}],"usage":null}
+
+data: {"id":"chatcmpl-K691","object":"chat.completion.chunk","created":1796789000,"model":"gpt-5-mini-2025-08-07","service_tier":"default","system_fingerprint":null,"choices":[{"index":0,"delta":{"content":"The bill"},"logprobs":null,"finish_reason":null}],"usage":null}
+
+data: {"id":"chatcmpl-K691","object":"chat.completion.chunk","created":1796789000,"model":"gpt-5-mini-2025-08-07","service_tier":"default","system_fingerprint":null,"choices":[{"index":0,"delta":{"content":" sets a $2,500 fee."},"logprobs":null,"finish_reason":null}],"usage":null}
+
+data: {"id":"chatcmpl-K691","object":"chat.completion.chunk","created":1796789000,"model":"gpt-5-mini-2025-08-07","service_tier":"default","system_fingerprint":null,"choices":[{"index":0,"delta":{},"logprobs":null,"finish_reason":"stop"}],"usage":null}
+
+data: {"id":"chatcmpl-K691","object":"chat.completion.chunk","created":1796789000,"model":"gpt-5-mini-2025-08-07","service_tier":"default","system_fingerprint":null,"choices":[],"usage":{"prompt_tokens":1200,"completion_tokens":14,"total_tokens":1214,"prompt_tokens_details":{"cached_tokens":0},"completion_tokens_details":{"reasoning_tokens":0}}}
+
+data: [DONE]
+

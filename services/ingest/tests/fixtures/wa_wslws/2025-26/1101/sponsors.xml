@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfSponsor xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://WSLWebServices.leg.wa.gov/">
+  <Sponsor>
+    <Id>31528</Id>
+    <Name>Jacobsen</Name>
+    <LongName>Representative Jacobsen</LongName>
+    <Agency>House</Agency>
+    <Acronym>JACO</Acronym>
+    <Type>Primary</Type>
+    <Order>0</Order>
+    <Phone>(360) 786-7968</Phone>
+    <Email>Cyndy.Jacobsen@leg.wa.gov</Email>
+    <FirstName>Cyndy</FirstName>
+    <LastName>Jacobsen</LastName>
+  </Sponsor>
+  <Sponsor>
+    <Id>31524</Id>
+    <Name>Klicker</Name>
+    <LongName>Representative Klicker</LongName>
+    <Agency>House</Agency>
+    <Acronym>KLIC</Acronym>
+    <Type>Secondary</Type>
+    <Order>1</Order>
+    <Phone>(360) 786-7836</Phone>
+    <Email>Mark.Klicker@leg.wa.gov</Email>
+    <FirstName>Mark</FirstName>
+    <LastName>Klicker</LastName>
+  </Sponsor>
+</ArrayOfSponsor>

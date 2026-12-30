@@ -1,0 +1,73 @@
+{
+ "bills": [
+  "202520260AB1",
+  "202520260AB10",
+  "202520260AB100",
+  "202520260AB1039",
+  "202520260AB1117",
+  "202520260ACR38",
+  "202520260GRP1",
+  "202520260HR1",
+  "202520260SB16",
+  "202520260SR10",
+  "202520261AB1"
+ ],
+ "files": {
+  "pubinfo_Fri.zip": {
+   "bytes": 305591,
+   "cut_bytes": 2048,
+   "etag": "\"4a9b7-66035b268a6c0\"",
+   "last_modified": "Sat, 14 Nov 2026 05:20:03 GMT",
+   "sha256": "f7ec288cf5f23c6024cdca26ab4309afa308a397856a5f1f78b0d5b4b1557b93",
+   "url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_Fri.zip"
+  },
+  "pubinfo_Mon.zip": {
+   "bytes": 888753,
+   "cut_bytes": 22,
+   "etag": "\"d8fb1-660720bfe0900\"",
+   "last_modified": "Tue, 17 Nov 2026 05:20:04 GMT",
+   "sha256": "6cff7f3fad2b8dbfe9e3d5d86838810f6079d987e9bd47e4c5c563eeb539ceea",
+   "url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_Mon.zip"
+  },
+  "pubinfo_Sat.zip": {
+   "bytes": 302,
+   "cut_bytes": 250,
+   "etag": "\"12e-65d88e5498500\"",
+   "last_modified": "Sun, 11 Oct 2026 04:20:04 GMT",
+   "sha256": "4ae0e7d06a8ba363073b587b8c982e68ea67a819015e6b07c0f6ac15fadb725f",
+   "url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_Sat.zip"
+  },
+  "pubinfo_Thu.zip": {
+   "bytes": 423723,
+   "cut_bytes": 1484,
+   "etag": "\"6772b-66021949146c0\"",
+   "last_modified": "Fri, 13 Nov 2026 05:20:03 GMT",
+   "sha256": "06bb8c47c6aa7f8a169fe866dbf22aa22adc578e2d4d1fd3e721b2b7bad6b161",
+   "url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_Thu.zip"
+  },
+  "pubinfo_Tue.zip": {
+   "bytes": 2728432,
+   "cut_bytes": 529,
+   "etag": "\"29a1f0-66112fab90900\"",
+   "last_modified": "Wed, 25 Nov 2026 05:20:04 GMT",
+   "sha256": "36a20d6f1ae26e00cc87c800fda1be1412e12636266bf110ce8fa940e618a366",
+   "url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_Tue.zip"
+  },
+  "pubinfo_Wed.zip": {
+   "bytes": 27948,
+   "cut_bytes": 22,
+   "etag": "\"6d2c-65f80a5e58900\"",
+   "last_modified": "Thu, 05 Nov 2026 05:20:04 GMT",
+   "sha256": "7293f1f0568759cbb1bea7eda3f572303dbf9b46e44ceb222ef4164513032d38",
+   "url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_Wed.zip"
+  },
+  "pubinfo_daily_Thu.zip": {
+   "bytes": 1161973303,
+   "cut_bytes": 445456,
+   "etag": "\"45424e37-6613b4393fa40\"",
+   "last_modified": "Fri, 27 Nov 2026 05:23:45 GMT",
+   "sha256": "a86c63fe6b0e52611969d12843c18196de64e4d84a4334d474059f2e08911c18",
+   "url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Thu.zip"
+  }
+ }
+}

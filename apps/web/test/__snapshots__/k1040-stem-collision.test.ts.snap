@@ -1,0 +1,454 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`inactive queries (house) keep the old SQL and parameters > billListWhere and billSearchSql 1`] = `
+{
+  "params": [
+    "house",
+  ],
+  "where": [
+    "b.removed_at is null",
+    "(b.search @@ websearch_to_tsquery('english', $1) or upper(replace(b.identifier, ' ', '')) = upper(replace($1, ' ', '')))",
+  ],
+}
+`;
+
+exports[`inactive queries (house) keep the old SQL and parameters > billListWhere and billSearchSql 2`] = `
+{
+  "params": [
+    "house",
+    "house",
+  ],
+  "sql": "(b.search @@ websearch_to_tsquery('english', $1) or upper(replace(b.identifier, ' ', '')) = upper(replace($2, ' ', '')))",
+}
+`;
+
+exports[`inactive queries (house) keep the old SQL and parameters > searchMarks 1`] = `
+[
+  {
+    "text": "with q as (select nullif(querytree(websearch_to_tsquery('english', $2)), 'T')::tsquery as q),
+          t as (
+            select b.id, b.identifier, b.bill_type, b.base_number, null::text as abbr,
+                   ts_headline('english', translate(left(coalesce(b.short_title, b.title), 1000), $5, ''), q.q, $3) as shown,
+                   case when b.short_title is not null and b.short_title <> b.title
+                        then ts_headline('english', translate(left(b.title, 1000), $5, ''), q.q, $4) end as official,
+                   case when b.description is not null and b.description <> ''
+                        then ts_headline('english', translate(left(b.description, 4000), $5, ''), q.q, $4) end as description,
+                   case when cardinality(b.subjects) > 0 then (
+                     select left(string_agg(x.h, '; ' order by x.ord), 600)
+                       from (
+                         select u.ord,
+                                ts_headline('english', translate(left(u.s, 300), $5, ''), q.q, $4) as h
+                           from unnest(b.subjects) with ordinality as u(s, ord)
+                          where q.q is not null
+                       ) x
+                      where strpos(x.h, $6) > 0
+                   ) end as subjects
+              from core.bills b cross join q
+             where b.id = any($1::uuid[]) and q.q is not null)
+     select id, identifier, bill_type, base_number, abbr,
+            case when strpos(shown, $6) > 0 then shown end as title,
+            case when strpos(shown, $6) > 0 then null
+                 when strpos(official, $6) > 0 then 'title'
+                 when strpos(description, $6) > 0 then 'description'
+                 when strpos(subjects, $6) > 0 then 'subjects' end as field,
+            case when strpos(shown, $6) > 0 then null
+                 when strpos(official, $6) > 0 then official
+                 when strpos(description, $6) > 0 then description
+                 when strpos(subjects, $6) > 0 then subjects end as snippet
+       from t",
+    "values": [
+      [
+        "<uuid>",
+      ],
+      "house",
+      "HighlightAll=true, StartSel="", StopSel=""",
+      "MaxFragments=1, MaxWords=8, MinWords=3, FragmentDelimiter=" … ", StartSel="", StopSel=""",
+      "",
+      "",
+    ],
+  },
+]
+`;
+
+exports[`inactive queries (house) keep the old SQL and parameters > topic preview 1`] = `
+[
+  {
+    "text": "set local statement_timeout = '6s'",
+    "values": [],
+  },
+  {
+    "text": "with tq as materialized (select websearch_to_tsquery('english', $1) as q),
+  recent as materialized (
+    select e.bill_id, max(e.detected_at) as at from core.bill_events e
+     where e.detected_at > now() - make_interval(days => $5) and e.type = any($2::text[])
+     group by e.bill_id)
+select b.id, b.identifier, coalesce(b.short_title, b.title) as title, j.abbr as place,
+       '/bills/' || j.abbr || '/' || s.identifier || '/' || lower(b.bill_type) || '-' || b.base_number as href, count(*) over ()::int as total
+  from recent r
+  join core.bills b on b.id = r.bill_id
+  join core.jurisdictions j on j.id = b.jurisdiction_id
+  join core.sessions s on s.id = b.session_id
+  cross join tq
+ where (cardinality($3::text[]) = 0 or j.abbr = any($3::text[]))
+   -- A client guest's alert matches only bills on their client's list items, as in the dispatcher.
+   and ($7::uuid is null or exists (select 1 from app.watchlist_items wi join app.watchlists w on w.id = wi.watchlist_id
+                                     where wi.workspace_id = $8 and wi.bill_id = b.id and wi.client_id = $7 and w.archived_at is null))
+   and ($1 = '' or b.search @@ tq.q
+        or ($4 and exists (select 1 from core.bill_text_search t where t.bill_id = r.bill_id and t.latest and t.doc @@ tq.q)))
+ order by r.at desc, b.id
+ limit $6",
+    "values": [
+      "house",
+      [
+        "stage.changed",
+      ],
+      [],
+      false,
+      7,
+      5,
+      null,
+      "<uuid>",
+    ],
+  },
+]
+`;
+
+exports[`inactive queries (house) keep the old SQL and parameters > topicCube, topicBills and topicFulltext 1`] = `
+[
+  {
+    "text": "select b.jurisdiction_id, b.session_id, b.origin_chamber_id, b.stage,
+            count(*)::int as bills,
+            to_char(max(b.last_action_on), 'YYYY-MM-DD') as latest
+       from core.bills b
+      where b.removed_at is null
+        and b.search @@ websearch_to_tsquery('english', $1)
+      group by b.jurisdiction_id, b.session_id, b.origin_chamber_id, b.stage",
+    "values": [
+      "house",
+    ],
+  },
+]
+`;
+
+exports[`inactive queries (house) keep the old SQL and parameters > topicCube, topicBills and topicFulltext 2`] = `
+[
+  {
+    "text": "select s.id, s.identifier,
+            s.start_date::text as "startDate",
+            s.end_date::text as "endDate",
+            p.end_date::text as "parentEndDate"
+       from core.sessions s
+       left join core.sessions p on p.id = s.parent_id
+      where s.jurisdiction_id in (
+        select id from core.jurisdictions
+         where abbr = $1 and kind in ('state', 'district', 'territory', 'federal'))",
+    "values": [
+      "<abbr>",
+    ],
+  },
+  {
+    "text": "select count(*)::int as n from core.bills b where b.removed_at is null and b.search @@ websearch_to_tsquery('english', $1) and b.jurisdiction_id in (select id from core.jurisdictions where abbr = $2 and kind in ('state', 'district', 'territory', 'federal'))",
+    "values": [
+      "house",
+      "<abbr>",
+    ],
+  },
+  {
+    "text": "select b.id, b.identifier, coalesce(b.short_title, b.title) as title, b.stage,
+            b.session_id as "sessionId", s.identifier as session,
+            '/bills/' || j.abbr || '/' || s.identifier || '/' || lower(b.bill_type) || '-' || b.base_number as href,
+            to_char(b.last_action_on, 'YYYY-MM-DD') as "lastActionOn",
+            (select a.description from core.bill_actions a
+              where a.bill_id = b.id and a.removed_at is null
+                and a.acted_on <= b.last_action_on
+              order by a.acted_on desc, a.ordinal desc limit 1) as "lastAction"
+       from core.bills b
+       join core.jurisdictions j on j.id = b.jurisdiction_id
+       join core.sessions s on s.id = b.session_id
+      where b.removed_at is null and b.search @@ websearch_to_tsquery('english', $1) and b.jurisdiction_id in (select id from core.jurisdictions where abbr = $2 and kind in ('state', 'district', 'territory', 'federal'))
+      order by (to_tsvector('english', coalesce(b.short_title, b.title))
+                 @@ websearch_to_tsquery('english', $1)) desc,
+               ts_rank(b.search, websearch_to_tsquery('english', $1), 1) desc,
+               b.last_action_on desc nulls last,
+               b.id
+      limit $3 offset $4",
+    "values": [
+      "house",
+      "<abbr>",
+      5,
+      0,
+    ],
+  },
+]
+`;
+
+exports[`inactive queries (house) keep the old SQL and parameters > topicCube, topicBills and topicFulltext 3`] = `
+[
+  {
+    "text": "select b.id
+       from core.bills b
+      where b.id = any($1::uuid[])
+        and b.removed_at is null
+        and b.search @@ websearch_to_tsquery('english', $2)",
+    "values": [
+      [
+        "<uuid>",
+      ],
+      "house",
+    ],
+  },
+]
+`;
+
+exports[`inactive queries (house) keep the old SQL and parameters > topicStateSide 1`] = `
+[
+  {
+    "text": "with j as (
+       select id, abbr, name, kind, timezone
+         from core.jurisdictions
+        where abbr = $1 and kind in ('state', 'district', 'territory', 'federal')
+     ),
+     sess as (
+       select s.id, s.identifier,
+              s.start_date::text as "startDate",
+              s.end_date::text as "endDate",
+              p.end_date::text as "parentEndDate",
+              case
+                when s.start_date is not null then extract(year from s.start_date)::int
+                else nullif(substring(s.identifier from '([0-9]{4})'), '')::int
+              end as start_year,
+              coalesce(
+                s.end_date,
+                p.end_date,
+                (select make_date((m.match)[1]::int, 12, 31)
+                   from regexp_matches(s.identifier, '([0-9]{4})', 'g') with ordinality as m(match, ord)
+                  order by m.ord desc limit 1)
+              ) as end_date
+         from core.sessions s
+         join j on s.jurisdiction_id = j.id
+         left join core.sessions p on p.id = s.parent_id
+     ),
+     sess_calc as (
+       select sess.*,
+              case
+                when start_year is null then null
+                when start_year % 2 = 0 then (start_year - 1)::text || '-' || start_year::text
+                else start_year::text || '-' || (start_year + 1)::text
+              end as win,
+              (end_date is null or end_date >= $4::date) as is_open
+         from sess
+     ),
+     cells as (
+       select b.session_id as "sessionId", b.origin_chamber_id as "originChamberId",
+              b.stage, count(*)::int as bills,
+              to_char(max(b.last_action_on), 'YYYY-MM-DD') as latest,
+              case when ch.kind = 'lower' then 'lower' when ch.kind = 'upper' then 'upper' else 'other' end as chamber
+         from core.bills b
+         join j on b.jurisdiction_id = j.id
+         join sess_calc sc on sc.id = b.session_id
+         left join core.chambers ch on ch.id = b.origin_chamber_id
+        where b.removed_at is null
+          and b.search @@ websearch_to_tsquery('english', $2)
+        group by b.session_id, b.origin_chamber_id, b.stage, ch.kind
+     ),
+     top_bills as (
+       select b.id, b.identifier, coalesce(b.short_title, b.title) as title, b.stage,
+              b.session_id as "sessionId", sc.identifier as session,
+              '/bills/' || j.abbr || '/' || s.identifier || '/' || lower(b.bill_type) || '-' || b.base_number as href,
+              to_char(b.last_action_on, 'YYYY-MM-DD') as "lastActionOn",
+              (select a.description from core.bill_actions a
+                where a.bill_id = b.id and a.removed_at is null
+                  and a.acted_on <= b.last_action_on
+                order by a.acted_on desc, a.ordinal desc limit 1) as "lastAction"
+         from core.bills b
+         join j on b.jurisdiction_id = j.id
+         join sess_calc sc on sc.id = b.session_id
+         join core.sessions s on s.id = b.session_id
+        where b.removed_at is null
+          and b.search @@ websearch_to_tsquery('english', $2)
+          and ($5::text is null or sc.win = $5)
+          and ($6::text is null or b.origin_chamber_id in (
+                select c.id from core.chambers c
+                 where c.jurisdiction_id = (select id from j) and c.kind = $6))
+          and (
+            $7::text is null
+            or ($7 = 'enacted' and b.stage = 'enacted')
+            or ($7 = 'open' and sc.is_open and b.stage not in ('enacted', 'vetoed', 'dead'))
+            or ($7 = 'ended' and (b.stage in ('vetoed', 'dead')
+                 or (not sc.is_open and b.stage not in ('enacted', 'vetoed', 'dead'))))
+          )
+        order by (to_tsvector('english', coalesce(b.short_title, b.title))
+                   @@ websearch_to_tsquery('english', $2)) desc,
+                 ts_rank(b.search, websearch_to_tsquery('english', $2), 1) desc,
+                 b.last_action_on desc nulls last,
+                 b.id
+        limit 5
+     ),
+     heading_rows as (
+       select n.id, n.cite, n.heading, n.level as kind
+         from core.statute_nodes n
+         join j on n.jurisdiction_id = j.id
+        where n.removed_at is null
+          and to_tsvector('simple', n.heading) @@ to_tsquery('simple', nullif($3, ''))
+     ),
+     top_headings as (
+       select id, cite, heading, kind from heading_rows
+        order by case when kind = 'section' then 1 else 0 end, cite, id
+        limit 5
+     )
+     select
+       (select json_build_object('id', id, 'abbr', abbr, 'name', name, 'kind', kind, 'timeZone', timezone) from j) as jur,
+       (select coalesce(json_agg(json_build_object(
+                 'id', id, 'identifier', identifier, 'startDate', "startDate",
+                 'endDate', "endDate", 'parentEndDate', "parentEndDate")), '[]'::json)
+          from sess_calc) as sessions,
+       (select coalesce(json_agg(json_build_object(
+                 'sessionId', "sessionId", 'originChamberId', "originChamberId",
+                 'stage', stage, 'bills', bills, 'latest', latest, 'chamber', chamber)), '[]'::json)
+          from cells) as cells,
+       (select coalesce(json_agg(json_build_object(
+                 'id', id, 'identifier', identifier, 'title', title, 'stage', stage,
+                 'sessionId', "sessionId", 'session', session, 'href', href,
+                 'lastActionOn', "lastActionOn", 'lastAction', "lastAction")), '[]'::json)
+          from top_bills) as bills,
+       (select coalesce(json_agg(json_build_object(
+                 'id', id, 'cite', cite, 'heading', heading, 'kind', kind)), '[]'::json)
+          from top_headings) as headings,
+       (select count(*)::int from heading_rows) as "headingTotal",
+       exists (select 1 from core.statute_nodes n join j on n.jurisdiction_id = j.id
+                where n.removed_at is null) as "codeLoaded",
+       (select slug_prefix from core.statute_codes c where c.abbr = $1 limit 1) as "slugPrefix"",
+    "values": [
+      "<abbr>",
+      "house",
+      "",
+      "2027-02-10",
+      null,
+      null,
+      null,
+    ],
+  },
+]
+`;
+
+exports[`inactive queries (house) keep the old SQL and parameters > validateStartBills 1`] = `
+[
+  {
+    "text": "select b.id, b.stage, s.identifier, s.end_date::text as "endDate",
+            p.end_date::text as "parentEndDate",
+            (b.search @@ websearch_to_tsquery('english', $3)) as matches
+       from core.bills b
+       join core.jurisdictions j on j.id = b.jurisdiction_id
+       join core.sessions s on s.id = b.session_id
+       left join core.sessions p on p.id = s.parent_id
+      where b.id = any($1::uuid[])
+        and b.removed_at is null
+        and j.abbr = any($2::text[])
+        and j.kind in ('state', 'district', 'territory', 'federal')",
+    "values": [
+      [
+        "<uuid>",
+      ],
+      [
+        "<abbr>",
+      ],
+      "house",
+    ],
+  },
+]
+`;
+
+exports[`inactive queries (house) keep the old SQL and parameters > voteRecord, including the short_title arm 1`] = `
+[
+  {
+    "text": "select count(*)::int as "all",
+                count(*) filter (where case when f.position in ('aye', 'paired_aye') then 'aye'
+                   when f.position in ('nay', 'paired_nay') then 'nay' else 'nv' end in ('aye', 'nay'))::int as voted,
+                count(*) filter (where case when f.position in ('aye', 'paired_aye') then 'aye'
+                   when f.position in ('nay', 'paired_nay') then 'nay' else 'nv' end = 'aye')::int as aye,
+                count(*) filter (where case when f.position in ('aye', 'paired_aye') then 'aye'
+                   when f.position in ('nay', 'paired_nay') then 'nay' else 'nv' end = 'nay')::int as nay,
+                count(*) filter (where case when f.position in ('aye', 'paired_aye') then 'aye'
+                   when f.position in ('nay', 'paired_nay') then 'nay' else 'nv' end = 'nv')::int as nv,
+                count(*) filter (where pb.vote_id is not null)::int as broke
+           from core.votes v
+       join core.vote_casts f on f.vote_id = v.id and f.person_id = $1
+       left join core.bills b on b.id = v.bill_id
+       left join core.jurisdictions j on j.id = b.jurisdiction_id
+       left join core.sessions s on s.id = b.session_id
+       left join ml.member_party_breaks pb on pb.person_id = $1 and pb.session_id = $2 and pb.vote_id = v.id where v.session_id = $2 and v.removed_at is null and v.record_kind = 'roll_call' and ((b.search @@ websearch_to_tsquery('english', $3) or upper(replace(b.identifier, ' ', '')) = upper(replace($4, ' ', '')))
+        or to_tsvector('english', coalesce(b.short_title, '')) @@ websearch_to_tsquery('english', $3))",
+    "values": [
+      "<uuid>",
+      "<uuid>",
+      "house",
+      "house",
+    ],
+  },
+  {
+    "text": "with keys as materialized (
+       select v.id, v.voted_on, v.voted_at, v.day_seq
+         from core.votes v
+        where v.session_id = $2 and v.removed_at is null and v.record_kind = 'roll_call' and true
+          and exists (select from core.vote_casts f where f.vote_id = v.id and f.person_id = $1)
+        order by v.voted_on desc, v.voted_at desc nulls last, v.day_seq desc nulls last, v.id desc
+        
+     ), page as materialized (
+       select v.id as "voteId", v.voted_on as "votedOn", v.voted_at, v.day_seq, v.motion, v.motion_kind as "motionKind", v.result,
+              f.position, f.party_at_vote,
+              case
+    when b.classification && array['appointment'] then 'Appointment ' || b.identifier
+    when b.classification && array['nomination'] then 'Nomination ' || b.identifier
+    else b.identifier end as "billIdentifier", coalesce(b.short_title, b.title) as "billTitle", case when b.id is null then null else
+  '/bills/' || j.abbr || '/' || s.identifier || '/' || lower(b.bill_type) || '-' || b.base_number end as "billPath",
+              v.chamber_id, v.committee_id, v.last_run_id, b.jurisdiction_id
+         from (select * from keys order by voted_on desc, voted_at desc nulls last, day_seq desc nulls last, id desc) k
+         join core.votes v on v.id = k.id
+       join core.vote_casts f on f.vote_id = v.id and f.person_id = $1
+       left join core.bills b on b.id = v.bill_id
+       left join core.jurisdictions j on j.id = b.jurisdiction_id
+       left join core.sessions s on s.id = b.session_id
+       left join ml.member_party_breaks pb on pb.person_id = $1 and pb.session_id = $2 and pb.vote_id = v.id
+        where ((b.search @@ websearch_to_tsquery('english', $3) or upper(replace(b.identifier, ' ', '')) = upper(replace($4, ' ', '')))
+        or to_tsvector('english', coalesce(b.short_title, '')) @@ websearch_to_tsquery('english', $3)) and true
+        order by k.voted_on desc, k.voted_at desc nulls last, k.day_seq desc nulls last, k.id desc
+        limit $5
+     ), by_party as (
+       select x.vote_id, x.party_at_vote,
+              count(*) filter (where x.position = 'aye')::int as aye,
+              count(*) filter (where x.position = 'nay')::int as nay
+         from core.vote_casts x
+        where x.vote_id in (select "voteId" from page)
+        group by x.vote_id, x.party_at_vote
+     ), tally as (
+       select vote_id, sum(aye)::int as aye, sum(nay)::int as nay from by_party group by vote_id
+     )
+     select p."voteId", p."votedOn", p.motion, p."motionKind", p.result, p.position,
+            (p.position in ('aye', 'nay') and pm.majority is not null and p.position <> pm.majority) as broke,
+            pm.majority as "partyMajority",
+            p."billIdentifier", p."billTitle", p."billPath",
+            ch.name as "chamberName", cm.name as "committeeName",
+            coalesce(t.aye, 0) as aye, coalesce(t.nay, 0) as nay,
+            (select run.adapter from ingest.runs run where run.id = p.last_run_id) as adapter,
+            -- The legislature the row's source line names a run of: the bill's, else the chamber's (K-340).
+            coalesce(p.jurisdiction_id, ch.jurisdiction_id) as "jurisdictionId"
+       from page p
+       join core.chambers ch on ch.id = p.chamber_id
+       left join core.committees cm on cm.id = p.committee_id
+       left join tally t on t.vote_id = p."voteId"
+       left join lateral (
+         select case when y.aye > y.nay then 'aye' when y.nay > y.aye then 'nay' end as majority
+           from by_party y
+          where y.vote_id = p."voteId" and y.party_at_vote = p.party_at_vote
+            and p.party_at_vote !~* '^(independent|nonpartisan|no party)') pm on true
+      order by p."votedOn" desc, p.voted_at desc nulls last, p.day_seq desc nulls last, p."voteId" desc",
+    "values": [
+      "<uuid>",
+      "<uuid>",
+      "house",
+      "house",
+      41,
+    ],
+  },
+]
+`;

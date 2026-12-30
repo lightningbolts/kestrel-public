@@ -1,0 +1,353 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfLegislativeStatus xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://WSLWebServices.leg.wa.gov/">
+  <LegislativeStatus>
+    <BillId>ESB 6246</BillId>
+    <HistoryLine>First reading, referred to Environment, Energy &amp; Technology.</HistoryLine>
+    <ActionDate>2026-01-20T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>true</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 253 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>ESB 6246</BillId>
+    <HistoryLine>ENET - Majority; do pass.</HistoryLine>
+    <ActionDate>2026-02-03T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>true</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 253 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>ESB 6246</BillId>
+    <HistoryLine>And refer to Ways &amp; Means.</HistoryLine>
+    <ActionDate>2026-02-03T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>true</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 253 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>ESB 6246</BillId>
+    <HistoryLine>Minority; do not pass.</HistoryLine>
+    <ActionDate>2026-02-03T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>true</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 253 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>ESB 6246</BillId>
+    <HistoryLine>Referred to Ways &amp; Means.</HistoryLine>
+    <ActionDate>2026-02-04T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>true</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 253 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>ESB 6246</BillId>
+    <HistoryLine>WM - Majority; do pass.</HistoryLine>
+    <ActionDate>2026-02-09T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>true</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 253 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>ESB 6246</BillId>
+    <HistoryLine>Minority; do not pass.</HistoryLine>
+    <ActionDate>2026-02-09T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>true</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 253 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>ESB 6246</BillId>
+    <HistoryLine>Passed to Rules Committee for second reading.</HistoryLine>
+    <ActionDate>2026-02-09T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>true</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 253 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>ESB 6246</BillId>
+    <HistoryLine>Placed on second reading by Rules Committee.</HistoryLine>
+    <ActionDate>2026-02-10T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>true</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 253 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>ESB 6246</BillId>
+    <HistoryLine>Floor amendment(s) adopted.</HistoryLine>
+    <ActionDate>2026-02-12T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>true</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 253 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>ESB 6246</BillId>
+    <HistoryLine>Rules suspended.  Placed on Third Reading.</HistoryLine>
+    <ActionDate>2026-02-12T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>true</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 253 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>ESB 6246</BillId>
+    <HistoryLine>Third reading, passed; yeas, 27; nays, 22; absent, 0; excused, 0.</HistoryLine>
+    <ActionDate>2026-02-12T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>true</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 253 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>ESB 6246</BillId>
+    <HistoryLine>First reading, referred to Environment &amp; Energy.</HistoryLine>
+    <ActionDate>2026-02-14T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>true</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 253 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>ESB 6246</BillId>
+    <HistoryLine>ENVI - Executive action taken by committee.</HistoryLine>
+    <ActionDate>2026-02-24T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>true</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 253 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>ESB 6246</BillId>
+    <HistoryLine>ENVI - Majority; do pass with amendment(s).</HistoryLine>
+    <ActionDate>2026-02-24T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>true</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 253 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>ESB 6246</BillId>
+    <HistoryLine>Minority; do not pass.</HistoryLine>
+    <ActionDate>2026-02-24T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>true</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 253 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>ESB 6246</BillId>
+    <HistoryLine>Referred to Appropriations.</HistoryLine>
+    <ActionDate>2026-02-25T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>true</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 253 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>ESB 6246</BillId>
+    <HistoryLine>APP - Executive action taken by committee.</HistoryLine>
+    <ActionDate>2026-03-02T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>true</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 253 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>ESB 6246</BillId>
+    <HistoryLine>APP - Majority; do pass with amendment(s) by Environment &amp; Energy.</HistoryLine>
+    <ActionDate>2026-03-02T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>true</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 253 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>ESB 6246</BillId>
+    <HistoryLine>Minority; do not pass.</HistoryLine>
+    <ActionDate>2026-03-02T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>true</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 253 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>ESB 6246</BillId>
+    <HistoryLine>Minority; without recommendation.</HistoryLine>
+    <ActionDate>2026-03-02T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>true</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 253 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>ESB 6246</BillId>
+    <HistoryLine>Referred to Rules 2 Review.</HistoryLine>
+    <ActionDate>2026-03-02T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>true</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 253 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>ESB 6246</BillId>
+    <HistoryLine>Rules Committee relieved of further consideration.  Placed on second reading.</HistoryLine>
+    <ActionDate>2026-03-04T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>true</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 253 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>ESB 6246</BillId>
+    <HistoryLine>Committee amendment not adopted.</HistoryLine>
+    <ActionDate>2026-03-06T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>true</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 253 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>ESB 6246</BillId>
+    <HistoryLine>Floor amendment(s) adopted.</HistoryLine>
+    <ActionDate>2026-03-06T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>true</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 253 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>ESB 6246</BillId>
+    <HistoryLine>Rules suspended.  Placed on Third Reading.</HistoryLine>
+    <ActionDate>2026-03-06T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>true</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 253 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>ESB 6246</BillId>
+    <HistoryLine>Third reading, passed; yeas, 57; nays, 38; absent, 0; excused, 3.</HistoryLine>
+    <ActionDate>2026-03-06T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>true</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 253 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>ESB 6246</BillId>
+    <HistoryLine>Senate concurred in House amendments.</HistoryLine>
+    <ActionDate>2026-03-10T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>true</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 253 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>ESB 6246</BillId>
+    <HistoryLine>Passed final passage; yeas, 29; nays, 20; absent, 0; excused, 0.</HistoryLine>
+    <ActionDate>2026-03-10T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>true</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 253 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>ESB 6246</BillId>
+    <HistoryLine>President signed.</HistoryLine>
+    <ActionDate>2026-03-11T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>true</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 253 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>ESB 6246</BillId>
+    <HistoryLine>Speaker signed.</HistoryLine>
+    <ActionDate>2026-03-11T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>true</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 253 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>ESB 6246</BillId>
+    <HistoryLine>Delivered to Governor.</HistoryLine>
+    <ActionDate>2026-03-12T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>true</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 253 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>ESB 6246</BillId>
+    <HistoryLine>Governor partially vetoed.</HistoryLine>
+    <ActionDate>2026-03-30T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>true</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 253 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>ESB 6246</BillId>
+    <HistoryLine>Chapter 253, 2026 Laws PV.</HistoryLine>
+    <ActionDate>2026-03-30T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>true</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 253 L 26     </Status>
+  </LegislativeStatus>
+  <LegislativeStatus>
+    <BillId>ESB 6246</BillId>
+    <HistoryLine>Effective date 6/11/2026.</HistoryLine>
+    <ActionDate>2026-03-30T00:00:00</ActionDate>
+    <AmendedByOppositeBody>true</AmendedByOppositeBody>
+    <PartialVeto>true</PartialVeto>
+    <Veto>false</Veto>
+    <AmendmentsExist>true</AmendmentsExist>
+    <Status>C 253 L 26     </Status>
+  </LegislativeStatus>
+</ArrayOfLegislativeStatus>

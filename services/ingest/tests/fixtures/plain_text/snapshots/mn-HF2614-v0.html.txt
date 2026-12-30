@@ -1,0 +1,20 @@
+A bill for an act relating to local government; prohibiting certain governing bodies from requiring or incentivizing creation of homeowners associations; prohibiting certain governing bodies from requiring terms not required under state law in homeowners association documents; amending Minnesota Statutes 2024, section 394.25, by adding a subdivision; proposing coding for new law in Minnesota Statutes, chapter 462.
+BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF MINNESOTA:
+Section 1.
+Minnesota Statutes 2024, section 394.25, is amended by adding a subdivision to read:
+Subd. 11.
+Homeowners associations.
+(a) A county must not condition approval of a residential building permit or conditional use permit; residential subdivision development or residential planned unit development; or any other permit related to residential development on the:
+(1) creation of a homeowners association;
+(2) inclusion of any service, feature, or common property necessitating a homeowners association;
+(3) inclusion of any terms in a homeowners association declaration, bylaws, articles of incorporation, or any other governing document that is not required under state law; or
+(4) adoption or revocation of, or amendment to, a rule or regulation governing the homeowners association or its members.
+(b) A county must not take any action that requires a residential property to be part of a homeowners association or provide an incentive for such membership. A county must not require or incentivize a homeowners association to adopt, revoke, or amend a term in any governing document or a rule or regulation not required under state law.
+Sec. 2.
+[462.3577] MUNICIPALITIES; HOMEOWNERS ASSOCIATIONS.
+(a) A municipality, joint planning board, or public corporation must not condition approval of a residential building permit or conditional use permit; residential subdivision development or residential planned unit development; or any other permit related to residential development on the:
+(1) creation of a homeowners association;
+(2) inclusion of any service, feature, or common property necessitating a homeowners association;
+(3) inclusion of any terms in a homeowners association declaration, bylaws, articles of incorporation, or any other governing document that is not required under state law; or
+(4) adoption or revocation of, or amendment to, a rule or regulation governing the homeowners association or its members.
+(b) A municipality, joint planning board, public corporation, or the Metropolitan Council must not take any action that requires a residential property to be part of a homeowners association or provide an incentive for such membership. A municipality, joint planning board, public corporation, or the Metropolitan Council must not require or incentivize a homeowners association to adopt, revoke, or amend a term in any governing document or a rule or regulation not required under state law.

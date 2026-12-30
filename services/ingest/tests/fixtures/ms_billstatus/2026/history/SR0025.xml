@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<?xml-stylesheet type="text/xsl" href="../../dtds_xslts/history.xslt"?>
+ 
+<!DOCTYPE HISTORY SYSTEM "../../dtds_xslts/history.dtd">
+ 
+<HISTORY>
+	<YEAR>2026</YEAR>
+	<SESSION>Regular Session</SESSION>
+	<SHORTTITLE>Commend Lamar School Raiders Football Team for MAIS 4A State Championship.</SHORTTITLE>
+	<LONGTITLE>A RESOLUTION COMMENDING AND CONGRATULATING THE LAMAR SCHOOL RAIDERS FOOTBALL TEAM AND HEAD COACH JACOB LAND FOR WINNING THE MAIS 4A DIVISION 111 STATE CHAMPIONSHIP WHICH WAS THE TEAM'S SEVENTH STATE CHAMPIONSHIP AND FIRST TITLE SINCE 2018.</LONGTITLE>
+	<DATETIMELASTCHG>01/29/26 at 17:20</DATETIMELASTCHG>
+ 
+	<MEASURE>
+		<MSR_HS>S</MSR_HS>
+		<MSR_TYPE>R</MSR_TYPE>
+		<MSR_NUM>  25</MSR_NUM>
+		<FORMAT_MSRID>Senate Resolution   25</FORMAT_MSRID>
+		<SHORT_MSRID>SR 25</SHORT_MSRID>
+		<OWNER>S</OWNER>
+	</MEASURE>
+ 
+	<BACKGROUND>
+		<DISPOSITION>Adopted</DISPOSITION>
+		<DEADLINE>None</DEADLINE>
+		<REVENUE>No</REVENUE>
+		<VOTETYPE>Majority</VOTETYPE>
+		<EFFECTIVEDATE>No Effective Date</EFFECTIVEDATE>
+	</BACKGROUND>
+	<COMMITTEES>
+		<SENATE>
+			<S_NAME>Rules</S_NAME>
+			<S_INCMTE>F</S_INCMTE>
+			<S_LINK>../../Senate_cmtes/RU.xml</S_LINK>
+		</SENATE>
+	</COMMITTEES>
+	<AUTHORS>
+		<PRINCIPAL>
+			<P_NAME>Tate</P_NAME>
+			<P_LINK>../../Senate_authors/Tate.xml</P_LINK>
+		</PRINCIPAL>
+		<ADDITIONAL>
+			<CO_NAME>McCaughn</CO_NAME>
+			<CO_LINK>../../Senate_authors/McCaughn.xml</CO_LINK>
+	</ADDITIONAL>
+		<ADDITIONAL>
+			<CO_NAME>Hickman</CO_NAME>
+			<CO_LINK>../../Senate_authors/Hickman.xml</CO_LINK>
+	</ADDITIONAL>
+	</AUTHORS>
+	<ACTION>
+		<ACT_NUMBER> 1</ACT_NUMBER>
+		<ACT_DESC>01/27 (S) Referred To Rules</ACT_DESC>
+	</ACTION>
+	<ACTION>
+		<ACT_NUMBER> 2</ACT_NUMBER>
+		<ACT_DESC>01/28 (S) Title Suff Do Be Adopted</ACT_DESC>
+	</ACTION>
+	<ACTION>
+		<ACT_NUMBER> 3</ACT_NUMBER>
+		<ACT_DESC>01/29 (S) Adopted</ACT_DESC>
+		<ACT_VOTE>../../../../2026/pdf/votes/senate/0240003.pdf</ACT_VOTE>
+	</ACTION>
+	<ACTION>
+		<ACT_NUMBER> 4</ACT_NUMBER>
+		<ACT_DESC>01/29 (S) Immediate Release</ACT_DESC>
+	</ACTION>
+	<DOCUMENTS>
+		<CURRENT>
+			<CURRENT_PDF>../../../../documents/2026/pdf/SR/SR0025PS.pdf</CURRENT_PDF>
+			<CURRENT_OTHER>../../../../documents/2026/html/SR/SR0025PS.htm</CURRENT_OTHER>
+		</CURRENT>
+		<INTRO>
+			<INTRO_PDF>../../../../documents/2026/pdf/SR/SR0025IN.pdf</INTRO_PDF>
+			<INTRO_OTHER>../../../../documents/2026/html/SR/SR0025IN.htm</INTRO_OTHER>
+		</INTRO>
+		<PASSED>
+			<PASSED_PDF>../../../../documents/2026/pdf/SR/SR0025PS.pdf</PASSED_PDF>
+			<PASSED_OTHER>../../../../documents/2026/html/SR/SR0025PS.htm</PASSED_OTHER>
+		</PASSED>
+		<FISCALNOTE>
+			<FISCALNOTEFLAG>N</FISCALNOTEFLAG>
+			<FISCALNOTEPATH>../../../../documents/2026/pdf/fiscalnotes/SR0025.pdf</FISCALNOTEPATH>
+		</FISCALNOTE>
+	</DOCUMENTS>
+</HISTORY>

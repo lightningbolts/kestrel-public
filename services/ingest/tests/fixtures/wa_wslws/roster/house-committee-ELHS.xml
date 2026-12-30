@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfMember xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://WSLWebServices.leg.wa.gov/">
+  <Member>
+    <Id>17227</Id>
+    <Name>Steve Bergquist</Name>
+    <LongName>Representative Bergquist</LongName>
+    <Agency>House</Agency>
+    <Acronym>BERG</Acronym>
+    <Party>Democrat</Party>
+    <District>11</District>
+    <Phone>(360) 786-7862</Phone>
+    <Email>steve.bergquist@leg.wa.gov</Email>
+    <FirstName>Steve</FirstName>
+    <LastName>Bergquist</LastName>
+  </Member>
+  <Member>
+    <Id>34028</Id>
+    <Name>Julio Cortes</Name>
+    <LongName>Representative Cortes</LongName>
+    <Agency>House</Agency>
+    <Acronym>CORT</Acronym>
+    <Party>Democrat</Party>
+    <District>38</District>
+    <Phone>(360) 786-7840</Phone>
+    <Email>Julio.Cortes@leg.wa.gov</Email>
+    <FirstName>Julio</FirstName>
+    <LastName>Cortes</LastName>
+  </Member>
+  <Member>
+    <Id>27988</Id>
+    <Name>Carolyn Eslick</Name>
+    <LongName>Representative Eslick</LongName>
+    <Agency>House</Agency>
+    <Acronym>ESLI</Acronym>
+    <Party>Republican</Party>
+    <District>39</District>
+    <Phone>(360) 786-7816</Phone>
+    <Email>carolyn.eslick@leg.wa.gov</Email>
+    <FirstName>Carolyn</FirstName>
+    <LastName>Eslick</LastName>
+  </Member>
+  <Member>
+    <Id>35408</Id>
+    <Name>Brian Burnett</Name>
+    <LongName>Representative Burnett</LongName>
+    <Agency>House</Agency>
+    <Acronym>BURN</Acronym>
+    <Party>Republican</Party>
+    <District>12</District>
+    <Phone>(360) 786-7954</Phone>
+    <Email>Brian.Burnett@leg.wa.gov</Email>
+    <FirstName>Brian</FirstName>
+    <LastName>Burnett</LastName>
+  </Member>
+  <Member>
+    <Id>34240</Id>
+    <Name>Adam Bernbaum</Name>
+    <LongName>Representative Bernbaum</LongName>
+    <Agency>House</Agency>
+    <Acronym>BERN</Acronym>
+    <Party>Democrat</Party>
+    <District>24</District>
+    <Phone>(360) 786-7916</Phone>
+    <Email>BERNBAUM_AD@leg.wa.gov</Email>
+    <FirstName>Adam</FirstName>
+    <LastName>Bernbaum</LastName>
+  </Member>
+  <Member>
+    <Id>20761</Id>
+    <Name>Tom Dent</Name>
+    <LongName>Representative Dent</LongName>
+    <Agency>House</Agency>
+    <Acronym>DENT</Acronym>
+    <Party>Republican</Party>
+    <District>13</District>
+    <Phone>(360) 786-7932</Phone>
+    <Email>tom.dent@leg.wa.gov</Email>
+    <FirstName>Tom</FirstName>
+    <LastName>Dent</LastName>
+  </Member>
+  <Member>
+    <Id>11999</Id>
+    <Name>Roger Goodman</Name>
+    <LongName>Representative Goodman</LongName>
+    <Agency>House</Agency>
+    <Acronym>GOOD</Acronym>
+    <Party>Democrat</Party>
+    <District>45</District>
+    <Phone>(360) 786-7878</Phone>
+    <Email>roger.goodman@leg.wa.gov</Email>
+    <FirstName>Roger</FirstName>
+    <LastName>Goodman</LastName>
+  </Member>
+  <Member>
+    <Id>35429</Id>
+    <Name>Natasha Hill</Name>
+    <LongName>Representative Hill</LongName>
+    <Agency>House</Agency>
+    <Acronym>HILL</Acronym>
+    <Party>Democrat</Party>
+    <District>3</District>
+    <Phone>(360) 786-7888</Phone>
+    <Email>Natasha.Hill@leg.wa.gov</Email>
+    <FirstName>Natasha</FirstName>
+    <LastName>Hill</LastName>
+  </Member>
+  <Member>
+    <Id>18546</Id>
+    <Name>Lillian Ortiz-Self</Name>
+    <LongName>Representative Ortiz-Self</LongName>
+    <Agency>House</Agency>
+    <Acronym>ORTI</Acronym>
+    <Party>Democrat</Party>
+    <District>21</District>
+    <Phone>(360) 786-7972</Phone>
+    <Email>lillian.ortiz-self@leg.wa.gov</Email>
+    <FirstName>Lillian</FirstName>
+    <LastName>Ortiz-Self</LastName>
+  </Member>
+  <Member>
+    <Id>35416</Id>
+    <Name>Joshua Penner</Name>
+    <LongName>Representative Penner</LongName>
+    <Agency>House</Agency>
+    <Acronym>PENN</Acronym>
+    <Party>Republican</Party>
+    <District>31</District>
+    <Phone>(360) 786-7866</Phone>
+    <Email>Joshua.Penner@leg.wa.gov</Email>
+    <FirstName>Joshua</FirstName>
+    <LastName>Penner</LastName>
+  </Member>
+  <Member>
+    <Id>31530</Id>
+    <Name>Jamila Taylor</Name>
+    <LongName>Representative Taylor</LongName>
+    <Agency>House</Agency>
+    <Acronym>TAYL</Acronym>
+    <Party>Democrat</Party>
+    <District>30</District>
+    <Phone>(360) 786-7898</Phone>
+    <Email>Jamila.Taylor@leg.wa.gov</Email>
+    <FirstName>Jamila</FirstName>
+    <LastName>Taylor</LastName>
+  </Member>
+</ArrayOfMember>

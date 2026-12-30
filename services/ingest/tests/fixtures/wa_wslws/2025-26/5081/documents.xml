@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfLegislativeDocument xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://WSLWebServices.leg.wa.gov/">
+  <LegislativeDocument>
+    <Name>5081</Name>
+    <ShortFriendlyName>Original Bill</ShortFriendlyName>
+    <Biennium>2025-26</Biennium>
+    <LongFriendlyName>Senate Bill 5081</LongFriendlyName>
+    <Description />
+    <Type>Senate Bills</Type>
+    <Class>Bills</Class>
+    <HtmUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bills/Senate Bills/5081.htm</HtmUrl>
+    <HtmCreateDate>2024-12-19T14:44:03.067</HtmCreateDate>
+    <HtmLastModifiedDate>2024-12-19T14:44:03.067</HtmLastModifiedDate>
+    <PdfUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/Senate Bills/5081.pdf</PdfUrl>
+    <PdfCreateDate>2024-12-19T14:44:03.287</PdfCreateDate>
+    <PdfLastModifiedDate>2024-12-19T14:44:03.287</PdfLastModifiedDate>
+    <BillId>ESB 5081</BillId>
+  </LegislativeDocument>
+  <LegislativeDocument>
+    <Name>5081.E</Name>
+    <ShortFriendlyName>Engrossed Bill</ShortFriendlyName>
+    <Biennium>2025-26</Biennium>
+    <LongFriendlyName>Engrossed Senate Bill 5081</LongFriendlyName>
+    <Description />
+    <Type>Senate Bills</Type>
+    <Class>Bills</Class>
+    <HtmUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bills/Senate Bills/5081.E.htm</HtmUrl>
+    <HtmCreateDate>2025-02-12T18:06:11.023</HtmCreateDate>
+    <HtmLastModifiedDate>2025-02-12T18:06:11.023</HtmLastModifiedDate>
+    <PdfUrl>http://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/Senate Bills/5081.E.pdf</PdfUrl>
+    <PdfCreateDate>2025-02-12T18:06:11.197</PdfCreateDate>
+    <PdfLastModifiedDate>2025-02-12T18:06:11.197</PdfLastModifiedDate>
+    <BillId>ESB 5081</BillId>
+  </LegislativeDocument>
+</ArrayOfLegislativeDocument>

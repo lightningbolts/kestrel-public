@@ -1,0 +1,61 @@
+{
+ "agenda_items": [
+  {
+   "bill": "HB1",
+   "meeting_id": "2419",
+   "public_hearing": true,
+   "session": "2026SS1"
+  },
+  {
+   "bill": "SB1",
+   "meeting_id": "2420",
+   "public_hearing": true,
+   "session": "2026SS1"
+  }
+ ],
+ "agenda_sha": "9f21c6ea2c4ec7508c02c908b5b702142e40b2f834d2bd44bf606a59a73e6b41",
+ "backfill": {},
+ "checked_at": "2026-05-12T15:00:00+00:00",
+ "first_run_on": "2026-05-04",
+ "meeting_digests": {
+  "2419": "df8a5e2d8d82d6fb",
+  "2420": "8d2348c43139c9e8"
+ },
+ "sessions_at": "2026-05-12T15:00:00+00:00",
+ "state": {
+  "2026SS1": {
+   "agenda": {},
+   "full": {
+    "HB1": "e350785382df6b41",
+    "HJR1": "9a76f6e1f63d99a0",
+    "HR2": "91a5731f1659533d",
+    "HR3": "f0184dcf5e154746",
+    "SB1": "1f00be28851bd5c1",
+    "SB2": "986d79efa7eb25e1",
+    "SB3": "ee2b596044080670",
+    "SJR2": "d0045f5b46e732bd",
+    "SR1": "c140292780399209"
+   },
+   "full_on": "2026-05-12",
+   "max_id": "34398283",
+   "meetings_seen": [],
+   "retry": [],
+   "since": "2026-05-11",
+   "window": {
+    "SB1": "f90dd8fe663e85eb"
+   }
+  }
+ },
+ "watch": [
+  {
+   "abbreviation": "2026SS1",
+   "current": false,
+   "end": "2026-06-16",
+   "identifier": "2026s1",
+   "kind": "special",
+   "name": "2026 First Special Session",
+   "prefile": false,
+   "start": "2026-05-01"
+  }
+ ]
+}
