@@ -147,6 +147,10 @@ def test_the_cron_parser() -> None:
     assert _field("2-59/5", 60)[-1] == 57
 
 
+@pytest.mark.skipif(
+    not (Path(__file__).resolve().parents[4] / "infra/cron").exists(),
+    reason="open-core mode: requires infra/cron",
+)
 def test_each_runner_starts_at_least_as_often_as_its_pace() -> None:
     gaps = cron_gaps()
     for a in FAST_ADAPTERS:

@@ -251,6 +251,10 @@ def scope(rows: list[dict[str, Any]], name: str) -> list[dict[str, Any]]:
     return next(r for r in rows if r["scope"] == name)["lines"]
 
 
+@pytest.mark.skipif(
+    not (Path(__file__).resolve().parents[3] / "packages/schema/drizzle").exists(),
+    reason="open-core mode: requires app schema",
+)
 def test_workspace_list_and_client_roll_ups(data: Seed, scratch: str) -> None:  # noqa: F811
     if compute_all is None:
         pytest.skip("open-core mode")

@@ -180,6 +180,10 @@ def test_the_command_line_runs_as_production_does(
     assert [p[1] for p in packages(conn)] == [p[1] for p in EXPECTED]
 
 
+@pytest.mark.skipif(
+    not (Path(__file__).resolve().parents[3] / "infra/cron").exists(),
+    reason="open-core mode: requires infra/cron",
+)
 def test_the_worker_runs_it_daily_through_the_shared_slots() -> None:
     crontab = (Path(__file__).resolve().parents[3] / "infra" / "cron" / "crontab").read_text()
     line = next(x for x in crontab.splitlines() if x.endswith("fiscal-sc.log 2>&1"))

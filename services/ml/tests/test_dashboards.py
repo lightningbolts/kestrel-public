@@ -588,6 +588,10 @@ def test_job_role_writes_only_ml(ml: Any) -> None:
     assert web
 
 
+@pytest.mark.skipif(
+    not (Path(__file__).resolve().parents[3] / "infra/cron").exists(),
+    reason="open-core mode: requires infra/cron",
+)
 def test_cron_runs_the_job() -> None:
     """The job is scheduled on the worker server (AGENTS.md rule 24)."""
     crontab = (Path(__file__).resolve().parents[3] / "infra" / "cron" / "crontab").read_text()

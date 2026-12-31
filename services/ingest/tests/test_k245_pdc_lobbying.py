@@ -559,6 +559,10 @@ def test_reports_link_to_bills_now_and_once_the_bills_are_stored(
     )
 
 
+@pytest.mark.skipif(
+    not (Path(__file__).resolve().parents[3] / "infra/cron").exists(),
+    reason="open-core mode: requires infra/cron",
+)
 def test_the_crontab_runs_the_job_daily_and_the_check_every_10_minutes_under_one_lock() -> None:
     # K-1041 (decision 0911): the 10-minute check of the two fast datasets has its own line and
     # lock; it shares data.wa.gov with the daily run through the module's source lock.

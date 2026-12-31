@@ -2,6 +2,7 @@
 
 import os
 from collections.abc import Iterator
+from pathlib import Path
 from typing import Any
 
 import pytest
@@ -41,6 +42,10 @@ def test_table_with_rls_but_no_policy_fails(cursor: Any) -> None:
     ]
 
 
+@pytest.mark.skipif(
+    not (Path(__file__).resolve().parents[3] / "packages/schema/drizzle").exists(),
+    reason="open-core mode: requires app schema",
+)
 def test_table_with_policy_passes(cursor: Any) -> None:
     cursor.execute("create table app.k02_bare (id int, workspace_id uuid)")
     cursor.execute("alter table app.k02_bare enable row level security")

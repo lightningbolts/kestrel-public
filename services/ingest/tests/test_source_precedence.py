@@ -19,6 +19,7 @@ import os
 import time
 from collections.abc import Iterator
 from datetime import UTC, date, datetime
+from pathlib import Path
 from typing import Any
 
 import pg8000.dbapi
@@ -371,6 +372,12 @@ def _held(conn: Any, bill_id: str) -> list[tuple[Any, ...]]:
     )
 
 
+@pytest.mark.skipif(
+    not (
+        Path(__file__).resolve().parents[3] / "services/ingest/src/kestrel_ingest/alerts"
+    ).exists(),
+    reason="open-core mode: requires alerts module",
+)
 def test_a_primary_roll_call_that_adds_up_releases_a_held_secondary_vote(
     conn: Any, store: LocalRawStore
 ) -> None:
@@ -391,6 +398,12 @@ def test_a_primary_roll_call_that_adds_up_releases_a_held_secondary_vote(
     ) == [(f"{PRIMARY} roll call",)]
 
 
+@pytest.mark.skipif(
+    not (
+        Path(__file__).resolve().parents[3] / "services/ingest/src/kestrel_ingest/alerts"
+    ).exists(),
+    reason="open-core mode: requires alerts module",
+)
 def test_a_primary_roll_call_that_also_misses_keeps_the_hold_and_lists_it(
     conn: Any, store: LocalRawStore
 ) -> None:

@@ -5,6 +5,8 @@ from __future__ import annotations
 import json
 from pathlib import Path
 
+import pytest
+
 from scripts.checks.drizzle_journal import DRIZZLE, main, problems
 
 
@@ -48,6 +50,10 @@ def test_the_repo_journal_passes() -> None:
     assert main(["drizzle_journal.py", str(DRIZZLE)]) == 0
 
 
+@pytest.mark.skipif(
+    not (Path(__file__).resolve().parents[3] / "packages/schema/drizzle").exists(),
+    reason="open-core mode: requires Drizzle migrations",
+)
 def test_the_repo_exception_needs_0031_after_0029() -> None:
     path = Path(DRIZZLE) / "meta" / "_journal.json"
     entries = json.loads(path.read_text())["entries"]

@@ -746,6 +746,10 @@ def test_the_idle_pace_comes_from_the_registry() -> None:
 # --- cron and slots -------------------------------------------------------------------------------
 
 
+@pytest.mark.skipif(
+    not (Path(__file__).resolve().parents[4] / "infra/cron").exists(),
+    reason="open-core mode: requires infra/cron",
+)
 def test_the_first_batch_lines_are_slot_free_pollers() -> None:
     crontab = (ROOT / "infra" / "cron" / "crontab").read_text().splitlines()
     for module in MODULES:

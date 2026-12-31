@@ -1034,6 +1034,10 @@ def test_a_bill_its_firm_reports_is_not_the_organizations_own_too(
     assert bills()["own"] == [4321]
 
 
+@pytest.mark.skipif(
+    not (Path(__file__).resolve().parents[3] / "infra/cron").exists(),
+    reason="open-core mode: requires infra/cron",
+)
 def test_california_runs_weekly() -> None:
     crontab = Path(__file__).parents[3] / "infra" / "cron" / "crontab"
     (line,) = [x for x in crontab.read_text().splitlines() if "lobbying.states.live ca" in x]

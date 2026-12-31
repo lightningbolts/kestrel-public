@@ -575,6 +575,12 @@ def _line(type_: str, payload: dict[str, Any]) -> Any:
     return message.EventLine(7, type_, payload, None, datetime(2026, 12, 24, 18, tzinfo=UTC), None)
 
 
+@pytest.mark.skipif(
+    not (
+        Path(__file__).resolve().parents[3] / "services/ingest/src/kestrel_ingest/alerts"
+    ).exists(),
+    reason="open-core mode: requires alerts module",
+)
 def test_the_alert_words_name_organizations_and_counts_only() -> None:
     from zoneinfo import ZoneInfo
 
@@ -600,6 +606,12 @@ def test_the_alert_words_name_organizations_and_counts_only() -> None:
     )
 
 
+@pytest.mark.skipif(
+    not (
+        Path(__file__).resolve().parents[3] / "services/ingest/src/kestrel_ingest/alerts"
+    ).exists(),
+    reason="open-core mode: requires alerts module",
+)
 def test_no_message_dates_a_lobbying_event_as_an_action() -> None:
     """The event has no occurred_on, so email and Slack say when it was detected, never "acted"."""
     from kestrel_ingest.alerts import message, slack_send
@@ -618,6 +630,12 @@ def test_no_message_dates_a_lobbying_event_as_an_action() -> None:
         assert "detected" in said.lower() and "acted " not in said.lower()
 
 
+@pytest.mark.skipif(
+    not (
+        Path(__file__).resolve().parents[3] / "services/ingest/src/kestrel_ingest/alerts"
+    ).exists(),
+    reason="open-core mode: requires alerts module",
+)
 def test_a_lobbying_or_sign_in_link_opens_its_section() -> None:
     from kestrel_ingest.alerts.send import bill_url_with_event
 

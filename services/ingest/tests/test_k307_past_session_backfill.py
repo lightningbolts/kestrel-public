@@ -555,6 +555,10 @@ def test_a_failed_backfill_holds_the_state_scheduled_runs(tmp_path: Path) -> Non
     assert rc == 0 and calls == ["worker python -m kestrel_ingest.openstates.live due --state mi"]
 
 
+@pytest.mark.skipif(
+    not (Path(__file__).resolve().parents[3] / "infra/cron").exists(),
+    reason="open-core mode: requires infra/cron",
+)
 def test_the_command_is_documented_and_not_scheduled() -> None:
     readme = (ROOT / "infra" / "openstates" / "README.md").read_text()
     assert "--session" in readme and "0380" in readme
