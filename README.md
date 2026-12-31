@@ -16,7 +16,7 @@ Kestrel is more than a bill tracker. It connects the full lifecycle of lawmaking
   - Roll-call votes with normalized `Aye`/`Nay` tallies, party-break detection, close-vote detection, and committee rosters
   - Hearing calendars, agendas, and upcoming deadlines
 - **Codified Law (Statutes & U.S. Code)**
-  - Structured readers for 45+ state statutory codes and the U.S. Code
+  - Structured readers for 44 state statutory codes, Washington, D.C., and the U.S. Code
   - Cross-links between pending bills and the statutory sections they amend, plus cross-state law comparison
 - **Administrative Rulemaking & Executive Orders**
   - Federal and state agency rulemaking filings, stages, effective dates, and active public-comment deadlines
