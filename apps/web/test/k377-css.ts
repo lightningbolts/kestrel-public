@@ -25,6 +25,11 @@ export function workspaceStylesheetFiles(): string[] {
       if (!out.includes(m[1] as string)) out.push(m[1] as string);
     }
   }
+  if (out.length === 0) {
+    for (const f of ["styles/workspace.css", "styles/workspace-pages.css"]) {
+      if (existsSync(join(APP, f))) out.push(f);
+    }
+  }
   return out;
 }
 
