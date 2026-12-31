@@ -147,7 +147,7 @@ jobs:
       - name: make test-web
         env:
           WEB_DB_NAME: ${{ env.KESTREL_DB_NAME }}
-          VITEST_MAX_WORKERS: "4"
+          VITEST_MAX_WORKERS: "2"
         run: make test-web
 
       - name: Keep the traces of failed journeys
