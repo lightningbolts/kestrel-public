@@ -44,7 +44,7 @@ jobs:
     needs: prep
     if: needs.prep.outputs.same != 'true'
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 75
     env:
       KESTREL_DB_NAME: ci_py_${{ github.run_id }}_${{ github.run_attempt }}
       KESTREL_SCRATCH_DROP: end
@@ -87,7 +87,7 @@ jobs:
       - name: make test-python
         env:
           PYTEST_ADDOPTS: --basetemp=${{ runner.temp }}/pytest
-          PYTEST_WORKERS: "4"
+          PYTEST_WORKERS: "2"
         run: make test-python
 
       - name: Drop this run's databases
@@ -121,7 +121,22 @@ jobs:
       - name: Install fonts
         run: |
           sudo apt-get update -qq
-          sudo apt-get install -y -qq fonts-liberation
+          sudo apt-get install -y -qq fonts-liberation fontconfig
+          sudo tee /etc/fonts/local.conf >/dev/null <<'EOF'
+          <?xml version="1.0"?>
+          <!DOCTYPE fontconfig SYSTEM "urn:fontconfig:fonts.dtd">
+          <fontconfig>
+            <alias>
+              <family>sans-serif</family>
+              <prefer><family>Liberation Sans</family></prefer>
+            </alias>
+            <alias>
+              <family>system-ui</family>
+              <prefer><family>Liberation Sans</family></prefer>
+            </alias>
+          </fontconfig>
+          EOF
+          sudo fc-cache -f
 
       - name: make setup
         run: make setup
