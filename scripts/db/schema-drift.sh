@@ -20,9 +20,13 @@ done
 "$psql" "$from_sql" -f - < "$root/packages/schema/schema.sql"
 "$root/scripts/db/migrate.sh" "$from_migrations" > /dev/null
 
+extra_excludes=()
+if [ ! -d "$root/packages/schema/drizzle" ]; then
+  extra_excludes+=(--exclude-schema=app)
+fi
 snapshot() {
   "${compose[@]}" pg_dump -U kestrel -d "$1" --schema-only \
-      --exclude-schema=drizzle --exclude-table=public.alembic_version \
+      --exclude-schema=drizzle --exclude-table=public.alembic_version "${extra_excludes[@]}" \
     | grep -v -E '^\\(un)?restrict ' # pg_dump adds a random key on these lines
   echo "-- pg_partman settings"
   "$psql" "$1" -At -c "select parent_table, control, partition_interval, premake, automatic_maintenance

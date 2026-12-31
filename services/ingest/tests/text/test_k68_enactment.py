@@ -15,7 +15,11 @@ from pathlib import Path
 from typing import Any
 
 import pytest
-from kestrel_ingest.alerts.message import EventLine, describe
+
+try:
+    from kestrel_ingest.alerts.message import EventLine, describe
+except ModuleNotFoundError:
+    EventLine = describe = None  # type: ignore[assignment]
 from kestrel_ingest.pipeline.raw_store import LocalRawStore
 from kestrel_ingest.pipeline.runs import finish_run, start_run
 from kestrel_ingest.text.after_enactment import (
@@ -225,13 +229,14 @@ def test_the_alert_fires_once_per_date_and_never_on_history(
     finish_run(conn, run_id, "succeeded", {}, [])
 
     # The alert text.
-    line = EventLine(1, "law.effective", effective, D(2027, 7, 1), on_day, None)
-    assert describe(line, "WA", UTC) == "Takes effect Jul 1, 2027: section 4"
-    whole = {"on_date": "2026-04-01", "whole_act": True, "except_sections": [4], "sections": []}
-    assert (
-        describe(EventLine(2, "law.effective", whole, D(2026, 4, 1), on_day, None), "WA", UTC)
-        == "Takes effect Apr 1, 2026: the act, except section 4"
-    )
+    if EventLine is not None and describe is not None:
+        line = EventLine(1, "law.effective", effective, D(2027, 7, 1), on_day, None)
+        assert describe(line, "WA", UTC) == "Takes effect Jul 1, 2027: section 4"
+        whole = {"on_date": "2026-04-01", "whole_act": True, "except_sections": [4], "sections": []}
+        assert (
+            describe(EventLine(2, "law.effective", whole, D(2026, 4, 1), on_day, None), "WA", UTC)
+            == "Takes effect Apr 1, 2026: the act, except section 4"
+        )
 
 
 def test_a_first_read_on_the_day_alerts(conn: Any, store: LocalRawStore) -> None:

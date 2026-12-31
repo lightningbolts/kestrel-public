@@ -149,7 +149,7 @@ def counts(conn: Any) -> tuple[Any, ...]:
     try:
         return query(
             su,
-            "select (select count(*) from core.bill_events), (select count(*) from app.deliveries),"
+            "select (select count(*) from core.bill_events), (select case when to_regclass('app.deliveries') is null then 0 else (xpath('/row/c/text()', query_to_xml('select count(*) as c from app.deliveries', false, true, '')))[1]::text::int end),"  # noqa: E501
             " (select max(changed_at) from core.bills), (select count(*) from core.bills)",
         )[0]
     finally:

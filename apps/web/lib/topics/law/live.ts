@@ -3,7 +3,7 @@
 // one: the first states to arrive turn the empty section into the map, which draws the button and its
 // line anew, and a run held by the old one ended there. It stops when the reader leaves the topic.
 import { compareLaw, type LawProgress, type LawRun } from "./run";
-import type { SavedKey } from "@/lib/ai/client/keys";
+import type { SavedKey } from "@/lib/workspace-slots/client";
 import { DONE_TAP, tap } from "@/lib/haptics";
 
 export type LawPhase =

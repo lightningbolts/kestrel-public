@@ -3,9 +3,9 @@
 // precomputed by the worker; the page only reads it. Inserted words are underlined, removed words
 // struck through and muted (design spec section 8), never colored red or blue (AGENTS.md section 8).
 import { VersionLabel } from "@/components/Define";
-import { AskAboutButton } from "@/components/assistant/AskAboutButton";
+import { AskAboutButton } from "@/lib/workspace-slots/client";
 import { type FormAction } from "@/components/ActionForm";
-import { MarkReviewedForm } from "@/components/PositionSelect";
+import { MarkReviewedForm } from "@/lib/workspace-slots/server";
 import { CompareForm } from "@/components/CompareForm";
 import { JumpLink } from "@/components/JumpLink";
 import { MenuSelect } from "@/components/MenuSelect";

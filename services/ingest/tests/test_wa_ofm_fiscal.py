@@ -23,7 +23,11 @@ from zoneinfo import ZoneInfo
 
 import pg8000.dbapi
 import pytest
-from kestrel_ingest.alerts.message import EventLine, describe
+
+try:
+    from kestrel_ingest.alerts.message import EventLine, describe
+except ModuleNotFoundError:
+    EventLine = describe = None  # type: ignore[assignment]
 from kestrel_ingest.backfill.rawstore import DirStore
 from kestrel_ingest.backfill.seed import ensure_state
 from kestrel_ingest.fiscal import live, store
@@ -302,6 +306,8 @@ def test_a_broken_pdf_fails() -> None:
 
 
 def test_the_alert_says_what_was_published() -> None:
+    if EventLine is None or describe is None:
+        pytest.skip("open-core mode")
     tz = ZoneInfo("America/Los_Angeles")
 
     def say(payload: dict[str, Any]) -> str:

@@ -10,7 +10,7 @@ import { MODAL_SELECTOR, SEQUENCE_MS, interpretKey, modalOpen, nextRow, rowPickB
 import { parseRecentPath, watchRecentView } from "@/lib/recentPublic";
 import { clickMode, type InputMode } from "@/lib/inputMode";
 import { useSoftNav } from "@/lib/softNav";
-import { useAssistantStore } from "./assistant/AssistantProvider";
+import { useAssistantStore } from "@/lib/workspace-slots/client";
 import { useBillOpen } from "./BillOpenSwitch";
 import { showPageLoading } from "./PageLoading";
 import { closeDialog, useModal } from "./useModal";

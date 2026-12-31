@@ -2,8 +2,11 @@
 // search route and the search dialog: query normalization, bill-number keys, the prefix text
 // query, and match highlighting. Nothing here touches the database.
 import { STATE_NAMES } from "@/lib/fips";
-import type { FollowPlace, FollowRef } from "@/lib/follow/panel";
-import type { TrackWorkspace } from "@/lib/data/track";
+import type {
+  OpenCoreFollowPlace as FollowPlace,
+  OpenCoreFollowRef as FollowRef,
+  OpenCoreTrackTarget as TrackWorkspace,
+} from "@/lib/workspace-slots/server";
 import { BILL_PREFIXES, parseIdentifier } from "@/lib/identifiers";
 
 /** The longest query the route reads. Anything past it is dropped. */

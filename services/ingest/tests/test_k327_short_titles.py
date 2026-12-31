@@ -270,7 +270,10 @@ def test_real_run_fixes_short_titles_with_no_events_or_deliveries(
     store = LocalRawStore(tmp_path / "raw")
     seed(conn, store)
     events = rows(conn, "select count(*) from core.bill_events")[0][0]
-    deliveries = admin(name, "select count(*) from app.deliveries")[0][0]
+    deliveries = admin(
+        name,
+        "select case when to_regclass('app.deliveries') is null then 0 else (xpath('/row/c/text()', query_to_xml('select count(*) as c from app.deliveries', false, true, '')))[1]::text::int end",  # noqa: E501
+    )[0][0]
     raws = rows(conn, "select count(*) from ingest.raw_objects")[0][0]
 
     result = run(conn, store, [], today=TODAY)
@@ -285,7 +288,13 @@ def test_real_run_fixes_short_titles_with_no_events_or_deliveries(
     assert rows(conn, "select count(*) from core.bill_events where run_id = %s", result.run_id) == [
         (0,)
     ]
-    assert admin(name, "select count(*) from app.deliveries")[0][0] == deliveries
+    assert (
+        admin(
+            name,
+            "select case when to_regclass('app.deliveries') is null then 0 else (xpath('/row/c/text()', query_to_xml('select count(*) as c from app.deliveries', false, true, '')))[1]::text::int end",  # noqa: E501
+        )[0][0]
+        == deliveries
+    )
     assert rows(
         conn, "select adapter, kind, status from ingest.runs where id = %s", result.run_id
     ) == [(ADAPTER, "backfill", "succeeded")]

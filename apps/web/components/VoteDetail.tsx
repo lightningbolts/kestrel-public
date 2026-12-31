@@ -23,7 +23,7 @@ import {
   type Seat,
   type Tile,
 } from "@/lib/seats";
-import { AskAboutButton } from "./assistant/AskAboutButton";
+import { AskAboutButton } from "@/lib/workspace-slots/client";
 import { DistrictMapPanel } from "./DistrictMapPanel";
 import { CommitteeSelect } from "./CommitteeSelect";
 import { PartyGroups } from "./PartyGroups";

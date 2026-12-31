@@ -8,6 +8,10 @@ root="$(cd "$(dirname "$0")/../.." && pwd)"
 psql="$root/scripts/db/psql.sh"
 . "$root/scripts/db/cluster-lock.sh"
 schema="$root/packages/schema"
+if [ ! -d "$schema/drizzle" ]; then
+  echo "positions migration test skipped (open-core mode: no $schema/drizzle)"
+  exit 0
+fi
 db="${KESTREL_DB_NAME:-kestrel}_positions_migration"
 trap '"$psql" kestrel -c "drop database if exists $db with (force)" > /dev/null 2>&1 || true; rm -rf "${_lock:-}"' EXIT
 

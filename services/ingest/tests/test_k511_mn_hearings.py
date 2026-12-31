@@ -149,7 +149,9 @@ def deliveries(database: str) -> int:
     c = pg8000.dbapi.connect(host=HOST, database=database, user="kestrel", password="kestrel")
     try:
         cur = c.cursor()
-        cur.execute("select count(*) from app.deliveries")
+        cur.execute(
+            "select case when to_regclass('app.deliveries') is null then 0 else (xpath('/row/c/text()', query_to_xml('select count(*) as c from app.deliveries', false, true, '')))[1]::text::int end"  # noqa: E501
+        )
         return int(cur.fetchone()[0])
     finally:
         c.close()

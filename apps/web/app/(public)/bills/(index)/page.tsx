@@ -57,15 +57,13 @@ import { revalidatePath } from "next/cache";
 import { currentUserId, requireUserId } from "@/lib/workspace-slots/server";
 import { inWorkspace, NotFound, type WorkspaceTx } from "@/lib/db";
 import { live } from "@/lib/live/notify";
-import { checkBillLimit, LimitReached, PUBLIC_BILL_LIMIT } from "@/lib/data/limits";
-import { ChooseFirst, ensureWorkspaceWatchlist, inPersonalWorkspace } from "@/lib/data/personal";
+import { checkBillLimit, LimitReached, PUBLIC_BILL_LIMIT, ChooseFirst, ensureWorkspaceWatchlist, inPersonalWorkspace, targetsForBill, trackBill, trackTargets, withoutNames } from "@/lib/workspace-slots/server";
 import { CURRENT_WORKSPACE_COOKIE } from "@/lib/data/viewCookie";
 import { shortlistIds } from "@/lib/localShortlist";
 import { isAskable } from "@/lib/workspace-slots/server";
 import { hearingsHref, NO_HEARING_FILTERS } from "@/lib/hearing-filters";
-import { targetsForBill, trackBill, trackTargets, withoutNames } from "@/lib/data/track";
 import { OPEN_ITEMS } from "@/lib/data/openItems";
-import { TrackButton } from "@/components/TrackButton";
+import { TrackButton } from "@/lib/workspace-slots/client";
 import { LocalShortlist, type ShortlistMove } from "@/components/LocalShortlist";
 import type { Stage } from "@/lib/stages";
 

@@ -25,7 +25,11 @@ from kestrel_ingest.adapters.us_senate_floor.live import _days, run_live
 from kestrel_ingest.adapters.us_senate_floor.parse import SOURCE, floor_url
 from kestrel_ingest.adapters.us_senate_press.live import run_live as press_run
 from kestrel_ingest.adapters.us_senate_press.parse import SOURCE as PRESS_SOURCE
-from kestrel_ingest.alerts.message import EventLine, describe
+
+try:
+    from kestrel_ingest.alerts.message import EventLine, describe
+except ModuleNotFoundError:
+    EventLine = describe = None  # type: ignore[assignment]
 from kestrel_ingest.backfill.seed import US, ensure_congress
 from kestrel_ingest.pipeline.adapter import Cursor
 from kestrel_ingest.pipeline.raw_store import LocalRawStore
@@ -335,10 +339,11 @@ def test_lis_corrects_a_wrong_press_hint_once(conn: Any, store: LocalRawStore) -
     assert c["corrects"]["description"].startswith("Passed, 61-34:")
     assert ("us-senate-press", "2026-11-19", "final", "corrected", True) in rows(conn)
     # The email and Slack line reads as a correction, though LIS is itself an early result.
-    line = EventLine(1, "action.added", c, date(2026, 11, 19), MORNING["20261119"], "Senate")
-    text = describe(line, "us", ZoneInfo("America/New_York"))
-    assert text.startswith("Correction: Passed Senate with an amendment")
-    assert "the Senate Periodical Press Gallery had reported: Passed, 61-34:" in text
+    if EventLine is not None and describe is not None:
+        line = EventLine(1, "action.added", c, date(2026, 11, 19), MORNING["20261119"], "Senate")
+        text = describe(line, "us", ZoneInfo("America/New_York"))
+        assert text.startswith("Correction: Passed Senate with an amendment")
+        assert "the Senate Periodical Press Gallery had reported: Passed, 61-34:" in text
     # BILLSTATUS agrees with LIS: nothing more is sent.
     official = billstatus(conn, store, billstatus_file(HR2347), "live")
     added = payloads(conn, official)

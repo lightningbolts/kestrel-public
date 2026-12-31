@@ -205,6 +205,10 @@ def test_bill_sources() -> None:
     assert "openstates" not in sources.values()
 
 
+@pytest.mark.skipif(
+    not (Path(__file__).resolve().parents[3] / "packages/schema/drizzle").exists(),
+    reason="open-core mode: requires app schema",
+)
 def test_refresh_schedule() -> None:
     cron = Path(__file__).resolve().parents[3] / "infra/cron/crontab"
     runs = [
@@ -219,6 +223,10 @@ def test_refresh_schedule() -> None:
 
 
 @pytest.mark.parametrize("delay_days", [1, 3])
+@pytest.mark.skipif(
+    not (Path(__file__).resolve().parents[3] / "packages/schema/drizzle").exists(),
+    reason="open-core mode: requires app schema",
+)
 def test_late_delivery(db: Any, delay_days: int) -> None:
     ensure_wa(db, "2025-2026")
     cur = db.cursor()

@@ -43,3 +43,27 @@ export function AvatarMenu(_props: {
 export function NotOnAccountPages({ children }: { children: ReactNode; instead?: ReactNode }) {
   return <>{children}</>;
 }
+
+export function TrackButton(_props: Record<string, unknown>) {
+  return null;
+}
+
+export type SavedKey = { provider: string; model: string; key: string };
+
+export function useAssistantStore(): { signedIn: boolean } {
+  return { signedIn: false };
+}
+
+export function askAiAbout(..._args: unknown[]): void {}
+
+export function districtMapMount(..._args: unknown[]): unknown {
+  return null;
+}
+
+export function trendMount(..._args: unknown[]): unknown {
+  return null;
+}
+
+export function getKey(): SavedKey | null {
+  return null;
+}

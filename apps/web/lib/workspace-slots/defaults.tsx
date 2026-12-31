@@ -20,11 +20,19 @@ export async function currentUserId(): Promise<string | null> {
   return null;
 }
 
-export async function requireUserId(): Promise<string> {
+export async function requireUserId(_back?: string): Promise<string> {
   throw new Error("Sign-in requires workspace mode");
 }
 
-export async function headerIdentity(_userId?: string | null): Promise<null> {
+export type OpenCoreHeaderIdentity = {
+  id: string;
+  unread: number;
+  avatarUrl?: string | null;
+  name?: string | null;
+  email?: string | null;
+};
+
+export async function headerIdentity(_userId?: string | null): Promise<OpenCoreHeaderIdentity | null> {
   return null;
 }
 
@@ -37,20 +45,24 @@ export async function followProps<R extends OpenCoreFollowRef>(
   return { ...ref, back, places: null };
 }
 
+export type OpenCoreFollowTargets = Map<string, OpenCoreFollowPlace[]> & {
+  workspaces: { slug: string; name?: string; canEdit: boolean; people: string[] }[];
+};
+
 export async function followTargets(
   _userId: string,
   _personIds: string[],
   _options?: unknown,
-): Promise<Map<string, OpenCoreFollowPlace[]>> {
-  return new Map();
+): Promise<OpenCoreFollowTargets> {
+  return Object.assign(new Map<string, OpenCoreFollowPlace[]>(), { workspaces: [] });
 }
 
 export async function followTargetsOn(
   _client: unknown,
   _userId: string,
   _personIds: string[],
-): Promise<Map<string, OpenCoreFollowPlace[]>> {
-  return new Map();
+): Promise<OpenCoreFollowTargets> {
+  return Object.assign(new Map<string, OpenCoreFollowPlace[]>(), { workspaces: [] });
 }
 
 export async function followPerson(_tx: unknown, _personId: string): Promise<string> {
@@ -78,11 +90,11 @@ export function previousWithText<V>(_versions: V[], _version: V): V | null {
   return null;
 }
 
-export function committeePanelAsOf(_input: unknown): string | null {
+export function committeePanelAsOf(..._args: unknown[]): string | null {
   return null;
 }
 
-export function personPanelAsOf(_input: unknown): string | null {
+export function personPanelAsOf(..._args: unknown[]): string | null {
   return null;
 }
 
@@ -90,7 +102,7 @@ export function newestAsOf(..._values: (Date | string | null | undefined)[]): st
   return null;
 }
 
-export function nationalMount(_asOf: string | null): unknown {
+export function nationalMount(..._args: unknown[]): unknown {
   return null;
 }
 
@@ -115,3 +127,141 @@ export const WORKSPACE_ENABLED = false;
 export function AskAiSection(_props: Record<string, unknown>): ReactNode {
   return null;
 }
+
+export const BLOCKED_FISCAL: readonly string[] = [];
+export const BLOCKED_TESTIMONY: readonly string[] = [];
+export const BLOCKED_TEXT_HOSTS: readonly string[] = [];
+export function blockedTextUrl(_url: string): boolean {
+  return false;
+}
+
+export const PUBLIC_BILL_LIMIT = 50;
+
+export class LimitReached extends Error {
+  constructor(message = "Limit reached") {
+    super(message);
+  }
+}
+
+export class ChooseFirst extends Error {
+  constructor(message = "Choose a workspace first") {
+    super(message);
+  }
+}
+
+export class PositionsChangedError extends Error {
+  constructor(message = "Positions changed") {
+    super(message);
+  }
+}
+
+export async function checkBillLimit(..._args: unknown[]): Promise<number> {
+  return PUBLIC_BILL_LIMIT;
+}
+
+export async function ensureWorkspaceWatchlist(..._args: unknown[]): Promise<string> {
+  throw new Error("Workspace mode required");
+}
+
+export async function inPersonalWorkspace<T>(_userId: string, _fn: (tx: never) => Promise<T>): Promise<T> {
+  throw new Error("Workspace mode required");
+}
+
+export async function listById(..._args: unknown[]): Promise<{ id: string; clientId: string | null } | null> {
+  return null;
+}
+
+export async function removeItems(..._args: unknown[]): Promise<number> {
+  return 0;
+}
+
+export async function workspaceHolder(..._args: unknown[]): Promise<{ id: string; slug: string; name: string } | null> {
+  return null;
+}
+
+export type OverlayNode = {
+  bills: number;
+  support: number;
+  oppose: number;
+  other: number;
+  side: "support" | "oppose" | "mixed" | "neutral" | "none";
+};
+
+export type LawOverlay = {
+  slug: string;
+  name: string;
+  nodes: Record<string, OverlayNode>;
+  totalBills: number;
+};
+
+export type LawStepResult =
+  | { status: "done" }
+  | { status: "busy" }
+  | { status: "cached" }
+  | { status: "refused" }
+  | { status: "failed"; kind: "key_rejected" | "provider_limited" | "provider_error" | "limit_reached" | "refused" | "unreadable" | "no_law" | "too_few" | "unauthorized" | "failed" | "stopped" };
+
+export async function heldCodes(..._args: unknown[]): Promise<string[]> {
+  return [];
+}
+
+export async function storedLaw(..._args: unknown[]): Promise<import("@/lib/topics/law/compare").StoredLaw | null> {
+  return null;
+}
+
+export function PositionText(_props: Record<string, unknown>): ReactNode {
+  return null;
+}
+
+export function MarkReviewedForm(_props: Record<string, unknown>): ReactNode {
+  return null;
+}
+
+export function TrackButton(_props: Record<string, unknown>): ReactNode {
+  return null;
+}
+
+export type OpenCoreTrackTarget = {
+  slug: string;
+  name?: string;
+  canEdit: boolean;
+  lists: { id: string; name: string; tracked: boolean }[];
+};
+
+export async function trackTargets(..._args: unknown[]): Promise<Map<string, OpenCoreTrackTarget[]>> {
+  return new Map();
+}
+
+export async function trackTargetsOn(..._args: unknown[]): Promise<Map<string, OpenCoreTrackTarget[]>> {
+  return new Map();
+}
+
+export function targetsForBill(_raw: unknown, _billId: string): OpenCoreTrackTarget[] {
+  return [];
+}
+
+export async function trackBill(..._args: unknown[]): Promise<void> {}
+
+export function withoutNames<T>(value: T): T {
+  return value;
+}
+
+export async function recordPublicView(..._args: unknown[]): Promise<void> {}
+
+export async function lawWorkspace(..._args: unknown[]): Promise<{ slug: string; name: string } | null> {
+  return null;
+}
+
+export async function lawWorkspaceOn(..._args: unknown[]): Promise<{ slug: string; name: string } | null> {
+  return null;
+}
+
+export async function lawOverlay(..._args: unknown[]): Promise<LawOverlay | null> {
+  return null;
+}
+
+export async function workspaceItems(..._args: unknown[]): Promise<never[]> {
+  return [];
+}
+
+export async function withReader(..._args: unknown[]): Promise<void> {}

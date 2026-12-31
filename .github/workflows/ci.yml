@@ -59,10 +59,14 @@ jobs:
         with:
           version: "0.12.23"
 
-      - name: Check Tesseract
+      - name: Install Tesseract
         if: steps.tested.outputs.same != 'true'
-        # installed (pacman: tesseract, tesseract-data-eng); the job needs no sudo.
-        run: tesseract --list-langs | grep -qx eng || { echo "install tesseract and tesseract-data-eng on the runner host" >&2; exit 1; }
+        run: |
+          if ! tesseract --list-langs 2>/dev/null | grep -qx eng; then
+            sudo apt-get update -qq
+            sudo apt-get install -y -qq tesseract-ocr tesseract-ocr-eng
+          fi
+          tesseract --list-langs | grep -qx eng
 
       - name: make setup
         if: steps.tested.outputs.same != 'true'
@@ -97,14 +101,13 @@ jobs:
           # pytest-xdist workers, each with its own copy of the run's database (decision 0501).
           # Up to six jobs share the host's 24 cores and one Postgres (max_connections 100): six
           # workers hold about 12 connections, so six jobs at once stay well under it.
-          PYTEST_WORKERS: "6"
+          PYTEST_WORKERS: "3"
           # The web tests run beside the Python tests, in their own copy of the database: pytest
           # copies the first one, which Postgres refuses while anyone is connected (decision 0922).
           # -k lets one side finish when the other fails, so one run shows every failure.
           WEB_DB_NAME: ${{ env.KESTREL_DB_NAME }}_web
-          # Vitest would start 23 workers beside pytest's six, more than the host has cores for,
-          # and tests that wait on a browser ran out of time (decision 0922).
-          VITEST_MAX_WORKERS: "12"
+          # Keep total workers within the GitHub-hosted runner's vCPU budget.
+          VITEST_MAX_WORKERS: "3"
         run: |
           scripts/db/psql.sh kestrel -c "create database \"$WEB_DB_NAME\" template \"$KESTREL_DB_NAME\""
           make -j2 -k test

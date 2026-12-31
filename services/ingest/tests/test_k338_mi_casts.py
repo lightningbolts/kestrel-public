@@ -298,7 +298,10 @@ def events_and_deliveries(conn: Any) -> tuple[int, int]:
     ((events,),) = query(conn, "select count(*) from core.bill_events")
     owner = connect("kestrel")  # the normalizer role cannot read app tables (rule 2)
     try:
-        ((deliveries,),) = query(owner, "select count(*) from app.deliveries")
+        ((deliveries,),) = query(
+            owner,
+            "select case when to_regclass('app.deliveries') is null then 0 else (xpath('/row/c/text()', query_to_xml('select count(*) as c from app.deliveries', false, true, '')))[1]::text::int end",  # noqa: E501
+        )
     finally:
         owner.close()
     return int(events), int(deliveries)

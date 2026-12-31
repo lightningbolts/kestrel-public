@@ -5,6 +5,7 @@
 // At 640 px and below the columns fold into one group of <details> accordions (decision 0791);
 // above it they stay a plain four-column grid. The bottom row stacks.
 import type { ReactNode } from "react";
+import { WORKSPACE_ENABLED } from "@/lib/workspace-slots/server";
 import { BillOpenSwitch } from "./BillOpenSwitch";
 import { FooterGroup } from "./FooterGroup";
 import { ThemeToggle } from "./ThemeToggle";
@@ -38,8 +39,12 @@ export const FOOTER_COLUMNS: { heading: string; links: [string, string][] }[] = 
     heading: "Take part",
     links: [
       ["/civic", "Civic tools"],
-      ["/for-organizations", "Kestrel for organizations"],
-      ["/w", "Your workspaces"],
+      ...(WORKSPACE_ENABLED
+        ? ([
+            ["/for-organizations", "Kestrel for organizations"],
+            ["/w", "Your workspaces"],
+          ] as [string, string][])
+        : []),
     ],
   },
   {

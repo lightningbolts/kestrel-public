@@ -27,7 +27,7 @@ import { CopyCitationButton } from "@/components/CopyCitationButton";
 import { ShareButton } from "@/lib/workspace-slots/client";
 import { placeLabel } from "@/lib/congress";
 import { siteUrl } from "@/lib/site";
-import { CURRENT_WORKSPACE_COOKIE } from "@/lib/data/views";
+import { CURRENT_WORKSPACE_COOKIE } from "@/lib/data/viewCookie";
 import {
   dedupeHistory,
   displayHeading,
@@ -36,7 +36,7 @@ import {
 } from "@/lib/data/statutes";
 import { loadLawNode, loadLawPart } from "@/lib/data/lawPages";
 import { RulesForStatute } from "@/components/rules/RulesForStatute";
-import { lawOverlay, lawWorkspace } from "@/lib/data/statuteOverlay";
+import { lawOverlay, lawWorkspace } from "@/lib/workspace-slots/server";
 import { formatCount, formatDate, formatDateTime, plural } from "@/lib/format";
 import { withQuery } from "@/lib/paging";
 import {
