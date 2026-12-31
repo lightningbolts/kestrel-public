@@ -1,7 +1,7 @@
 // The site's whole stylesheet as the browser gets it (K-377, decision 0447): app/globals.css, then
 // each area file under app/styles, in the order app/layout.tsx imports them. Tests that look for a
 // rule read this, so a rule moving between the files never breaks them.
-import { readFileSync } from "node:fs";
+import { existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 
 const APP = join(__dirname, "..", "app");
@@ -19,8 +19,15 @@ export function stylesheetFiles(): string[] {
 export function workspaceStylesheetFiles(): string[] {
   const out: string[] = [];
   for (const layout of ["w/[ws]/layout.tsx", "account/layout.tsx", "assistant/layout.tsx"]) {
-    for (const m of readFileSync(join(APP, layout), "utf8").matchAll(/^import "@\/app\/((?:styles\/)?[\w-]+\.css)";$/gm)) {
+    const file = join(APP, layout);
+    if (!existsSync(file)) continue;
+    for (const m of readFileSync(file, "utf8").matchAll(/^import "@\/app\/((?:styles\/)?[\w-]+\.css)";$/gm)) {
       if (!out.includes(m[1] as string)) out.push(m[1] as string);
+    }
+  }
+  if (out.length === 0) {
+    for (const f of ["styles/workspace.css", "styles/workspace-pages.css"]) {
+      if (existsSync(join(APP, f))) out.push(f);
     }
   }
   return out;

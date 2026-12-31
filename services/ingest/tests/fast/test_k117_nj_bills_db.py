@@ -345,6 +345,10 @@ def test_open_states_actions_are_retired_on_the_takeover(conn: Any, store: Local
     assert actions_of(conn, "A425") == texts
 
 
+@pytest.mark.skipif(
+    not (Path(__file__).resolve().parents[4] / "infra/cron").exists(),
+    reason="open-core mode: requires infra/cron",
+)
 def test_the_cron_line_is_a_poller() -> None:
     """K-762 (decision 0726): the runner stays up an hour and probes the file every 15 seconds in
     session, so a rebuilt file (about 2 past the hour) is seen as soon as it lands. It takes no

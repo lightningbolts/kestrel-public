@@ -23,7 +23,7 @@ run_source() {
     "$psql" kestrel \
       -c "drop database if exists $db with (force)" \
       -c "create database $db template $tmpl"
-    if [ "$mode" = owner ]; then "$psql" "$db" -f - < "$schema/tests/owner_setup.sql"; fi
+    if [ "$mode" = owner ] && [ -d "$schema/drizzle" ]; then "$psql" "$db" -f - < "$schema/tests/owner_setup.sql"; fi
     if [ -d "$schema/drizzle" ]; then
       "$psql" "$db" -f - < "$schema/tests/schema_test.sql"
     else

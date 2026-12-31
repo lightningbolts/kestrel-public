@@ -13,7 +13,7 @@ import type { Stage } from "@/lib/stages";
 import { tally } from "@/lib/votes";
 import { roleWord } from "./MemberCard";
 import { PersonName } from "./PersonName";
-import { PositionText } from "./PositionSelect";
+import { PositionText } from "@/lib/workspace-slots/server";
 import { SourceLine } from "./SourceLine";
 import { StageBar } from "./StageBar";
 import { resultWord } from "./VotePanel";

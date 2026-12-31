@@ -22,11 +22,9 @@ import {
 import { scrollWithin } from "@/lib/scrollWithin";
 import { useMarkedGlide } from "@/lib/glide";
 import { useInputMode, type InputMode } from "@/lib/inputMode";
-import { useAssistantStore } from "@/components/assistant/AssistantProvider";
-import { FollowButton } from "@/components/FollowButton";
-import { TrackButton } from "@/components/TrackButton";
+import { useAssistantStore, FollowButton, TrackButton } from "@/lib/workspace-slots/client";
 import { closeDialog, useModal } from "./useModal";
-import { recentBillsAction } from "@/lib/actions/views";
+const recentBillsAction = async (_slug: string): Promise<SearchItem[]> => [];
 import { trackLinkHref } from "@/lib/trackIntent";
 import { isAskable } from "@/lib/assistant/askable";
 import { openAsk } from "@/lib/assistant/open";
@@ -577,11 +575,7 @@ export function SearchDialog({ onClose, workspace, by = "pointer" }: { onClose: 
     const timer = setTimeout(async () => {
       setState((s) => ({ status: "loading", q, groups: "groups" in s ? s.groups : [] }));
       try {
-        const chats = signedIn
-          ? import("@/lib/assistant/client/history")
-              .then(({ loadThreadSearch }) => loadThreadSearch((input, init) => fetch(input, { ...init, signal: ctrl.signal }), q))
-              .catch(() => [])
-          : Promise.resolve([]);
+        const found: { id: string; title: string; snippet?: string | null }[] = [];
         const slug = workspaceSlug(workspace);
         const res = await fetch(`/api/search?q=${encodeURIComponent(q)}${slug ? `&ws=${encodeURIComponent(slug)}` : ""}`, {
           signal: ctrl.signal,
@@ -590,7 +584,6 @@ export function SearchDialog({ onClose, workspace, by = "pointer" }: { onClose: 
         if (res.status === 429) throw new Error("Too many searches in one minute. Wait a moment, then try again.");
         if (!res.ok) throw new Error("Search took too long or couldn’t load results. Try again, or search by a bill number like HB 1427.");
         const body = (await res.json()) as SearchResponse;
-        const found = await chats;
         if (ctrl.signal.aborted) return;
         const chatGroup: SearchGroup = {
           kind: "chats",

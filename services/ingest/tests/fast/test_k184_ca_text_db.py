@@ -19,6 +19,7 @@ import zipfile
 from collections import Counter
 from collections.abc import Iterator
 from datetime import datetime
+from pathlib import Path
 from typing import Any
 
 import pg8000.dbapi
@@ -358,6 +359,10 @@ def _one(cur: Any, sql: str, *args: Any) -> Any:
     return cur.fetchone()[0]
 
 
+@pytest.mark.skipif(
+    not (Path(__file__).resolve().parents[4] / "packages/schema/drizzle").exists(),
+    reason="open-core mode: requires app schema",
+)
 def test_a_corrected_text_keeps_the_sections_saved_drafts_use(
     conn: Any, store: LocalRawStore, admin: Any
 ) -> None:

@@ -12,6 +12,7 @@ import uuid
 from collections import Counter
 from collections.abc import Iterator
 from datetime import date
+from pathlib import Path
 from typing import Any
 
 import pg8000.dbapi
@@ -284,6 +285,10 @@ def test_the_daily_people_import_keeps_the_house_service(
     assert _senate(conn) == (49, 49)
 
 
+@pytest.mark.skipif(
+    not (Path(__file__).resolve().parents[4] / "packages/schema/drizzle").exists(),
+    reason="open-core mode: requires app schema",
+)
 def test_a_followed_duplicate_points_at_the_kept_profile(
     fresh: tuple[Any, LocalRawStore], monkeypatch: pytest.MonkeyPatch
 ) -> None:

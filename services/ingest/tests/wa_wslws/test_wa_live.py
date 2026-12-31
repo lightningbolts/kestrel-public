@@ -278,6 +278,10 @@ def test_refuses_to_start_without_the_bot_identity(monkeypatch: pytest.MonkeyPat
         main([])
 
 
+@pytest.mark.skipif(
+    not (Path(__file__).resolve().parents[4] / "infra/cron").exists(),
+    reason="open-core mode: requires infra/cron",
+)
 def test_cron_runs_the_live_runner_as_a_poller() -> None:
     # K-762 (decision 0726): a one-hour poller started each minute, no longer every two minutes.
     lines = [

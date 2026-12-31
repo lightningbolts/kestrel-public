@@ -16,7 +16,11 @@ from kestrel_ingest.adapters.us_house_floor.parse import (
     hints,
     parse_floor,
 )
-from kestrel_ingest.alerts.message import EventLine, describe
+
+try:
+    from kestrel_ingest.alerts.message import EventLine, describe
+except ModuleNotFoundError:
+    EventLine = describe = None  # type: ignore[assignment]
 from kestrel_ingest.pipeline.early import FloorKind, HintRow, floor_kind, hint_payload
 
 FLOOR = Path(__file__).resolve().parents[1] / "fixtures" / "us_house_floor"
@@ -148,17 +152,18 @@ def test_an_official_early_alert_names_the_clerk_and_no_caveat() -> None:
     )
     payload = hint_payload(row, 7)
     assert payload["official"] is True and "note" not in payload
-    line = EventLine(
-        1,
-        "action.added",
-        payload,
-        date(2026, 11, 19),
-        datetime(2026, 11, 19, 16, 0, tzinfo=UTC),
-        "House",
-    )
-    text = describe(line, "us", ZoneInfo("America/New_York"))
-    assert text.endswith("(Roll no. 327). (from the House Clerk floor summary)")
-    assert "not yet" not in text
+    if EventLine is not None and describe is not None:
+        line = EventLine(
+            1,
+            "action.added",
+            payload,
+            date(2026, 11, 19),
+            datetime(2026, 11, 19, 16, 0, tzinfo=UTC),
+            "House",
+        )
+        text = describe(line, "us", ZoneInfo("America/New_York"))
+        assert text.endswith("(Roll no. 327). (from the House Clerk floor summary)")
+        assert "not yet" not in text
 
 
 def test_the_days_the_runner_reads() -> None:

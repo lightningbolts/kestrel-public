@@ -21,11 +21,11 @@ import {
   StatuteViewSwitch,
 } from "@/components/LawViews";
 import { StatuteWeb } from "@/components/StatuteWeb";
-import { CURRENT_WORKSPACE_COOKIE } from "@/lib/data/views";
+import { CURRENT_WORKSPACE_COOKIE } from "@/lib/data/viewCookie";
 import { codeFor, displayHeading, statutePath } from "@/lib/data/statutes";
 import { loadLawRoot } from "@/lib/data/lawPages";
 import { loadCodes } from "@/lib/data/statuteCodes";
-import { lawOverlay, lawWorkspace } from "@/lib/data/statuteOverlay";
+import { lawOverlay, lawWorkspace } from "@/lib/workspace-slots/server";
 import { formatCount, formatDateTime, plural } from "@/lib/format";
 import { capitalizeFirst } from "@/lib/sources";
 import {

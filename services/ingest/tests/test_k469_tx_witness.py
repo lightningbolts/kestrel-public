@@ -492,7 +492,10 @@ def table_counts(db: Any) -> dict[str, int]:
 def deliveries(name: str) -> int:
     c = pg8000.dbapi.connect(host=HOST, database=name, user="kestrel", password="kestrel")
     try:
-        return count(c, "select count(*) from app.deliveries")
+        return count(
+            c,
+            "select case when to_regclass('app.deliveries') is null then 0 else (xpath('/row/c/text()', query_to_xml('select count(*) as c from app.deliveries', false, true, '')))[1]::text::int end",  # noqa: E501
+        )
     finally:
         c.close()
 

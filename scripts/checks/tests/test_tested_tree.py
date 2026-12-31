@@ -78,12 +78,23 @@ def test_a_failed_lookup_runs_everything(
 
 def test_the_workflow_looks_only_on_a_first_run_on_main_and_records_last() -> None:
     workflow = yaml.safe_load((ROOT / ".github/workflows/ci.yml").read_text())
-    steps = workflow["jobs"]["ci"]["steps"]
-    at = next(i for i, s in enumerate(steps) if s.get("id") == "tested")
+    jobs = workflow["jobs"]
     first_on_main = "${{ github.event_name == 'push' && github.run_attempt == 1 }}"
+    pull = "github.event_name == 'pull_request'"
+    if "prep" in jobs:
+        prep_steps = jobs["prep"]["steps"]
+        at = next(i for i, s in enumerate(prep_steps) if s.get("id") == "tested")
+        assert prep_steps[at]["env"]["LOOK"] == first_on_main
+        for name in ("python", "web"):
+            assert jobs[name]["if"] == "needs.prep.outputs.same != 'true'"
+        ci_steps = jobs["ci"]["steps"]
+        assert [s["if"] for s in ci_steps[-2:]] == [pull] * 2
+        assert ci_steps[-1]["with"]["name"] == "tested-tree-${{ needs.prep.outputs.tree }}"
+        return
+    steps = jobs["ci"]["steps"]
+    at = next(i for i, s in enumerate(steps) if s.get("id") == "tested")
     assert steps[at]["env"]["LOOK"] == first_on_main
     # The record is stored after every check, and only when none failed: no `always()`.
-    pull = "github.event_name == 'pull_request'"
     assert [s["if"] for s in steps[-2:]] == [pull] * 2
     assert steps[-1]["with"]["name"] == "tested-tree-${{ steps.tested.outputs.tree }}"
     # Every other step runs unless the same code passed, and none is cut from a pull request.

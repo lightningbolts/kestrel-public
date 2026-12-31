@@ -3,7 +3,7 @@
 // from the shared cache: the reader who just had it compared must see it. A failed read leaves the
 // section out and never takes the page down.
 import { publicConnection, type PublicConnection } from "@/lib/cache";
-import { heldCodes, storedLaw } from "@/lib/ai/server/topicLaw";
+import { heldCodes, storedLaw } from "@/lib/workspace-slots/server";
 import type { TopicAddress } from "@/lib/topics/address";
 import { policyTopic } from "@/lib/topics/policies";
 import type { StoredLaw } from "./compare";

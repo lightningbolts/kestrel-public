@@ -17,27 +17,18 @@ concurrency:
   cancel-in-progress: ${{ github.ref != 'refs/heads/main' }}
 
 jobs:
-  ci:
-    # Required check on main. AGENTS.md section 4: every command must pass.
+  prep:
     if: github.event_name == 'push' || github.event.pull_request.head.repo.full_name == github.repository
-    # request CI on the shared runners (decision 0104).
     runs-on: ubuntu-latest
-    timeout-minutes: 60
-    # each run uses its own database, and its scratch databases share the prefix.
-    env:
-      KESTREL_DB_NAME: ci_${{ github.run_id }}_${{ github.run_attempt }}
-      # Drop scratch databases together at the end, not per fixture: one checkpoint for the run on
-      # the cluster six jobs share, and the step below drops them by prefix (decision 0547).
-      KESTREL_SCRATCH_DROP: end
+    timeout-minutes: 10
+    outputs:
+      tree: ${{ steps.tested.outputs.tree }}
+      same: ${{ steps.tested.outputs.same }}
     steps:
       - uses: actions/checkout@v7
         with:
-          fetch-depth: ${{ github.event_name != 'pull_request' && 1 || 0 }} # full history only on PRs for file-size check
-
+          fetch-depth: 1
       - name: Look for a passed check of this exact code
-        # A squash merge of an up-to-date branch gives main the very files the pull request's ci
-        # tested, so the push to main need not test them again (decision 0922). Any difference, or
-        # a lookup that fails, runs everything. "Re-run jobs" on main always runs everything.
         id: tested
         env:
           GH_TOKEN: ${{ github.token }}
@@ -49,69 +40,118 @@ jobs:
             python3 scripts/checks/tested_tree.py "$tree" >> "$GITHUB_OUTPUT"
           fi
 
+  python:
+    needs: prep
+    if: needs.prep.outputs.same != 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    env:
+      KESTREL_DB_NAME: ci_py_${{ github.run_id }}_${{ github.run_attempt }}
+      KESTREL_SCRATCH_DROP: end
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: ${{ github.event_name != 'pull_request' && 1 || 0 }}
+
       - uses: actions/setup-node@v7
-        if: steps.tested.outputs.same != 'true'
         with:
           node-version-file: .nvmrc
 
       - uses: astral-sh/setup-uv@v7
-        if: steps.tested.outputs.same != 'true'
         with:
           version: "0.12.23"
 
-      - name: Check Tesseract
-        if: steps.tested.outputs.same != 'true'
-        # installed (pacman: tesseract, tesseract-data-eng); the job needs no sudo.
-        run: tesseract --list-langs | grep -qx eng || { echo "install tesseract and tesseract-data-eng on the runner host" >&2; exit 1; }
+      - name: Install Tesseract
+        run: |
+          if ! tesseract --list-langs 2>/dev/null | grep -qx eng; then
+            sudo apt-get update -qq
+            sudo apt-get install -y -qq tesseract-ocr tesseract-ocr-eng
+          fi
+          tesseract --list-langs | grep -qx eng
 
       - name: make setup
-        if: steps.tested.outputs.same != 'true'
         run: make setup
 
       - name: make db-up
-        if: steps.tested.outputs.same != 'true'
-        # make db-up already runs scripts/db/migrate.sh.
         run: make db-up
 
       - name: make check
-        if: steps.tested.outputs.same != 'true'
-        # On a pull request, also check every blob its commits add, not just the final tree.
         run: make check RANGE="${{ github.event_name == 'pull_request' && format('{0}..HEAD', github.event.pull_request.base.sha) || '' }}"
 
       - name: Check migrations and decisions against other open pull requests
-        # Main does not require an up-to-date branch, so two pull requests could each add a
-        # migration after the same revision, or a decision with the same number, and break main
-        # together (decisions 0134, 0156).
         if: github.event_name == 'pull_request'
         env:
           GH_TOKEN: ${{ github.token }}
         run: uv run --frozen python scripts/checks/migration_collisions.py --pr ${{ github.event.pull_request.number }}
 
-      - name: make test
-        if: steps.tested.outputs.same != 'true'
+      - name: make test-python
         env:
-          # shared /tmp tmpfs and its per-user quota (decision 0475). TMPDIR stays /tmp, where
-          # scripts/db/cluster-lock.sh keeps the lock every runner shares. The runner context is
-          # readable in a step's env, not the job's.
           PYTEST_ADDOPTS: --basetemp=${{ runner.temp }}/pytest
-          # pytest-xdist workers, each with its own copy of the run's database (decision 0501).
-          # Up to six jobs share the host's 24 cores and one Postgres (max_connections 100): six
-          # workers hold about 12 connections, so six jobs at once stay well under it.
-          PYTEST_WORKERS: "6"
-          # The web tests run beside the Python tests, in their own copy of the database: pytest
-          # copies the first one, which Postgres refuses while anyone is connected (decision 0922).
-          # -k lets one side finish when the other fails, so one run shows every failure.
-          WEB_DB_NAME: ${{ env.KESTREL_DB_NAME }}_web
-          # Vitest would start 23 workers beside pytest's six, more than the host has cores for,
-          # and tests that wait on a browser ran out of time (decision 0922).
-          VITEST_MAX_WORKERS: "12"
+          PYTEST_WORKERS: "2"
+        run: make test-python
+
+      - name: Drop this run's databases
+        if: always()
         run: |
-          scripts/db/psql.sh kestrel -c "create database \"$WEB_DB_NAME\" template \"$KESTREL_DB_NAME\""
-          make -j2 -k test
+          scripts/db/psql.sh kestrel -At -c \
+            "select datname from pg_database where starts_with(datname, '$KESTREL_DB_NAME')" \
+            | xargs -r -P 16 -I{} scripts/db/psql.sh kestrel -q -c "drop database if exists \"{}\" with (force)"
+
+  web:
+    needs: prep
+    if: needs.prep.outputs.same != 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      KESTREL_DB_NAME: ci_web_${{ github.run_id }}_${{ github.run_attempt }}
+      KESTREL_SCRATCH_DROP: end
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 1
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: .nvmrc
+
+      - uses: astral-sh/setup-uv@v7
+        with:
+          version: "0.12.23"
+
+      - name: Install fonts
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq fonts-liberation fontconfig
+          sudo tee /etc/fonts/local.conf >/dev/null <<'EOF'
+          <?xml version="1.0"?>
+          <!DOCTYPE fontconfig SYSTEM "urn:fontconfig:fonts.dtd">
+          <fontconfig>
+            <alias>
+              <family>sans-serif</family>
+              <prefer><family>Liberation Sans</family></prefer>
+            </alias>
+            <alias>
+              <family>system-ui</family>
+              <prefer><family>Liberation Sans</family></prefer>
+            </alias>
+          </fontconfig>
+          EOF
+          sudo fc-cache -f
+
+      - name: make setup
+        run: make setup
+
+      - name: make db-up
+        run: make db-up
+
+      - name: make test-web
+        env:
+          WEB_DB_NAME: ${{ env.KESTREL_DB_NAME }}
+          VITEST_MAX_WORKERS: "2"
+        run: make test-web
 
       - name: Keep the traces of failed journeys
-        # Playwright writes one only for a journey that failed (decision 0952). The rows are test data.
-        if: failure() && steps.tested.outputs.same != 'true'
+        if: failure()
         uses: actions/upload-artifact@v7
         with:
           name: failed-journeys-${{ github.run_id }}-${{ github.run_attempt }}
@@ -120,25 +160,42 @@ jobs:
           if-no-files-found: ignore
 
       - name: List public routes
-        if: always() && steps.tested.outputs.same != 'true'
+        if: always()
         run: make public-routes SUMMARY="$GITHUB_STEP_SUMMARY"
 
-      # All at once: concurrent drops share one checkpoint (scripts/testing/scratch_db.py).
       - name: Drop this run's databases
-        if: always() && steps.tested.outputs.same != 'true'
+        if: always()
         run: |
           scripts/db/psql.sh kestrel -At -c \
             "select datname from pg_database where starts_with(datname, '$KESTREL_DB_NAME')" \
             | xargs -r -P 16 -I{} scripts/db/psql.sh kestrel -q -c "drop database if exists \"{}\" with (force)"
 
-      # Last, so it is stored only when every step above passed. A day is longer than a merge takes.
+  ci:
+    # Required check on main. Passes when prep found a matching tested tree, or both python and web succeeded.
+    needs: [prep, python, web]
+    if: always() && (github.event_name == 'push' || github.event.pull_request.head.repo.full_name == github.repository)
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Verify jobs passed
+        run: |
+          if [ "${{ needs.prep.outputs.same }}" = "true" ]; then
+            echo "Skipped: exact tree ${{ needs.prep.outputs.tree }} already passed CI."
+            exit 0
+          fi
+          if [ "${{ needs.python.result }}" != "success" ] || [ "${{ needs.web.result }}" != "success" ]; then
+            echo "CI failed: python=${{ needs.python.result }}, web=${{ needs.web.result }}" >&2
+            exit 1
+          fi
+
       - name: Record the code this check passed on
         if: github.event_name == 'pull_request'
-        run: echo "${{ steps.tested.outputs.tree }}" > "${{ runner.temp }}/tested-tree"
+        run: echo "${{ needs.prep.outputs.tree }}" > "${{ runner.temp }}/tested-tree"
+
       - uses: actions/upload-artifact@v7
         if: github.event_name == 'pull_request'
         with:
-          name: tested-tree-${{ steps.tested.outputs.tree }}
+          name: tested-tree-${{ needs.prep.outputs.tree }}
           path: ${{ runner.temp }}/tested-tree
           retention-days: 1
           overwrite: true

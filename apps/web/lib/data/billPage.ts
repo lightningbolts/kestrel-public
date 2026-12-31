@@ -5,7 +5,7 @@ import { billSummaries, billVersions, pickPair, versionDiff } from "@/lib/data/v
 import { canDraft, draftableVersions, draftClients, listDrafts } from "@/lib/data/drafts";
 import { billPositions } from "@/lib/data/positions";
 import { enactmentForBill } from "@/lib/data/enactment";
-import { workspaceHolder } from "@/lib/data/lists";
+import { workspaceHolder } from "@/lib/workspace-slots/server";
 
 export async function billPage(
   tx: WorkspaceTx,

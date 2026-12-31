@@ -1,8 +1,15 @@
 """K-897 keeps paced fetches outside the catch-up lane."""
 
+from pathlib import Path
+
+import pytest
 from test_k894_related_lane import ROOT, _slot_re
 
 
+@pytest.mark.skipif(
+    not (Path(__file__).resolve().parents[3] / "infra/cron").exists(),
+    reason="open-core mode: requires infra/cron",
+)
 def test_scheduled_text_lanes() -> None:
     lines = (ROOT / "infra/cron/crontab").read_text().splitlines()
     (worker,) = [
@@ -23,6 +30,10 @@ def test_scheduled_text_lanes() -> None:
     assert _slot_re("free_re").match("kestrel_ingest.text.fleet")
 
 
+@pytest.mark.skipif(
+    not (Path(__file__).resolve().parents[3] / "infra/cron").exists(),
+    reason="open-core mode: requires infra/cron",
+)
 def test_state_text_loaders_take_turns_in_the_live_lane() -> None:
     # Each holds one paced site; three of them filled the two catch-up slots, so daily jobs
     # (orders, people, fiscal, Open States) skipped. They now share one lock, so one writes at a

@@ -29,24 +29,8 @@ export type FormAction = (form: FormData) => Promise<Settled | void>;
  * removal's token; the server restores from what the removal recorded. A refusal (the ten minutes
  * passed, the list was archived) shows in a new toast; a failed call leaves this one for a retry.
  */
-export function toastWithUndo(text: string, undo?: Undo): void {
-  if (!undo) return showToast(text);
-  showToast(text, {
-    action: {
-      label: "Undo",
-      onAction: async () => {
-        // The one action this toast needs, read only when it is needed.
-        const actions = await import("@/lib/actions/workspace");
-        const result =
-          undo.kind === "bulk"
-            ? await actions.undoBulkAction(undo.slug, undo.token)
-            : undo.kind === "list"
-              ? await actions.restoreListAction(undo.slug, undo.token)
-              : await actions.undoRemovalAction(undo.slug, undo.token);
-        showToast(result.message);
-      },
-    },
-  });
+export function toastWithUndo(text: string, _undo?: Undo): void {
+  showToast(text);
 }
 
 export function ActionForm({

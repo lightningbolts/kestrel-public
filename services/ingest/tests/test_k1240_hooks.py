@@ -16,7 +16,11 @@ from kestrel_ingest.acceptance import wa as wa_acceptance
 from kestrel_ingest.adapters.ut_legislature import live as ut_live
 from kestrel_ingest.benchmark import collect as bench_collect
 from kestrel_ingest.pipeline import commit
-from kestrel_ingest.workspace_hooks import WorkspaceHooks
+
+try:
+    from kestrel_ingest.workspace_hooks import WorkspaceHooks
+except ModuleNotFoundError:
+    WorkspaceHooks = None  # type: ignore[assignment,misc]
 
 INGEST_SRC = pathlib.Path(__file__).resolve().parents[1] / "src" / "kestrel_ingest"
 PRIVATE_DIRS = frozenset({"alerts", "insights", "reports"})
@@ -59,6 +63,8 @@ def test_workspace_hooks_discovered_when_present() -> None:
     hooks.set_hooks(None)
     try:
         active = hooks.get_hooks()
+        if WorkspaceHooks is None:
+            pytest.skip("open-core mode")
         assert isinstance(active, WorkspaceHooks)
         assert "app.deliveries" in bench_collect.collect_sql()
     finally:

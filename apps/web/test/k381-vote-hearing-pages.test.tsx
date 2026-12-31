@@ -6,6 +6,7 @@
 // Other votes; hearings: legislature switch, day sections, pager), and Neon's strings word for word.
 import { renderToStaticMarkup } from "react-dom/server";
 import { beforeEach, describe, expect, it, vi } from "vitest";
+import { WORKSPACE_ENABLED } from "@/lib/workspace-slots/server";
 
 vi.mock("next/navigation", () => ({
   notFound: () => {
@@ -153,7 +154,7 @@ describe("the roll call page (Vote board)", () => {
       "h1 HB 1, Regards embalmers, funeral directors, and crematories",
       "h2 Result",
       "h3 Votes by party",
-      "h2 Ask AI",
+      ...(WORKSPACE_ENABLED ? ["h2 Ask AI"] : []),
       "h2 Every seat",
       "h2 Broke with their party",
       "h2 Full roll call",

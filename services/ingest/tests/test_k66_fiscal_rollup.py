@@ -20,7 +20,11 @@ import pytest
 from k16_seed import Seed, connect, one, scratch, seed  # noqa: F401  (scratch is a fixture)
 from kestrel_ingest.fiscal import rollup
 from kestrel_ingest.fiscal.rollup import BillFiscal, Note, Package, roll_up
-from kestrel_ingest.insights.compute import compute_all
+
+try:
+    from kestrel_ingest.insights.compute import compute_all
+except ModuleNotFoundError:
+    compute_all = None  # type: ignore[assignment]
 from test_wa_ofm_fiscal import Site, conn, fetch, raw_store, run  # noqa: F401  (fixtures)
 
 SRC = Path(__file__).parents[1] / "src" / "kestrel_ingest"
@@ -247,7 +251,13 @@ def scope(rows: list[dict[str, Any]], name: str) -> list[dict[str, Any]]:
     return next(r for r in rows if r["scope"] == name)["lines"]
 
 
+@pytest.mark.skipif(
+    not (Path(__file__).resolve().parents[3] / "packages/schema/drizzle").exists(),
+    reason="open-core mode: requires app schema",
+)
 def test_workspace_list_and_client_roll_ups(data: Seed, scratch: str) -> None:  # noqa: F811
+    if compute_all is None:
+        pytest.skip("open-core mode")
     b = data.bills  # even bills are Acme Timber's, odd ones Basin Growers' (k16_seed)
     package(data, 1, b[0], "2026-01-10")
     agency_note(data, 1, 3, b[0], 999)  # an older estimate of b[0]: not counted

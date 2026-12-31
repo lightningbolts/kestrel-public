@@ -4,6 +4,7 @@ list of hosts no fetch_text job reads, kept in step with the web app's list."""
 import re
 from pathlib import Path
 
+import pytest
 from kestrel_ingest.text.hosts import (
     BOT_CHALLENGE_HOSTS,
     ROBOTS_DISALLOWED_HOSTS,
@@ -30,6 +31,10 @@ def test_oklahoma_text_is_never_fetched() -> None:
     assert UNREACHABLE_HOSTS == BOT_CHALLENGE_HOSTS | ROBOTS_DISALLOWED_HOSTS
 
 
+@pytest.mark.skipif(
+    not (Path(__file__).resolve().parents[3] / "apps/web/lib/blockedSites.ts").exists(),
+    reason="open-core mode: requires blockedSites.ts",
+)
 def test_in_step_with_the_web_list() -> None:
     text = WEB_LIST.read_text()
     web = set()

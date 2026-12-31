@@ -306,6 +306,10 @@ def test_each_fast_adapter_is_its_jurisdictions_primary_source() -> None:
         assert precedence.is_primary(a.source, a.jurisdiction_id) == a.primary
 
 
+@pytest.mark.skipif(
+    not (Path(__file__).resolve().parents[4] / "infra/cron").exists(),
+    reason="open-core mode: requires infra/cron",
+)
 def test_the_crontab_runs_every_registered_live_runner() -> None:
     crontab = (Path(__file__).resolve().parents[4] / "infra" / "cron" / "crontab").read_text()
     for a in FAST_ADAPTERS:

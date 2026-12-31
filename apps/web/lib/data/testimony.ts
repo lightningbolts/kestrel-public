@@ -3,7 +3,7 @@
 // (AGENTS.md rule 11, decision 0522). Nothing here reads or returns a person's name: core.testimony
 // holds organizations, and core.testimony_counts holds numbers.
 import type { Reader } from "@/lib/data/bills";
-import { BLOCKED_TESTIMONY } from "@/lib/blockedSites";
+import { BLOCKED_TESTIMONY } from "@/lib/workspace-slots/server";
 import { nameCase } from "@/lib/nameCase";
 
 export type TestimonyPosition = "pro" | "con" | "other";

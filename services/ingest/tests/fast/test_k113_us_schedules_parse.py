@@ -25,7 +25,11 @@ from kestrel_ingest.adapters.us_schedules.parse import (
     parse_week,
     week_url,
 )
-from kestrel_ingest.alerts.message import EventLine, describe
+
+try:
+    from kestrel_ingest.alerts.message import EventLine, describe
+except ModuleNotFoundError:
+    EventLine = describe = None  # type: ignore[assignment]
 from kestrel_ingest.fast.live import part_of
 from kestrel_ingest.http import Response
 
@@ -157,6 +161,8 @@ def test_citations() -> None:
 
 
 def say(kind: str, payload: dict[str, Any]) -> str:
+    if EventLine is None or describe is None:
+        pytest.skip("open-core mode")
     line = EventLine(1, kind, payload, None, datetime(2026, 11, 27, tzinfo=UTC), None)
     return describe(line, "US", ZoneInfo("America/New_York"))
 

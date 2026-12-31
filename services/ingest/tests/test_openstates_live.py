@@ -516,6 +516,10 @@ def test_washington_is_never_run_live(command: str, capsys: pytest.CaptureFixtur
     assert "not run live" in capsys.readouterr().err
 
 
+@pytest.mark.skipif(
+    not (Path(__file__).resolve().parents[3] / "infra/cron").exists(),
+    reason="open-core mode: requires infra/cron",
+)
 def test_the_cron_table_runs_oregon_and_not_washington() -> None:
     """Since decision 0043 cron starts every state through scheduled-all.sh, which always runs
     Oregon (bills votes) and never Washington (tests/test_worker_jobs.py runs it)."""

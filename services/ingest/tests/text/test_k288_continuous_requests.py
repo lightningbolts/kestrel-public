@@ -18,6 +18,7 @@ import time
 from pathlib import Path
 from typing import Any
 
+import pytest
 from kestrel_ingest.fast.registry import FAST_ADAPTERS
 from kestrel_ingest.lease import LeasedConnection
 from kestrel_ingest.pipeline.raw_store import LocalRawStore
@@ -225,6 +226,10 @@ def _cron_line(module: str) -> str:
     )
 
 
+@pytest.mark.skipif(
+    not (Path(__file__).resolve().parents[4] / "infra/cron").exists(),
+    reason="open-core mode: requires infra/cron",
+)
 def test_the_crontab_runs_the_pollers_for_an_hour() -> None:
     requests_line = _cron_line("kestrel_ingest.text.requests")
     assert requests_line.startswith("* * * * * flock -n /tmp/kestrel-text-requests.lock ")
@@ -250,6 +255,10 @@ def test_the_crontab_runs_the_pollers_for_an_hour() -> None:
         assert lines[0].startswith("* * * * * flock -w 15 ") and "slot.sh" not in lines[0]
 
 
+@pytest.mark.skipif(
+    not (Path(__file__).resolve().parents[4] / "infra/cron").exists(),
+    reason="open-core mode: requires infra/cron",
+)
 def test_idaho_polls_every_5_minutes_within_its_target() -> None:
     line = _cron_line("kestrel_ingest.adapters.id_legislature.live")
     # On since the move back to Kestrel-1 (decision 0388); test_k315_crontab.py checks that.

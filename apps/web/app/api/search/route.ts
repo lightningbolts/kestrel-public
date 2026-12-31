@@ -1,11 +1,8 @@
 // GET /api/search?q=... (K-34, decision 0041): the global search behind Cmd-K and /. Public, so
 // the public site can use it; the middleware's per-IP public rate limit applies (AGENTS.md rule
 // 17). Private results use a separate authenticated transaction.
-import { currentUserId } from "@/lib/auth";
-import { withReader } from "@/lib/data/searchReader";
-import { lawWorkspace } from "@/lib/data/statuteOverlay";
+import { currentUserId, lawWorkspace, withReader, workspaceItems } from "@/lib/workspace-slots/server";
 import { CURRENT_WORKSPACE_COOKIE } from "@/lib/data/viewCookie";
-import { workspaceItems } from "@/lib/data/workspaceSearch";
 import { cookies } from "next/headers";
 import * as route from "@/lib/route";
 import { withPublic } from "@/lib/data/public";

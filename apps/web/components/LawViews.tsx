@@ -5,7 +5,7 @@ import Link from "next/link";
 import Form from "next/form";
 import { formatCount, plural } from "@/lib/format";
 import { displayHeading, type ChildNode, type SubTreeNode } from "@/lib/data/statutes";
-import type { LawOverlay, OverlayNode } from "@/lib/data/statuteOverlay";
+import type { LawOverlay, OverlayNode } from "@/lib/workspace-slots/server";
 import {
   LAW_LIST_ROWS,
   LAW_TREEMAP_BLOCKS,
