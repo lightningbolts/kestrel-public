@@ -163,25 +163,28 @@ export async function cleanup(t: string): Promise<void> {
   const c = await admin();
   try {
     await c.query("begin");
-    const ws = `(select id from app.workspaces where slug like '%-${t}')`;
-    // Delete child tables before parents: retry the tables a foreign key held back.
-    let pending = (await workspaceTables(c)).filter((name) => name !== "workspaces");
-    for (let pass = 0; pending.length && pass < 10; pass++) {
-      const held: string[] = [];
-      for (const table of pending) {
-        await c.query("savepoint s");
-        try {
-          await c.query(`delete from app.${table} where workspace_id in ${ws}`);
-          await c.query("release savepoint s");
-        } catch {
-          await c.query("rollback to savepoint s");
-          held.push(table);
+    const hasApp = (await c.query<{ ok: boolean }>("select to_regclass('app.workspaces') is not null as ok")).rows[0]?.ok;
+    if (hasApp) {
+      const ws = `(select id from app.workspaces where slug like '%-${t}')`;
+      // Delete child tables before parents: retry the tables a foreign key held back.
+      let pending = (await workspaceTables(c)).filter((name) => name !== "workspaces");
+      for (let pass = 0; pending.length && pass < 10; pass++) {
+        const held: string[] = [];
+        for (const table of pending) {
+          await c.query("savepoint s");
+          try {
+            await c.query(`delete from app.${table} where workspace_id in ${ws}`);
+            await c.query("release savepoint s");
+          } catch {
+            await c.query("rollback to savepoint s");
+            held.push(table);
+          }
         }
+        pending = held;
       }
-      pending = held;
+      await c.query(`delete from app.workspaces where slug like '%-${t}'`);
+      await c.query(`delete from app.users where email like '%-${t}@k09.test'`);
     }
-    await c.query(`delete from app.workspaces where slug like '%-${t}'`);
-    await c.query(`delete from app.users where email like '%-${t}@k09.test'`);
     const j = `ocd-jurisdiction/test:k09-${t}/government`;
     const bills = "(select id from core.bills where jurisdiction_id = $1)";
     await c.query(`delete from core.votes where bill_id in ${bills}`, [j]);

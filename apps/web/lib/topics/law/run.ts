@@ -2,8 +2,8 @@
 // at a time, with the reader's saved key in X-AI-Key to Kestrel's own route only. A step another reader
 // is running is asked for again until it is stored. One state's failure leaves that state unread and
 // goes on; a problem with the key or the limit ends the run, because every other call would meet it too.
-import type { SavedKey } from "@/lib/ai/client/keys";
-import type { LawStepResult } from "@/lib/ai/server/topicLaw";
+import type { SavedKey } from "@/lib/workspace-slots/client";
+import type { LawStepResult } from "@/lib/workspace-slots/server";
 import { TOGETHER } from "./cost";
 
 export const AT_ONCE = 4;

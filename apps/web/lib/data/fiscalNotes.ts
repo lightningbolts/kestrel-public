@@ -5,7 +5,7 @@
 // Since K-224 (decision 0301) Texas, Utah, Wyoming, and Maine notes are packages too, one note
 // each, with status "published"; a note that prints no date shows the day it was first seen.
 import type { Reader } from "@/lib/data/bills";
-import { BLOCKED_FISCAL } from "@/lib/blockedSites";
+import { BLOCKED_FISCAL } from "@/lib/workspace-slots/server";
 
 export type FiscalAmounts = Record<string, Record<string, number>>;
 

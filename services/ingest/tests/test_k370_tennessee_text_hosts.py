@@ -12,6 +12,7 @@ import re
 from pathlib import Path
 from typing import Any
 
+import pytest
 from kestrel_ingest.backfill.seed import ensure_state
 from kestrel_ingest.pipeline.commit import commit_snapshot
 from kestrel_ingest.pipeline.runs import finish_run, start_run
@@ -79,6 +80,10 @@ def test_a_tennessee_version_is_never_queued(conn: Any) -> None:  # noqa: F811
     conn.commit()
 
 
+@pytest.mark.skipif(
+    not (Path(__file__).resolve().parents[3] / "apps/web/lib/blockedSites.ts").exists(),
+    reason="open-core mode: requires blockedSites.ts",
+)
 def test_the_web_list_names_the_tennessee_hosts() -> None:
     text = (Path(__file__).resolve().parents[3] / "apps/web/lib/blockedSites.ts").read_text()
     [tn] = re.findall(r'abbr: "tn",\s*textHosts: \[([^\]]*)\]', text)

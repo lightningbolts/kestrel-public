@@ -7,15 +7,21 @@ from __future__ import annotations
 import gzip
 from datetime import date, datetime
 from pathlib import Path
+from typing import Any
 from zoneinfo import ZoneInfo
 
+import pytest
 from kestrel_ingest.adapters.us_senate_press.parse import (
     LIST_URL,
     congress_of,
     hints,
     parse_posts,
 )
-from kestrel_ingest.alerts.message import EventLine, describe
+
+try:
+    from kestrel_ingest.alerts.message import EventLine, describe
+except ModuleNotFoundError:
+    EventLine = describe = None  # type: ignore[assignment]
 from kestrel_ingest.congress import billstatus
 from kestrel_ingest.pipeline.early import FloorKind, differs, floor_kind
 
@@ -167,7 +173,9 @@ def test_a_hint_differs_only_on_outcome_or_a_known_tally() -> None:
 # --- the alert words -----------------------------------------------------------------------------
 
 
-def line(payload: dict[str, object]) -> EventLine:
+def line(payload: dict[str, object]) -> Any:
+    if EventLine is None or describe is None:
+        pytest.skip("open-core mode")
     return EventLine(
         1,
         "action.added",

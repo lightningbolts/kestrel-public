@@ -8,6 +8,7 @@ import { describe, expect, it } from "vitest";
 import { BrandMark } from "@/components/BrandMark";
 import { BRAND_MARK_PATHS } from "@/lib/brandMark";
 import { plainPage } from "@/lib/route";
+import { WORKSPACE_ENABLED } from "@/lib/workspace-slots/server";
 
 const root = fileURLToPath(new URL("..", import.meta.url));
 const read = (f: string) => readFileSync(`${root}/${f}`, "utf8");
@@ -15,7 +16,7 @@ const read = (f: string) => readFileSync(`${root}/${f}`, "utf8");
 describe("the Kestrel logo", () => {
   it("stands in every header link that names the site", () => {
     const files = execFileSync("grep", ["-rlE", 'className="(ws-bar-)?brand"', "app"], { cwd: root, encoding: "utf8" }).trim().split("\n");
-    expect(files.length).toBeGreaterThanOrEqual(7);
+    expect(files.length).toBeGreaterThanOrEqual(WORKSPACE_ENABLED ? 7 : 1);
     for (const f of files) expect(read(f), f).toMatch(/className="(ws-bar-)?brand">\s*<BrandMark \/>\s*Kestrel/);
   });
 

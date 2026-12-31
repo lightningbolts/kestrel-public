@@ -337,6 +337,10 @@ def test_tier_a_bills_count_in_the_roll_up(conn: Any, raw_store: DirStore) -> No
     assert any(r["line"] == "indeterminate" for r in lines)  # HB 3
 
 
+@pytest.mark.skipif(
+    not (Path(__file__).resolve().parents[3] / "infra/cron").exists(),
+    reason="open-core mode: requires infra/cron",
+)
 def test_the_crontab_runs_every_state_source_once_under_its_own_lock() -> None:
     root = Path(__file__).resolve().parents[3]
     lines = [

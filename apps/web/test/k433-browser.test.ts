@@ -12,6 +12,7 @@
 import { Client } from "pg";
 import { afterAll, beforeAll, describe, expect, it } from "vitest";
 import { DASHBOARD_DB } from "./dashboards-setup";
+import { WORKSPACE_ENABLED } from "@/lib/workspace-slots/server";
 import { launch, type Browser } from "./k433-chrome";
 import { startNext, type NextServer } from "./k433-next";
 
@@ -207,7 +208,7 @@ describe("the search dialog at 375 px", () => {
   });
 });
 
-describe("the signed-out page", () => {
+describe.skipIf(!WORKSPACE_ENABLED)("the signed-out page", () => {
   it.each(["light", "dark"] as const)("sends a private page to sign-in with the site's fonts and %s colors", async (theme) => {
     const res = await fetch(`${base}/account`, { redirect: "manual", headers: { "x-forwarded-for": `10.44.0.${theme === "light" ? 1 : 2}` } });
     expect(res.status).toBe(302);

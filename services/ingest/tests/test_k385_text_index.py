@@ -340,7 +340,10 @@ def test_the_backfill_fills_an_empty_index_and_writes_no_event(
             "with d as (delete from ingest.jobs where kind = 'index_text' returning 1)"
             " select count(*) from d",
         )
-        deliveries = count(su, "select count(*) from app.deliveries")
+        deliveries = count(
+            su,
+            "select case when to_regclass('app.deliveries') is null then 0 else (xpath('/row/c/text()', query_to_xml('select count(*) as c from app.deliveries', false, true, '')))[1]::text::int end",  # noqa: E501
+        )
         events = count(conn, "select count(*) from core.bill_events")
         dry = search_index.backfill(conn, store, dry_run=True)
         assert (dry.indexed, dry.chunks) == (3, 0)
@@ -349,7 +352,13 @@ def test_the_backfill_fills_an_empty_index_and_writes_no_event(
         assert (c.indexed, c.failed) == (3, 0)
         assert ids_of(ids, "1128", "1128-S", "2215") <= _find(conn, "state")
         assert count(conn, "select count(*) from core.bill_events") == events
-        assert count(su, "select count(*) from app.deliveries") == deliveries
+        assert (
+            count(
+                su,
+                "select case when to_regclass('app.deliveries') is null then 0 else (xpath('/row/c/text()', query_to_xml('select count(*) as c from app.deliveries', false, true, '')))[1]::text::int end",  # noqa: E501
+            )
+            == deliveries
+        )
         # Indexing queues nothing: no index job, no summary, no event.
         assert count(conn, "select count(*) from ingest.jobs where kind = 'index_text'") == 0
     finally:

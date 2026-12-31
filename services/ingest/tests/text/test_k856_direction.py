@@ -85,4 +85,10 @@ def test_backfill_retry_and_silence(conn: Any, store: LocalRawStore, scratch_db:
     assert run_pending(conn, worker.direction_handlers(conn, model)) == {"done": 1}
     assert not backfill.due_extras(conn, "direction", None, None)
     assert _rows(conn, "select count(*) from core.bill_events") == [(0,)]
-    assert _superuser_count(scratch_db, "select count(*) from app.deliveries") == 0
+    assert (
+        _superuser_count(
+            scratch_db,
+            "select case when to_regclass('app.deliveries') is null then 0 else (xpath('/row/c/text()', query_to_xml('select count(*) as c from app.deliveries', false, true, '')))[1]::text::int end",  # noqa: E501
+        )
+        == 0
+    )

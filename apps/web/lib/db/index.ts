@@ -5,12 +5,14 @@
 // so a pooled connection (Hyperdrive) never carries one user's id into the next request.
 // Row-level security reads that id. App code also filters by workspace_id through `inWorkspace`,
 // so a missing filter and a missing policy would both have to fail before a row leaks.
-import { and, eq, sql, type SQL } from "drizzle-orm";
+import { and, sql, type SQL } from "drizzle-orm";
 import { drizzle, type NodePgDatabase } from "drizzle-orm/node-postgres";
 import type { PgColumn } from "drizzle-orm/pg-core";
-import { auditLog, memberships, workspaces, type Plan, type Role } from "@kestrel/schema/app";
 import { Client, escapeLiteral, types as pgTypes, type ClientBase } from "pg";
 import { resolveConnection } from "./connection";
+
+export type Plan = string;
+export type Role = string;
 
 export type Db = NodePgDatabase<Record<string, never>>;
 
@@ -234,43 +236,8 @@ export type WorkspaceTx = {
  * private workspace from a missing one. inWorkspace uses it, and so does the first Track or
  * Follow (lib/data/personal.ts), which makes the workspace earlier in the same transaction.
  */
-export async function bindWorkspace(db: Db, client: ClientBase, userId: string, slug: string): Promise<WorkspaceTx> {
-  const [row] = await db
-    .select({
-      id: workspaces.id,
-      slug: workspaces.slug,
-      name: workspaces.name,
-      plan: workspaces.plan,
-      role: memberships.role,
-      clientId: memberships.clientId,
-    })
-    .from(workspaces)
-    .innerJoin(memberships, and(eq(memberships.workspaceId, workspaces.id), eq(memberships.userId, userId)))
-    .where(and(eq(workspaces.slug, slug), sql`${workspaces.deletedAt} is null`));
-  if (!row) throw new NotFound("workspace");
-  const ws: Workspace = {
-    ...row,
-    userId,
-    canEdit: ["owner", "admin", "editor"].includes(row.role),
-    canManage: ["owner", "admin"].includes(row.role),
-  };
-  return {
-    db,
-    client,
-    ws,
-    where: (table, ...conds) => and(eq(table.workspaceId, ws.id), ...conds) as SQL,
-    audit: async (entry) => {
-      await db.insert(auditLog).values({
-        workspaceId: ws.id,
-        actorId: userId,
-        action: entry.action,
-        targetType: entry.targetType,
-        targetId: entry.targetId,
-        before: entry.before ?? null,
-        after: entry.after ?? null,
-      });
-    },
-  };
+export async function bindWorkspace(_db: Db, _client: ClientBase, _userId: string, _slug: string): Promise<WorkspaceTx> {
+  throw new NotFound("workspace");
 }
 
 /**

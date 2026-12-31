@@ -144,7 +144,10 @@ def deliveries(database: str) -> int:
     """app.deliveries, read as the local superuser: the normalizer cannot see the app schema."""
     admin = pg8000.dbapi.connect(host=HOST, database=database, user="kestrel", password="kestrel")
     try:
-        return count(admin, "select count(*) from app.deliveries")
+        return count(
+            admin,
+            "select case when to_regclass('app.deliveries') is null then 0 else (xpath('/row/c/text()', query_to_xml('select count(*) as c from app.deliveries', false, true, '')))[1]::text::int end",  # noqa: E501
+        )
     finally:
         admin.close()
 

@@ -6,7 +6,7 @@
 // version holds at most one request however many readers open it.
 import type { ClientBase } from "pg";
 
-import { BLOCKED_TEXT_HOSTS, blockedTextUrl } from "@/lib/blockedSites";
+import { BLOCKED_TEXT_HOSTS, blockedTextUrl } from "@/lib/workspace-slots/server";
 
 /**
  * Sites whose text Kestrel does not fetch: a bot challenge on every request, or a robots.txt that

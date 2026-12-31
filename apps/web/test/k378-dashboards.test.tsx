@@ -8,6 +8,7 @@ import { readFileSync } from "node:fs";
 import { join } from "node:path";
 import type { ReactNode } from "react";
 import { renderToStaticMarkup } from "react-dom/server";
+import { WORKSPACE_ENABLED } from "@/lib/workspace-slots/server";
 import { describe, expect, it } from "vitest";
 import { DashboardLede, DASHBOARD_COPY } from "@/components/DashboardPanels";
 import { PANEL_TITLES } from "@/components/Dashboard";
@@ -109,7 +110,9 @@ describe("K-378 legislature dashboard (State board)", () => {
       // The board's section heads after the panels. Ask AI is the last band (K-728), after the two
       // existing ones, so neither of their alternating colours changes.
       const h2 = [...page.matchAll(/<h2[^>]*>([\s\S]*?)<\/h2>/g)].map((m) => text(m[1]!));
-      expect(h2.slice(-3), scope).toEqual(["District maps", "Executive orders", "Ask AI"]);
+      expect(h2.slice(WORKSPACE_ENABLED ? -3 : -2), scope).toEqual(
+        WORKSPACE_ENABLED ? ["District maps", "Executive orders", "Ask AI"] : ["District maps", "Executive orders"],
+      );
     }
   });
 

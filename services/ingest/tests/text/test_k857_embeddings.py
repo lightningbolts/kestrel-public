@@ -109,7 +109,7 @@ def test_policy_matches(conn: Any, store: LocalRawStore, scratch_db: str) -> Non
             pg8000.dbapi.connect(host=HOST, database=scratch_db, user="kestrel", password="kestrel")
         ) as admin:
             counts = """select (select count(*) from core.bill_events),
-                               (select count(*) from app.deliveries)"""
+                               (select case when to_regclass('app.deliveries') is null then 0 else (xpath('/row/c/text()', query_to_xml('select count(*) as c from app.deliveries', false, true, '')))[1]::text::int end)"""  # noqa: E501
             before = _rows(admin, counts)
             assert backfill.due_extras(conn, "embed", WA_ID, 1) == [far]
             assert backfill.queue_extras(conn, "embed", [far, far]) == 1

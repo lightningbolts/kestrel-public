@@ -427,7 +427,7 @@ def test_a_probe_run_writes_no_table_and_no_raw_object(
         "ingest.runs": "select count(*) from ingest.runs",
         "ingest.raw_objects": "select count(*) from ingest.raw_objects",
         "core.bill_events": "select count(*) from core.bill_events",
-        "app.deliveries": "select count(*) from app.deliveries",
+        "app.deliveries": "select case when to_regclass('app.deliveries') is null then 0 else (xpath('/row/c/text()', query_to_xml('select count(*) as c from app.deliveries', false, true, '')))[1]::text::int end",  # noqa: E501
     }
     before = {name: count(sql) for name, sql in tables.items()}
     page = "https://example.gov/list"

@@ -17,7 +17,11 @@ from kestrel_ingest.adapters.us_senate_floor.parse import (
     is_floor_file,
     parse_floor,
 )
-from kestrel_ingest.alerts.message import EventLine, describe
+
+try:
+    from kestrel_ingest.alerts.message import EventLine, describe
+except ModuleNotFoundError:
+    EventLine = describe = None  # type: ignore[assignment]
 from kestrel_ingest.pipeline.early import FloorKind, HintRow, floor_kind, hint_payload
 
 FLOOR = Path(__file__).resolve().parents[1] / "fixtures" / "us_senate_floor"
@@ -152,17 +156,18 @@ def test_an_lis_alert_names_lis_and_no_caveat() -> None:
     payload = hint_payload(row, 7)
     assert payload["official"] is True and "note" not in payload
     assert payload["counts"] == {"yea": 62, "nay": 33}
-    line = EventLine(
-        1,
-        "action.added",
-        payload,
-        date(2026, 11, 19),
-        datetime(2026, 11, 20, 14, 35, tzinfo=UTC),
-        "Senate",
-    )
-    text = describe(line, "us", ZoneInfo("America/New_York"))
-    assert text.endswith("Record Vote Number: 270 (from the Senate floor activity file)")
-    assert "not yet" not in text
+    if EventLine is not None and describe is not None:
+        line = EventLine(
+            1,
+            "action.added",
+            payload,
+            date(2026, 11, 19),
+            datetime(2026, 11, 20, 14, 35, tzinfo=UTC),
+            "Senate",
+        )
+        text = describe(line, "us", ZoneInfo("America/New_York"))
+        assert text.endswith("Record Vote Number: 270 (from the Senate floor activity file)")
+        assert "not yet" not in text
 
 
 def test_the_days_the_runner_reads() -> None:

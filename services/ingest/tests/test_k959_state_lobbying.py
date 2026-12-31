@@ -883,6 +883,10 @@ def test_state_loads_take_turns(conn: Any) -> None:
     assert live.wait_turn(conn, wait=5, pause=0.05)
 
 
+@pytest.mark.skipif(
+    not (Path(__file__).resolve().parents[3] / "infra/cron").exists(),
+    reason="open-core mode: requires infra/cron",
+)
 def test_the_schedule_lines_share_one_lock() -> None:
     crontab = Path(__file__).parents[3] / "infra" / "cron" / "crontab"
     lines = [ln for ln in crontab.read_text().splitlines() if "lobbying.states.live" in ln]

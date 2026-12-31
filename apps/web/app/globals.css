@@ -874,7 +874,7 @@ html:has(.diff-bar) .pub-nav { background: var(--bg); }
   color: var(--ink-2); font: 400 var(--text-control) var(--sans);
   transition: border-color 120ms var(--ease), color 120ms var(--ease), background-color 120ms var(--ease);
 }
-.pub-nav .search-btn { margin-left: auto; }
+.pub-nav .search-btn { position: relative; margin-left: auto; }
 .pub-nav .btn.link[href="/w"] { margin-left: auto; }
 .pub-nav .btn.link[href="/w"] + .search-btn { margin-left: 0; }
 .pub-nav .search-btn:hover, .pub-menu-btn:hover { border-color: var(--line-strong); color: var(--ink); }
@@ -886,6 +886,7 @@ html:has(.diff-bar) .pub-nav { background: var(--bg); }
    a rounded card under the header and pushes nothing down; the Close button needs scripts, so without
    them the Menu button closes it. */
 .pub-menu { display: none; }
+.pub-menu:not([open]) > :not(summary) { display: none; }
 .pub-menu > summary { list-style: none; }
 .pub-menu > summary::-webkit-details-marker { display: none; }
 .pub-menu[open] > summary { background: var(--sunk); }
@@ -931,7 +932,7 @@ html:has(.diff-bar) .pub-nav { background: var(--bg); }
   .pub-nav .btn.link { display: inline-flex; align-items: center; min-height: 44px; }
 }
 @media (max-width: 640px) {
-  .pub-nav .search-btn { justify-content: center; box-sizing: border-box; width: 44px; height: 44px; padding: 0; }
+  .pub-nav .search-btn { justify-content: center; box-sizing: border-box; width: 44px; height: 44px; padding: 0; overflow: hidden; }
   .pub-nav .search-btn span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
   /* One row on a phone (K-768): the controls keep their widths, never squeezed under one another,
      and 8 px gaps leave room for the brand, Search, Menu, the capsule and the avatar. */

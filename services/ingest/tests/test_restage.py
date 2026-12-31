@@ -198,7 +198,10 @@ def all_deliveries(_: Any) -> int:
     # The normalizer cannot read app (rule 2); the owner counts.
     owner = pg8000.dbapi.connect(host=HOST, database=SCRATCH, user="kestrel", password="kestrel")
     try:
-        ((n,),) = query(owner, "select count(*) from app.deliveries")
+        ((n,),) = query(
+            owner,
+            "select case when to_regclass('app.deliveries') is null then 0 else (xpath('/row/c/text()', query_to_xml('select count(*) as c from app.deliveries', false, true, '')))[1]::text::int end",  # noqa: E501
+        )
     finally:
         owner.close()
     return int(n)

@@ -21,6 +21,7 @@ import os
 import time
 from collections import Counter
 from collections.abc import Iterator
+from pathlib import Path
 from typing import Any
 
 import pg8000.dbapi
@@ -31,6 +32,11 @@ from kestrel_ingest.openstates.jurisdictions import JURISDICTIONS
 from kestrel_ingest.openstates.numbering import ensure_term
 
 from scripts.testing import scratch_db as scratch_dbs
+
+pytestmark = pytest.mark.skipif(
+    not (Path(__file__).resolve().parents[3] / "packages/schema/drizzle").exists(),
+    reason="open-core mode: requires app schema",
+)
 
 HOST = os.environ.get("KESTREL_DB_HOST", "localhost")
 BASE = os.environ.get("KESTREL_DB_NAME", "kestrel")

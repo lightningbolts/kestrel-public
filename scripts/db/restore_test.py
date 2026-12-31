@@ -336,6 +336,9 @@ def run(*cmd: str, env: dict[str, str] | None = None) -> None:
 
 
 def main() -> int:
+    if not (ROOT / "packages/schema/drizzle").exists():
+        say("skipped (open-core mode: no packages/schema/drizzle)")
+        return 0
     tool_url = "postgres://kestrel:kestrel@localhost:5432/"  # as seen inside the container
     try:
         say(f"building {SRC} from the migrations")

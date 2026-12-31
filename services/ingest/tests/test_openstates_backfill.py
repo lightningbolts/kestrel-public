@@ -140,7 +140,7 @@ def test_counts_match_the_dump(first_runs: dict[str, dict[str, Any]]) -> None:
 def test_backfill_writes_no_events_or_deliveries(first_runs: dict[str, dict[str, Any]]) -> None:
     (row,) = query(
         "select (select count(*) from core.bill_events), (select count(*) from core.event_keys),"
-        " (select count(*) from app.deliveries)"
+        " (select case when to_regclass('app.deliveries') is null then 0 else (xpath('/row/c/text()', query_to_xml('select count(*) as c from app.deliveries', false, true, '')))[1]::text::int end)"  # noqa: E501
     )
     assert row == (0, 0, 0)
     runs = query(

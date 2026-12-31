@@ -202,7 +202,10 @@ def test_recount_flips_unannounced_votes_and_lists_announced_ones(
         "ocd-vote/k352-announced",
     )
     events = admin("select count(*) from core.bill_events", SCRATCH)
-    deliveries = admin("select count(*) from app.deliveries", SCRATCH)
+    deliveries = admin(
+        "select case when to_regclass('app.deliveries') is null then 0 else (xpath('/row/c/text()', query_to_xml('select count(*) as c from app.deliveries', false, true, '')))[1]::text::int end",  # noqa: E501
+        SCRATCH,
+    )
 
     dry = recount_false_votes(conn, dry_run=True)
     assert dict(dry.matched) == {"sc-lower": 1}
@@ -225,7 +228,13 @@ def test_recount_flips_unannounced_votes_and_lists_announced_ones(
     assert matched(conn, announced) is False
     assert matched(conn, wrong) is False
     assert admin("select count(*) from core.bill_events", SCRATCH) == events
-    assert admin("select count(*) from app.deliveries", SCRATCH) == deliveries
+    assert (
+        admin(
+            "select case when to_regclass('app.deliveries') is null then 0 else (xpath('/row/c/text()', query_to_xml('select count(*) as c from app.deliveries', false, true, '')))[1]::text::int end",  # noqa: E501
+            SCRATCH,
+        )
+        == deliveries
+    )
 
     # A second run changes nothing.
     again = recount_false_votes(conn)

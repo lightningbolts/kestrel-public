@@ -84,6 +84,10 @@ def test_related_only_flag_parses(monkeypatch: pytest.MonkeyPatch) -> None:
     assert captured["limit"] == 7
 
 
+@pytest.mark.skipif(
+    not (Path(__file__).resolve().parents[3] / "infra/cron").exists(),
+    reason="open-core mode: requires infra/cron",
+)
 def test_crontab_has_one_related_runner_line() -> None:
     # K-894 (decision 0797): the runner keeps its own lock and slot.sh, under its own module.
     crontab = (Path(__file__).resolve().parents[3] / "infra" / "cron" / "crontab").read_text()

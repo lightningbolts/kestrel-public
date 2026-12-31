@@ -6,7 +6,7 @@
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useCallback, useEffect, useLayoutEffect, useRef, useState, useSyncExternalStore, type CSSProperties } from "react";
-import { getKey } from "@/lib/ai/client/keys";
+import { getKey } from "@/lib/workspace-slots/client";
 import { plural } from "@/lib/format";
 import { askFewer, cameFrom, IDLE, lawPhase, leaveAt, startLaw, stopLaw, wantsFewer, watchLaw, type LawPhase } from "@/lib/topics/law/live";
 import { SegThumb } from "@/components/SegThumb";

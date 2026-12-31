@@ -50,14 +50,3 @@ test("follow a dashboard number to the bills behind it", async ({ page }) => {
   await page.getByRole("link", { name: "HB 1024" }).click();
   await expect(page.getByRole("heading", { level: 1 })).toHaveText("Concerning test subject 24");
 });
-
-test("tracking and workspaces ask for sign-in and keep the way back", async ({ page, request }) => {
-  await page.goto("/bills/wa/2025-2026/hb-1001");
-  await page.getByRole("main").getByRole("link", { name: "Track this bill" }).first().click();
-  await expect(page).toHaveURL(/\/sign-in\?/);
-  expect(new URL(page.url()).searchParams.get("redirect_url")).toContain("/bills/wa/2025-2026/hb-1001");
-
-  await page.goto("/w");
-  await expect(page).toHaveURL(/\/sign-in\?/);
-  expect((await request.get("/api/inbox")).status()).toBe(401);
-});
